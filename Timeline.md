@@ -20,7 +20,7 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | Date | Event | Source |
 |---|---|---|
 | 24 Nov 2026 | Seven manuscripts on Euclidean tensor geometry (family 379), including *Euclidean geometry in the asymptotic spectrum of tensors* and *The matrix multiplication exponent is nine fourths* (the matching lower bound). Also strongly polynomial linear programming (family 380). | [H] |
-| late Nov 2026 | The lower-bound proof is described in the press as not yet fully verified. | (unconfirmed here; no later update found) |
+| late Nov 2026 | The lower-bound proof is described in the press as not yet fully verified. The repository's formalization notes list ω = 9/4 as covered in Lean. | press (unconfirmed here); formalization notes for family 379 |
 | 4 Dec 2026 | Six manuscripts on exotic four-spheres (family 381). No stated use of the tensor theory. | [H] |
 | 7 Dec 2026 | Alpöge announces further results with Claude on problems later covered by families 383 and 384, sharing formal statements only. | [H] |
 

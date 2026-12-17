@@ -18,9 +18,9 @@ These are reports from the press, not findings of this project.
 
 - *Scientific American*, ["Math war erupts as OpenAI undercuts Anthropic proof claims"](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/): external mathematicians have verified some of the December proofs, including the proof of Schanuel's conjecture; bugs, possibly easy to fix, have been found in certain others. Andrew Sutherland is reported to be hosting the Lean files and running independent verification.
 - The same article reports mixed reactions to the theory itself and says it is too early to tell whether others will take it up.
-- The November lower bound ω ≥ 9/4 was described in earlier coverage as not yet fully verified. We have not found an update.
+- The November lower bound ω ≥ 9/4 was described in earlier coverage as not yet fully verified. The repository's own formalization notes say the equality ω = 9/4 is covered in Lean; see the [[Verification register]].
 
-We have not found a claim-by-claim tally. When one appears it belongs here.
+A claim-by-claim table is kept on the [[Verification register]].
 
 ## What this project has checked itself
 
