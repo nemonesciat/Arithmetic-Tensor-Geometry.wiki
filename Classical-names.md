@@ -1,4 +1,4 @@
-# From the book's words to the literature's
+# Classical names for the book's vocabulary
 
 *Volume II, chapters 24–57, reader draft 0.57. Written 17 December 2026.*
 
@@ -26,8 +26,8 @@ See also [[Terminology across sources]], which compares the book with the 2026 m
 | products, payments | bilinear multiplications; the count is the tensor rank | book's notes, ch. 52 |
 | grouped product X * Y | Kronecker product of tensors (tensor product with factors regrouped) | |
 | shared label with d settings | unit tensor of size d; diagonal tensor; generalized GHZ state | the manuscripts say *shared index* |
-| D (two opposite lamps) | the GHZ state on three qubits | name from quantum information, as in reference 36 |
-| W (three neighbours) | the W state | same name, same source |
+| D (two opposite lamps) | the GHZ state on three qubits | name from quantum information |
+| W (three neighbours) | the W state | same name; reference 36 uses it in its title |
 | restriction, X ≤ Y | restriction (Strassen's preorder) | |
 | degenerates to | degeneration; lies in the orbit closure | |
 | limit rank | border rank | book's notes, ch. 56 |
@@ -48,7 +48,7 @@ See also [[Terminology across sources]], which compares the book with the 2026 m
 | derivative with no limit | formal derivative | same word |
 | finite branching argument | König's lemma | book names it |
 | move (ch. 27) | a column of the Jacobian of the decomposition map; a tangent vector to the variety of rank-seven tensors | |
-| freedom of description | the stabilizer of the decomposition; gauge freedom | the book uses *gauge* in a workshop |
+| freedom of description | the fibre of the decomposition map through a given recipe; gauge freedom | the book uses *gauge* in a workshop |
 | a room | a residue ring **Z**/m, usually a finite field **Z**/p | |
 | return ticket | reconstruction by the Chinese remainder theorem | book names the theorem |
 

@@ -6,6 +6,9 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 - **[[Terminology across sources]]** — the book's words lined up with the manuscripts' and with outside expositions.
 - **[[Prerequisites map]]** — which chapters lean on which, and what the papers need beyond the book.
+- **[[Notation by chapter]]** — what each letter means in each of Volume II's chapters 24–57.
+- **[[Running examples]]** — the dozen small tensors the book keeps returning to, with everything it proves about each.
+- **[[Classical names]]** — the book's lamps, wires and visitors matched to the terms the cited literature uses.
 - **[[Timeline]]** — dated events, each with its source.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.
