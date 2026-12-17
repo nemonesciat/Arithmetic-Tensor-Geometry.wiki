@@ -45,6 +45,7 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 15 Dec 2026 | First chapters of *What Survives Transformation?* committed. | repository log |
 | 16 Dec 2026 | Volume II reaches chapter 10. | repository log |
 | 17 Dec 2026 | Volume I review draft 0.55; licences added (CC BY 4.0 for text, MIT for code); Volume II reaches chapter 23 in reader draft 0.23a. Wiki opened. | repository log |
+| 17 Dec 2026 | Volume II reader draft 0.57: chapters 24–57 added in one commit, including the first statement in the book of the adelic comparison theorem (ch. 31) and of the two-error bound in full (ch. 47). | repository log |
 
 ## Not on this timeline
 

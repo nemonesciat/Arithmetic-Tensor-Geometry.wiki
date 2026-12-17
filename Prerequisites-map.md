@@ -2,6 +2,8 @@
 
 *Last checked: 17 December 2026, against reader drafts 0.55a (Volume I) and 0.23a (Volume II).*
 
+> **Out of date for Volume II.** Draft 0.57 added chapters 24–57. The tables below stop at chapter 23, and the book's own prerequisites.md was not updated either ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)). From the chapter endings the new material appears to fall into five threads: integer grids and lifting (24–26, 57); recipes and orbits (27–30); measurements and the research theorems (31, 46–47); invariants, balance and capacity (32–45); rulers and fast multiplication (48–56). This grouping is a reading of the summaries, not a checked dependency table.
+
 The book already answers "where should I start?" in [prerequisites.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/prerequisites.md), by goal, and gives a skills curriculum in [CURRICULUM.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/CURRICULUM.md). This page adds two things those do not have: which chapters lean on which, and what a reader needs beyond the book to open the research papers.
 
 ## Part 1. Which chapters lean on which

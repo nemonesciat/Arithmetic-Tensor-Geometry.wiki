@@ -45,7 +45,7 @@ Elementary constructions found in the research papers and in outside expositions
 ### 7. Rank as a height
 - **Source.** *Adelic comparison for tensors and Hodge filtrations*, opening.
 - **Construction.** For a matrix with its two factors a unit apart, measure log rank. Keep additivity under tensor product and monotonicity under local maps; allow more factors.
-- **Needs.** Volume I ch. 4; the term *spectral point* (issue 15).
+- **Needs.** Volume I ch. 4; the term *spectral point* (now defined in Volume II ch. 31).
 - **Exercise.** Check that cut rank is additive on direct sums, multiplicative on tensor products and cannot rise under local maps.
 
 ### 8. The product formula for a matrix

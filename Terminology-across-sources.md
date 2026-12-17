@@ -4,7 +4,7 @@
 
 The book has its own [glossary and notation page](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/reference.md), with page numbers. This page does a different job: it lines up the book's words with the words used in the research manuscripts and in outside expositions, so a reader can move between them.
 
-**How this page was made.** Each row was filled by searching the text of the source for the term. "Book" means Volumes I and II as of reader drafts 0.55a and 0.23a. "Manuscripts" means the TeX of *Arithmetic tensor geometry*, *Adelic comparison*, *Simultaneous adelic comparison* and the *Extended Riemann hypothesis* paper. Definitions marked ⟨paper⟩ paraphrase the foundational paper's own definition. Where a cell says "not found", the search found no use; the idea may still be present under other words.
+**How this page was made.** Each row was filled by searching the text of the source for the term. "Book" means Volumes I and II as of reader drafts 0.55a and 0.23a; the section "Now in the book" was added for draft 0.57 and the tables above were not re-searched against it. "Manuscripts" means the TeX of *Arithmetic tensor geometry*, *Adelic comparison*, *Simultaneous adelic comparison* and the *Extended Riemann hypothesis* paper. Definitions marked ⟨paper⟩ paraphrase the foundational paper's own definition. Where a cell says "not found", the search found no use; the idea may still be present under other words.
 
 ## The objects
 
@@ -45,6 +45,11 @@ The book has its own [glossary and notation page](https://github.com/nemonesciat
 2. **"Leg" means two things.** In the manuscripts and in Eto and Gunter it is an index of a tensor. In the book it is so far only the side of a triangle.
 3. **"Width", "price", "cost" and "H" overlap but are not interchangeable.** The half-perimeter is a property of the points. The weighted wire length is a property of one particular product of shared indices. The geometric functional is defined on every tensor. They agree on the simplest examples, which is why different authors can use one word for all three.
 
-## Not yet in the book
+## Now in the book
 
-Terms the manuscripts rely on that a search of both volumes did not find: *spectral point*, *asymptotic spectrum*, *mean width*, *geometric tensor functional*, *placed tensor*, *modular*, *tripod* (the tripod appears in the Volume II research bibliography, outside the chapters). A reader going from the book to the papers will meet these first.
+Draft 0.57 closed the gap this section used to list. Volume II Chapter 31 defines *spectral point*, *asymptotic spectrum*, *modular spectral point*, *placed tensor*, *leg* (in the manuscripts' sense, said to be the book's *site* for its point), *normalized mean width*, *geometric tensor functional* and the *tripod*.
+
+Two things for a reader to watch, both reported in [issue 18](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/18):
+
+- **One quantity has two names.** Chapter 31 writes W(S) for normalized mean width. Chapter 46 writes Δ(S) for half the perimeter of the convex hull. They are the same number, and the chapters do not say so. The manuscripts use Δ.
+- **H and P change meaning.** In Chapter 31, H is the geometric functional of the adelic theorem and P_v a local functional. In Chapters 46–47, H is any member of a family of planar measurements and P their supremum. Chapter 31 uses natural logarithms; Chapters 46–47 use base two.
