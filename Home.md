@@ -4,6 +4,9 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 ## Pages
 
+- **[[Terminology across sources]]** — the book's words lined up with the manuscripts' and with outside expositions.
+- **[[Prerequisites map]]** — which chapters lean on which, and what the papers need beyond the book.
+- **[[Timeline]]** — dated events, each with its source.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification status and outside reading]]** — what has been formalized or independently checked, and expositions written by others.
 - **[[Examples for future chapters]]** — results whose use of the theory is small enough to teach.
