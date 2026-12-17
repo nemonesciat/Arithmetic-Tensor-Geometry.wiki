@@ -21,7 +21,8 @@ One row per claim, not per paper. The **Lean** column reports what the source re
 |---|---|---|---|
 | ω = 9/4 over every field, division-free model | Covered | Upper bound re-derived independently (arXiv:2610.28627, 2610.30054, 2611.09716) | — |
 | Allowing division does not change the exponent | Covered | None found | — |
-| At each side n ≥ 2, at least ⌈n^{9/4}/2⌉ nonscalar multiplications or divisions | **Not covered** | None found | This is the per-size bound the book quotes; see the correction note below |
+| At each side n ≥ 2, any circuit needs at least ⌈n^{9/4}/2⌉ nonscalar multiplications or divisions (the paper's Corollary) | **Not covered** | None found | The half comes from extracting the bilinear part of a gate |
+| At each side n, an exact bilinear recipe needs at least ⌈n^{9/4}⌉ products (stated after the Corollary, from border rank at least n^{9/4}) | The notes do not say | None found | This is the form the book quotes, in the Volume II research bibliography; checked against the paper on 17 December 2026 and it matches, including the value 23 at side 4 |
 | VF ⊊ VBP ⊊ VP ⊊ VNP over every field | Covered; the explicit grid lower bound is not | None found | — |
 | Hamiltonian cycle and permanent lower bounds | Polynomial version covered; the stronger quasi-polynomial bound is not | None found | — |
 | Sunflower bound | Partly; the stated threshold for sets of size at most k is not covered | None found | — |
