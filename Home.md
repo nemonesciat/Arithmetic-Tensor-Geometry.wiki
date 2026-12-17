@@ -13,6 +13,7 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 - **[[Teaching units]]** — six units with session plans, problems to assign and one unsolved question each; a one-semester course.
 - **[[Open questions]]** — what the text itself says it has not settled, with a few pointers and a reader's questions.
 - **[[Notes toward the next draft]]** — a colleague's view of where the book should go next.
+- **[[Compression and integer recovery]]** - a working bound for Part IX, its assumptions and questions for review.
 - **[[Timeline]]** — dated events, each with its source.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.

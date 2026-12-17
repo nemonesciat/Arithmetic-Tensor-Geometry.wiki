@@ -15,6 +15,7 @@
 *Teaching and direction*
 - [[Teaching units]]
 - [[Open questions]]
+- [[Compression and integer recovery]]
 - [[Notes toward the next draft]]
 
 *Research*
