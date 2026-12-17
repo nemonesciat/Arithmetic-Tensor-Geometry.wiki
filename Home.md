@@ -1,1 +1,18 @@
-Welcome to the Arithmetic-Tensor-Geometry wiki!
+# Arithmetic Tensor Geometry — project wiki
+
+This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
+
+## Pages
+
+- **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
+- **[[Verification status and outside reading]]** — what has been formalized or independently checked, and expositions written by others.
+- **[[Examples for future chapters]]** — results whose use of the theory is small enough to teach.
+- **[[How to contribute]]** — conventions for adding or correcting an entry.
+
+## Ground rules
+
+1. **Primary sources first.** An entry says what a paper states about its own method, with a pointer to the place it says so. News coverage is cited only for facts about verification and reception.
+2. **Three labels.** *Proved in the book* means the argument is written out in our text. *Stated in a manuscript* means the source claims it. *Independently checked* means someone other than the authors has confirmed it, and the entry says who.
+3. **Dates on everything.** This field is moving week by week. Every page carries the date it was last checked against the sources.
+
+*Last checked against the sources: 17 December 2026.*
