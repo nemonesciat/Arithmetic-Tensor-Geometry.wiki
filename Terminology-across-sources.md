@@ -53,3 +53,5 @@ Two things for a reader to watch, both reported in [issue 18](https://github.com
 
 - **One quantity has two names.** Chapter 31 writes W(S) for normalized mean width. Chapter 46 writes Δ(S) for half the perimeter of the convex hull. They are the same number, and the chapters do not say so. The manuscripts use Δ.
 - **H and P change meaning.** In Chapter 31, H is the geometric functional of the adelic theorem and P_v a local functional. In Chapters 46–47, H is any member of a family of planar measurements and P their supremum. Chapter 31 uses natural logarithms; Chapters 46–47 use base two.
+- **"The five lamps" names two different examples.** Chapters 37–39 mean 1111, 1112, 1212, 2121 and 2222 (the last with score two). Chapters 43–45 mean 1111 and the four addresses with a single 1. They are told apart only by page number ([issue 21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21)).
+- **Several letters are reused heavily in chapters 24–57**, D, W, B, P and H most of all. Issue 21 lists the meanings chapter by chapter.

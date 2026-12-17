@@ -1,6 +1,6 @@
 # Research-to-textbook index
 
-*Last checked: 17 December 2026, against reader drafts 0.55a and 0.57. For Volume II chapters 24–57 only chapters 31, 46 and 47 were read in full; the other rows for those chapters come from each chapter's closing summary and sources.*
+*Last checked: 17 December 2026, against reader drafts 0.55a and 0.57. Volume II chapters 24–57 were read in full for this revision.*
 
 For each research result, the chapters that prepare a student for it and how far they take the student. "Reaches" is our judgment from the chapter titles, the terminology search and the parts of the book we have read; the author should correct it. Chapter numbers follow the [Volume I](/blob/main/README.md) and [Volume II](/blob/main/volume-ii/README.md) contents.
 

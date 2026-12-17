@@ -59,7 +59,13 @@ The research manuscripts have their own correction record in the openai/math [re
 What was done, so a reader knows how far to trust the entries above.
 
 - **Run.** Volume II's check script passes on commit 027a13a, including its link checks; the experiments' six tests pass.
-- **Read in full and reworked by hand.** Chapters 31, 46 and 47, the three that state results from the 2026 manuscripts. Every number in their text, workshops and solutions agrees. The inequality on page 977 matches the manuscript's theorem term by term.
-- **Read in part.** The first half of Chapter 41 (the null cone theorem).
-- **Not read.** The other 30 new chapters, beyond their closing summaries and sources. Those are classical material with standard references; nothing in the summaries is out of line, but that is not a review.
-- **Findings.** Issues [18](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/18) (the two accounts of the planar measurement are not connected) and [19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19) (glossary, prerequisite map and READMEs still describe 0.23a). Issues 15 and 16 were closed as resolved by Chapter 31.
+- **Read in full.** All 34 new chapters (24–57 and the two interludes). Every displayed calculation, workshop problem and solution was reworked by hand, and the longer ones (the transforms in Chapter 54, the primes and roots in Chapter 55) by a short program.
+- **Compared with the manuscripts.** The inequality on page 977 matches the manuscript's two-error theorem term by term. The modular definition on pages 647–648 and the "technical scope" paragraph on page 659 were not compared.
+- **Read less closely.** The longer structural proofs were followed step by step but not attacked: the real Hilbert–Mumford criterion (Chapter 40), the null cone theorem (41), the wire basis (42), the finite drawer (44), the content of the ring (45) and the recovery of the Euclidean norm (48). The move tables of Chapter 27 exist only as figures and were checked on the six entries the text quotes, plus the chapter's own script.
+- **Result.** One misprinted number in 34 chapters.
+
+| Where | Error | Status |
+|---|---|---|
+| Volume II ch. 54, page 1110 | "The products add to 48" should read 58; the figure and the final answer are right | Open, [issue 20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20) |
+
+- **Exposition findings.** Issues [18](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/18) (the two accounts of the planar measurement are not connected), [19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19) (glossary, prerequisite map and READMEs still describe 0.23a) and [21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21) (two examples both called "the five lamps", overloaded letters, proofs held in figures). Issues 15 and 16 were closed as resolved by Chapter 31.

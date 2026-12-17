@@ -2,7 +2,7 @@
 
 *Last checked: 17 December 2026, against reader drafts 0.55a (Volume I) and 0.23a (Volume II).*
 
-> **Out of date for Volume II.** Draft 0.57 added chapters 24–57. The tables below stop at chapter 23, and the book's own prerequisites.md was not updated either ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)). From the chapter endings the new material appears to fall into five threads: integer grids and lifting (24–26, 57); recipes and orbits (27–30); measurements and the research theorems (31, 46–47); invariants, balance and capacity (32–45); rulers and fast multiplication (48–56). This grouping is a reading of the summaries, not a checked dependency table.
+> **Volume II chapters 24–57.** The script-derived tables below stop at chapter 23. The book's own prerequisites.md has not been updated ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)), so Part 1b below was written by hand from a full reading of draft 0.57.
 
 The book already answers "where should I start?" in [prerequisites.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/prerequisites.md), by goal, and gives a skills curriculum in [CURRICULUM.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/CURRICULUM.md). This page adds two things those do not have: which chapters lean on which, and what a reader needs beyond the book to open the research papers.
 
@@ -87,6 +87,29 @@ The book already answers "where should I start?" in [prerequisites.md](https://g
 | 23 Inside the determinant | 22, 17 |
 
 Chapters 1–10 form one chain. Chapters 11, 12 and 17 are the hubs of the second half.
+
+
+## Part 1b. Volume II chapters 24–57, by hand
+
+Each row names what the chapter actually uses, not everything it mentions. "II.n" is Volume II chapter n.
+
+| Thread | Chapters | Leans on | Can be read without |
+|---|---|---|---|
+| Minors, integer grids, lifting | 24, 25, 26 | II.6, II.22–23; 25 needs 24; 26 needs 25 and II.3 | everything after 26 |
+| Strassen's recipe one digit at a time | 27, 28, 29 | 26 (the Jacobian test), II.17; each needs the one before | 24–25 except Smith form in 26 |
+| Orbits and their closures | 29b, 30 | 29 (orbits), II.13 (border rank, interpolation) | 27–28 |
+| Measurements and the adelic theorem | 31 | 25 (Smith factors), 30 (D and W), II.4, II.15 | 26–29 |
+| Invariants, balance, capacity | 32, 33, 34, 34b, 35, 36 | 30; 33 needs 32; 35 needs 33 and 34b; 36 needs 32 and 35 | 24–29, 31 |
+| Integer certificates and wires | 37, 38 | 36; 38 needs 37 | 34, 34b |
+| Supports, speed, the null cone | 39, 40, 41 | 38, 33; 40 needs 39; 41 needs 33, 37 and 39 | 34–36 for 39–40 |
+| Are the wires enough | 42, 43, 44, 45 | 38 and 41; 43 needs 39; 44 needs 42–43; 45 needs 44 and 24 | 40 |
+| Planar prices and two errors | 46, 47 | Volume I ch. 4, II.15; 47 needs 46. Chapter 31 covers the same ground but neither chapter relies on it | 32–45 |
+| Which ruler | 48, 49 | Volume I ch. 29; 49 needs 39 (nearest point) | 46–47 |
+| Integer boards against real bounds | 50, 51 | 41 (the two squares identity), 48 (closing pages); 51 needs 35 and 50 | 42–47 |
+| Fields, rooms and transforms | 52, 53, 54, 55 | 50; each needs the one before; 54 also uses 48 (the mixer) | 32–47 |
+| Roots that meet, roots that lift | 56, 57 | 52, 30 (W); 57 needs 26 (Hensel) and 56 | 53–55 |
+
+Shortest routes a teacher might take: 24–26 then 57 for p-adic lifting; 32–33, 35–38 for capacity with integer certificates; 52–55 as a self-contained unit on fast multiplication by transforms.
 
 ## Part 2. From the book to the papers
 
