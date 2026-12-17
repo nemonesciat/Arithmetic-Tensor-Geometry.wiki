@@ -54,7 +54,7 @@ The volume's practice is good and nearly uniform. Three places fall short of its
 
 - **Chapter 27** rests a rank on tables that appear only in figures, and does not say the book's script is what confirms them. Chapter 51, in the same position, says so in its notes. Chapter 27 should match it.
 - **Chapter 41** borrows the equality of the two kinds of orbit closure. It names the borrowing in the text and in the notes, which is right. It would help to say why the real case cannot avoid it: the reader has just been shown, on page 869, that an arbitrary closed set is not cut out by polynomials, and may reasonably wonder what is special here.
-- **Chapter 44** is non-constructive and says so. Since the very next section shows that the main arithmetic consequence does not need the finite drawer at all, a reader may wonder why eleven pages were spent on it. One sentence on what the drawer *is* for (deciding survival by a fixed finite test) would answer that.
+- **Chapter 44** is non-constructive and says so. Since the very next section shows that the main arithmetic consequence does not need the finite drawer at all, a reader may wonder why so many pages were spent on it. One sentence on what the drawer *is* for (deciding survival by a fixed finite test) would answer that.
 
 ## Problems
 
@@ -73,7 +73,7 @@ Every chapter has eight problems and all eight are solved. That is a strength fo
 
 - The habit of saying what has not been proved. It appears on almost every notes page and it is what makes the book trustworthy.
 - The examples. D, W and the rest are small enough to compute by hand and are made to carry real theorems. Chapters 37 and 38, where an interval for one capacity is narrowed over two chapters until it closes at exactly 6, are as good a piece of mathematical exposition as I know at this level.
-- The refusal to hide the research claims' status. Chapter 31 ends: "A calculation consistent with a theorem cannot establish its existence claim." Keep that sentence.
+- The refusal to hide the research claims' status. Chapter 31 closes its summary with: "A calculation consistent with a theorem cannot establish its existence claim." Keep that sentence.
 
 ## On offering this as a course
 
