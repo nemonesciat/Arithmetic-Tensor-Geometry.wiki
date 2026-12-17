@@ -9,6 +9,10 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 - **[[Notation by chapter]]** — what each letter means in each of Volume II's chapters 24–57.
 - **[[Running examples]]** — the dozen small tensors the book keeps returning to, with everything it proves about each.
 - **[[Classical names]]** — the book's lamps, wires and visitors matched to the terms the cited literature uses.
+- **[[Results in Volume II]]** — about a hundred results from chapters 24–57, each marked proved, quoted, computed or observed.
+- **[[Teaching units]]** — six units with session plans, problems to assign and one unsolved question each; a one-semester course.
+- **[[Open questions]]** — what the text itself says it has not settled, with a few pointers and a reader's questions.
+- **[[Notes toward the next draft]]** — a colleague's view of where the book should go next.
 - **[[Timeline]]** — dated events, each with its source.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.

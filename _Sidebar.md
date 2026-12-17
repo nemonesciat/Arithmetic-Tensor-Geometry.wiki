@@ -10,6 +10,12 @@
 - [[Notation by chapter]]
 - [[Running examples]]
 - [[Classical names]]
+- [[Results in Volume II]]
+
+*Teaching and direction*
+- [[Teaching units]]
+- [[Open questions]]
+- [[Notes toward the next draft]]
 
 *Research*
 - [[Where the theory is used]]
