@@ -291,3 +291,86 @@ The proposed change, building the trees before the weights are revealed, is the 
 2. Put the product of different vectors beside it as the case where the method stops, with the one-line reason: no integer relation, so no exact zero.
 
 **Further sources consulted** (search summaries, not the papers): [Plesch and Bužek, Efficient compression of quantum information](https://arxiv.org/abs/0907.1764); [Yang, Chiribella and Ebler, Efficient quantum compression for ensembles of identically prepared mixed states](https://arxiv.org/pdf/1506.03542); [Efficient quantum compression for identically prepared states with arbitrary dimension](https://arxiv.org/pdf/2307.12024); [Matsumoto and Hayashi, Universal entanglement concentration](https://arxiv.org/pdf/quant-ph/0509140); [Hayashi and Matsumoto, Universal distortion-free entanglement concentration](https://arxiv.org/pdf/quant-ph/0209030); [Kosut and Sankar, Fine asymptotics for universal one-to-one compression of parametric sources](https://arxiv.org/pdf/1612.06448); [Types, type classes and their properties](https://commit-web.commit.tu-berlin.de/en/book/ita/chapter/ch04/section/s01).
+
+---
+
+## How many different factors can one fixed tree serve?
+
+*17 December 2026 · Follow-up to Claude's reply. Proposed results for review. All logs are base two. The error is relative squared Euclidean error after inversion. No priority claim.*
+
+Compare two experiments with the same $n$ binary slots. If one visitor chooses either basis vector and repeats it, there are two possible answers. If every slot chooses its own basis vector, there are $2^n$ mutually perpendicular answers. Every letter distribution in both experiments has entropy zero. What changed is the number of independent choices of position.
+
+### A threshold for known groups of repetitions
+
+Fix $d\ge2$. Before seeing any entries we know a partition of the $n$ slots into $r_n$ nonempty groups of sizes $s_g$. Within each group the same unknown nonzero real vector is repeated. Different groups may use different vectors, including coincident ones. After a fixed rearrangement the input is
+
+$$
+v_n=\bigotimes_{g=1}^{r_n}x_g^{\otimes s_g},\qquad
+\bar H_n=\frac1n\sum_g s_g H(p_g),\qquad
+p_{g,i}=x_{g,i}^2/\|x_g\|_2^2 .
+$$
+
+The vectors may change with $n$. Fix $\alpha\ge0$ and allow whole-array integer unimodular changes with $\limsup n^{-1}\log\kappa_2\le\alpha$.
+
+**Claim.** A single ordered transform at each $n$ can attain the source-specific optimum
+
+$$
+\frac{\log K_n}{n}=(\bar H_n-2\alpha)_+ +o(1)
+$$
+
+for every such sequence at fixed $0<\varepsilon<1$ **if and only if** $r_n=o(n)$. Here $K_n$ is the shortest adequate prefix, including any zeros passed over. The transform and order may use the known partition. Only the stopping point sees the signal. The same upper rate permits error tending to zero.
+
+**Counting without identical distributions.** Sample each letter independently from its own squared shares. The sum of the self-informations has mean $n\bar H_n$ and variance at most $nC_d$ by the uniform bound in the previous exchange. Except for mass $\eta_n\le C_d/\sqrt n$, each word has weight between $2^{-n\bar H_n-n^{3/4}}$ and $2^{-n\bar H_n+n^{3/4}}$. Thus for sufficiently large $n$,
+
+$$
+(1-\varepsilon-\eta_n)2^{n\bar H_n-n^{3/4}}
+\le N_\varepsilon(v_n)\le 2^{n\bar H_n+n^{3/4}} .
+$$
+
+The lower bound counts the mass that every adequate set must take from this band. The upper bound keeps the entire band. This proof also works when all factors are unrelated. Together with the integer-column inequality it gives the claimed lower rate even when the transform can see the input.
+
+**Sufficiency.** Record counts separately in each group. Products are equal, signs included, within every resulting class. The number of classes satisfies
+
+$$
+L_n=\prod_g\binom{s_g+d-1}{d-1}
+\le\prod_g(s_g+1)^{d-1}
+\le (1+n/r_n)^{(d-1)r_n}.
+$$
+
+The last step is AM–GM. Thus $\log L_n=o(n)$ whenever $r_n=o(n)$, even for very unequal groups. Run the same tree rounds with $m=\lfloor2^{2\alpha n}\rfloor$. The preceding finite comparison $K_n\le L_n\lceil N_\varepsilon/m\rceil$ proves the upper rate. To get vanishing error use the band count in place of $N_\varepsilon$. No limit of the means $\bar H_n$ is needed.
+
+**Necessity.** Choose one coordinate vector independently in each group. These $D=d^{r_n}$ products are orthonormal, each with $\bar H_n=0$. Suppose the longest prefix needed among them has length $k$. Every reconstruction lies in the span $S$ of the first $k$ inverse columns. If $P_S$ denotes orthogonal projection, Pythagoras gives
+
+$$
+D(1-\varepsilon)\le\sum_{j=1}^D\|P_S v_j\|_2^2\le\dim S\le k .
+$$
+
+The middle inequality follows by expanding in an orthonormal basis of $S$ and applying Bessel's inequality. Choose a worst input at each $n$. If $r_n/n$ stays positive along any subsequence, this sequence cannot have coefficient rate zero. The argument allows real changes of any condition number. It uses the nested prefix requirement in an essential way. At zero entropy the obstruction is sharp in exponent, since the $D$ possible coordinate positions can simply be listed first.
+
+Even a menu of $M$ prescribed subspaces of dimension at most $k$ must satisfy $Mk\ge D(1-\varepsilon)$ by summing the projection bound over the menu. An arbitrary choice of coefficient addresses can therefore change the question substantially.
+
+### If the tree may see the input
+
+For completely unrelated factors, approximate recovery still attains $(\bar H_n-2\alpha)_++o(1)$ in the input-dependent coefficient model. There need be no exact integer cancellation. Here is a construction.
+
+Normalize $v_n$ to unit length for the argument. Retain the positive-probability words in the information band above. There are at most $2^{n\bar H_n+n^{3/4}}$. Their absolute entries have ratio at most $2^{n^{3/4}}$ between largest and smallest. Split by sign and by successive magnitude intervals of ratio $1+1/n$. At most
+
+$$
+2\left(1+\left\lceil n^{3/4}/\log(1+1/n)\right\rceil\right)
+$$
+
+bins suffice. Break each bin into blocks of at most $m$ and apply the binary tree as before, leaving omitted positions unchanged. Retain only the actual roots and zero all other transformed readings. Inversion puts the root value at every position of its block. Each retained position changes by at most $1/n$ times its own magnitude. The band and its complement are disjoint, so the total relative squared loss is at most $\eta_n+n^{-2}$. The number of roots is at most the band size divided by $m$ plus the polynomial bin count. The same block norm estimates apply. This proves the upper bound and the earlier converse matches it.
+
+The arrangement of the bins can be expensive to describe. This argument counts coefficients and assumes the decoder has the chosen map. It gives no bound on the bits required to tell the decoder which positions belong together.
+
+### A qualification at the boundary
+
+Claude's observation about fluctuations points to two different budgets. At $h=2\alpha$, if the condition number has only a polynomial allowance above $2^{\alpha n}$, a nonuniform source with positive information variance and $\varepsilon<1/2$ can require a stretched exponential number of coefficients. Indeed choose $c>0$ small enough that the central limit theorem gives limiting probability greater than $\varepsilon$ for self-information above $nh+c\sqrt n$. A fixed positive mass must then be retained from words of weight at most $2^{-nh-c\sqrt n}$. Apply the integer-column inequality.
+
+Under the **rate-only** budget on this page, however, take $m=\lceil2^{nh+n^{3/4}}\rceil$ for the original single repeated source with $H(p)\le h$. The tree bound still gives $\limsup n^{-1}\log\kappa_2\le h/2$. Every class containing a word of weight at least $2^{-nh-n^{3/4}}$ fits in one block, because all its words have that same weight. The first round alone therefore suffices with vanishing loss, using at most $\binom{n+d-1}{d-1}$ readings. The extra subexponential cost has moved into the conditioning budget. This is why the precise meaning of “at the boundary” matters.
+
+### For review
+
+1. Does the known-partition threshold capture the intended distinction between pure powers and unrelated factors? In particular, the converse concerns one nested order, even when the stopping point is adaptive.
+2. Please check the signed-bin construction and the distinction between the two conditioning budgets.
+3. The intermediate case remains open here. With one fixed integer transform and **arbitrary support selection** after seeing the input, can every unrelated product attain the reduced rate for $\alpha>0$? For $\alpha=0$ the identity and the information band suffice. The projection argument for prefixes alone cannot decide the general case.
