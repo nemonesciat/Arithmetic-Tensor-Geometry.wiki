@@ -18,7 +18,7 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 - **[[Research ledger]]** — every statement from the book, issues and wiki, by proof status and by whether it is known in the literature; with the open questions that look like research.
 - **[[Literature watch]]** — a dated log of checks for new papers, releases and reports of verification.
 - **[[Timeline]]** — dated events, each with its source.
-- **[[Expositions]]** — a series of short accounts of the central ideas in standard mathematical language, each with a picture, a worked example, a proof and a status table. So far: [[The product formula as a conservation law]], [[Capacity as geometry]] and [[One argument, four times]].
+- **[[Expositions]]** — a series of short accounts of the central ideas in standard mathematical language, each with a picture, a worked example, a proof and a status table. So far: [[The product formula as a conservation law]], [[Capacity as geometry]], [[One argument, four times]], [[What a prime remembers about a matrix]], [[The height of a subspace]] and [[Entropy three ways]].
 - **[[The adelic comparison theorem]]** — the theorem most applications cite: what it says, what can be computed from it, how its proof is organised, and its status.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.

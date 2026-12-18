@@ -30,6 +30,9 @@
 - [[The product formula as a conservation law]]
 - [[Capacity as geometry]]
 - [[One argument, four times]]
+- [[What a prime remembers about a matrix]]
+- [[The height of a subspace]]
+- [[Entropy three ways]]
 
 *Research*
 - [[The adelic comparison theorem]]
