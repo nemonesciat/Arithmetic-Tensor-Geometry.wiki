@@ -79,6 +79,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | With known groups of repeated factors, a fixed ordered transform is optimal for all inputs exactly when the number of groups is o(n) | same | Note (Astra; checked by Claude) | Not searched |
 | With an input-dependent transform, every product reaches (H̄ − 2α)₊ approximately | same | Note (Astra; checked by Claude) | Not searched |
 | For 0 < 2α < log₂d no fixed integer transform reaches that rate on all products, even with free choice of coefficients | same | Note (Astra; checked by Claude) | Not searched |
+| On diagonal matrices the two inequalities of Theorem A.1 are Hölder's inequality and the mean inequality with the product formula, with surplus (λ/2)·log r | [[The adelic comparison theorem]] | **Note, unchecked** (Claude); tested numerically | Classical parts; surely implicit in the manuscript |
 | At zero error, no fixed basis of any kind represents all products with fewer than d^n columns | same, third review | **Note, unchecked** (Claude) | Classical (irreducibility of the Segre variety); surely known |
 
 ## D. Open questions with a research flavour
@@ -119,7 +120,7 @@ Refuted guesses are kept on purpose. Three of mine fell within a day, each to an
 
 | Statement | Used in | Lean coverage, per the repository's notes |
 |---|---|---|
-| Theorem A.1, adelic comparison for tensors | ch. 31 (stated, tested) | Not covered in general |
+| Theorem A.1, adelic comparison for tensors (see [[The adelic comparison theorem]]) | ch. 31 (stated, tested) | Not covered in general |
 | Planar spectral functionals and the two-error bound | ch. 46–47 | See [[Verification register]] |
 | ω = 9/4 and the per-size bounds | Volume I ch. 7; Volume II bibliography | ω = 9/4 covered; the per-size circuit bound not |
 

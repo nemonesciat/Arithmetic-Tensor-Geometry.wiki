@@ -18,6 +18,7 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 - **[[Research ledger]]** — every statement from the book, issues and wiki, by proof status and by whether it is known in the literature; with the open questions that look like research.
 - **[[Literature watch]]** — a dated log of checks for new papers, releases and reports of verification.
 - **[[Timeline]]** — dated events, each with its source.
+- **[[The adelic comparison theorem]]** — the theorem most applications cite: what it says, what can be computed from it, how its proof is organised, and its status.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.
 - **[[Research-to-textbook index]]** — which chapters prepare a student for each research result.

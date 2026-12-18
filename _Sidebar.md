@@ -26,6 +26,7 @@
 - [[The cost of a cube at an inert prime]]
 
 *Research*
+- [[The adelic comparison theorem]]
 - [[Where the theory is used]]
 - [[Verification register]]
 - [[Verification status and outside reading]]

@@ -35,3 +35,6 @@ For each research result, the chapters that prepare a student for it and how far
 - **Fast multiplication worked by hand (new in 0.57):** II.27–30 and II.52–57.
 
 See [[Prerequisites map]] for which chapters lean on which.
+
+
+For the adelic comparison theorem itself, with an outline of its proof and the cases that can be checked by hand, see [[The adelic comparison theorem]].
