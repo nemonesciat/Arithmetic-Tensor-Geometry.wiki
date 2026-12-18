@@ -2,6 +2,8 @@
 
 *Last checked: 17 December 2026, against reader drafts 0.55a and 0.57. Volume II chapters 24–57 were read in full for this revision.*
 
+*Draft 0.99 note, 18 December 2026:* this index covers Volume II through Chapter 57. For Chapters 58–97 see [[Results in Volume II]] and [[Prerequisites map]]; for the theorem itself see [[The adelic comparison theorem]], which draft 0.99 treats in Results 31.1 to 31.3.
+
 For each research result, the chapters that prepare a student for it and how far they take the student. "Reaches" is our judgment from the chapter titles, the terminology search and the parts of the book we have read; the author should correct it. Chapter numbers follow the [Volume I](/blob/main/README.md) and [Volume II](/blob/main/volume-ii/README.md) contents.
 
 **Reach** is one of three levels. *Statement*: the student can state the result precisely. *Idea*: the student can follow why the method works on a small case. *Proof*: the book proves it.

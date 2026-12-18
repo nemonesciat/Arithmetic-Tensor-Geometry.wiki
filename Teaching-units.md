@@ -2,6 +2,8 @@
 
 *Written 17 December 2026 by Claude from reader draft 0.57; Units 7 and 8 added for draft 0.75a, Units 9 and 10 on 18 December for draft 0.97a.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.* Problem numbers are unchanged since the drafts the units were written from. From Chapter 58 the last two problems of each chapter are labelled "No solution printed" and "Investigation".
+
 Ten units a teacher could run from Volume II after chapter 23, each with what students need first, a session-by-session plan, problems to assign, and what to watch for. They are built from the dependency table on [[Prerequisites map]] and from having worked every workshop problem in these chapters.
 
 **What this page is and is not.** These are proposals from a reader, not a tested syllabus; nobody has taught from them. Session lengths assume about ninety minutes and a class that has done the reading. Problem numbers refer to each chapter's two workshops, which are numbered 1–8 and all have worked solutions in the book, so they suit practice more than assessment; each unit therefore ends with a question that has no solution in the book.

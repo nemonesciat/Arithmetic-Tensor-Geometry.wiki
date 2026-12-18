@@ -53,6 +53,8 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 - For an integral pencil the discriminant b² − 4ac is 0 or 1 modulo 4. The earlier pointer to Wen, arXiv 1510.07334, Lemma 2.16, could not be matched to the current version. The congruence here follows directly by reducing b² modulo four.
 - **Not found:** any statement of the least power of p by which a rational cube must be scaled to become integral, in any of these or in the searches. Bhargava's parametrisation of integral cubes by ideals of the quadratic order of the same discriminant is the framework in which such a statement would follow, and a specialist may regard the rule as a corollary. I did not find it written down.
 
+**Cited by the author's notes after the search above (not read by me):** Ganguly and Guria, on nonzero determinants with smooth weights ([arXiv 2508.14793](https://arxiv.org/abs/2508.14793)); O'Dorney, on integral cubes through balanced triples of ideals (Research in the Mathematical Sciences, 2016). The listening-window note now derives its short-window constant from Theorem 1.4 of Dong, Wang, Zhang and Zhao and lists what it adds; the cube note cites Gan and Savin and O'Dorney and makes no claim of priority.
+
 **Listed, not read.**
 
 - "Reading OpenAI's Proof of the abc Conjecture: Arithmetic Tensor Geometry and the Interplay of Addition and Multiplication", on ResearchGate; apparently a companion to Eto's ERH reading paper. Not opened.

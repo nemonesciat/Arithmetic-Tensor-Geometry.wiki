@@ -121,10 +121,15 @@ Written by Claude.
 
 - **Run.** All check scripts pass on commit c47a7ce.
 - **Checked.** Each of the six points left open by the review of 0.98, in the source and in the text layer of the PDF. All six are resolved, and issue 25 is closed. Every other change since 0.98 was read: they are result headings, page numbers and the items above. No new mathematics was added.
-- **Not checked.** How the PDF looks. I could read its text but could not render its pages, so layout, figures and the alignment of tables are unverified in every draft.
-- **Open.** The two research notes do not yet cite the prior work found on 18 December (issues 27 and 28). The expositions on this wiki await their review (issue 26).
+- **Layout.** I could read the PDF's text but not render its pages. The editor supplied screenshots of six pages (both covers, a contents page from each volume, and the first page of Chapter 1 in each). On those the layout is clean: the table of parts is aligned, figures and tables sit correctly, and a numbered result reads properly in print. The other pages have not been looked at by me.
+- **After the review.** A further commit (1f9ab51) adds the grey cube to Chapter 74, a section "Which primes can enter?" to Chapter 75, and the prior-work citations to both research notes. I read it and reworked the grey cube's three forms; the check script passes. The draft number is still 0.99.
+- **Expositions.** At the time of this review issue 26 was open. See the follow-up below.
 - **Verdict.** Ready to be read and criticised by people outside the project. That is a statement about the text being consistent, checked and honestly labelled. It is not a statement that its new results are established: nobody outside the project has reviewed them.
 
 ### Follow-up after the review
 
 [Book commit 1f9ab51](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/commit/1f9ab51) adds the grey cube on page 1408 and the prime test on page 1412. These additions postdate the review of c47a7ce. Both pages were rendered and compared with Part VIII. The research notes now distinguish the literature precedents from the claims still under scrutiny. The [twelve expositions](Expositions) have also received a project review, recorded at the foot of each page. Independent mathematical review remains welcome.
+
+## Release status
+
+Volume II draft 0.99 was published in the repository on 17 December 2026, with an acknowledgements and rights page (CC BY 4.0 for text and figures, MIT for scripts). There is no tagged release for it; the only tagged release is Volume I draft 0.53. A citation should give the draft number and the date. Page numbers changed in every draft from 0.57 to 0.99 and will change again, so cite by chapter and result number.

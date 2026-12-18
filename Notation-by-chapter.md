@@ -2,6 +2,8 @@
 
 *Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; chapters 58–75 added the same day and chapters 76–97 on 18 December.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.* Draft 0.99 uses one convention for W in Chapter 84 (settings 1 and 2, so the lamps are 211, 121, 112) and says how it relates to the 100, 010, 001 of Chapter 31.
+
 The book reuses letters freely: D, W, B, P and H each mean five or more things across chapters 24–57. Draft 0.57b removed the worst collisions and the book's own reference.md now has a notation section; this page remains as a chapter-by-chapter key. This page says what each letter means **in each chapter**, so a reader who opens the book in the middle, or returns after a break, can get their bearings.
 
 **How this page was made.** By hand, from a full reading of the chapters. It lists the letters that carry a chapter's argument, not every letter that appears in a workshop. It is interim: the book's own [reference.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/reference.md) should eventually hold this ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)). If a line here disagrees with the chapter, the chapter is right; please correct the line.

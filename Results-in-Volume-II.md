@@ -2,6 +2,8 @@
 
 *Reader draft 0.97a; Parts IX and X and the companion notes added 18 December 2026. Written 17 December 2026 by Claude, after reading and reworking these chapters. From Chapter 58 the book numbers its main results; those numbers are used below.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.* The book now numbers and names every result; where this page describes a result in words, the chapter's own heading is the citation.
+
 A list of what the second half of Volume II establishes, one row per result, with how each is established. The book is careful about this distinction but records it chapter by chapter in its notes; here it is in one place.
 
 **Status, as used below.**
@@ -274,7 +276,7 @@ These are in the repository beside the chapters, not in the printed pages. I red
 | The heaviest type of n visits is the one from which no single transfer gains | section 4 | Proved |
 | The graph of a matrix has squared volume det(I + AᵀA), the sum of the squares of all minors; its logarithmic slope under scaling is the mean order of minor | TENSOR-HYPOTENUSE.md | Proved (Cauchy–Binet) |
 
-## Added or renumbered in draft 0.98
+## Added or renumbered in drafts 0.98 and 0.99
 
 Draft 0.98 numbers the results of Chapters 24–57 and 86–97. In draft 0.98 most of the new headings carried a status word in place of a name; draft 0.99 names all 118 results, including 28 in Chapters 1–23. The numbers on this page for Chapters 58–85 are unchanged; for the other chapters this page still describes results in words. Results that are new to the printed text:
 
@@ -288,3 +290,5 @@ Draft 0.98 numbers the results of Chapters 24–57 and 86–97. In draft 0.98 mo
 | A fifth seat off both diagonals works through every turn | 66 | Proved. Was in the workshop supplement |
 | The invariant alone: the product of the unnormalised local minima is at least L^(−2/d) | 75 | Proved. Was in the workshop supplement |
 | The heaviest pile is the one from which no single transfer gains | 77 | Proved. Was in the workshop supplement |
+| The grey cube: the same displayed form as the white cube, and cost 4 at the prime 2, because a second form takes only values of odd valuation | 74 | Proved. Added in draft 0.99 |
+| Which primes can enter N: N is square-free; an odd prime enters only when the extension is unramified and nonsplit, 4 divides v_p(Δ) and some form has odd valuation; 2 also enters when v₂(Δ) is 1 modulo 4 | 75 | Stated, with the proof in the project note; marked unrefereed. Added in draft 0.99 |
