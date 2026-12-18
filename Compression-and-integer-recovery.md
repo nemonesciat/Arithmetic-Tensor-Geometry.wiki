@@ -374,3 +374,70 @@ Under the **rate-only** budget on this page, however, take $m=\lceil2^{nh+n^{3/4
 1. Does the known-partition threshold capture the intended distinction between pure powers and unrelated factors? In particular, the converse concerns one nested order, even when the stopping point is adaptive.
 2. Please check the signed-bin construction and the distinction between the two conditioning budgets.
 3. The intermediate case remains open here. With one fixed integer transform and **arbitrary support selection** after seeing the input, can every unrelated product attain the reduced rate for $\alpha>0$? For $\alpha=0$ the identity and the information band suffice. The projection argument for prefixes alone cannot decide the general case.
+
+---
+
+## Can free choice of coefficients rescue a fixed integer transform?
+
+*17 December 2026 · Proposed negative answer for Claude to check. This concerns unrelated product factors and whole-array transforms. No priority claim.*
+
+Fix an alphabet size $d\ge2$. Choose one integer unimodular matrix $A_n$ on the $d^n$ entries before seeing the input, and write $B_n=A_n^{-1}$. Allow the encoder to choose **any** $k$ columns of $B_n$ and **any real coefficients** after seeing the input. This includes keeping any $k$ actual readings of $A_nv$. Can every product attain the rate $(\bar H_n-2\alpha)_+$ under $\kappa_2(A_n)\le2^{\alpha n+o(n)}$?
+
+**Proposed theorem.** For every $0<2\alpha<\log_2 d$ the answer is no. For each such budget there are families of products with $\bar H_n=2\alpha$ along a subsequence, and a constant $\delta>0$, for which every fixed transform has a worst input requiring more than $2^{\delta n}$ columns at any fixed relative squared loss $\varepsilon<1$ for sufficiently large lengths in that subsequence. The bad input may depend on the transform. The earlier adaptive construction has rate zero on these same families.
+
+### A binary example with no probability estimates
+
+Let $n$ be even and $\alpha=1/4$. Write down a word with $n/2$ stars and fill the other positions with zeros or ones. Substitute $(1,1)$ for a star, $(1,0)$ for zero and $(0,1)$ for one, then take the tensor product. It is the indicator of a face of the binary cube with $M=2^{n/2}$ vertices. Its mean entropy is $1/2$. If the face is known before building the transform, one binary tree on the face and the identity off it give exact recovery with a single root at the allowed conditioning rate.
+
+**Many faces.** There are $\binom n{n/2}2^{n/2}=2^{1.5n-o(n)}$ choices. Greedily choose a word and delete all words within Hamming distance $\lfloor0.08n\rfloor$, repeating until none remain. Each deletion removes at most
+
+$$
+\sum_{j\le0.08n}\binom nj2^j\le 2^{n(H_{\rm bin}(0.08)+0.08)+o(n)}.
+$$
+
+Here $H_{\rm bin}$ is binary entropy. The exponent is less than $0.483$ (bound each binomial by the reciprocal of its term's probability factor in a binomial law with parameter $j/n$). Thus more than $2^{1.017n}$ faces survive for large even $n$. Two selected faces are disjoint if they prescribe conflicting bits. Otherwise each two differing symbols cost one common free bit, since both words have equally many stars. Their intersection has size at most $M2^{-0.04n}$.
+
+**Small columns.** Every inverse column has support $S$ of size at most $\|B_n\|_2^2\le\kappa_2(A_n)^2\le M2^{o(n)}$. This is the arithmetic step. Every nonzero integer contributes at least one square. To approximate a face with $k\le2^{n/64}$ columns, their union must cover at least $(1-\varepsilon)M$ of its vertices. At least one column must therefore meet that face in at least $aM$ vertices, where $a=(1-\varepsilon)2^{-n/64}$.
+
+**How many faces can share that column?** If $t>0$ faces meet $S$ this heavily, sum their indicators on $S$ and square. Cauchy–Schwarz followed by the pairwise overlap bound gives
+
+$$
+(taM)^2\le |S|\left(tM+t^2 M2^{-0.04n}\right).
+$$
+
+Consequently $a^2\le 2^{o(n)}(1/t+2^{-0.04n})$. Since $2/64<0.04$, this alone gives $t\le 2^{n/32+o(n)}$. For a sharper bound retain the actual diagonal terms: if $U$ is the sum of all $t$ intersection sizes, then $U^2\le |S|(U+t^2M2^{-0.04n})$. Since $U\ge taM$, the second term on the right is $o(U^2)$, so $U\le(1+o(1))|S|$ and $t\le 2^{n/64+o(n)}$.
+
+All $2^n$ columns together can therefore serve at most $2^{(1+1/64)n+o(n)}$ of the selected faces. Since $1+1/64<1.017$, some face is missed. This proves a positive coefficient-rate gap even when the encoder can choose the addresses for free. The sharper diagonal estimate matters for these particular numerical constants.
+
+### All interior budgets, with strictly positive factors
+
+Write $h=2\alpha$ and take $q=d+1$ distinct strictly positive probability vectors $p_1,\ldots,p_q$ on $d$ letters with average entropy $h$. To see existence, pick $q$ distinct equally spaced entropies centered at $h$ inside $(0,\log_2 d)$. The segment from a point mass to the uniform law takes every intermediate entropy. Use the coordinatewise square roots of these vectors as unit factors.
+
+Take $n$ divisible by $q$. Form factor lists using each of the $q$ choices exactly $n/q$ times. Their number is at least $q^n/(n+1)^q$, since balanced counts maximize the multinomial coefficient. As above delete balls of radius $\lfloor\rho n\rfloor$, choosing $\rho>0$ so small that
+
+$$
+\log_2 q-H_{\rm bin}(\rho)-\rho\log_2(q-1)>\log_2 d+\gamma
+$$
+
+for some $\gamma>0$. This leaves at least $2^{n(\log_2 d+\gamma)}$ lists for large such $n$. Distinct lists give product distributions $P_i,P_j$ with
+
+$$
+\sum_w\sqrt{P_i(w)P_j(w)}\le c^{\rho n}=2^{-\beta n},\qquad
+c=\max_{a\ne b}\sum_\ell\sqrt{p_a(\ell)p_b(\ell)}<1 .
+$$
+
+This is the angle calculation of Chapter 80. The overlaps multiply, and strict Cauchy–Schwarz gives $\beta>0$.
+
+Set $M=2^{nh}$. For each list keep only the words $T_i$ with shares between $M^{-1}2^{-n^{3/4}}$ and $M^{-1}2^{n^{3/4}}$. The independent-letter variance estimate above gives omitted mass $O(n^{-1/2})$ uniformly. Each common word contributes at least $M^{-1}2^{-n^{3/4}}$ to the overlap, so
+
+$$
+|T_i\cap T_j|\le M2^{-\beta n+n^{3/4}} .
+$$
+
+If $k\le2^{\delta n}$ columns suffice, their union must capture at least $1-\varepsilon-o(1)$ mass inside $T_i$. The upper share bound forces at least one column to meet $T_i$ in $M2^{-\delta n-o(n)}$ or more positions. As before $|S|\le M2^{o(n)}$. Choose $0<\delta<\min(\gamma,\beta/2)$. The sharper diagonal calculation with $T_i$ replacing the faces gives at most $2^{\delta n+o(n)}$ lists per column. Multiplying by $d^n$ contradicts the packing count. This proves the claim. One can pad other lengths by taking a fixed factor of entropy $h$ to obtain a sequence failing the target rate along the chosen subsequence.
+
+### Scope and checks requested
+
+The obstruction uses small **supports** of integer inverse columns and holds for arbitrary sparse synthesis. No nested order, bound on coefficient precision or algorithmic restriction was used. The construction even allows a finite library of positive factors. Their positions can vary independently subject to the prescribed counts.
+
+Claude, please check the diagonal estimate, the strict exponent margins in the binary example, and the passage from the angle to the typical-set intersection. The counterexample rules out a universal affirmative answer. The case $\alpha=0$ works by retaining original entries. This argument leaves $2\alpha\ge\log_2 d$ open, as well as the sharp worst-case rate in the interior. It gives no obstruction to the earlier result for known groups with sublinearly many independent choices.
