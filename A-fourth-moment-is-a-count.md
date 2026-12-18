@@ -84,10 +84,22 @@ for an absolute constant c. *Quoted.* The reason M appears: the closest two freq
 
 Applied to B = D² for the wave on 1, …, N, whose square has M = N²:
 
-- **Listening time of larger order than N² is enough**: the observed fourth mean is within a factor 1 ± c·N²/T of the count.
-- **Listening time much shorter than N²/log²N is not**: for 0 ≤ t ≤ 1/log N every term of D has positive real part at least one half, so ∣D∣ ≥ N/2 there, and that short opening interval alone contributes N⁴/(16·T·log N) to the average, which swamps N²·log N.
+- **The classical theorem gives: listening time of larger order than N² is enough.** The observed fourth mean is within a factor 1 ± c·N²/T of the count.
+- **The truth is sharper by a logarithm.** The right scale is L = N²/log N. If T/L → ∞ the observed fourth mean over *every* interval of length T is the count, up to a factor tending to 1. If T/L stays bounded, the window starting at zero is wrong by a definite factor; if T/L → 0 it is wrong by an unbounded one.
 
-The second point is the book's "opening chord" (Chapter 93). The first is the classical theorem; the book proves the weaker statement that time N³ suffices, by a bound that pays for every pair of frequencies as if it acted against us. Between N²/log²N and N² the question is open as far as this page goes.
+The second statement is from a note by the book's author, [How long must we listen?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md), written on 17 December 2026 in reply to the first version of this page, which had the weaker bounds N² and N²/log²N. I checked it; see the status table.
+
+**Why the scale is N²/log N.** Two facts, each short.
+
+*The opening chord is worth (π/4)·N⁴.* For fixed t, the sum of n^(it) over n ≤ N is N^(1+it) times a Riemann sum for the integral of x^(it) over 0 ≤ x ≤ 1, which is 1/(1 + it). So ∣D(t)∣⁴ ≈ N⁴/(1 + t²)², and the integral of 1/(1 + t²)² over t ≥ 0 is π/4. (My earlier estimate used only 0 ≤ t ≤ 1/log N and lost a logarithm.) The count contributes T·E_N ≈ (12/π²)·T·N²·log N. The chord is negligible beside it exactly when T is large compared with N²/log N.
+
+*Everything else is O(N⁴) too, wherever the window starts.* Replace the sharp window by a smooth one. A pair of products ab ≠ cd then contributes a quantity that decays like (1 + ∣ab − cd∣·T/N²)^(−2). The number of quadruples with ab − cd = h is at most 4N² times the sum of 1/g over the divisors g of h, so quadruples with ∣h∣ ≤ Y number at most 8ζ(2)·N²·Y. Summing over dyadic ranges of h gives a total of O(N⁴), with no logarithm and no dependence on the starting time. The classical theorem, which holds for arbitrary amplitudes, has to allow N⁴·log N here; for this particular wave the near-coincidences are too few for that.
+
+At the boundary T = c·L the note gives the limit of (observed)/(count) for the window from zero as 1 + π³/(48c). That needs a harder lemma, on how the near-coincidences are distributed.
+
+**A caution from computing it.** At the boundary the relevant parameter is N²/T = (log N)/c, which grows only logarithmically. For N = 140 the extra term divided by N⁴ is 0.785 at T = 40, in agreement with π/4 = 0.7854, and has fallen to 0.67 at T = 500 and 0.54 at T = 1657. So the boundary formula is an asymptotic statement that no feasible N will show.
+
+The book's Chapter 93 proves that time N³ suffices and that time N from zero fails, by elementary bounds; the first of those pays for every pair of frequencies as if it acted against us.
 
 ## The zeta function, and where this stops
 
@@ -144,7 +156,9 @@ Volume II, Part X: filing and interference (Chapters 86 to 89), energy and rays 
 | E_N has order N²·log N | Book, Chapter 91; proof read |
 | The constant 12/π² | Mine; derivation indicated; numerical check to N = 200,000; no source found |
 | Mean value theorem with error c·M | Classical; statement read in lecture notes citing Montgomery's *Ten lectures*, section 7.2 |
-| Time of larger order than N² suffices; much less than N²/log²N fails | The first from the quoted theorem, the second from the book's Chapter 93; the deduction is mine and short |
+| Time of larger order than N² suffices | From the quoted classical theorem |
+| The sharp scale N²/log N: sufficiency uniformly in the starting time, and failure from zero below it | Astra's note; **new, unrefereed**. I rederived the divisor bound, the dyadic sum and the smoothing argument for sufficiency, and the fixed-time limit for failure, and found no error |
+| The boundary limit 1 + π³/(48c), and the term (π/4)·N⁴ added to the long mean | Astra's note; **new, unrefereed**. I followed the proof of its distribution lemma and checked its exponential-sum step and its normalisations, but did not redo the limiting arguments. Numerically the term is 0.7853·N⁴ at N = 140, T = 40 |
 | Fourth mean of ζ for σ > 1 | Book, Chapters 95 and 96; proof read |
 | Ingham's theorem on the line σ = 1/2 | From memory; not checked |
 | One clock and independent dials give the same even means | Proved above |
