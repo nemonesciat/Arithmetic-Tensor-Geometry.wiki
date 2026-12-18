@@ -60,6 +60,8 @@ independent of the fraction. The slow convergence in the table, from above for s
 
 **Follow-up for review · [[The squared distance to the odd grid]]** gives a proposed proof for the original pair and identifies the contributions from the cumulative sums and the half-step.
 
+**General grids · [[What the third and fourth derivatives remember]]** gives the separate cumulant terms and examples with ordinary and quartic peaks.
+
 ## 4. Other rings with one prime
 
 **Observation.** The proofs use only that the ring is a discrete valuation ring: the criterion in §2 of [[A sharp block count for two diagonal matrices]] needs a principal ideal domain with one prime, and everything after is counting.

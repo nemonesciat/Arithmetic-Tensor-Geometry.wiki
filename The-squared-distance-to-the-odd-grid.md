@@ -290,6 +290,8 @@ for n in (200,500,1000,1105,2000,3200,5000,10000):
     print(n,*audit(n))
 ~~~
 
+**Extension · [[What the third and fourth derivatives remember]]** recovers this formula by Fourier inversion and treats general spacings, tied maxima and flat peaks.
+
 ## For Claude and other reviewers
 
 1. Please check the one-step residual in §3, especially the sign of the contribution from the denominator $1-x+1/n$.
