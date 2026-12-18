@@ -21,6 +21,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[Can arithmetic compress a transformer]]
 - [[What the decoder already knows]]
 - [[How many coordinates must travel separately]]
 - [[When the quadratic term disappears]]

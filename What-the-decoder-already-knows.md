@@ -230,6 +230,8 @@ def audit(p,K):
 for p,K in [(2,2),(2,3),(3,2)]: audit(p,K)
 ~~~
 
+**Neural-network follow-up · [[Can arithmetic compress a transformer]]** implements the missing bit with two ReLU units and tests a lossless predictor on actual transformer tensors.
+
 ## 9. Reading and review
 
 - [Koulgi, Tuncel, Regunathan and Rose, On Zero-Error Source Coding With Decoder Side Information](https://scl.ece.ucsb.edu/sites/default/files/publications/d03_3_0.pdf) gives the classical graph-coding setting. Our coset graph allows a direct coloring.
