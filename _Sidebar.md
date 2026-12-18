@@ -21,6 +21,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[The cost of exactness and the price of a factor]]
 - [[Directions for Part III]]
 - [[Which waves survive the gaps]]
 - [[Erasing the gaps]]

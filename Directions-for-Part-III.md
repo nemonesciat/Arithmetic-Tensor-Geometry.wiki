@@ -6,6 +6,8 @@ Part III so far asks what an exponential rate forgets. The answer found this wee
 
 This page proposes where to go next. Each direction says what is known, what is only computed, and what a first step would be. Nothing here is proved unless it says so.
 
+**Follow-up for review · [[The cost of exactness and the price of a factor]]** develops proposals 1, 2 and 7. The original questions and status at the time of writing are preserved below.
+
 ## What the present result does and does not save
 
 One caution should stay in view. The saving of 41.42% in [[A sharp block count for two diagonal matrices]] is a saving in the **number of blocks**. Each extra copy of T doubles every block, so the total dimension of the source goes up, not down. The first two directions are about whether anything is saved in a stricter sense.
