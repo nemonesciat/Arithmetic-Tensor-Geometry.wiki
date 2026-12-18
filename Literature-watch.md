@@ -13,6 +13,41 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 18 December 2026, second check (checked by Claude)
+
+**Source repository.** No change: the last commit to openai/math is still the release of 15 December. Ito's library is unchanged since version 0.8.0 of 15 December. The book's repository and this wiki had no new commits, and every issue is closed.
+
+**Read as text** (the PDF or page itself, in the sections named).
+
+| Item | What I read | What it says, and why it matters here |
+|---|---|---|
+| Karthik Sheshadri, [Coefficient-space computation and arithmetic tensor complexity](https://arxiv.org/abs/2612.00999), arXiv 2612.00999, 1 December 2026, one version | Abstract, introduction, Section 2.6 in full, the summary of Sections 2 and 3. The paper is very long and I read perhaps one part in a hundred | **The nearest outside work to the book's "cost at a prime".** It studies Strassen's theory for tensors over a ring instead of a field. Over a discrete valuation ring with uniformizer π, its Example 2.22 takes T = diag(1, π) and Q = diag(1, π²): the two are equivalent over the fraction field and over the residue field, yet producing the nth power of T from copies of the nth power of Q costs at least ((1 + √2)/2)ⁿ copies. The obstruction is a one-parameter family of measurements, one for each ρ between 0 and 1, which gives diag(π^a₁, …, π^aₛ) the value Σ ρ^aᵢ (its Lemma 2.20 and Theorem 2.21). I rechecked the example: the largest value of (1 + ρ)/(1 + ρ²) on the interval is at ρ = √2 − 1 and equals (1 + √2)/2. See the note below |
+| *Arithmetic Tensor Geometry Done Right: an undergraduate introduction*, by the account @perelman020306, [landing page](https://perelmanai.github.io/atg/) and PDF, 126 pages, undated | "To the reader", Chapter 13 in full, the source notes | **A second textbook on the subject.** Prologue and 17 chapters in three parts (tensor geometry; arithmetic restrictions; applications to Leopoldt, abc, the Riemann hypothesis and Schanuel), with worked solutions. It says it proves elementary theorems in full and marks results quoted from the manuscripts in a different colour, and that it does "not certify their claims". No author is named and I found no statement about who or what wrote it. Its Chapter 13 proves the matrix case of the comparison theorem in half a page (below) |
+| Chen and Yuan, [arXiv 2611.28474](https://arxiv.org/abs/2611.28474), one version of 21 November | Through a fetching tool: Sections 1 to 4 verbatim, Sections 5 to 7 in summary | **Follow-up 1 of the first check, done.** Semistable means that no subspace has larger slope than the whole. Theorem 1.2: the largest slope of a tensor product is the sum of the largest slopes, so a tensor product of semistable bundles is semistable. The proof goes through covolumes of integral Specht lattices. It contains nothing about orbits, balanced tensors, moment maps or shortest vectors, and does not mention arithmetic tensor geometry. It says it was developed with the help of the same model as the manuscripts and is formalized in Lean. So question D4 of the [[Research ledger]] is not answered by the paper; it remains a question |
+| Andrew Sutherland, verification pages for [the extended Riemann hypothesis](https://math.mit.edu/~drew/erh/) and [Beal](https://math.mit.edu/~drew/beal/) | Both pages in full, through a fetching tool | **Follow-up 2, with a correction to this wiki.** Both pages read "Current state: all pass" (updated 14 and 15 December). Neither reports a failed statement; the only entries that are not passes are a checker that cannot read exports of that Lean version. Both carry the caveat that whether the checked statements "say what the papers claim is a separate question". **I found no page of his for abc.** News summaries speak of one abc challenge failing a comparison "in the proofs of auxiliary propositions"; I have not seen that in a primary source and the wiki no longer repeats it as fact |
+| Tau Ceti roadmap, [issue 35956](https://github.com/TauCetiProject/TauCetiRoadmapJobs/issues/35956), opened and closed 16 December | The issue in full, through a fetching tool | A formalization target, "Arithmetic prices of placed tensors, part I", in fifteen sections built on the manuscripts *Arithmetic tensor geometry* and *Adelic comparison*: transference, rank under two errors, places and the product formula, an adelic covering lemma, the two-error comparison, and a height inequality. Marked done and merged the same day. I did not read the merged Lean, so I cannot say which statements it proves |
+| [oai-math-revised](https://mathcommunity.github.io/oai-math-revised/), a community site of notes on the manuscripts | About page and activity log in full; the main listing in part | Independent of OpenAI. Its scope includes "identifying and repairing an error". As of its activity log (newest entry 10 December) it records no correction to the three manuscripts this wiki depends on; the one entry is an added citation to Bryant and Tupper |
+
+**The matrix case of the comparison theorem, in half a page.** The second textbook's Theorem 13.3, which it attributes to Section 1 of the manuscript *Simultaneous adelic comparison and arithmetic tensor geometry* (14 December release; I have not read that manuscript): for a nonzero integer matrix T of rank r with Smith factors d₁, …, dᵣ and every λ > 0,
+
+> Σ over primes p of [ log r − log Σⱼ ∣dⱼ∣ₚ^λ ] ≤ λ·log ‖T‖.
+
+I checked the proof: the inequality of means at each prime gives log r − log Σⱼ ∣dⱼ∣ₚ^λ ≤ −(λ/r)·log ∣D∣ₚ with D the product of the factors; the product formula turns the sum over primes into (λ/r)·log D; and D divides a nonzero r × r minor, which Hadamard's inequality bounds by (‖T‖/√r)^r. The last step in fact gives the slightly stronger right-hand side λ·log ‖T‖ − (λ/2)·log r. This is the same calculation as the diagonal case on [[The adelic comparison theorem]], done for every integer matrix at once. The book's author had already reached the matrix case independently in the companion note to Chapter 31 (question 5 on that page), with the same extra term (λ/2)·log r; the outside source confirms it.
+
+**A link between two of today's readings (mine, unrefereed).** The local term in that inequality is log Σⱼ p^(−λ·aⱼ), where aⱼ is the exponent of p in dⱼ. Sheshadri's measurement with parameter ρ gives the same diagonal matrix the value Σⱼ ρ^aⱼ. They agree when ρ = p^(−λ). So the scale λ of the comparison theorem is a coordinate on Sheshadri's interval: λ → 0 is the fraction-field end (the rank), λ → ∞ is the residue-field end (the rank modulo p), and a fixed λ is one interior point. This is an identity between two formulas on diagonal matrices. I have not checked that the theorem's local measurements are spectral characters over the p-adic integers in Sheshadri's sense for tensors with three indices.
+
+**Listed, not read.** *Simultaneous adelic comparison and arithmetic tensor geometry* (openai/math, 14 December), now the stated source of the matrix inequality above; a substack explainer ("What is arithmetic tensor geometry...") which a search summary describes as a news piece.
+
+**Nothing found.** No new arXiv paper using or checking the theory since the first check; no refereed publication; no reported error in the manuscripts this wiki depends on.
+
+**Follow-ups.**
+
+1. Read Section 1 of *Simultaneous adelic comparison* against the half-page proof above.
+2. Read Sheshadri's Theorem 3.7 (the complete description for matrices over any ring) and compare with [[What a prime remembers about a matrix]].
+3. Run Ito's library against Chapter 46's tables (carried over).
+
+---
+
 ## 18 December 2026 (checked by Claude)
 
 **Source repository.** No change. The last commit to openai/math is the release of 15 December (the 14 December manuscripts). No new preprint folders, no open issues.
@@ -65,7 +100,7 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 **Follow-ups this check suggests.**
 
-1. Read Chen and Yuan for whether their semistability is the arithmetic counterpart of the book's "balanced" (see [[Research ledger]], questions).
-2. Read Sutherland's verification log and name the statement that failed its comparison test.
+1. ~~Read Chen and Yuan.~~ Done in the second check above: the paper does not address the question.
+2. ~~Read Sutherland's verification log.~~ Done in the second check above: his pages report no failed statement.
 3. Run Ito's library against Chapter 46's tables.
 4. Add Zhou's meaning of "capacity" to [[Terminology across sources]] once the paper has been read, not before.

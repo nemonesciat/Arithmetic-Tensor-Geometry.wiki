@@ -1,6 +1,6 @@
 # What others explain well
 
-*Last checked: 17 December 2026.*
+*Last checked: 18 December 2026.*
 
 Places where an outside author's way of explaining something might improve the book. Each is a suggestion to the author, to be used with attribution.
 
@@ -15,3 +15,14 @@ Places where an outside author's way of explaining something might improve the b
 | Site versus place | Feng §5.7: sites stay fixed while places vary | Both words are used; the contrast is not drawn in one spot | One sentence in Vol. II ch. 21 |
 
 Sources are described on [[Verification status and outside reading]].
+
+## Added 18 December 2026: from *Arithmetic Tensor Geometry Done Right*
+
+Read: its preface and Chapter 13 only.
+
+| Topic | How that book does it | How this book does it now | Possible use |
+|---|---|---|---|
+| Depth of divisibility that the rank modulo p cannot see | diag(1, p^m): the rank modulo p is 1 for every m ≥ 1, but the local gap 1 − log(1 + p^(−m)) climbs towards one bit as m grows, drawn as eight dots | Smith exponents in Vol. II ch. 4; local costs in Part VIII | A single figure where local cost is introduced |
+| The comparison theorem before the general statement | Proves the matrix case in half a page from Smith form, then lists three limiting cases: a scalar gives the product formula; λ → ∞ gives the rank modulo p; diag(1, p^m) gives the depth | The general theorem is described, the diagonal case computed | The half-page proof could precede the description, with attribution |
+| Why each place may choose its own approximation | "If the same nonzero tensor E were used at every place" the weighted sum is a height and cannot be negative; choosing 1 everywhere except 2²⁰ at the prime 2 makes it −20 | The recurring argument, interlude after ch. 63 | One worked line in the interlude |
+| Telling proved from quoted | Blue boxes for theorems proved in full, green for results cited from the manuscripts | A status word in each notes section since draft 0.98 | Already adopted in another form; nothing to do |

@@ -216,6 +216,8 @@ The theorem draws on several established subjects. A reader looking for backgrou
 | Tensor products of semistable lattices | Bost's conjecture; a proof is claimed by Chen and Yuan (arXiv 2611.28474) | Not cited by the paper. Listed because it is the nearest classical question; see [[Research ledger]], D4 |
 | The planar and metric theory of placements | Zhou, *Asymptotic spectral geometry and the complexity of tensors* (arXiv 2611.38525) | Cited by the paper for the mean-width remark |
 | State spaces of codes at a cut | Forney and Trott | Used through the cut formula in stage 5 |
+| The matrix case, for every integer matrix | Section 1 of the manuscript *Simultaneous adelic comparison and arithmetic tensor geometry* (14 December), as reported and proved in Chapter 13 of *Arithmetic Tensor Geometry Done Right* | Σₚ [log r − log Σⱼ ∣dⱼ∣ₚ^λ] ≤ λ·log ‖T‖ for Smith factors dⱼ. The proof is the mean inequality, the product formula and Hadamard's inequality. I checked the proof as printed in the textbook; I have not read the manuscript |
+| Measurements of tensors over a ring that no field sees | Sheshadri, arXiv 2612.00999, Section 2.6 | Over the p-adic integers a diagonal tensor with exponents aⱼ has the value Σ ρ^aⱼ for each ρ in [0, 1]. At ρ = p^(−λ) this is the local term of the row above, so the theorem's scale λ is a coordinate on that interval. The identification is mine and covers diagonal matrices only; see [[Literature watch]] |
 
 I located these by search and read abstracts or summaries, not the works themselves, except where the paper quotes them.
 

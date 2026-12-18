@@ -37,6 +37,17 @@ Much of this field was written in the last weeks, so many statements have no lit
 
 The twelve pages first planned are all published. Suggestions for further topics are welcome on the issue tracker.
 
+**Proposed on 18 December 2026**, after re-reading the wiki and a literature check. None is written yet.
+
+| Topic | What it would show | How much can be proved on the page |
+|---|---|---|
+| The comparison theorem for matrices | The half-page proof for every integer matrix: mean inequality, product formula, Hadamard. Then its three limiting cases | All of it |
+| Between two fields | The interval of measurements on the p-adic integers; why diag(1, p) and diag(1, p²) differ by ((1 + √2)/2)ⁿ; the scale λ as a point of the interval | The interval and the calculus in full; the existence of the measurements quoted from Sheshadri |
+| A different approximation at each place | Why one approximation used everywhere cannot have negative total size, and what is gained by letting each place choose. The mechanism behind the abc application | The exclusion principle in full; the theorem it feeds quoted |
+| Half the perimeter | Why the cost of sharing among placed points is a mean width, and why mean width is perimeter over π (Cauchy). The geometric side has no exposition yet | All of it |
+| Slopes and semistability | Slope of a lattice, the filtration by slopes, what Bost's conjecture said. Background for question D4 of the [[Research ledger]] | Definitions and rank two in full; the theorem quoted |
+| Hadamard's inequality as the ordinary place's bound | Volume against the product of lengths: the step that turns every "read from above" into a number | All of it |
+
 The background reading for numbers 7, 9 and 11 was done on 18 December 2026 and is recorded on [[Literature watch]].
 
 ## Corrections

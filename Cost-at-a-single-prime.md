@@ -128,6 +128,12 @@ The first two rows are from the book's interlude after Chapter 63; the next two 
 
 *What replaces the sign rule in general?* For a specified format and group, does a fixed nonzero invariant value leave only finitely many rational orbits over a local field? When it does, what records the least cost on each orbit? The existence of an invariant alone does not imply finiteness.
 
+## A neighbouring question in the literature
+
+*Added 18 December 2026 after a literature check.* The cost on this page asks how far one tensor can be scaled down while staying integral at p. Sheshadri (arXiv 2612.00999, Section 2.6) asks a different question at the same prime: how many copies of one tensor over the p-adic integers are needed to produce another, using only moves with p-adic integer entries. His smallest example is diag(1, p) against diag(1, p²). Over the rationals the two are the same matrix up to scaling a basis vector, and modulo p both are diag(1, 0). Over the p-adic integers, the nth power of the first needs at least ((1 + √2)/2)ⁿ copies of the nth power of the second.
+
+Both questions have the same cause: a basis change that divides by p is allowed over the rationals and forbidden over the integers. The cost here records it as a power of p; his records it as a number of copies. The Smith exponents of [[What a prime remembers about a matrix]] are what distinguish diag(1, p) from diag(1, p²) in both. Whether the cube obstruction of this page (the sign rule) shows up in his framework as a measurement at an interior point is a question I have not seen asked. I read his introduction and that one section only.
+
 ## Where the book does this
 
 Volume II: the interlude after Chapter 63 (the definition, the product inequality, the example with 1 and p), Chapter 71 (saturation), Chapter 72 (exact costs for the row player and for three boards), Chapter 73 (cubes with square discriminant; field extensions), Chapter 74 (white and ochre), Chapter 75 (the conservation law).

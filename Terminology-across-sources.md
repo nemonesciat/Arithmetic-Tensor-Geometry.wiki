@@ -45,6 +45,13 @@ The book has its own [glossary and notation page](https://github.com/nemonesciat
 2. **"Leg" means two things.** In the manuscripts and in Eto and Gunter it is an index of a tensor. In the book it is so far only the side of a triangle.
 3. **"Width", "price", "cost" and "H" overlap but are not interchangeable.** The half-perimeter is a property of the points. The weighted wire length is a property of one particular product of shared indices. The geometric functional is defined on every tensor. They agree on the simplest examples, which is why different authors can use one word for all three.
 
+## Added 18 December 2026
+
+- **"Price"** is the Tau Ceti formalization's word for the manuscripts' measurements ("arithmetic prices of placed tensors"). The book uses "price" from Volume I chapter 4 in the same sense.
+- **"Relative cost"** in Sheshadri (arXiv 2612.00999) is the growth rate of the number of copies of one tensor needed to produce powers of another. It is not the book's "cost at a prime", which is a scaling factor. Both are called cost; they answer different questions.
+- **"Character"** in Sheshadri is what the book and Strassen's literature call a spectral point, taken over a ring.
+- **"Gap"** in *Arithmetic Tensor Geometry Done Right* is the local shortfall H + λ·log Fᵥ − Pᵥ, a nonnegative quantity whose weighted sum over the places is at most λ times the height. Compare the surplus on [[The adelic comparison theorem]].
+
 ## Now in the book
 
 Draft 0.57 closed the gap this section used to list. Volume II Chapter 31 defines *spectral point*, *asymptotic spectrum*, *modular spectral point*, *placed tensor*, *leg* (in the manuscripts' sense, said to be the book's *site* for its point), *normalized mean width*, *geometric tensor functional* and the *tripod*.

@@ -53,6 +53,7 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 17 Dec 2026 | Two research notes by the book's author: the sharp listening scale N²/log N for the fourth mean of the shelf 1..N, and a rule for the local cost of a binary cube at every prime. Both reviewed the same day (issues 27 and 28). | [[Research ledger]] |
 | 18 Dec 2026 | Literature search for the two notes. The listening scale and its constant are in a preprint of 8 December (Dong, Wang, Zhang and Zhao, arXiv 2612.12677). The cube rule was not found; its orbit count is in Gan and Savin (2014). The constant 12/π² of Result 91.3 is classical. | [[Literature watch]] |
 | 18 Dec 2026 | The wiki's series of twelve expositions is complete. | [[Expositions]] |
+| 18 Dec 2026 | A second literature check finds a second textbook on the subject, a paper on tensors over rings (Sheshadri, 1 Dec), and a formalization target merged by the Tau Ceti project on 16 Dec. | [[Literature watch]] |
 
 ## Not on this timeline
 

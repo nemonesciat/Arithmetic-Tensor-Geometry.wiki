@@ -83,6 +83,8 @@ The p-adic column of this table is called the Cartan decomposition of the genera
 - **It does not extend to tensors.** There is no Smith form for an array with three or more indices: the group of basis changes is too small compared with the space. The loss of this tool is the reason the tensor chapters of the book need invariants, capacity and, in the end, the comparison theorem.
 - **U and V are not unique**, though the factors are.
 
+*Added 18 December 2026.* The exponents are not only bookkeeping. Sheshadri (arXiv 2612.00999, Section 2.6) shows that diag(1, p) and diag(1, p²), which have the same rank over the rationals and the same rank modulo p, cannot be converted into one another at equal cost over the p-adic integers even after taking many copies: the measurement Σⱼ ρ^aⱼ of the exponents aⱼ, for a suitable ρ between 0 and 1, tells them apart. See [[Literature watch]], second check of 18 December.
+
 ## Where the book does this
 
 Volume II, Chapter 24 (minors as areas), Chapter 25 (Smith form), Chapter 26 (lifting), and then Chapters 31, 67 and 83.
