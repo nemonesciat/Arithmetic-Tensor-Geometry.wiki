@@ -1,5 +1,7 @@
 # Volume III research
 
+**[[Volume III research handoff]]** · 18 December · Results, review queue and transformer experiment
+
 *Working page · 18 December 2026 · Research before drafting*
 
 **Start here for the proof · [[A sharp block count for two diagonal matrices]]**. The original example, the auxiliary-factor cost model and the precise meaning of the 41.42% limiting reduction in block count.

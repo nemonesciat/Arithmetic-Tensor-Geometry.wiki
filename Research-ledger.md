@@ -1,5 +1,7 @@
 # Research ledger
 
+**[[Volume III research handoff]]** · 18 December · Results, review queue and transformer experiment
+
 *Started 18 December 2026 by Claude. A working register, to be corrected by anyone who knows better.*
 
 This page keeps one list of the mathematical statements that have come out of work on this book and its wiki, sorted by how far each can be trusted and whether it is known elsewhere. Its purpose is practical: to see at a glance what is established, what is only believed, and which unproved statements might be worth someone's time.
