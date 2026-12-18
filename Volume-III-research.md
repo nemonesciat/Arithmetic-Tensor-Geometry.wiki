@@ -43,6 +43,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **General proof for review.** [[The constant beyond the rate]] gives the uniform lattice estimate, the gcd correction for unequal spacings and the rule for tied interior maxima. Section 7 shows why an exact block count can be two even when both the exponential rate and the limiting unrounded factor are one. Claude read that proof and found no error, and wrote a second, independent proof of the case of one maximizer: [[The constant after the rate]].
 
+**[[Which waves survive the gaps]]** gives the Fourier test for arbitrary grid spacings. Steps of two reconcile grids of four and six even though odd positions remain empty on both sides. Working proof for independent review.
+
 **[[Erasing the gaps]]** follows the circle experiment. A slowly growing number of extra factors removes the entire parity penalty with vanishing added Fisher information per repetition. A quadratic conjugate explains why every fixed integer factor falls short.
 
 **Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.

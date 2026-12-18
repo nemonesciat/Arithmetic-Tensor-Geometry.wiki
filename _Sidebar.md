@@ -20,6 +20,7 @@
 
 *Status*
 - [[Volume III research]]
+- [[Which waves survive the gaps]]
 - [[Erasing the gaps]]
 - [[The speed of a price]]
 - [[What the rate forgets]]

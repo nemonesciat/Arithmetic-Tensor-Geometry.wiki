@@ -70,6 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
+| Fourier criterion for eliminating grid penalties at arbitrary spacings | [[Which waves survive the gaps]] | Working proof for review. Residual gcd formula and finite-menu criterion | Classical Fourier inversion, diagonal local limit estimates. Priority of application unknown |
 | Sharp leading cost under sublinear added Fisher information for T, Q | [[Erasing the gaps]] | Working proof for review. Fixed-factor obstruction, growing construction and counterexample to parity bias alone | Uses both diagonal local limit arguments. Priority unknown |
 | Optimal fixed two-entry gap for the diagonal pair T, Q. Once versus every repetition | [[The speed of a price]] | Working corollary of the leading constant proof. Awaiting independent review | Classical Fisher geometry and sufficiency. Priority of the application unknown |
 | Leading constant for diagonal matrix copy costs when the endpoint prices are strictly smaller, including tied interior maxima and unequal spacings | [[The constant beyond the rate]]; second proof of the one-maximizer case at [[The constant after the rate]] | Working proof of Claude’s proposed formula with a rounding qualification and extensions. Read in full by Claude on 18 December with no error found; a second proof was written independently. Unrefereed outside the project | Classical lattice estimates. Priority of the optimized quotient unknown |

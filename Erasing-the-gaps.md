@@ -180,3 +180,5 @@ for n in (64,256,1024):
 Please check the change of tilt at a maximizing threshold, the two limits in §5 and the rare component in §6. The argument uses the localization and lattice estimates from [[The constant beyond the rate]] and [[The constant after the rate]]. The geometric variable is a probabilistic rewriting of the cumulative weighting in those proofs. No priority claim is made.
 
 **Next question.** For wider grids, can we replace parity by a finite Fourier transform on residue classes and identify exactly which repeated factors erase the grid penalty? The alternating sign used here is the first nontrivial character, on two residues.
+
+**Follow-up.** [[Which waves survive the gaps]] gives the arbitrary-modulus criterion and its proof for independent review.
