@@ -71,7 +71,7 @@ If m copies of S come from n copies of T, then φ(S)^m ≤ φ(T)ⁿ for every sp
 
 > m/n ≤ log φ(T) / log φ(S).
 
-Result 85.3 proves the bound on page 1548. For nonzero T and S take the infimum over points with φ(S) > 1. If a positive rational a/b lies below that infimum, then φ(S)^a ≤ φ(T)^b for every point, including those with φ(S) = 1. Apply the quoted duality to S⊗ᵃ and T⊗ᵇ. We can obtain an copies of S from bn + o(n) copies of T. Taking the supremum of such rationals gives the rate, with zero as the trivial lower bound. An empty set of ratios gives an unbounded rate. This argument does not require attainment of the infimum.
+Result 85.3 of draft 0.99 proves the bound on page 1548. For nonzero T and S take the infimum over points with φ(S) > 1. If a positive rational a/b lies below that infimum, then φ(S)^a ≤ φ(T)^b for every point, including those with φ(S) = 1. Apply the quoted duality to S⊗ᵃ and T⊗ᵇ. We can obtain a·n copies of S from b·n + o(n) copies of T. Taking the supremum of such rationals gives the rate, with zero as the trivial lower bound. An empty set of ratios gives an unbounded rate. This argument does not require attainment of the infimum.
 
 For T = W and S = D the bound from the special point above is h(1/3) ≈ 0.918 copies of D per copy of W. In the other direction, D to W, every ratio is at least 1, and one copy of W per copy of D is achievable asymptotically.
 
@@ -102,7 +102,7 @@ The first stage of that theorem's proof re-proves a duality theorem for a notion
 
 ## Where the book does this
 
-Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), and the closing pages of Chapter 97, which ask the exchange question. Draft 0.99 restores the rate bound in Chapter 85.
+Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), Result 85.3 (the bound on exchange rates), and the closing pages of Chapter 97, which ask the exchange question.
 
 **Where I would put it differently.** Chapter 31 introduces spectral points and the comparison theorem together, and a reader can come away thinking spectral points are part of the new theory. They are forty years old and have their own duality theorem, which Chapter 31 does not state. I would state it there, as quoted, in two lines: it tells the reader what kind of theorem the comparison theorem is trying to be.
 

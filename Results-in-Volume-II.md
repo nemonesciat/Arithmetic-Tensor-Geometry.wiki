@@ -230,7 +230,7 @@ Scope for this part: a finite real list in fixed product coordinates, n independ
 | With a fixed number of slots, every slot can reach its own optimal dimension rate H_i at once | 84 | Proved (truncated higher-order singular values) |
 | 85.1: the tree of differences on m places has √m ≤ κ ≤ √(6m(h + 1)); problem 6 removes the depth | 85 | Proved |
 | 85.2: for whole-array unimodular changes at conditioning rate α, the optimal coefficient rate is exactly max(0, H − 2α), with the board and the reading order fixed before the list is seen | 85 | Proved; **new here**. Developed on [[Compression and integer recovery]] |
-| A spectral point f bounds every exchange rate: m/n ≤ log f(T)/log f(S) | 85 in draft 0.97a | Proved there, given the spectral points of chapter 31. **Removed in draft 0.98**; see [[Spectral points in ten minutes]] for the proof |
+| 85.3: for nonzero T and f(S) > 1 a spectral point f bounds every exchange rate: m/n ≤ log f(T)/log f(S) | 85 | Proved, given the spectral points of chapter 31. (Absent from draft 0.98; restored and numbered in 0.99) |
 
 ## Part X: the arithmetic of interference (Chapters 86–97)
 
@@ -276,7 +276,7 @@ These are in the repository beside the chapters, not in the printed pages. I red
 
 ## Added or renumbered in draft 0.98
 
-Draft 0.98 numbers the results of Chapters 24–57 and 86–97. Most of the new headings read "Result n.1  Derived here", with the status where a name would be, so the descriptions on this page remain the way to find a result. Results that are new to the printed text:
+Draft 0.98 numbers the results of Chapters 24–57 and 86–97. In draft 0.98 most of the new headings carried a status word in place of a name; draft 0.99 names all 118 results, including 28 in Chapters 1–23. The numbers on this page for Chapters 58–85 are unchanged; for the other chapters this page still describes results in words. Results that are new to the printed text:
 
 | Result | Ch. | Status |
 |---|---|---|

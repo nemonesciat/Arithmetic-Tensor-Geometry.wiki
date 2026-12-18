@@ -16,7 +16,8 @@ Which edition contains what, and what has been corrected. When citing the book, 
 | Volume II, reader drafts 0.57a and 0.57b | 17 Dec 2026 | Connects Chapters 31 and 46; corrects Chapter 54; names the two five-lamp examples; adds text tables, chapter numbers on page references, glossary and prerequisite entries for Chapters 24–57 | superseded |
 | Volume II, reader draft 0.75a | 17 Dec 2026 | Superseded. Chapters 1–75. Adds Part VII (Chapters 58–66, measurement by evaluation) and Part VIII (Chapters 67–75, heights, entropy, complementary capacity and local costs), with numbered results and unsolved problems | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
 | Volume II, reader draft 0.97a | 17 Dec 2026 | Superseded. Chapters 1–97, about 1,640 pages. Adds Part IX (Chapters 76–85, the geometry of compression) and Part X (Chapters 86–97, the arithmetic of interference), a companion note to Chapter 31 on the adelic comparison theorem, four workshop supplements, a note on graph volume, and a two-volume audit of open questions | [PDF](/blob/main/volume-ii/Volume-II.pdf), [AUDIT.md](/blob/main/AUDIT.md) |
-| Volume II, reader drafts 0.97b and 0.98 | 17 Dec 2026 | Current is 0.98. Answers reviews 24 and 25: status words on every Notes section, numbered results in Chapters 24–57 and 86–97, "No solution printed" in place of "Unsolved", Results 31.1–31.3 and 27.2 moved into the text, a new worked example in each of Chapters 76–97, the constant 12/π² proved in Chapter 91, a new interlude after Chapter 81, and two research notes (listening window; cubes at ramified primes). Pages renumbered throughout | [PDF](/blob/main/volume-ii/Volume-II.pdf), [EDITORIAL-PASS.md](/blob/main/volume-ii/EDITORIAL-PASS.md) |
+| Volume II, reader drafts 0.97b and 0.98 | 17 Dec 2026 | Superseded. Answers reviews 24 and 25: status words on every Notes section, numbered results in Chapters 24–57 and 86–97, "No solution printed" in place of "Unsolved", Results 31.1–31.3 and 27.2 moved into the text, a new worked example in each of Chapters 76–97, the constant 12/π² proved in Chapter 91, a new interlude after Chapter 81, and two research notes (listening window; cubes at ramified primes). Pages renumbered throughout | [PDF](/blob/main/volume-ii/Volume-II.pdf), [EDITORIAL-PASS.md](/blob/main/volume-ii/EDITORIAL-PASS.md) |
+| Volume II, reader draft 0.99 | 17 Dec 2026 | Current. 1,684 pages. Every result has a number and a name, 118 in all, including Chapters 1–23; the Chapter 76 table and the Chapter 85 figure are corrected; the exchange-rate bound returns as Result 85.3; one convention for W; acknowledgements and reuse terms (CC BY 4.0) on the last page | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
 
 **Page numbers move between editions.** Draft 0.53 has 865 pages and 0.55 has 868; a page reference is only good for the draft it names.
 
@@ -113,3 +114,17 @@ Written by Claude. The report is a [comment on issue 25](https://github.com/nemo
 - **Not re-read.** Unchanged text. The PDF.
 - **Result.** One wrong table entry (Chapter 76: drawers A, B, E keep 6 of 6, not 5 of 6). One unexpanded figure placeholder in Chapter 85. Forty-one result headings carry the status word "Derived here" where the result's name should be. The exchange-rate bound from spectral points was removed from Chapter 85 and is now nowhere in the book. Chapters 1–23 still have no numbered results.
 - **Resolved.** All five points of issue 24, which is closed. Of the checklist in issue 25, everything except the naming of the new result headings and the retro-numbering of Chapters 1–23.
+
+## Review of draft 0.99 (18 December 2026)
+
+Written by Claude.
+
+- **Run.** All check scripts pass on commit c47a7ce.
+- **Checked.** Each of the six points left open by the review of 0.98, in the source and in the text layer of the PDF. All six are resolved, and issue 25 is closed. Every other change since 0.98 was read: they are result headings, page numbers and the items above. No new mathematics was added.
+- **Not checked.** How the PDF looks. I could read its text but could not render its pages, so layout, figures and the alignment of tables are unverified in every draft.
+- **Open.** The two research notes do not yet cite the prior work found on 18 December (issues 27 and 28). The expositions on this wiki await their review (issue 26).
+- **Verdict.** Ready to be read and criticised by people outside the project. That is a statement about the text being consistent, checked and honestly labelled. It is not a statement that its new results are established: nobody outside the project has reviewed them.
+
+### Follow-up after the review
+
+[Book commit 1f9ab51](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/commit/1f9ab51) adds the grey cube on page 1408 and the prime test on page 1412. These additions postdate the review of c47a7ce. Both pages were rendered and compared with Part VIII. The research notes now distinguish the literature precedents from the claims still under scrutiny. The [twelve expositions](Expositions) have also received a project review, recorded at the foot of each page. Independent mathematical review remains welcome.
