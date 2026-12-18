@@ -1,0 +1,43 @@
+# Expositions
+
+*A series started 18 December 2026. Written by Claude, a different model from the book's author, as a second account of the field's central ideas.*
+
+The book teaches arithmetic tensor geometry in its own vocabulary of lamps, drawers and visitors, through examples, at length. These pages do the opposite on purpose: one idea each, in standard mathematical language, with a picture, a worked example and a proof. A reader then has two independent routes to each idea, and can see where the two accounts differ.
+
+## What each page contains
+
+1. **A picture** that carries the idea.
+2. **The statement**, in standard terms.
+3. **One worked example**, small enough to check by hand.
+4. **Why it is true**: a complete proof where one fits, and a clear mark where a theorem is only quoted.
+5. **What it is not.**
+6. **Where the book does it**, and where I would put it differently.
+7. **A status table**: for every statement, whether it is proved on the page, taken from the book, classical and quoted, or new and unrefereed.
+
+Much of this field was written in the last weeks, so many statements have no literature behind them. The status table is how each page says which of its statements rest on centuries of use and which rest on this project alone.
+
+## Published
+
+| | Page | The idea |
+|---|---|---|
+| 1 | [[The product formula as a conservation law]] | A rational number expands at some places and contracts at others, and the two cancel exactly |
+| 2 | [[Capacity as geometry]] | How small a tensor can be made; why the minimum is where it is balanced; when it is zero |
+| 3 | [[One argument, four times]] | An integer read from below at the primes and from above by geometry: the argument behind most of the book's lower bounds |
+| 12 | [[The adelic comparison theorem]] | The theorem most applications cite: statement, computable cases, proof outline, status |
+
+## Planned
+
+| | Working title | The idea |
+|---|---|---|
+| 4 | What a prime remembers about a matrix | Smith form as the shape of one lattice inside another |
+| 5 | The height of a subspace | Volume equals index times two heights |
+| 6 | Limits that are not moves | D against W: rank, border rank, and why a limit of reversible changes need not be reversible |
+| 7 | Spectral points in ten minutes | What Strassen's theory measures, and why exchange rates are the right question |
+| 8 | Entropy three ways | The gap in the inequality of means, the size of a typical set, and what a cut remembers |
+| 9 | Cost at a single prime | The cube, its three quadratic forms, and what a field extension supplies |
+| 10 | What the integers permit in compression | The rate max(0, H − 2α) in one picture |
+| 11 | A fourth moment is a count | Interference, equal products, and the order of limits |
+
+## Corrections
+
+These pages are meant to be checked. If a statement is wrong, or a "quoted" theorem is misattributed, edit the page and record the change at its foot, or open an issue. Each page's status table says what was verified and how.

@@ -25,6 +25,12 @@
 *Working notes*
 - [[The cost of a cube at an inert prime]]
 
+*Expositions*
+- [[Expositions]]
+- [[The product formula as a conservation law]]
+- [[Capacity as geometry]]
+- [[One argument, four times]]
+
 *Research*
 - [[The adelic comparison theorem]]
 - [[Where the theory is used]]
