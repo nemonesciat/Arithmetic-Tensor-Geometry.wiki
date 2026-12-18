@@ -38,7 +38,7 @@ This is the book's Result 78.1.
 
 *How far is the arithmetic mean of positive numbers above their geometric mean?*
 
-For two lists of shares p and q, the **relative entropy** is D(p‖q) = Σ p_i·log(p_i/q_i). It is never negative, and it is zero only when p = q. *Proof.* log t ≤ t − 1 with equality only at t = 1; apply it to t = q_i/p_i and sum with weights p_i. ∎
+For two probability lists p and q, omitting terms with p_i = 0 and taking the divergence as infinite if p_i > 0 = q_i, the **relative entropy** is D(p‖q) = Σ p_i·log(p_i/q_i). It is never negative, and it is zero only when p = q. *Proof.* log t ≤ t − 1 with equality only at t = 1; apply it to t = q_i/p_i and sum with weights p_i. ∎
 
 Now take positive numbers a₁, …, a_n and let q_i = a_i/Σa be their shares, and u the uniform list. Then
 
@@ -87,7 +87,7 @@ Each order answers a different question about the same list: how much room if no
 
 > P = λ·log(Σ b_i) + (1 − λ)·H_λ(p)  (natural logarithms).
 
-*Proof.* Σ b_i^λ = (Σb)^λ·Σ p_i^λ, and log Σ p_i^λ = (1 − λ)·H_λ(p). ∎ At λ = 0 this is H₀ = log r, the rank. As λ grows, P/λ tends to the logarithm of the largest size. So the passage "from rank to height" that the theorem's parameter performs is, on diagonal matrices, the passage along the Rényi family from order 0 to order ∞. I have checked this only as the algebraic identity above.
+*Proof.* Σ b_i^λ = (Σb)^λ·Σ p_i^λ, and log Σ p_i^λ = (1 − λ)·H_λ(p). ∎ For r positive sizes at unit separation, the limit as λ decreases to zero is H₀ = log r, the logarithm of the rank. At λ = 1 use the continuous extension. As λ grows, P/λ tends to the logarithm of the largest size. So the passage "from rank to height" that the theorem's parameter performs is, on diagonal matrices, the passage along the Rényi family from order 0 to order ∞. I have checked this only as the algebraic identity above.
 
 ## Entropy and balance
 
@@ -95,7 +95,7 @@ Each order answers a different question about the same list: how much room if no
 
 > a balanced tensor has equal singular values, hence maximal entropy, across every single-slot cut.
 
-Scaling a tensor toward balance therefore raises every one of these entropies to its maximum at once. The capacity is the squared length at that point. This is immediate from the definitions, and I have not seen it stated in the book.
+For a nonzero tensor, attaining log n_i across each single-slot cut is also sufficient for balance. The normalized Gram eigenvalues must all be 1/n_i. A sequence approaching a nonzero balanced limit approaches these maxima by continuity. This gives no stepwise monotonicity for other slots when one slot is rescaled, and the minimum need not be attained in the original orbit.
 
 It also shows what entropy across a cut is *not* invariant under: rotations on the two sides preserve it, and squeezes do not.
 
@@ -125,3 +125,7 @@ Volume II, Chapter 68 and the interlude after it (relative entropy as the price 
 | The six counts 2, 4, 8, 22, 47, 124 | 2, 4, 22 and 124 are the book's; 8 and 47 are my counts by the book's method |
 | P = λ·log Σb + (1 − λ)·H_λ on diagonal matrices | My remark; a two-line identity |
 | Balanced implies maximal single-slot cut entropies | My remark; immediate from the definitions |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** Use positive diagonal sizes for the finite-place identity. Zero entries do not contribute to rank. In the balance criterion count all n_i eigenvalues, including zeros.

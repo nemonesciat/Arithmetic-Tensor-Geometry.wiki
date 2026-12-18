@@ -19,7 +19,7 @@ Why the roles fall this way round: at a prime every integer has size at most one
 
 ## The general form
 
-**Lemma (the squeeze).** Let T be a tensor with integer entries. Let F be a polynomial in the entries with integer coefficients, homogeneous of degree k, with ∣F(X)∣ ≤ L·‖X‖^k for every real X. Suppose F(T) ≠ 0 and that a positive integer m divides F(T). Then
+**Lemma (the squeeze).** Let T be a tensor with integer entries. Let F be a polynomial in the entries with integer coefficients, homogeneous of degree k > 0, with ∣F(X)∣ ≤ L·‖X‖^k for every real X. Suppose F(T) ≠ 0 and that a positive integer m divides F(T). Then
 
 > ‖T‖² ≥ (m / L)^(2/k).
 
@@ -40,7 +40,7 @@ The second statement is the remarkable one. The tensor g·T need not have intege
 | Ch. 44, the floor | the value at T of a closed drawing: one of finitely many integer invariants, built from wires, that together detect positive capacity | at least 1 | at most ‖T‖^k for a drawing on k copies | an integer tensor with positive capacity has capacity at least 1 (binary switches) |
 | Ch. 48 and 50, boards | det of an integer 2 × 2 board with columns dependent modulo 3, 5 and 7 | divisible by 105 | 2·∣det∣ ≤ ‖M‖² | squared length at least 210; in fact 211 |
 | Ch. 51, the box | Δ of an integer 2 × 2 × 2 tensor, forced divisible by 105 | at least 105 | ∣Δ∣ ≤ ‖T‖⁴/4 | squared length at least 2·√105 ≈ 20.49; in fact 22 |
-| Ch. 59–63, visitors | the Vandermonde determinant of n integer addresses | divisible by 1!·2!·⋯·(n−1)!, prime by prime | the product of the differences, bounded by the spread of the addresses | no n integer addresses have a smaller determinant than 0, 1, …, n−1, which pays the minimum at every prime |
+| Ch. 59–63, visitors | the absolute Vandermonde determinant of n distinct integer addresses | divisible by 1!·2!·⋯·(n−1)!, prime by prime | for diameter R each gap is at most R, giving the coarse ceiling R^(n(n−1)/2) | no n distinct integer addresses have a smaller absolute determinant than 0, 1, …, n−1, which pays the minimum at every prime |
 
 The book counts four appearances: Chapter 31; Chapters 37 and 44 together; Chapters 48 and 51 together; and the Vandermonde determinants. The table has six rows because the integers and the ceilings differ within those pairs.
 
@@ -51,7 +51,7 @@ The book counts four appearances: Chapter 31; Chapters 37 and 44 together; Chapt
 The lemma gives 20.49 for the box and the truth is 22. It gives 210 for the board and the truth is 211. Why?
 
 - **Lengths of integer tensors are integers.** That moves 20.49 to 21 for free.
-- **The equality case of the ceiling must be reachable by integers.** A board with 2·∣det∣ = ‖M‖² is a multiple of a rotation, so its determinant is a sum of two squares. 105 is not. So 210 is impossible (Chapter 50 finds the exact rule: determinant N and squared length 2N + r occur exactly when r and 4N + r are sums of two squares).
+- **The equality case of the ceiling must be reachable by integers.** A board with 2·∣det∣ = ‖M‖² is a multiple of an orthogonal matrix, so its absolute determinant is a sum of two squares. 105 is not. So 210 is impossible (Chapter 50 finds the exact rule: determinant N and squared length 2N + r occur exactly when r and 4N + r are sums of two squares).
 - **Valuations are whole numbers.** At a prime, sizes are powers of p, so a squared size cannot be 1/p. The interlude after Chapter 63 shows the consequence: the tensor with scores 1 and p on opposite corners has product of local costs p, not 1, while scores 1 and p² give exactly 1.
 
 So the squeeze has two kinds of slack. One is at infinity: the object may not be balanced. The other is at the primes: the object may be unable to realise the bound in whole digits. The second kind is the subject of Chapters 72 to 75 and of [[The cost of a cube at an inert prime]].
@@ -62,9 +62,9 @@ In the lemma the moves are real and the primes only inspect. One can be more eve
 
 > (cap(T) at infinity) × ∏_p C_p ≥ L^(−2/k).
 
-*Proof.* At infinity every orbit point has squared length at least (∣F(T)∣/L)^(2/k). At p, integer coefficients and the strong triangle inequality give ∣F(X)∣_p ≤ ‖X‖_p^k, so every orbit point has squared size at least ∣F(T)∣_p^(2/k). Multiply over all places; the product formula cancels F(T). ∎
+*Proof.* At infinity every orbit point has squared length at least (∣F(T)∣/L)^(2/k). At p, integer coefficients and the strong triangle inequality give ∣F(X)∣_p ≤ ‖X‖_p^k, so every orbit point has squared size at least ∣F(T)∣_p^(2/k). Away from finitely many primes T is integral and F(T) is a unit, so T attains the lower bound one there. Multiply over all places. The product formula cancels F(T). ∎
 
-This is the book's Result 63A.1 for cubes and its supplement "The invariant alone" in general. With the normalisation that divides the real capacity by its value on the balanced integral tensor, the right side becomes 1: *the costs at all places multiply to at least one.*
+This is the argument of the interlude after Chapter 63 and the return to problem 7 in Chapter 75. For the cube discriminant k = 4 and L = 1/4, so the lower bound is 2. Dividing the real cost by 2 gives the normalized bound one. For a general invariant keep the factor L^(−2/k).
 
 ## What the argument cannot do
 
@@ -91,5 +91,9 @@ The four uses are in Chapters 31, 37 and 44, 48 to 51, and 59 to 63 of Volume II
 | The squeeze lemma, both forms | Proved above; elementary |
 | The even-handed product inequality | Proved above; this is the book's Result 63A.1 and its supplement, rederived |
 | The table's conclusions | The book's, each proved there; the first row is rederived above |
-| The Vandermonde row | From my reading of Chapters 59 to 63; I have not rederived the divisibility here |
+| The Vandermonde row | Result 63.1, with an alternative proof below. The diameter bound is an elementary additional estimate. |
 | The description of the adelic comparison theorem | A paraphrase; the theorem's status is on its own page |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** For integer addresses xᵢ form the matrix with columns binom(xᵢ,j), j = 0,…,n−1. Its entries are integers even at negative addresses by binom(−m,j) = (−1)^j binom(m+j−1,j). Changing from powers to these polynomials is triangular with diagonal 1/j!. Its determinant is the Vandermonde divided by the product of factorials, hence integral. Chapter 63 instead minimizes collisions modulo each prime power. Consecutive integers attain equality.

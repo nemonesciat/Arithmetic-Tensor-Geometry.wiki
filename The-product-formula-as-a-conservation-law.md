@@ -91,7 +91,7 @@ These weights are the n_v of the [[adelic comparison theorem|The adelic comparis
 
 Volume II, Chapters 1 to 5: the p-adic ruler and its triangles, completion, the determinant counted at every place, and the height. Volume I meets the same primes as dials in Chapters 20 to 22.
 
-**Where I would put it differently.** The book proves the formula on generators and then shows the determinant version. I would lead with the counting proof above, because it shows at once why the determinant version is the same theorem, and because "expansion at one place equals contraction at the others" is the sentence a reader needs for everything after.
+**Where I would put it differently.** Chapter 4 first measures a determinant at several places. Result 4.2 factors the numerator and denominator of a rational number and then applies the cancellation to a determinant. I would lead with the counting proof above, because it shows at once why the determinant version is the same theorem, and because "expansion at one place equals contraction at the others" is the sentence a reader needs for everything after.
 
 ## Status
 
@@ -101,3 +101,7 @@ Volume II, Chapters 1 to 5: the p-adic ruler and its triangles, completion, the 
 | Ostrowski's theorem | Classical; quoted |
 | The formula over number fields | Classical; stated with two worked examples, not proved |
 | The lattice-in-the-adeles formulation | Classical; stated from general knowledge, no source checked |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The counting argument works for n positive. The Chinese remainder theorem supplies the bijection, reciprocals extend the count to positive fractions, and the sign has size one everywhere. The local degrees in both Gaussian examples sum to one above each rational place.

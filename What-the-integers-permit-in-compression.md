@@ -88,9 +88,9 @@ Each bit of conditioning budget buys two bits of compression, until nothing is l
 
 Three refinements, all proved in the book or on the working page.
 
-- **The transform does not depend on the list.** The types and the trees are fixed by the number of letters and n alone. Only the stopping point, how many roots to keep, depends on the shares. So one fixed integer transform, read in one fixed order, is optimal for every list on a given alphabet.
+- **The transform does not depend on the list.** Fix the alphabet size and the budget exponent α. The types and the tree sizes then depend only on n. Only the stopping point, how many roots to keep, depends on the shares. So one fixed integer transform, read in one fixed order, is optimal for every list on a given alphabet.
 - **No loss at all:** the rate is max(0, log₂ d − 2α), with d the number of nonzero letters. Use all types in place of the typical ones.
-- **Fractions allowed in the inverse:** if q·B is integral the obstruction becomes N ≤ k·q²·‖B‖², and the least such q is the last Smith factor of A ([[What a prime remembers about a matrix]]).
+- **Fractions allowed in the inverse:** for an invertible integer A with B = A⁻¹, if q·B is integral the obstruction becomes N ≤ k·q²·‖B‖², and the least such q is the last Smith factor of A ([[What a prime remembers about a matrix]]).
 
 ## What the theorem does not say
 
@@ -115,11 +115,15 @@ Volume II, Chapter 82 (the price of recovery; the shear that loses more than the
 
 | Statement | Status |
 |---|---|
-| N(x, ε) ≤ k·‖B‖² ≤ k·κ² for an integer inverse B | Proved above; book, Result 83.1; **new, unrefereed** |
+| N(x, ε) ≤ k·‖B‖² ≤ k·κ² for an integer inverse B | Proved above; book, Result 83.1; **unrefereed, priority open** |
 | Tree bounds √m ≤ κ ≤ √(6m(h + 1)) | Proved above; book, Result 85.1 |
 | Equal types give equal entries, sign included; at most (n + 1)^d types | Proved above (immediate) |
-| The rate max(0, H − 2α) | Proved above in outline, in the book in full; **new, unrefereed**; I checked each step and found no error |
+| The rate max(0, H − 2α) | Proved above in outline, in the book in full; **unrefereed, priority open**; I checked each step and found no error |
 | The transform and reading order can be fixed in advance | Book, Chapter 85, and the working page; checked |
 | The zero-loss and denominator variants | Book, problems 85.5 and Chapter 83; checked |
 | No fixed integer transform reaches the rate on arbitrary products | Working page; checked by me |
 | Relation to the literature | Searched on 17 and 18 December 2026: the ingredients are classical (typical sets, integer lifting transforms, best k-term approximation); the trade-off itself was not found. Summaries were read, not papers |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The budget is a limsup of log₂ κ divided by n. A zero rate permits subexponential growth. The universal order applies to powers of one list. The arbitrary-product obstruction uses a separate sparse-support argument in [[Compression and integer recovery]].

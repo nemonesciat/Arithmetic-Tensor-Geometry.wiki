@@ -22,7 +22,7 @@ Let M be an n × n matrix with nonzero determinant and let a = v_p(det M), the e
 
 > **C_p(M) = p^(−2·⌊a/n⌋).**
 
-*Proof.* By the p-adic version of [[Smith form|What a prime remembers about a matrix]], M can be brought to a diagonal matrix with entries of sizes p^(−a₁), …, p^(−a_n), using changes that do not alter any largest entry size, and a₁ + ⋯ + a_n = a. Diagonal matrices of determinant one with entries powers of p then move whole units of exponent from one diagonal entry to another. So the exponents can be made as equal as whole numbers allow, and the smallest becomes ⌊a/n⌋.
+*Proof.* By the p-adic version of [[Smith form|What a prime remembers about a matrix]], M can be brought to a diagonal matrix with entries of sizes p^(−a₁), …, p^(−a_n), using changes that do not alter any largest entry size, and a₁ + ⋯ + a_n = a. The two integral basis changes can have unit determinants other than one. Multiply the first on the left and the second on the right by diagonal unit corrections with reciprocal determinants. This preserves the diagonal valuations and puts both moves in SL. Diagonal matrices of determinant one with entries powers of p then move whole units of exponent from one diagonal entry to another. So the exponents can be made as equal as whole numbers allow, and the smallest becomes ⌊a/n⌋.
 
 No better is possible. If every entry of a matrix in the orbit has exponent at least m, then by the strong triangle inequality its determinant has exponent at least n·m. The determinant does not change along the orbit, so n·m ≤ a and m ≤ ⌊a/n⌋. ∎
 
@@ -81,11 +81,11 @@ A cube has three quadratic forms, one for each slot it can be sliced in. At such
 > if r = 0, the cost is p^(−2k) when the signs are + + + and p^(−2k+2) otherwise;
 > if r = 2, the cost is p^(−2k) whatever the signs.
 
-White has signs + + +. Ochre has two − signs, one of them on the form displayed above. And a third cube, **grey**, shows why all three forms are needed: its displayed form is the white cube's, x² + xy + y², and its cost at 2 is 4, because its other two slicings give forms of odd parity.
+White has signs + + +. Ochre has two − signs, one of them on the form displayed above. And a third cube, **grey**, shows why one form can be insufficient. Any two signs determine the third. Its displayed form is the white cube's, x² + xy + y², and its cost at 2 is 4, because its other two slicings give forms of odd parity.
 
 *Status.* The proof reduces every such cube to one of four explicit normal forms. I checked the normal forms by exact computation for six pairs of prime and discriminant; nobody else has read the proof.
 
-**The classical echo.** Bhargava's thesis (2001) shows that the three forms of an integer cube have the same discriminant and that their classes sum to zero under Gauss composition. A product of a value of the second form and a value of the third is then a value of the first, so parities add and the three signs multiply to +. That would explain the first line of the theorem. I read the thesis section; the identity of values I have only from a summary of a later paper, and neither treats a single prime. The second and third lines of the theorem have no counterpart that I found.
+**Composition.** The usual Gauss class-group interpretation requires a projective cube with primitive associated forms and the corresponding sign conventions. For the cost calculation one can verify the parity relation directly. Choose the first slice U invertible, write V = UA and put q(z) = det[z,Az]. One other pencil is det(U)q(z). The transposed pair has pencil det[w,Aᵀw] with w = Uᵀz. If J rotates by a quarter turn, then det[w,Aᵀw] = −q(Jw). Thus the two parities differ by v(det U) modulo two, the parity of the original pencil. This proves the product of signs is positive.
 
 ## Multiplying over all places
 
@@ -105,7 +105,7 @@ The book proves the formula and says the discriminant does not determine N. By t
 
 So the excess is never more than one rung, and N is square-free. The proof brings the cube to the pair of slices diag(a, 1) and the matrix with rows (0, −tγ/a), (1/t, β/a), and reads off the valuations. I rederived every step and found no error; see issue 28. It is unrefereed, like the sign rule it extends and simplifies.
 
-**What the literature has.** Searched on 18 December 2026. Gan and Savin (*Twisted Bhargava cubes*, 2014) show that over a p-adic field there are four orbits of cubes for each quadratic field K, ramified or not, which is the count the sign rule produces. An integral cube has discriminant 0 or 1 modulo 4, which is the obstruction at 2. I did not find the cost itself, the least scaling that makes a rational cube integral, stated anywhere; it may be regarded as a corollary of Bhargava's parametrisation of integral cubes by ideals.
+**What the literature has.** [Gan and Savin, §12](https://arxiv.org/abs/1306.0133) count generic Levi-group orbits. Their group and equivalence relation differ from those of the local minimization problem. For integral pencils the congruence follows from Δ = b² − 4ac. See [[Literature watch]] for the scope of the comparison.
 
 | Cube | Δ | Cost at 2 | Product over all places |
 |---|---|---|---|
@@ -126,13 +126,13 @@ The first two rows are from the book's interlude after Chapter 63; the next two 
 
 ## An open question
 
-*What replaces the sign rule in general?* For cubes the hidden datum is the class of three quadratic forms modulo norms, a set with four elements at each prime of the kind above. For a general format with a single invariant F, the orbits over the p-adic numbers with a given value of F form some finite set, and the cost is a function on it. Describing that set, and that function, is the local problem of this subject. I do not know a format beyond cubes where it has been done.
+*What replaces the sign rule in general?* For a specified format and group, does a fixed nonzero invariant value leave only finitely many rational orbits over a local field? When it does, what records the least cost on each orbit? The existence of an invariant alone does not imply finiteness.
 
 ## Where the book does this
 
 Volume II: the interlude after Chapter 63 (the definition, the product inequality, the example with 1 and p), Chapter 71 (saturation), Chapter 72 (exact costs for the row player and for three boards), Chapter 73 (cubes with square discriminant; field extensions), Chapter 74 (white and ochre), Chapter 75 (the conservation law).
 
-**Where I would put it differently.** The book takes the three formats in the order it solves them, and the reader meets the floor ⌊v/n⌋ three times. I would open with the square matrix as above. It is one page, it shows the floor and the remainders with nothing else in the way, and it makes plain that the cube's second obstruction is something new, since matrices do not have it. I would also show all three forms of a cube in Chapter 74, not one; the grey cube shows that one is not enough.
+**Where I would put it differently.** The book takes the three formats in the order it solves them, and the reader meets the floor ⌊v/n⌋ three times. I would open with the square matrix as above. It is one page, it shows the floor and the remainders with nothing else in the way, and it makes plain that the cube's second obstruction is something new, since matrices do not have it. The revised Chapter 74 now turns the grey cube to show why the other slicings matter.
 
 ## Status
 
@@ -145,8 +145,12 @@ Volume II: the interlude after Chapter 63 (the definition, the product inequalit
 | The sign rule | My note; unrefereed; normal forms checked by computation |
 | Grey cube | My note; checked by computation (20,000 random moves never made it integral), and by the sign rule |
 | C_∞·∏C_p = √∣d∣·N² | Book, Result 75.1; proof read |
-| Which primes divide N | Complete rule proposed in the author's note of 17 December 2026; I rederived it and found no error; **new, unrefereed** |
-| The three forms of an integer cube compose to zero | Classical (Bhargava); thesis section read |
+| Which primes divide N | Complete rule proposed in the author's note of 17 December 2026; I rederived it and found no error; **unrefereed, priority open** |
+| Three inert signs multiply to + | Direct determinant argument above, independent of the class-group interpretation |
 | The identity of values, and its use here | From a summary; conditional |
 
 **Sources.** [Bhargava, thesis, section 2.1](https://www.math.utoronto.ca/~ila/BhargavaThesis.pdf). [Chinta and Nair, *Explicit composition identities for higher composition laws*](https://arxiv.org/abs/2602.06898) (summary only).
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The integer floor in the square-matrix formula survives the determinant-one restriction. Pages 1408 and 1412 now treat the grey cube and the places at which the extra step can occur.

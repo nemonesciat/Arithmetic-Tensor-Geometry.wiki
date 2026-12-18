@@ -34,7 +34,7 @@ What follows is a paraphrase in plain terms. Chapter 31, pages 656–659, gives 
 - **A placed tensor**: a tensor each of whose factors ("legs") is assigned a point of a plane. Legs at the same point may be acted on together by one linear map. Moving a leg changes which maps are available.
 - **F_v(T)**: the size of the coefficient list at v. Euclidean length at an infinite place, largest entry at a finite place.
 - **W(S)**: the normalized mean width of a finite set S of points. In the plane it is half the perimeter of the convex hull; for two points it is their distance.
-- **soft_w**: the soft maximum at scale w, soft_w(a, b) = w·log(e^(a/w) + e^(b/w)).
+- **soft_w**: the soft maximum at positive scale w, soft_w(a, b) = w·log(e^(a/w) + e^(b/w)). At scale zero use the continuous limit max(a,b).
 
 **The theorem.** There is a *geometric tensor functional* H on placed tensors over K. For each λ > 0 and each place v there is a *probability distribution* on local tensor functionals P_v over the completion K_v, unchanged by translating the plane. They have these properties.
 
@@ -65,7 +65,7 @@ The theorem asserts existence. Very little is determined numerically, and it is 
 - **Diagonal matrices**, as direct sums of scalars. This is where one can calculate, and I have done so below.
 - **Indicators of binary linear codes**, by a "Gaussian cut formula" quoted from the companion paper.
 
-**Not determined.** The value of H on a general tensor of three or more legs, for example on the tensor W of the book. The theorem's H is chosen by a minimality argument and is not given by a formula.
+**Not determined.** The value of H on a general tensor of three or more legs, for example on the tensor W of the book at three noncollinear sites. For collinear sites see the exact calculation below. The theorem's H is chosen by a minimality argument and is not given by a formula.
 
 ### Diagonal matrices: the theorem becomes two classical inequalities
 
@@ -248,3 +248,7 @@ The surplus (λ/2)·log r that appeared for diagonal matrices is therefore gener
 For a reader who wants the source: the introduction (three pages) and Section A.1 give the statement, examples and an outline. A.2 needs Strassen's theory. A.3–A.6 are the height estimate and are hard. A.7–A.9 are self-contained convex analysis and compactness and are the most accessible part of the proof; a strong student who has finished Volume II could read A.7 with profit. Everything from Section B on concerns Hodge filtrations and is a different subject.
 
 **Sources.** The manuscript: [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026). Background located by search: [Christandl, Vrana and Zuiddam](https://arxiv.org/pdf/1709.07851); [Wigderson and Zuiddam](https://www.math.ias.edu/~avi/PUBLICATIONS/Wigderson_Zuiddam_Final_2025.pdf); [Gaudron and Rémond](https://arxiv.org/pdf/1109.2812); [Bryant and Tupper, Hyperconvexity and tight-span theory for diversities](https://ar5iv.arxiv.org/html/1006.1095) and [Constant distortion embeddings of symmetric diversities](https://arxiv.org/pdf/1604.01863); [Chen and Yuan](https://arxiv.org/abs/2611.28474); [Zhou](https://arxiv.org/abs/2611.38525); [Liu](https://arxiv.org/abs/2612.21460).
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** Checked the diagonal Hölder and product-formula calculations and the distinction between a bound for each supported reading and an expectation in the product inequality. For W the diameter and half-perimeter bounds agree on a line. This review concerns the exposition and computable cases. It does not independently verify the existence theorem or its downstream applications.

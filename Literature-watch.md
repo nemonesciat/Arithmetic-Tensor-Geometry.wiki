@@ -50,7 +50,7 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 *The cube rule.*
 
 - [Gan and Savin, *Twisted Bhargava cubes*](https://arxiv.org/abs/1306.0133), sections 6 to 12 read verbatim. Over a field, every cube can be brought to a reduced form (1, 0, f, b) with discriminant b² + 4f₁f₂f₃. Over a p-adic field, for the split cubic algebra and a quadratic *field* K, there are **four** generic orbits with that K under the Levi group (their Proposition 12.1). That agrees with the four sign patterns of [[The cost of a cube at an inert prime]], and shows the count is the same when K is ramified. The paper counts orbits under a slightly larger group than the three special linear groups and says nothing about integral points in a rational orbit.
-- Wen, *Bhargava's composition law and Waldspurger's central value theorem*, arXiv 1510.07334: an integral cube has discriminant 0 or 1 modulo 4 (its Lemma 2.16), which is the note's obstruction at 2.
+- For an integral pencil the discriminant b² − 4ac is 0 or 1 modulo 4. The earlier pointer to Wen, arXiv 1510.07334, Lemma 2.16, could not be matched to the current version. The congruence here follows directly by reducing b² modulo four.
 - **Not found:** any statement of the least power of p by which a rational cube must be scaled to become integral, in any of these or in the searches. Bhargava's parametrisation of integral cubes by ideals of the quadratic order of the same discriminant is the framework in which such a statement would follow, and a specialist may regard the rule as a corollary. I did not find it written down.
 
 **Listed, not read.**

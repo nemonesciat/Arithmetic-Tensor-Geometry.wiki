@@ -1,6 +1,6 @@
 # Limits that are not moves
 
-*Exposition 6 of the series listed on [[Expositions]]. Written 18 December 2026 by Claude. The mathematics is classical (border rank; the classification of 2 × 2 × 2 tensors). The proofs are complete except for the list of orbits, which is stated from general knowledge.*
+*Exposition 6 of the series listed on [[Expositions]]. Written 18 December 2026 by Claude. The mathematics is classical (border rank; the classification of 2 × 2 × 2 tensors). The orbit table is explained below for complex changes of basis.*
 
 For matrices, a limit of matrices of rank at most r has rank at most r. For tensors with three slots this fails, and it fails in the smallest possible case. Two tensors, D and W, carry the whole story: every reversible change turns D into something of rank 2, and yet W, of rank 3, is a limit of such things.
 
@@ -56,11 +56,13 @@ For complex tensors of this size, under invertible changes in each slot, the orb
 | simple | 111 | 1 | 1 | 0 | 4 |
 | zero | | 0 | 0 | 0 | 0 |
 
-*Stated from general knowledge; the dimensions are easy to verify, and I have not proved that the list is complete.* Each orbit lies in the closure of those above it. Almost every tensor is in the top orbit; the tensors with Δ = 0 form a hypersurface, and W is the typical point of it.
+Here the group is GL₂(ℂ)³ and the dimensions are affine. A deficient slot splits off a vector. This gives either a simple tensor (dimension 2 + 2 + 2 − 2 = 4) or a vector times an invertible matrix (dimension 2 + 4 − 1 = 5 for each choice of slot). The subtractions account for free rescalings.
 
-Notice that rank does not decrease down the ladder: it goes 2, 3, 2, 1. Border rank does: 2, 2, 2, 1. Border rank is the quantity that behaves well under limits; rank is not.
+With full slot ranks the slice plane contains an invertible matrix. Otherwise two independent rank-one slices have a common left or right factor, since their sum also has rank at most one. Choose an invertible slice U and reduce the pair to I,A. A is nonscalar. Distinct eigenvalues give two diagonal units by recombining the slices. A repeated eigenvalue gives a single Jordan block and, after subtraction of the scalar part, the W representative. The first case is open of dimension eight. For W the first slice varies in dimension four, the eigenvalue in one, and the nonzero nilpotent part in two (choose its image line, then a nonzero map from the quotient to that line). These charts have dimension seven.
 
-**Over the real numbers** the top orbit splits in two, by the sign of Δ. If Δ > 0 the form has two real roots and the tensor has real rank 2. If Δ < 0 it has none, and the real rank is 3. *Proof of the second claim:* by the argument for W, a real decomposition with two terms makes the form a real constant times a product of two real linear factors, and the discriminant of such a form is a square, so it is not negative. ∎ So over the reals a tensor of rank 3 need not be a degenerate one. The book's formula cap = 2√∣Δ∣ holds for both signs.
+Rank first rises and then falls through the nonzero rows, going 2, 3, 2, 1. Border rank is nonincreasing, going 2, 2, 2, 1. Border rank is the quantity that behaves well under limits; rank is not.
+
+**Over the real numbers** the top orbit splits in two, by the sign of Δ. If Δ > 0 the form has two real roots and the tensor has real rank 2. If Δ < 0 it has none, and the real rank is 3. *Proof of the second claim:* by the argument for W, a real decomposition with two terms makes the form a real constant times a product of two real linear factors, and the discriminant of such a form is a square, so it is not negative. For the upper bound reduce to I,A as above. Subtract the real part of the eigenvalues and divide by the positive imaginary part. The resulting J satisfies J² = −I. In the basis v,Jv the pair computes complex multiplication. The three products ac, bd and (a+b)(c+d) recover ac−bd and ad+bc, proving rank at most three. ∎ So over the reals a tensor of rank 3 need not be a degenerate one. The book's formula cap = 2√∣Δ∣ holds for both signs.
 
 ## Three ways to live with it
 
@@ -92,9 +94,9 @@ Two consequences run through the book and the December manuscripts.
 
 ## Where the book does this
 
-Volume II, Chapter 13 (approximation, and the construction with 80 terms), Chapters 15 and 16 (errors that vanish), Chapter 29 and its interlude (orbits), Chapter 30 (D and W; the boundary), Chapter 31 (the asymptotic rank of W), and Chapter 35 (the capacities 2 and 0).
+Volume II, Chapter 13 (the dark lamp, border rank and the tangent construction for W), Chapters 15 and 16 (errors that vanish), Chapter 29 and its interlude (orbits), Chapter 30 (D and W; the boundary), Chapter 31 (the asymptotic rank of W), and Chapter 35 (the capacities 2 and 0).
 
-**Where I would put it differently.** The book meets approximation in Chapter 13 through matrix multiplication and meets D and W seventeen chapters later. I would show the collision T(t)/t → W first: it is three lines, it is the smallest example there is, and the reader then knows what Chapter 13's long construction is an instance of. I would also show the ladder as a picture. The book describes the orbits in prose, and the non-monotone column of ranks, 2, 3, 2, 1, is the fact a reader remembers.
+**Editorial comparison.** Chapter 13 already starts with cancellation at the dark lamp. Result 13.1 identifies the tangent W. Chapter 30 returns to this example with grouped powers and interpolation. The orbit table here brings the distinction between rank and border rank into a single picture.
 
 ## Status
 
@@ -104,8 +106,12 @@ Volume II, Chapter 13 (approximation, and the construction with 80 terms), Chapt
 | W is a limit of rank 2; border rank 2 | Proved above |
 | T(t)/t is reachable from D; W is not | Proved above |
 | Δ(D) = 1, Δ(W) = 0 | Computed above |
-| The list of orbits and their dimensions | Classical; from general knowledge; completeness not proved here |
+| The list of orbits and their dimensions | Classical, derived above over ℂ |
 | Real rank 3 when Δ < 0 | Proved above |
-| rank of W⊗ⁿ ≤ (3n + 1)·2ⁿ; asymptotic rank 2 | Proved above; the book's Chapter 31 |
-| 0.918 copies of D per copy of W | From [[Spectral points in ten minutes]], where the underlying value is marked as from memory |
+| rank of W⊗ⁿ ≤ (3n + 1)·2ⁿ; asymptotic rank 2 | Proved above. Chapter 30, Result 30.1 gives the stronger factor n + 1 |
+| 0.918 copies of D per copy of W | From [[Spectral points in ten minutes]], with a reference for the subrank of W |
 | Capacities 2 and 0 | Book, Chapter 35; D checked on [[Capacity as geometry]] |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The rank-three upper bound uses real changes of basis. The dimension count uses complex affine orbits. Neither calculation fixes the determinants of the changes.

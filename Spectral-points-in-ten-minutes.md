@@ -57,9 +57,9 @@ A tensor becomes a function on the spectrum, and the figure draws three of them.
 
 **W**, with ones at 211, 121, 112. All three flattening ranks are 2, so the asymptotic rank is at least 2. It is at most 2 as well: the curve (e₁ + t·e₂)⊗³ − e₁⊗³ equals t·W plus higher powers of t and has rank 2 for every t, and interpolating in t expresses W⊗ⁿ with at most (3n + 1)·2ⁿ terms. So the asymptotic rank of W is exactly 2. This is proved in the book's Chapter 31.
 
-But the asymptotic subrank of W is less than 2. Its value is 2^h(1/3) ≈ 1.890, where h is the binary entropy function, by Strassen's support functionals (1991). *The value is from memory; I did not find it in the pages I read.* So W ≲ D, and D is not asymptotically below W: there is a spectral point, not a flattening rank, that reads less than 2 on W.
+But the asymptotic subrank of W is less than 2. Its value is 2^h(1/3) ≈ 1.890, where h is the binary entropy function, by Strassen's support functionals (1991). See [Christandl et al., A Gap in the Subrank of Tensors, §1](https://arxiv.org/abs/2212.01668), which records the asymptotic formula for W_k and credits Strassen. Set k = 3. So W ≲ D, and D is not asymptotically below W: there is a spectral point, not a flattening rank, that reads less than 2 on W.
 
-A remark of mine: log₂ of that value is h(1/3) ≈ 0.918 bits, which is exactly the entropy of W across a single-slot cut, computed in the book's Chapter 84 and on [[Entropy three ways]]. The rate at which copies of W yield copies of D is the entropy of W's local spectrum. In quantum information this is the statement that the entanglement of a state across a cut bounds what can be distilled from it; I have not checked how the two facts are related in the literature.
+The three occupied addresses of W carry equal squared shares. In any single-slot flattening the two rows are perpendicular with squared lengths 2 and 1. Thus the cut entropy in Chapter 84 equals h(1/3) = log₂ of the asymptotic subrank here. Changing the three coefficients by nonzero diagonal scalings leaves the subrank invariant but can alter the entropy. The coincidence for W does not give a general conversion rule.
 
 **Matrix multiplication.** The tensor of 2 × 2 matrix multiplication has asymptotic subrank 4 (Strassen 1987) and asymptotic rank 2^ω, where ω is the exponent of matrix multiplication. It is known that 2 ≤ ω < 2.371339. So its values on the spectrum run from 4 up to something at most 5.18, and the famous open question "is ω = 2?" asks whether that function is constant.
 
@@ -71,7 +71,7 @@ If m copies of S come from n copies of T, then φ(S)^m ≤ φ(T)ⁿ for every sp
 
 > m/n ≤ log φ(T) / log φ(S).
 
-That is proved by the easy half. It was in the book's Chapter 85 in draft 0.97a and was removed in draft 0.98, so at present the book does not state it. The duality theorem says more: the best achievable rate is the smallest of these ratios over the whole spectrum. *I state that as a consequence of the theorem without having read its derivation.*
+Result 85.3 proves the bound on page 1548. For nonzero T and S take the infimum over points with φ(S) > 1. If a positive rational a/b lies below that infimum, then φ(S)^a ≤ φ(T)^b for every point, including those with φ(S) = 1. Apply the quoted duality to S⊗ᵃ and T⊗ᵇ. We can obtain an copies of S from bn + o(n) copies of T. Taking the supremum of such rationals gives the rate, with zero as the trivial lower bound. An empty set of ratios gives an unbounded rate. This argument does not require attainment of the infimum.
 
 For T = W and S = D the bound from the special point above is h(1/3) ≈ 0.918 copies of D per copy of W. In the other direction, D to W, every ratio is at least 1, and one copy of W per copy of D is achievable asymptotically.
 
@@ -102,7 +102,7 @@ The first stage of that theorem's proof re-proves a duality theorem for a notion
 
 ## Where the book does this
 
-Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), and the closing pages of Chapter 97, which ask the exchange question. Draft 0.97a also had a section on rates at the end of Chapter 85; draft 0.98 replaced it.
+Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), and the closing pages of Chapter 97, which ask the exchange question. Draft 0.99 restores the rate bound in Chapter 85.
 
 **Where I would put it differently.** Chapter 31 introduces spectral points and the comparison theorem together, and a reader can come away thinking spectral points are part of the new theory. They are forty years old and have their own duality theorem, which Chapter 31 does not state. I would state it there, as quoted, in two lines: it tells the reader what kind of theorem the comparison theorem is trying to be.
 
@@ -115,11 +115,15 @@ Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, 
 | Easy half of duality | Proved above |
 | Strassen's duality theorem; rank as maximum, subrank as minimum | Classical; quoted (survey, Theorem 3.22); proof not read |
 | Asymptotic rank of W is 2 | Proved in the book's Chapter 31; sketched above |
-| Asymptotic subrank of W is 2^h(1/3) | Classical; from memory, not found in what I read |
+| Asymptotic subrank of W is 2^h(1/3) | Classical, cited above from the subrank gap paper |
 | Asymptotic subrank of 2 × 2 matrix multiplication is 4; asymptotic rank is 2^ω; ω < 2.371339 | Classical; read in the survey |
 | The rate bound m/n ≤ log φ(T)/log φ(S) | Proved above |
-| The best rate equals the minimum of those ratios | Stated as a consequence of duality; derivation not read |
-| The coincidence with the entropy of Chapter 84 | My remark; the number is the same, the reason is not checked |
+| The best asymptotic rate equals the infimum of the ratios | Derived above from the quoted duality for nonzero tensors |
+| The coincidence with the entropy of Chapter 84 | Computed above for equal coefficients |
 | Not known whether the listed points exhaust the spectrum | Read in the slides |
 
 **Sources.** [Wigderson and Zuiddam, *Asymptotic spectra: theory, applications and extensions*](https://www.math.ias.edu/~avi/PUBLICATIONS/Wigderson_Zuiddam_Final_2025.pdf). [Zuiddam, lecture on the duality theorem, Trento 2025](https://staff.fnwi.uva.nl/j.zuiddam/talks/trento2025/lec4.pdf). [Christandl, Vrana and Zuiddam, *Universal points in the asymptotic spectrum of tensors*](https://arxiv.org/abs/1709.07851) (abstract only).
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The value plotted for W is correct to three decimals. An asymptotic rate of one permits sublinear overhead and does not imply a one-copy conversion.

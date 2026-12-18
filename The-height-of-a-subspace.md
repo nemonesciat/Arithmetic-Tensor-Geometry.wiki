@@ -102,7 +102,7 @@ Three further facts, each a line:
 
 Volume II, Chapter 5 (the height of a point), Chapter 6 (planes), Chapter 8 (complements), and Chapter 67 (the surviving volume, Results 67.1 and 67.2).
 
-**Where I would put it differently.** Chapter 67 reaches V = δ·E(C)·E(R) sixty chapters after Smith form and heights were introduced. The proof above needs nothing later than Chapter 25, and I would state the factorisation there, as the first thing Smith form is good for. The book's placement has a reason: it wants the result at the moment the comparison theorem needs it.
+**Where I would put it differently.** Chapter 67 reaches V = δ·E(C)·E(R) after heights in Chapter 5 and Smith form in Chapter 25. The proof above needs nothing later than Chapter 25, and I would state the factorisation there, as the first thing Smith form is good for. The book's placement has a reason: it wants the result at the moment the comparison theorem needs it.
 
 ## Status
 
@@ -113,6 +113,10 @@ Volume II, Chapter 5 (the height of a point), Chapter 6 (planes), Chapter 8 (com
 | Index formula for a non-primitive basis | Proved above |
 | H(S) = H(S⊥) for hyperplanes | Proved above |
 | H(S) = H(S⊥) in general | Classical; quoted |
-| V = δ·E(C)·E(R) | The book's Result 67.1; proved above by a route I chose, which may or may not be the book's |
+| V = δ·E(C)·E(R) | The book's Result 67.1; proved above by Smith form. Chapter 67 uses saturated bases |
 | η adds on tensor products | The book's Result 67.2; one-line reason given |
 | Attribution of subspace heights to W. M. Schmidt (1967) | From memory; not checked |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** Both proofs factor the array of maximal minors as an outer product. Chapter 67 puts an integral square matrix between two saturated frames and proves that its absolute determinant is δ by integral inverses. Smith form chooses frames making that middle matrix diagonal.

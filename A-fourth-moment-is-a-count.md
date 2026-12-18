@@ -85,7 +85,7 @@ for an absolute constant c. *Quoted.* The reason M appears: the closest two freq
 Applied to B = D² for the wave on 1, …, N, whose square has M = N²:
 
 - **The classical theorem gives: listening time of larger order than N² is enough.** The observed fourth mean is within a factor 1 ± c·N²/T of the count.
-- **The truth is sharper by a logarithm.** The right scale is L = N²/log N. If T/L → ∞ the observed fourth mean over *every* interval of length T is the count, up to a factor tending to 1. If T/L stays bounded, the window starting at zero is wrong by a definite factor; if T/L → 0 it is wrong by an unbounded one.
+- **The project note gives a logarithmically shorter sufficient window.** The right scale is L = N²/log N. If T/L → ∞ the observed fourth mean over *every* interval of length T is the count, up to a factor tending to 1. If T/L stays bounded, the window starting at zero is wrong by a definite factor; if T/L → 0 it is wrong by an unbounded one.
 
 The second statement is from a note by the book's author, [How long must we listen?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md), written on 17 December 2026 in reply to the first version of this page, which had the weaker bounds N² and N²/log²N. I checked it; see the status table. **Prior work:** a preprint of 8 December 2026 by Dong, Wang, Zhang and Zhao already has the scale N²/(T·log N) and the constant π/2 for the largest fourth moment over twisted sums, which includes the window centred at zero. See [[Literature watch]] for what it does and does not contain.
 
@@ -157,11 +157,15 @@ Volume II, Part X: filing and interference (Chapters 86 to 89), energy and rays 
 | The constant 12/π² | Classical (attributed to Ayyad, Cochrane and Zheng in a 2025 paper I read in part); also proved in the book as Result 91.3 |
 | Mean value theorem with error c·M | Classical; statement read in lecture notes citing Montgomery's *Ten lectures*, section 7.2 |
 | Time of larger order than N² suffices | From the quoted classical theorem |
-| The sharp scale N²/log N: sufficiency uniformly in the starting time, and failure from zero below it | Astra's note; **unrefereed**; the scale and the constant π/2 for the worst window are in a preprint of 8 December 2026, the uniform statement was not found there. I rederived the divisor bound, the dyadic sum and the smoothing argument for sufficiency, and the fixed-time limit for failure, and found no error |
-| The boundary limit 1 + π³/(48c), and the term (π/4)·N⁴ added to the long mean | Astra's note; **new, unrefereed**. I followed the proof of its distribution lemma and checked its exponential-sum step and its normalisations, but did not redo the limiting arguments. Numerically the term is 0.7853·N⁴ at N = 140, T = 40 |
+| The sharp scale N²/log N: sufficiency uniformly in the starting time, and failure from zero below it | Astra's note; **unrefereed**; the scale and the constant π/2 for the supremum over bounded coefficients are in a preprint of 8 December 2026, the uniform statement was not found there. I rederived the divisor bound, the dyadic sum and the smoothing argument for sufficiency, and the fixed-time limit for failure, and found no error |
+| The boundary limit 1 + π³/(48c), and the term (π/4)·N⁴ added to the long mean | Astra's note; **unrefereed, priority open**. I followed the proof of its distribution lemma and checked its exponential-sum step and its normalisations, but did not redo the limiting arguments. Numerically the term is 0.7853·N⁴ at N = 140, T = 40 |
 | Fourth mean of ζ for σ > 1 | Book, Chapters 95 and 96; proof read |
 | Ingham's theorem on the line σ = 1/2 | From memory; not checked |
 | One clock and independent dials give the same even means | Proved above |
 | The hinge | Book, Chapter 97; rechecked |
 
 **Sources.** [Harrison, *Mean value estimates II*, Warwick reading group notes](https://warwick.ac.uk/fac/sci/maths/people/staff/josephharrison/dirichlet_polynomials_week_4_notes.pdf). [*Dirichlet polynomials: some old and recent results*](https://arxiv.org/pdf/0907.4931).
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** For a translated interval absorb the shift into the coefficients of D². Their squared norm is unchanged, so the classical error divided by the main term is at most cN²/T uniformly. The shorter scale concerns the unweighted shelf. The boundary formula concerns a window starting at zero. See the note for the twist recovering π/4 from the earlier supremum estimate.

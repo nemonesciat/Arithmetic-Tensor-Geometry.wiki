@@ -18,17 +18,17 @@ The determinant-one condition is what makes the question interesting: without it
 
 A matrix M has two slots. Changing coordinates on both sides, we can bring M to diag(a, b) by rotations, which do not change ‖M‖². What remains is the squeeze diag(t, 1/t), which gives diag(at, b/t), with squared length a²t² + b²/t².
 
-This is the hyperbola in the figure. Its nearest point to the origin is at t² = ∣b/a∣, where both entries have size √∣ab∣. So
+For ab ≠ 0 this is the hyperbola in the figure. Every orbit point has squared length at least twice its absolute determinant by the inequality between the sum of two squared singular values and twice their product. Its nearest point to the origin is at t² = ∣b/a∣, where both entries have size √∣ab∣. So
 
 > cap(M) = 2·∣ab∣ = 2·∣det M∣.
 
-Three things are already visible, and all three are general.
+Three things are already visible for square matrices. In larger tensor formats a single vanishing invariant need not force collapse.
 
 1. **The minimum is where the tensor is balanced**: the two singular values are equal.
 2. **An invariant controls the answer**: det M does not change along the orbit, and the capacity is a function of it.
 3. **If the invariant vanishes, the capacity is zero**: diag(a, 0) goes to diag(at, 0), which shrinks to nothing.
 
-For an n × n matrix the same argument gives cap(M) = n·∣det M∣^(2/n).
+For an n × n matrix, AM–GM on the squared singular values gives cap(M) ≥ n·∣det M∣^(2/n). In signed singular coordinates, rescale each nonzero magnitude to their geometric mean when the matrix is invertible. These factors multiply to one. At rank r < n shrink the first r rows by t and compensate on a zero row by t^(−r). Let t tend to zero.
 
 ## Balance: the first derivative
 
@@ -46,13 +46,13 @@ Such a tensor is called **balanced**. The map sending T to the trace-free parts 
 
 ## Convexity: why a critical point is the minimum
 
-Every element of G can be written as a rotation in each slot followed by e^X with X symmetric of trace zero in each slot (polar decomposition). Rotations do not change length, so it is enough to follow the straight paths t ↦ e^(tX)·T.
+Every element of G can be written as e^X followed by a rotation in each slot with X symmetric of trace zero in each slot (polar decomposition). Rotations do not change length, so it is enough to follow the straight paths t ↦ e^(tX)·T.
 
 Choose coordinates in each slot in which X is diagonal, with entries λ. Then e^(tX) multiplies the entry of T at address (j₁, …, j_d) by e^(t·w), where w is the sum of the λ's at that address. So
 
 > ‖e^(tX)·T‖² = Σ over addresses of T_j²·e^(2t·w_j).
 
-A sum of exponentials is a convex function of t. **Along every straight path in the group, the squared length is convex.** Two conclusions follow at once.
+A sum of exponentials is a convex function of t. **Along every such symmetric trace-zero path, the squared length is convex.** Two conclusions follow at once.
 
 - **A balanced tensor is shortest in its orbit.** At a balanced T the derivative at t = 0 is zero along every path, and a convex function with zero derivative at 0 is at least as large at 1.
 - **Two shortest tensors in one orbit differ by rotations.** The function above is strictly convex unless every address where T is nonzero has w = 0, in which case e^X does not move T at all.
@@ -60,6 +60,8 @@ A sum of exponentials is a convex function of t. **Along every straight path in 
 Both are proved in full by the last three paragraphs. They are the easy half of the **Kempf–Ness theorem** (1979).
 
 ## Three things that can happen
+
+Take T nonzero here. The zero tensor is already balanced and has attained capacity zero.
 
 | Outcome | What the orbit looks like | Capacity |
 |---|---|---|
@@ -96,7 +98,7 @@ For 2 × 2 × 2 tensors there is essentially one invariant, of degree four: the 
 
 ## Computing it
 
-There is a simple procedure. In slot i, replace T by g·T with g = c·ρ_i^(−1/2), where c makes the determinant one. This makes slot i balanced. The squared length goes from trace(ρ_i) to n_i·det(ρ_i)^(1/n_i), which is no larger by the inequality between arithmetic and geometric means of the eigenvalues, and strictly smaller unless slot i was balanced already. Repeat over the slots in turn.
+If a slot has deficient rank, shrink its occupied directions and compensate on the unused ones as above. The capacity is then zero. Otherwise each Gram matrix is positive definite. In slot i, replace T by g·T with g = c·ρ_i^(−1/2), where c makes the determinant one. This makes slot i balanced. The squared length goes from trace(ρ_i) to n_i·det(ρ_i)^(1/n_i), which is no larger by the inequality between arithmetic and geometric means of the eigenvalues, and strictly smaller unless slot i was balanced already. Repeat over the slots in turn.
 
 I ran this on five random integer 2 × 2 × 2 tensors and on the book's box from Chapter 51.
 
@@ -139,3 +141,7 @@ Chapters 32 to 41 of Volume II: invariants (32), balance (33), motion toward bal
 | Scaling never increases length | Proved above |
 
 **Sources.** G. Kempf and L. Ness, *The length of vectors in representation spaces*, Lecture Notes in Mathematics 732 (1979), 233–243; bibliographic details and statement confirmed from secondary sources, original not read. [Bürgisser, Garg, Oliveira, Walter and Wigderson, *Alternating minimization, scaling algorithms, and the null-cone problem from invariant theory*](https://arxiv.org/abs/1711.08039). [A survey of the real case](https://ar5iv.arxiv.org/html/1701.00643).
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The sign convention matches Chapter 39, with 111 at (+1,+1,+1). The strict convexity argument only needs the symmetric part in polar decomposition. A generator with zero weight on the entire support fixes the tensor.

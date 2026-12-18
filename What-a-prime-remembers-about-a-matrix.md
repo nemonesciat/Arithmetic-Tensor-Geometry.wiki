@@ -45,8 +45,8 @@ Let g_k be the greatest common divisor of all k × k minors of M, with g₀ = 1.
 Fix a prime p and write each factor as d_i = p^(a_i) × (a number prime to p). The exponents a₁ ≤ a₂ ≤ ⋯ ≤ a_r are everything p knows about M.
 
 - **Rank modulo p.** The rank of M over the field of p elements is the number of a_i equal to zero. The rank lost at p is the number of factors p divides.
-- **Rank modulo p^k.** The number of solutions x modulo p^k of M·x ≡ 0 is p raised to the sum of min(k, a_i), plus k for each free direction. Each new digit of p reveals one more unit of each exponent, until the exponent is used up.
-- **The paper's opening example.** diag(1, p) and diag(1, p^m) have the same rank over the rationals (two) and the same rank modulo p (one). They differ modulo p²: the exponents are (0, 1) and (0, m). Rank cannot tell them apart; the Smith factors can.
+- **Rank modulo p^k.** For n columns, the number of solutions x modulo p^k of M·x ≡ 0 is p raised to the exponent k(n−r) + Σᵢ min(k,a_i). Each new digit of p reveals one more unit of each exponent, until the exponent is used up.
+- **The paper's opening example.** diag(1, p) and diag(1, p^m) with m ≥ 2 have the same rank over the rationals (two) and the same rank modulo p (one). They differ modulo p²: the exponents are (0, 1) and (0, m). Rank cannot tell them apart; the Smith factors can.
 
 In the language of [[The product formula as a conservation law]]: at the place p the sizes of the factors are ∣d_i∣_p = p^(−a_i). A matrix that loses rank modulo p has a factor that is small at p.
 
@@ -60,7 +60,7 @@ This is the reason the subject can treat primes and ordinary length together.
 | What they preserve | Euclidean length | the largest entry size |
 | Normal form | singular value decomposition | Smith form |
 | The diagonal | singular values σ₁ ≥ ⋯ ≥ σ_r | sizes ∣d₁∣_p ≥ ⋯ ≥ ∣d_r∣_p |
-| Product of the diagonal | √det(MᵀM), a volume | ∣g_r∣_p, the size of the minors |
+| Product of the diagonal | product of the r positive singular values, equal to √det(MᵀM) only for full column rank | ∣g_r∣_p, the size of the minors |
 
 At each place a matrix is diagonal after changes that preserve that place's ruler, and the diagonal is the list of its sizes in order. For a square matrix with nonzero determinant, the products agree in the sense of the product formula:
 
@@ -100,3 +100,7 @@ Volume II, Chapter 24 (minors as areas), Chapter 25 (Smith form), Chapter 26 (li
 | The least denominator of the inverse is d_n | Proved above |
 | The name "Cartan decomposition" for the p-adic column | From general knowledge; not checked |
 | No Smith form for tensors | Stated as a fact about dimensions, not proved here |
+
+---
+
+**[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** For rank r use the square root of the sum of squares of all r-rowed minors. The corresponding finite-place maximum is the local size of their gcd. The matrix with rows (1,0) and (0,0) has surviving length one although det(MᵀM) vanishes.
