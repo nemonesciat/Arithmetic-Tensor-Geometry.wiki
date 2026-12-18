@@ -21,6 +21,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[Directions for Part III]]
 - [[Which waves survive the gaps]]
 - [[Erasing the gaps]]
 - [[The speed of a price]]
