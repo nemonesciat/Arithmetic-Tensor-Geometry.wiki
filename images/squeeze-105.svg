@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Helvetica, Arial, sans-serif" font-size="14">
-  <rect width="640" height="360" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="640" height="390" fill="#ffffff"/>
   <text x="20" y="26" font-size="15" fill="#222">The squeeze, for an integer that 3, 5 and 7 are forced to divide</text>
   <text x="20" y="46" fill="#555" font-size="12">Scale: 40 units per unit of natural logarithm. The four solid bars sum to zero.</text>
+  <g transform="translate(0,28)">
   <line x1="60" y1="250" x2="600" y2="250" stroke="#222" stroke-width="1.5"/>
   <!-- ordinary place: log 105 = 4.654 -> 186 -->
   <rect x="100" y="64" width="70" height="186" fill="#2a6f97"/>
@@ -26,4 +27,5 @@
   <text x="250" y="150" fill="#222" font-size="13">The product formula makes the blue bar rise to match.</text>
   <text x="250" y="170" fill="#222" font-size="13">Geometry caps the blue bar. The object must be long enough</text>
   <text x="250" y="190" fill="#222" font-size="13">for the cap to clear it.</text>
+  </g>
 </svg>

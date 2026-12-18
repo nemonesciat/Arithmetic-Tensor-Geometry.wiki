@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="Helvetica, Arial, sans-serif" font-size="13">
   <rect width="640" height="320" fill="#ffffff"/>
   <text x="20" y="24" font-size="15" fill="#222">Where a tensor's lamps sit, seen by the squeezes</text>
-  <text x="20" y="42" fill="#555" font-size="12">Each lamp ijk is a corner of a cube: +1 for a first setting, −1 for a second. A squeeze reads each corner along one direction.</text>
+  <text x="20" y="42" fill="#555" font-size="12">Each lamp is a corner of a cube: +1 for a first setting, −1 for a second.</text>
+  <text x="20" y="58" fill="#555" font-size="12">A squeeze reads every corner along one direction.</text>
   <!-- cube 1, centre (150,170) -->
   <g stroke="#bbb" stroke-width="1" fill="none">
     <path d="M62 246 L182 246 M118 214 L238 214 M62 126 L182 126 M118 94 L238 94"/>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="Helvetica, Arial, sans-serif" font-size="13">
-  <rect width="660" height="330" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="660" height="340" fill="#ffffff"/>
   <!-- left panel: closed orbit -->
   <text x="20" y="24" font-size="15" fill="#222">A closed orbit: the minimum is reached</text>
   <line x1="60" y1="270" x2="300" y2="270" stroke="#222"/>
@@ -13,8 +13,8 @@
   <text x="216" y="246" fill="#222">(a·t, b/t)</text>
   <text x="305" y="274" fill="#555" font-size="12">first entry</text>
   <text x="20" y="46" fill="#555" font-size="12">second entry</text>
-  <text x="60" y="300" fill="#555" font-size="12">The orbit of diag(a, b) under diag(t, 1/t) is a hyperbola.</text>
-  <text x="60" y="316" fill="#555" font-size="12">Its nearest point to the origin is where the two entries are equal.</text>
+  <text x="60" y="300" fill="#555" font-size="12">The orbit of diag(a, b) under diag(t, 1/t): a hyperbola.</text>
+  <text x="60" y="316" fill="#555" font-size="12">Nearest the origin where the entries are equal.</text>
   <!-- right panel: null orbit -->
   <text x="370" y="24" font-size="15" fill="#222">A null orbit: the infimum is zero</text>
   <line x1="400" y1="270" x2="640" y2="270" stroke="#222"/>
@@ -22,9 +22,10 @@
   <line x1="408" y1="265" x2="610" y2="130" stroke="#2a6f97" stroke-width="2.5"/>
   <circle cx="400" cy="270" r="5" fill="#ffffff" stroke="#b5651d" stroke-width="2"/>
   <circle cx="550" cy="170" r="4" fill="#2a6f97"/>
-  <text x="556" y="164" fill="#222">W</text>
+  <text x="560" y="188" fill="#222">W</text>
   <circle cx="460" cy="230" r="4" fill="#2a6f97"/>
-  <text x="466" y="224" fill="#222">t·W</text>
+  <text x="470" y="248" fill="#222">t·W</text>
   <text x="412" y="290" fill="#222">the origin is a limit, not a member</text>
-  <text x="400" y="316" fill="#555" font-size="12">Three squeezes diag(t, 1/t) send W to t·W. Nothing stops it.</text>
+  <text x="400" y="310" fill="#555" font-size="12">Three squeezes diag(t, 1/t) send W to t·W.</text>
+  <text x="400" y="326" fill="#555" font-size="12">Nothing stops it.</text>
 </svg>
