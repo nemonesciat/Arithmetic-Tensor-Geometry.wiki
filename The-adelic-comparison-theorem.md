@@ -53,6 +53,8 @@ So the height of the tensor is a budget, and the theorem says the gaps at all pl
 
 **Why a probability distribution?** This is the part readers find strangest, and the proof explains it (stage 6 below). For each single tensor there is a local functional that is best for it, but the best functional depends on the tensor. No one functional serves all tensors. A mixture does.
 
+*For the case of a matrix, proved in full on one page, see [[The comparison theorem for matrices]].*
+
 ## What can be computed
 
 The theorem asserts existence. Very little is determined numerically, and it is worth knowing exactly how much.

@@ -54,6 +54,7 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 18 Dec 2026 | Literature search for the two notes. The listening scale and its constant are in a preprint of 8 December (Dong, Wang, Zhang and Zhao, arXiv 2612.12677). The cube rule was not found; its orbit count is in Gan and Savin (2014). The constant 12/π² of Result 91.3 is classical. | [[Literature watch]] |
 | 18 Dec 2026 | The wiki's series of twelve expositions is complete. | [[Expositions]] |
 | 18 Dec 2026 | A second literature check finds a second textbook on the subject, a paper on tensors over rings (Sheshadri, 1 Dec), and a formalization target merged by the Tau Ceti project on 16 Dec. | [[Literature watch]] |
+| 18 Dec 2026 | Expositions 13 and 14 published: the comparison theorem for matrices, and the measurements between two fields. | [[Expositions]] |
 
 ## Not on this timeline
 

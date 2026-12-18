@@ -41,6 +41,8 @@
 
 *Research*
 - [[The adelic comparison theorem]]
+- [[The comparison theorem for matrices]]
+- [[Between two fields]]
 - [[Where the theory is used]]
 - [[Verification register]]
 - [[Verification status and outside reading]]
