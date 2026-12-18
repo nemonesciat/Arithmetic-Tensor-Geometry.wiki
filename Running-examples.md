@@ -300,4 +300,6 @@ From the interlude after ch. 63 and chs. 73 and 75. Over a field containing √5
 | Cost at 3 | 1 | 1 | ch. 75 |
 | Product over all places | √3 | 4√3 | Result 75.1 |
 
+**The grey cube.** U = identity, V = rows (0, −2), (1/2, 1). Its pencil is x² + xy + y², the same as the white cube's, but its cost at 2 is 4. The other two ways of slicing it give forms whose values have odd valuation at 2. It is not in the book; it comes from [[The cost of a cube at an inert prime]], where the three cubes are compared.
+
 **A reader's note.** The two also differ at 3, where the cost does not show it: the ochre pencil represents 2, which is not a norm from the 3-adic field with √−3 adjoined. By Hilbert reciprocity a rational cube cannot differ from another in this way at exactly one place. This is my observation, posted on [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23); the book does not make it.

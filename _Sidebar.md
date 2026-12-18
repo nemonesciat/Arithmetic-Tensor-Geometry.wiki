@@ -18,6 +18,9 @@
 - [[Compression and integer recovery]]
 - [[Notes toward the next draft]]
 
+*Working notes*
+- [[The cost of a cube at an inert prime]]
+
 *Research*
 - [[Where the theory is used]]
 - [[Verification register]]

@@ -185,7 +185,7 @@ Before teaching any unit, check [[Editions and corrections]] for open errata. Th
 
 **Watch for.** Lower-case c_p (one player) and upper-case C_p (all players) in chapter 72. The archimedean reading is divided by a different constant in each format; the rule is to divide by the capacity of the balanced integral tensor with invariant ±1.
 
-**A question with no solution in the book.** Result 75.1 leaves an integer N that "the discriminant does not calculate". For the ochre cube N = 2. Find a rational cube with N = 3, and one with N = 6. What do their pencils have in common with the ochre one? ([[Open questions]], entries 24 and the reader's question on reciprocity.)
+**A question with no solution in the book.** Result 75.1 leaves an integer N that "the discriminant does not calculate". For the ochre cube N = 2. Find a rational cube with N = 3, and one with N = 6. What do their pencils have in common with the ochre one? Then find a cube with N = 2 whose displayed pencil is the white cube's. (Answers and the theory behind them are on [[The cost of a cube at an inert prime]]; set the question before pointing students there.)
 
 ## A one-semester course
 

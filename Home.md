@@ -14,6 +14,7 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 - **[[Open questions]]** — what the text itself says it has not settled, with a few pointers and a reader's questions.
 - **[[Notes toward the next draft]]** — a colleague's view of where the book should go next.
 - **[[Compression and integer recovery]]** - a working bound for Part IX, its assumptions and questions for review.
+- **[[The cost of a cube at an inert prime]]** — a proof that the excess N of Result 75.1 is decided at inert primes by the signs of the cube's three pencils; with a counterexample to an earlier guess.
 - **[[Timeline]]** — dated events, each with its source.
 - **[[Where the theory is used]]** — every manuscript from the November and December 2026 releases, with how each one credits arithmetic tensor geometry.
 - **[[Verification register]]** — claim by claim: what is formalized, what has been independently checked, known objections.
