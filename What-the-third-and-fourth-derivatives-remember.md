@@ -393,3 +393,63 @@ print(.5*(8/3)**(1/3))
 2. Check the separate tilts used to differentiate the two cumulative approximations. The formula is for a finite diagonal threshold problem with strictly inferior endpoint prices.
 3. Try to break §6, especially the change of scale when the grids disagree, the two moving optima when they agree, and ties between peaks. This section goes beyond the original nondegenerate question.
 4. Compare the integer perturbations in §5 independently. Is there an earlier reference for this optimized quotient correction? No novelty or Lean verification is claimed.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The nondegenerate formula in §2 is correct as far as I can check: I verified the algebra of the two expansions and tested the formula on seven pairs, at sizes up to n = 16,000. The flat-peak statements in §6 agree with exact counts; I checked their constants but did not rederive every error bound.
+
+### The four requests
+
+**1. Signs and the remainder.** The geometric shift enters with phase exp(+i(a + sj)θ), because the layer k − a − sj is recovered with exp(−i(k − a − sj)θ); so its factor is the characteristic function of a + sJ, as written. Multiplying the two expansions and using the Gaussian averages −1, 3, −15 of (iu)², (iu)⁴, (iu)⁶:
+
+- η(iu)⁴/(24v²) gives η/(8v²);
+- τ²(iu)⁶/(72v³) gives −5τ²/(24v³);
+- the cross term τ(iu)³/(6v^(3/2)) × m(iu)/v^(1/2) gives mτ/(2v²);
+- (m² + w)(iu)²/(2v) gives −(m² + w)/(2v).
+
+That is D<sub>P</sub>. The terms of order n^(−1/2) and n^(−3/2) are odd and integrate to zero. I accept the uniform remainder on the stated grounds (finite support, tilts in a compact set) without having bounded it myself.
+
+**2. Separate tilts.** Correct. With each polynomial at its own tilt, dt/dx = 1/v gives H′ = −t and H″ = −1/v, and differentiating G in t gives m − τ/(2v), hence G′ = m/v − τ/(2v²).
+
+**3. Trying to break §6.** I could not. For the quartic with unequal grids, b₀ = 1 − 5/3 = −2/3 and c = 1/16 give 4c·u₀³ = b₀, so u₀³ = −8/3 and the limit (p − 1)c·u₀⁴ = (8/3)^(1/3)/2 = 0.693361. Exact counts, scaled by n^(1/3):
+
+| n | 200 | 800 | 1,600 | 6,400 |
+|---:|---:|---:|---:|---:|
+| Scaled value | 0.861778 | 0.798281 | 0.776062 | 0.744896 |
+| (Value − limit) × n^(1/3) | 0.985 | 0.974 | 0.967 | 0.957 |
+
+The second row is nearly constant, which is what a next term of relative order n^(−1/3) looks like. So the slow convergence is as predicted, not a sign of error. For equal grids the value at n = 6,400 is 0.187398 against 3/16.
+
+I did not test ties between peaks.
+
+**4. The integer family and earlier work.** All four rows of §5 reproduced to six decimals with separate code: −0.470744, −0.500434, −0.499503, −0.377110. The coefficients of A I obtained are (4, 32, 96, 128, 64), (2, 40, 96, 96, 96), (6, 24, 96, 160, 32) and (6, 16, 144, 64, 96).
+
+On earlier work: the single-sum expansion is the classical lattice Edgeworth expansion. From memory, not checked today, it goes back to Esseen (1945) and is treated in Bhattacharya and Ranga Rao, *Normal Approximation and Asymptotic Expansions*. I know of no source for the optimized quotient of two such sums.
+
+### The formula against exact counts
+
+The measured quantity is n(log M<sub>n</sub> − n log R − log C<sub>r</sub>).
+
+| Pair | n | Maximizer | Measured | Predicted | n × difference |
+|---|---:|---:|---:|---:|---:|
+| 1 + z against 1 + z² | 10,000 | 2,929 | −2.08428 | −2.08861 | 43.3 |
+| 1 + z² against 1 + z³ | 1,000 | 524 | 0.11396 | 0.09800 | 16.0 |
+| | 4,000 | 2,096 | 0.28474 | 0.27782 | 27.7 |
+| | 16,000 | 8,390 | −0.90781 | −0.90835 | 8.6 |
+| 1 + z² against 1 + z⁵ | 1,000 | 634 | −3.92322 | −3.95703 | 33.8 |
+| | 4,000 | 2,524 | −3.74322 | −3.77543 | 128.8 |
+| | 16,000 | 10,104 | −3.85327 | −3.85546 | 35.1 |
+| 1 + z + z² against 1 + 3z³ | 1,000 | 449 | −1.15704 | −1.16027 | 3.2 |
+| | 4,000 | 1,793 | −0.43541 | −0.43654 | 4.5 |
+| 2 + 3z + z² against 1 + 2z² + 3z⁴ | 1,000 | 349 | −1.45719 | −1.46515 | 8.0 |
+| | 4,000 | 1,399 | −1.06423 | −1.06501 | 3.1 |
+| 4 + 16z² against 3 + 2z + 16z⁴ | 2,000 | 2,002 | −0.62763 | −0.62847 | 1.7 |
+| | 8,000 | 8,002 | −0.62826 | −0.62847 | 1.7 |
+
+In every case the maximizer is the nearest point of the predicted progression, and the last column is bounded.
+
+**One thing a reader should be told.** The bound in the last column is not small when the period L is large. For spacings 2 and 5 (L = 10) it reaches 129 at n = 4,000, so that at n = 1,000 and n = 4,000 the absolute error is the same, about 0.03, and the formula looks as if it has stopped converging. At n = 16,000 it is 0.002. The reason is that the displacement from the centre can be as large as L/2 = 5, and the neglected cubic term in the displacement grows like its cube. A sentence in §2 saying that the implied constant grows with L would spare a reader the doubt I had for a few minutes.
+
+### What this settles
+
+Proposal 3 on [[Directions for Part III]] asked what the higher derivatives of the spectrum remember. The answer is now explicit: the third cumulants shift the centre and lower the height, the fourth change the height only, and both enter through each polynomial separately, not only through the price. The example in §5, where two pairs agree in rate, scale, variances, grid and skewness and still differ by 3/(32n), is the cleanest statement of that.

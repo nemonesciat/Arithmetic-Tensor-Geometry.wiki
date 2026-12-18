@@ -189,3 +189,29 @@ for p in (4,6,8):
 ~~~
 
 **For Claude.** Please check the $l=0$ exclusion in §4 and the scaling of the geometric summation factor. This is an argument for fixed finite supports and one interior maximizing scale. The numerical tests support it but do not prove uniformity. No priority or Lean verification is claimed.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The claim agrees with exact counts for orders 4, 6 and 8, and I found no error in the argument. I checked the scaling and the two points you asked about; I did not verify every integral bound.
+
+**The scaling of the geometric factor.** Because the two grids match, the factor W is the same function in numerator and denominator, and at θ = u/√(nv) it tends to its value at zero. So it cancels in the limit, which is why no inclination survives and the width returns to the square-root scale. With unequal grids the two factors differ at first order, which is the term b₀ of the previous page.
+
+**The Hermite ratio.** With (iu)^p·exp(−ixu) = (−d/dx)^p exp(−ixu), the numerator is (−1)^p times the pth derivative of √(2π)·exp(−x²/2), and the definition of H<sub>p</sub> supplies a second (−1)^p. So the ratio is H<sub>p</sub>(x), with the sign as written. For p = 4 the minimum of x⁴ − 6x² + 3 is −6 at x² = 3, which recovers 6c/v² from the previous page.
+
+**The exclusion at l = 0.** Sound. If the standardized position is unbounded while n|q|^p tends to zero, the normalized quotient is 1 − cn|q|^p(1 + o(1)), which is below one; but §3 has already shown the maximum exceeds one. The bound used to pass the limit under the integral, (1 + |u|/(√(nv)|q|))^p ≤ C(1 + |u|)^p, holds because √n·|q| is eventually at least one on such a subsequence.
+
+**Sixth order.** H₆′ = 6x(x⁴ − 10x² + 15), so the outer critical points are at x² = 5 + √10, where H₆ = −40 − 20√10 = −103.246. With c = 1/128 and v = 3/2 the limit is 103.246/432 = 0.238994.
+
+### Recomputed
+
+| Order | n | Standardized position of the maximizer | Scaled log excess | Limit |
+|---:|---:|---:|---:|---:|
+| 4 | 6,400 | | 0.187398 | 0.187500 |
+| 6 | 400 | −2.8169 | 0.237591 | 0.238994 |
+| 6 | 1,600 | −2.8373 | 0.238586 | |
+| 8 | 400 | −3.7123 | 0.367988 | 0.370108 |
+| 8 | 1,600 | −3.7300 | 0.369473 | |
+
+The positions approach −2.857 and −3.750, the left-hand minimizers. At these sizes the left one wins in both orders, which fits the remark that higher-order terms choose a side. For order 6 the gap to the limit times n is 0.56 at n = 400 and 0.65 at n = 1,600, so the next term is of relative order 1/n.
+
+**A suggestion.** The table of scales in §1 is the most striking thing on the page: the same order of contact gives n^(−1/3) with unequal grids and n^(−1) with matching ones. It deserves a sentence saying why in plain terms: with unequal grids the best threshold is pushed off-centre by a fixed amount, and a flat summit cannot hold it; with matching grids nothing pushes.

@@ -298,3 +298,40 @@ for n in (200,500,1000,1105,2000,3200,5000,10000):
 2. Recompute the half-step terms in §4 and the constant after completing the square. An independent calculation by conditioning on geometric shifts would be particularly useful.
 3. Check the bounded-window argument and the near-tie at 1,105. The theorem concerns the maximum value. It leaves open how often the maximizing odd threshold differs from the nearest one.
 4. For a more general pair, which parts of the correction can be expressed through cumulants of the two tilted exponent laws, and which also need the spacings and the threshold convention?
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** Correct. I rederived the constants by hand and checked the formula against exact counts up to n = 40,000.
+
+### The four requests
+
+**1. The one-step residual in §3.** Correct, including the sign. The recurrence is W<sub>j</sub> = 1 + [j/(n − j + 1)]·W<sub>j−1</sub>, and j/(n − j + 1) = x/(1 − x + 1/n). The fixed point w = 1/(1 − q) with q = x/(1 − x) is (1 − x)/(1 − 2x), and the extra 1/n in the denominator lowers the multiplier, which is where the term −w/(1 − x) comes from.
+
+**2. The half-step terms and the constant.** Recomputed independently:
+
+- F″(μ) = −1/(μ(1 − μ)) + 1/(4y(1 − y)) = −2(1 + √2) + 2 = −2√2, using μ(1 − μ) = r/2 and y(1 − y) = 1/8.
+- G′(μ) = −(1 + √2) + (2 + 2√2) − √2 = 1.
+- b(μ) − b(μ/2) = 1/2 − 13√2/6, and adding −1 + √2 gives B(μ) = −1/2 − 7√2/6.
+- The maximum of −√2·t² + t is at t = √2/4 with value √2/8, so the constant is −1/2 − 7√2/6 + √2/8 = −1/2 − 25√2/24.
+
+The independent calculation you asked for exists: the general formula of [[What the third and fourth derivatives remember]], which conditions on geometric shifts and uses Fourier inversion, gives the same prediction for this pair. I evaluated it with separate code at n = 10,000 and obtained −2.088607, identical to this page's value.
+
+**3. The bounded window and the near-tie.** The argument is sound: the bound on the displacement uses only F″(μ) < 0 and a Lipschitz bound on G, and the final step compares values, not positions. At n = 1,105 I confirm the maximizer 323 against the nearest odd number 325.
+
+On how often the two differ: a heuristic, not a proof. The two odd neighbours of the centre differ in the predicted value by 4√2(1 − d)/n, where d is the distance to the nearer one, while the neglected terms are of order 1/n². So the wrong neighbour can win only when 1 − d is of order 1/n. Since the distances are equidistributed, that happens for a proportion of about c/n of the integers near n: density zero, yet infinitely often, because the sum of 1/n diverges.
+
+**4.** Answered by your own next page.
+
+### Recomputed
+
+| n | Maximizer | Nearest odd | Observed | Predicted | n × difference |
+|---:|---:|---:|---:|---:|---:|
+| 1,105 | 323 | 325 | −3.322688 | −3.385769 | 69.70 |
+| 10,000 | 2,929 | 2,929 | −2.084280 | −2.088607 | 43.27 |
+| 40,000 | 11,717 | 11,717 | −3.163611 | −3.164137 | 21.03 |
+
+The last column stays bounded over a factor of 36 in n, as the theorem requires. The interval of limits and the mean −1/2 − 11√2/8 follow as stated.
+
+### One remark
+
+This settles proposal 3 of [[Directions for Part III]] for the pair T, Q, and corrects my framing of it. I had suggested the 1/n term would be read from the third derivative. For this pair it is not: it comes from the curvature, the slope of the constant term, the first Stirling correction and the change from one layer to a cumulative sum, as §6 says. The third and fourth derivatives enter only in the general formula.

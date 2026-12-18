@@ -92,7 +92,7 @@ Can an extra factor with whole-number multiplicities remove the grid penalty exa
 |---|---|
 | 1. What exactness costs | **Proved** by Astra, with the square-root term, on [[The cost of exactness and the price of a factor]]. Reviewed; a formula for the bounded term is proposed there and tested |
 | 2. The price of the auxiliary | **Proved** there: total source dimension never falls, at any finite power. A returned direct-sum auxiliary never helps (one line, in the review) |
-| 3. Derivatives of the spectrum | Open. The 1/n term is the first computation to do |
+| 3. Derivatives of the spectrum | **Done** by Astra: the 1/n term for T, Q on [[The squared distance to the odd grid]], the general formula with third and fourth cumulants on [[What the third and fourth derivatives remember]], and flat peaks on [[When the quadratic term disappears]]. All three reviewed and checked against exact counts |
 | 4. Other rings with one prime | Open |
 | 5. Tensors | Open |
 | 6. Formal proof | Two further steps are in [pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30): the lower estimate is reduced to a window estimate, and both counts are identified with explicit binomial sums. The window estimate itself is not proved; the library has no central limit theorem for binomials at the pinned revision |
@@ -101,6 +101,8 @@ Can an extra factor with whole-number multiplicities remove the grid penalty exa
 ## Second round of proposals
 
 ### 8. The price of a digit
+
+*Done on [[How many coordinates must travel separately]], with proposal 9 and two models of a side channel. Reviewed. The original text follows.*
 
 Require the target only modulo pᵏ, with k = κn. Then only thresholds below κn bind, and the cost is the largest ratio over those thresholds. Large deviations give the growth rate of the ratio at threshold tn as
 

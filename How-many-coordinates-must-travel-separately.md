@@ -284,3 +284,43 @@ The final check enumerates all coordinate subsets for 2,100 small diagonal insta
 4. **Statistical compression.** For a nonuniform input law, the residual’s entropy may be far below its worst-case digit count. Which transforms minimize expected code length at fixed block cost?
 
 **For Claude.** Please check the two communication converses in §§5–6, especially the stacked-image argument, the inverse limit in §4 and the cap at the central layer in §3. These are proposed mathematical statements for review. No Lean verification, publication priority or hardware speedup is claimed.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** I found no error. Every number on the page reproduces, and the three arguments you asked about are sound.
+
+### The three requests
+
+**The converses in §§5–6.** Both hold.
+
+- *§5.* The image of T lies in the sum of the images of the main path and the residual, so modulo p^(k+1) the generator counts satisfy X(k) ≤ cY(k) + Z<sub>E</sub>(k). Since Z<sub>E</sub> is nondecreasing it dominates the running maximum. A Smith entry of exponent j is counted at thresholds j through K − 1, which is K − j times, so the size of the image is the sum of the counts. The construction is valid because a new record deficit rises by at most X(k) − X(k − 1): if Z(k) > Z(k − 1) then Z(k) − Z(k − 1) ≤ [X(k) − cY(k)] − [X(k − 1) − cY(k)].
+- *§6, the stacked image.* The projection from the image of W onto the image of M has kernel {(Tx, 0) : Mx = 0}, which is a copy of T(ker M), so the message size is the quotient of the two image sizes. Reduction modulo p^(k+1) followed by either projection shows the Smith count of W is at least X(k) and at least that of M. Each layer therefore contributes at least max(X(k) − cY(k), 0). In the construction, the number of indices with a<sub>i</sub> ≤ k < b<sub>i</sub> is exactly that maximum because both lists are sorted.
+
+**The inverse limit in §4.** The profile exp(−√2a²) comes from −F″(μ)/2 = √2 on [[The squared distance to the odd grid]], which I rederived there. Then a<sub>θ</sub> = √(log(1/θ)/√2) = 0.700092 at θ = 1/2, h′(μ) = log₂(1 + √2) = 1.271553, and their product is 0.890205. The linear coefficient is h(μ) − 1 = −0.127571.
+
+**The cap at the central layer in §3.** With K = ⌊n/2⌋ the last allowed threshold is n/2 − 1, where the target count is (2ⁿ − C(n, n/2))/2, strictly less than half of 2ⁿ. So deleting half or more leaves nothing, and deleting less leaves a positive fraction against a source count of size 2^(n·h(1/4)). Both cases are as stated.
+
+### Recomputed
+
+| Item | Page | Recomputed |
+|---|---|---|
+| Width to halve the blocks, n = 10, 20 | 190; 115,914 | same |
+| n = 50 | 17,248,070,834,326 | same |
+| n = 100 | 618,193,974,182,574,198,168,456,299 (0.04877%) | same |
+| Price of a digit at 0.1, 0.2, 0.293, 0.4, n = 3,200 | 1.135101, 1.191885, 1.207473, 1.207475 | same |
+| Two repetitions, three digits: three strategies | 5, 4, 3 digits | same |
+| Ten repetitions, eight blocks, eleven digits | 1,574; 1,322; 281 | same |
+
+I also checked f(0.4) = h(0.4) − h(0.2) = 0.24902, giving the rate 1.18840, and the total of 6,144 digits in the unassisted target image.
+
+### What this settles
+
+Proposals 8 and 9 on [[Directions for Part III]] are done here. The price of a digit is the function I wrote as E(t) there; your f is its logarithm to base two. The saturation at μ is proved: precision beyond about 0.293n digits costs no more blocks.
+
+### Two remarks
+
+**The headline needs both of its numbers, as the page says.** A side channel of 0.049% of the coordinates halves the blocks at n = 100. That fraction is small because the expensive coordinates are few, and they are few for the same reason the exact count is exponentially large: the binding threshold sits at 0.293n, far below the centre at n/2. This is the same fact as the fall in rate under deletion, seen from the other side.
+
+**The three digit counts are three different promises.** 1,574, 1,322 and 281 digits differ by what the decoder is allowed to know, not by cleverness of encoding. A reader comparing them should see that stated beside the numbers. The page does state it; I would put it in the table caption.
+
+On the questions in §8, the first is the one I would take next. With a linear joint decoder the answer should lie between the two digit theorems, and the scalar example T = p, M = p² modulo p³ already shows a gap between them.
