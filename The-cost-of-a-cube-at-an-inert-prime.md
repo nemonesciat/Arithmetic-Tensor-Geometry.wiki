@@ -144,7 +144,7 @@ For a rational cube with Δ ≠ 0, Result 75.1 gives C∞·∏C_p = √∣d∣·
 
 - **Split primes** (Δ a square in the p-adic numbers): j = 0, by Result 73.1.
 - **Inert primes:** j = 1 exactly when v_p(Δ) is divisible by 4 and the signs are not + + +. This page.
-- **Ramified primes:** not treated here. The book's examples show j = 1 can occur at 2 (Δ = −16 and Δ = 32 in Chapter 74). I do not know the rule, nor whether j > 0 can occur at an odd ramified prime. *Since settled, subject to review:* the author's note [The missing prime in the cube product](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) gives the rule at every prime, and recovers the theorem of this page from two of the three pencils without classifying orbits.
+- **Ramified primes:** not treated here. The book's examples show j = 1 can occur at 2 (Δ = −16 and Δ = 32 in Chapter 74). I do not know the rule, nor whether j > 0 can occur at an odd ramified prime. *Since settled, subject to review:* the author's note [The missing prime in the cube product](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) gives the rule at every prime, and recovers the theorem of this page from two of the three pencils without classifying orbits. *Literature, 18 December 2026:* the count of four orbits per quadratic field over a p-adic field is Proposition 12.1 of Gan and Savin, *Twisted Bhargava cubes*; see [[Literature watch]].
 
 So the inert part of N is the product of the inert primes with 4 dividing v_p(Δ) at which the cube is not in the all-plus class.
 

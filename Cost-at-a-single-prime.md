@@ -105,6 +105,8 @@ The book proves the formula and says the discriminant does not determine N. By t
 
 So the excess is never more than one rung, and N is square-free. The proof brings the cube to the pair of slices diag(a, 1) and the matrix with rows (0, −tγ/a), (1/t, β/a), and reads off the valuations. I rederived every step and found no error; see issue 28. It is unrefereed, like the sign rule it extends and simplifies.
 
+**What the literature has.** Searched on 18 December 2026. Gan and Savin (*Twisted Bhargava cubes*, 2014) show that over a p-adic field there are four orbits of cubes for each quadratic field K, ramified or not, which is the count the sign rule produces. An integral cube has discriminant 0 or 1 modulo 4, which is the obstruction at 2. I did not find the cost itself, the least scaling that makes a rational cube integral, stated anywhere; it may be regarded as a corollary of Bhargava's parametrisation of integral cubes by ideals.
+
 | Cube | Δ | Cost at 2 | Product over all places |
 |---|---|---|---|
 | ones at two opposite corners, scores 1 and p | p² | (at p) 1 | p |

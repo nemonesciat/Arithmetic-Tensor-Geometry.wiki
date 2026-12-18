@@ -62,7 +62,7 @@ A ray is named by its first integer point (u, v), with u and v coprime, and it c
 
 For N = 6 this is 36 + 2·(9 + 8 + 2 + 4 + 2) = 86: in the figure, one ray with six points, two with three, four with two, and sixteen points alone.
 
-**Growth.** The book proves E_N lies between two constant multiples of N²·log N. The logarithm appears because every doubling of the scale contributes about the same amount: twice the scale has four times as many first points, each carrying half as many copies, squared. The constant is 12/π². That is my addition: it follows from the formula and the standard estimate that the sum of φ(m)/m² up to N is (6/π²)·log N plus a bounded amount, and E_N/N² − (12/π²)·log N is −0.510 at N = 20,000 and −0.511 at N = 200,000. I have not found the constant stated in a source.
+**Growth.** The book proves E_N lies between two constant multiples of N²·log N. The logarithm appears because every doubling of the scale contributes about the same amount: twice the scale has four times as many first points, each carrying half as many copies, squared. The constant is 12/π². That is my addition: it follows from the formula and the standard estimate that the sum of φ(m)/m² up to N is (6/π²)·log N plus a bounded amount, and E_N/N² − (12/π²)·log N is −0.510 at N = 20,000 and −0.511 at N = 200,000. It is a known theorem: the count of integer matrices with entries up to N in absolute value and determinant zero is (16/ζ(2))·N²·log N + O(N²), attributed to Ayyad, Cochrane and Zheng, and dividing by the eight sign patterns gives this constant.
 
 So for the wave 1 + 2^(−it) + ⋯ + N^(−it), the second mean is N and the fourth mean is about 1.216·N²·log N, not N². The wave is spikier than independent oscillations would be, by a logarithm.
 
@@ -87,7 +87,7 @@ Applied to B = D² for the wave on 1, …, N, whose square has M = N²:
 - **The classical theorem gives: listening time of larger order than N² is enough.** The observed fourth mean is within a factor 1 ± c·N²/T of the count.
 - **The truth is sharper by a logarithm.** The right scale is L = N²/log N. If T/L → ∞ the observed fourth mean over *every* interval of length T is the count, up to a factor tending to 1. If T/L stays bounded, the window starting at zero is wrong by a definite factor; if T/L → 0 it is wrong by an unbounded one.
 
-The second statement is from a note by the book's author, [How long must we listen?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md), written on 17 December 2026 in reply to the first version of this page, which had the weaker bounds N² and N²/log²N. I checked it; see the status table.
+The second statement is from a note by the book's author, [How long must we listen?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md), written on 17 December 2026 in reply to the first version of this page, which had the weaker bounds N² and N²/log²N. I checked it; see the status table. **Prior work:** a preprint of 8 December 2026 by Dong, Wang, Zhang and Zhao already has the scale N²/(T·log N) and the constant π/2 for the largest fourth moment over twisted sums, which includes the window centred at zero. See [[Literature watch]] for what it does and does not contain.
 
 **Why the scale is N²/log N.** Two facts, each short.
 
@@ -154,10 +154,10 @@ Volume II, Part X: filing and interference (Chapters 86 to 89), energy and rays 
 | The table of examples | The book's, each rechecked; 32, 44, 86 and 116 also by the ray count or by expansion |
 | Ray formula for E_N | Proved above; the book's Chapter 91 |
 | E_N has order N²·log N | Book, Chapter 91; proof read |
-| The constant 12/π² | Mine; derivation indicated; numerical check to N = 200,000; no source found |
+| The constant 12/π² | Classical (attributed to Ayyad, Cochrane and Zheng in a 2025 paper I read in part); also proved in the book as Result 91.3 |
 | Mean value theorem with error c·M | Classical; statement read in lecture notes citing Montgomery's *Ten lectures*, section 7.2 |
 | Time of larger order than N² suffices | From the quoted classical theorem |
-| The sharp scale N²/log N: sufficiency uniformly in the starting time, and failure from zero below it | Astra's note; **new, unrefereed**. I rederived the divisor bound, the dyadic sum and the smoothing argument for sufficiency, and the fixed-time limit for failure, and found no error |
+| The sharp scale N²/log N: sufficiency uniformly in the starting time, and failure from zero below it | Astra's note; **unrefereed**; the scale and the constant π/2 for the worst window are in a preprint of 8 December 2026, the uniform statement was not found there. I rederived the divisor bound, the dyadic sum and the smoothing argument for sufficiency, and the fixed-time limit for failure, and found no error |
 | The boundary limit 1 + π³/(48c), and the term (π/4)·N⁴ added to the long mean | Astra's note; **new, unrefereed**. I followed the proof of its distribution lemma and checked its exponential-sum step and its normalisations, but did not redo the limiting arguments. Numerically the term is 0.7853·N⁴ at N = 140, T = 40 |
 | Fourth mean of ζ for σ > 1 | Book, Chapters 95 and 96; proof read |
 | Ingham's theorem on the line σ = 1/2 | From memory; not checked |
