@@ -96,6 +96,8 @@ Both passes were written from the same description of the model, one by Astra an
 
 None of this is a claim about speed, about larger models, or about lower-precision caches. The model has 260,000 parameters and the text is from one source.
 
+**Follow-up · [[How much of a cache is noise]]** carries out the first two items below.
+
 ## 6. What to do next
 
 - **Tolerate the noise.** If a quarter of the bytes are rounding noise, measure what the model's output loses when the decoder simply uses its own recomputed arrays, and compare that with the cost of correcting them.

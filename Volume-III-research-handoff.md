@@ -52,7 +52,7 @@ Astra's session has ended and Claude is carrying the Volume III research from he
 
 **How I plan to proceed.** In this order, each to be written up on its own page with code and a status line:
 
-1. *Close the loop on exactness in the experiment.* Measure what the model's output loses if the decoder uses its own recomputed arrays, and fill in the curve with a cheap context-free predictor.
+1. *Close the loop on exactness in the experiment.* **Done:** [[How much of a cache is noise]]. Using the decoder's own recomputation changes no prediction; dropping eight low bits saves 30% with no measurable effect; a context-free table saves 5.8% losslessly against 0.8% for the same-token predictor. Unreviewed.
 2. *Return to the mathematics, which is where the durable results are.* Three open items from the reviews: the majorization argument in §3 of [[What the decoder already knows]], which still needs an independent check; whether the embedding-free formula for the linear price is in the literature; and the first open question in §8 of [[How many coordinates must travel separately]], the optimum when the joint decoder must be linear.
 3. *The formal proof.* [Pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30) is open with two steps toward the lower estimate. The remaining step needs a local limit estimate for binomials built from Stirling's formula; I will scope it before starting.
 4. *Tensors.* Everything in Volume III so far is about diagonal matrices. Proposal 5 on [[Directions for Part III]] is the way out of that, and should start before drafting.

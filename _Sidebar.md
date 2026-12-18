@@ -23,6 +23,7 @@
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
 - [[Bytes against computation]]
+- [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]
 - [[What the decoder already knows]]
 - [[How many coordinates must travel separately]]
