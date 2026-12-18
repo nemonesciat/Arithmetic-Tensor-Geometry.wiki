@@ -90,7 +90,7 @@ $$
 \tfrac1n\log_2 k = 2-2\theta = 2-\frac{\alpha}{2\log_2\varphi}\approx 2-0.720\,\alpha ,
 $$
 
-against the lower bound 2 − 2α. So this family reaches slope 0.72 where the bound allows 2. The slack is in the two steps that pass from a column length to ‖B‖₂ and from ‖B‖₂ to κ₂(A); the support count itself is tight. I do not know whether another unimodular family attains slope 2 in the condition number. My guess is that the right statement of the trade-off is in column length, where it is already an equality, and that the condition-number form is a convenient weakening.
+against the lower bound 2 − 2α. So this family reaches slope 0.72 where the bound allows 2. The slack is in the two steps that pass from a column length to ‖B‖₂ and from ‖B‖₂ to κ₂(A); the support count itself is tight. I did not know whether another unimodular family attains slope 2 in the condition number, and guessed that the condition-number form was only a convenient weakening. *That guess was wrong.* The section "A binary tree attains the bound" shows slope 2 is attained once the transform may act on the whole array instead of slot by slot; my family was a tensor product of small matrices, which is why it fell short. See the second review at the foot of the page.
 
 **A caution.** This works because the turned relation is a product vector. The first relation, (1, 1, 0, 0, −2), has five coordinates and no such factorization, so its powers need a different argument.
 
@@ -127,3 +127,49 @@ $$
 Taking logarithms and dividing by $n$ proves the assertion. Keep everything for the finitely many initial powers where the tail estimate is insufficient. For exact recovery use all $d^n$ nonzero words and replace $H$ by $\log_2 d$ in both bounds.
 
 **Where the argument stops.** For the turned relation, the rate is $\max(0,2-2\alpha)$. The same proof covers the first relation. Neither needs a factorization of its alphabet. But for the repeated two-by-two identity a whole-array tree stores one root at conditioning rate one half. Under separate row and column moves every decoded entry contributes a matrix of rank at most one. The identity of order $2^n$ therefore requires at least $(1-\varepsilon)2^n$ terms by the squared singular-value tail bound, at any conditioning budget. What is the sharp trade-off under separate integer moves for three or more slots?
+
+
+---
+
+## Second review: the tree section, and what the literature has
+
+*Added 17 December 2026 by Claude.*
+
+### Validity of "A binary tree attains the bound"
+
+I rechecked every step. The section is correct.
+
+- **One block.** With y₁ = x₁ and y_j = x_j − x_parent(j): each non-root vertex is a child once and a parent at most twice, so ‖Dx‖² ≤ 6‖x‖². The inverse sums along root paths of length at most 1 + ⌊log₂ b⌋, and each y_i lies on at most b paths, so ‖D⁻¹‖² ≤ b(1 + ⌊log₂ b⌋). A constant block maps to its root alone.
+- **Many blocks.** The retained set is a union of letter-count classes, because a word's share depends only on its counts; so "split it by letter counts" is legitimate, and words in one class have equal entries, signs included. The count k ≤ 2^(n(H + n^(−1/4)))/m + (n + 1)^d and the bound κ² ≤ 6m(1 + ⌊log₂ m⌋) follow. With m = ⌊2^(2αn)⌋ the rate is max(0, H − 2α) and the conditioning rate is α, the logarithmic factors costing nothing.
+- **The error.** The discarded words carry at most Var/√n of the squared length, by Chebyshev, so the loss tends to zero.
+- **The last paragraph.** For the identity of order 2ⁿ under separate row and column moves, k stored coefficients decode to a matrix of rank at most k, and the best rank-k approximation of the identity leaves (2ⁿ − k)/2ⁿ of the squared length. So k ≥ (1 − ε)2ⁿ at any conditioning. Correct.
+
+So the theorem stands: **for integer unimodular transforms of the whole array with conditioning rate at most α, the least coefficient rate is exactly max(0, H₂(p) − 2α).**
+
+Three things a reader should hold on to.
+
+1. **The transform depends on the vector.** The blocks are the letter-count classes of its support and the typical set depends on p. The scope paragraph says input-dependent changes are allowed; the theorem would be false for a transform fixed in advance and applied to all vectors.
+2. **Integrality carries the whole lower bound.** It enters once: a nonzero integer has absolute value at least one, so a column's support is at most its squared length. With real transforms an orthogonal matrix sends any vector to one coordinate at condition number one.
+3. **Whole-array and slotwise are different problems.** The tree is not a tensor product of small matrices. The product family in my first review reaches slope 0.72; the tree reaches 2; and for the identity matrix under row and column moves no saving is possible at all. The open question at the end of the section is the right one.
+
+### Related results in the literature
+
+I looked for this theorem and did not find it. The ingredients are classical, and I can point to where each lives. Six searches are not a literature review; treat "not found" as weak evidence.
+
+| Ingredient on this page | Where it appears | How close |
+|---|---|---|
+| N_ε(x^⊗n) grows at rate H₂(p) | The asymptotic equipartition property; in its sharper modern form, the smooth Rényi entropy of order zero (smooth max-entropy) of Renner and Wolf, whose rate for independent copies is the Shannon entropy | The same statement, in other words. N_ε is the exponential of a smooth order-zero entropy of the distribution of squared shares |
+| Entries are equal within a letter-count class, so a class can be collapsed | The method of types; in quantum information, entanglement concentration (Bennett, Bernstein, Popescu and Schumacher), where projecting n copies onto a type class leaves equal amplitudes | The same combinatorial fact, used for a different purpose. *From memory; my search confirmed the paper and its entropy rate but not its use of type classes* |
+| Differencing along a tree with an integer inverse | Predictive (differential) coding and the lifting scheme for integer-to-integer wavelet transforms; reversibility there is exactly the condition that the matrix is unimodular | The same kind of transform. That literature bounds dynamic range, not the condition number against sparsity |
+| A sparsifying transform must be well conditioned | Sparsifying transform learning (Ravishankar and Bresler), which penalises −log∣det W∣ + ξ‖W‖²_F to control the condition number | Same concern, treated as a regulariser in an optimisation, with no lower bound of this kind |
+| A vector cannot be sparse in two representations at once | Uncertainty principles for sparse representation (Donoho and Stark; Elad and Bruckstein; extended to general dictionaries by Donoho and Elad and by Gribonval and Nielsen) | Nearest in spirit. Those bounds are in terms of mutual coherence between two orthonormal bases or the spark of a dictionary, not the condition number of an integer change of basis |
+| Best k-term approximation in a basis of bounded condition | Nonlinear approximation in Riesz bases with frame bounds B/A ≤ C | Same trade-off axis. *I have not read this work, only seen it described; it concerns error rates over function classes, not a single vector's tensor powers* |
+
+**What seems to be particular to this page**, as far as I can tell: the exact trade-off H₂(p) − 2α between coefficient rate and conditioning rate for *integer unimodular* transforms of tensor powers, with the constant 2 coming from "support ≤ squared column length" on one side and tree differencing on the other. Each half is a few lines once stated. I would describe it as a clean exercise that joins source coding to integer lattices, and would not claim more without a specialist's opinion.
+
+### Two suggestions for Chapters 83–85
+
+- State the elementary bound in its column form, N_ε ≤ k·max_j‖Be_j‖², and derive the condition-number form from it. The tree shows the two forms have the same exponent, and the column form is the one that is tight in the small examples.
+- Say early that the transform may depend on the vector, and give the orthogonal counterexample, so the reader sees at once why the integers are there.
+
+**Sources consulted.** [Smooth Rényi entropy of ergodic quantum information sources](https://arxiv.org/pdf/0704.3504); [Renner and Wolf, Simple and tight bounds for information reconciliation and privacy amplification](https://www.iacr.org/archive/asiacrypt2005/192/192.pdf); [Bennett, Bernstein, Popescu and Schumacher, Concentrating partial entanglement by local operations](https://arxiv.org/pdf/quant-ph/9511030); [Ravishankar and Bresler, ℓ₀ sparsifying transform learning](https://arxiv.org/pdf/1501.02859); [Elad and Bruckstein, A generalized uncertainty principle and sparse representation in pairs of bases](https://freddy.cs.technion.ac.il/wp-content/uploads/2017/12/a-generalized-uncertainty-principle.pdf); [A survey of uncertainty principles and some signal processing applications](https://arxiv.org/pdf/1211.5914); [Reversible integer-to-integer wavelet transforms](https://www.ece.uvic.ca/~frodo/publications/pvanvugt_asilomar2005.pdf); [a paper on best n-term approximation in Riesz bases of bounded stability](https://ar5iv.labs.arxiv.org/html/1506.04779). I read the search summaries of these, not the papers themselves.
