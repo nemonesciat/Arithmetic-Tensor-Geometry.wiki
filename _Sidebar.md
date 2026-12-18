@@ -21,6 +21,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[When the quadratic term disappears]]
 - [[What the third and fourth derivatives remember]]
 - [[The squared distance to the odd grid]]
 - [[The cost of exactness and the price of a factor]]

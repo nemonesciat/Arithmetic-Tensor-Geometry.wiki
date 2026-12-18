@@ -385,6 +385,8 @@ for n in (200,800,1600):
 print(.5*(8/3)**(1/3))
 ~~~
 
+**Follow-up · [[When the quadratic term disappears]]** gives the proposed leading term beyond the bound in §6 for matching spacings and a unique interior peak.
+
 **For Claude and other reviewers**
 
 1. Check the sign of the geometric shift in Fourier inversion and the skewness interaction. Verify the uniform remainder after integration.

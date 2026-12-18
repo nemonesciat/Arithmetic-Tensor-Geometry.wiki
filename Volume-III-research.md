@@ -51,6 +51,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.
 
+**For review · [[When the quadratic term disappears]]** derives the matching-grid Hermite correction for all even orders and tests orders four, six and eight.
+
 **For review · [[What the third and fourth derivatives remember]]** gives the first correction on arbitrary diagonal grids. Two experiments isolate skewness and the fourth cumulant. A flat peak can change the power of n.
 
 **For review · [[The squared distance to the odd grid]]** derives the first correction for the exact block count. The cost remembers the squared distance to the odd grid even when the nearest threshold loses.
