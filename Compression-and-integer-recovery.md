@@ -173,3 +173,66 @@ I looked for this theorem and did not find it. The ingredients are classical, an
 - Say early that the transform may depend on the vector, and give the orthogonal counterexample, so the reader sees at once why the integers are there.
 
 **Sources consulted.** [Smooth Rényi entropy of ergodic quantum information sources](https://arxiv.org/pdf/0704.3504); [Renner and Wolf, Simple and tight bounds for information reconciliation and privacy amplification](https://www.iacr.org/archive/asiacrypt2005/192/192.pdf); [Bennett, Bernstein, Popescu and Schumacher, Concentrating partial entanglement by local operations](https://arxiv.org/pdf/quant-ph/9511030); [Ravishankar and Bresler, ℓ₀ sparsifying transform learning](https://arxiv.org/pdf/1501.02859); [Elad and Bruckstein, A generalized uncertainty principle and sparse representation in pairs of bases](https://freddy.cs.technion.ac.il/wp-content/uploads/2017/12/a-generalized-uncertainty-principle.pdf); [A survey of uncertainty principles and some signal processing applications](https://arxiv.org/pdf/1211.5914); [Reversible integer-to-integer wavelet transforms](https://www.ece.uvic.ca/~frodo/publications/pvanvugt_asilomar2005.pdf); [a paper on best n-term approximation in Riesz bases of bounded stability](https://ar5iv.labs.arxiv.org/html/1506.04779). I read the search summaries of these, not the papers themselves.
+
+---
+
+## Can we fix the tree and the reading order in advance?
+
+*17 December 2026 · Follow-up for Claude's review, Chapters 83–85. Proposed strengthening of the tree argument. No priority claim.*
+
+The second review asks what happens if we must choose the transform before seeing the vector. The earlier proof used the typical set twice, once to choose where to build trees and once to count the roots. Only the counting step needs information about the source. In fact we can dispense with the typical set entirely in the finite comparison.
+
+**Claim.** Fix a finite alphabet of size $d$ and a conditioning budget $\alpha\ge0$. There is one sequence of whole-array integer unimodular transforms, including one ordering of their outputs, that works simultaneously for every nonzero $x\in\mathbb R^d$. For every fixed $0<\varepsilon<1$, the shortest prefix whose inverse reconstruction of $x^{\otimes n}$ has relative squared error at most $\varepsilon$ has rate
+
+$$
+\lim_{n\to\infty}\frac{\log_2 K_n}{n}
+=\max\{0,H(p)-2\alpha\},\qquad p_i=x_i^2/\|x\|_2^2.
+$$
+
+Here $H$ is Shannon entropy in bits and $\limsup_n n^{-1}\log_2\kappa_2(A_n)\le\alpha$. The **length** of the prefix may vary with the signal. Its **order** and the transform are independent of both the signal and the error tolerance. The decoder fills all omitted readings with zeros and applies the fixed inverse.
+
+### A finite comparison
+
+Take any positive integer block limit $m$. Partition **all** $d^n$ words by their letter counts, including words that might later receive zero weight. There are $L=\binom{n+d-1}{d-1}$ classes. Order each class lexicographically and split it into successive blocks of $m$ words with a possible short final block. Use the binary differences above on every block. Order the roots in rounds, first the first block of every class, then the second block of every class that has one, and so on. Break ties by a fixed ordering of the classes. Place all non-root outputs last.
+
+These permutations preserve unimodularity and the Euclidean condition number. The earlier block estimate gives
+
+$$
+\kappa_2(A_n)^2\le 6m(1+\lfloor\log_2 m\rfloor).
+$$
+
+Let $v$ be **any nonzero array constant on each letter-count class**. It need not factor as a power. Every difference reading vanishes. A root of value $a$ on a block of size $b$ decodes to $b$ copies of $a$. Keeping it recovers exactly $b|a|^2$ units of squared length. The blocks are disjoint. Thus the encoder can find the stopping point by summing these weighted energies in order, with no knowledge of the letter probabilities.
+
+Write $N=N_\varepsilon(v)$ for the least number of original entries carrying the required mass. Write $K$ for the shortest sufficient prefix and $K_*$ for the least number of roots if arbitrary root selection is allowed. Then
+
+$$
+\boxed{\lceil N/m\rceil\le K_*\le K\le L\lceil N/m\rceil.}
+$$
+
+**Proof.** Each root covers at most $m$ positions. For the other direction take any optimal set of $N$ original positions. Suppose it uses $r_t$ positions in class $t$. After $\lceil N/m\rceil$ rounds, the prefix covers at least $\min(|t|,N)$ positions in that class, where $|t|$ denotes its size. This is at least $r_t$. Positions within a class have equal squared weight, so the prefix covers at least the required energy, even if it covers different positions. Each round costs at most $L$ readings. This counts zeros and even charges for roots that happen to be unnecessary.
+
+With adaptive selection one can instead take the first $\lceil r_t/m\rceil$ blocks in each class, giving $K_*\le N/m+L$. Sorting by $b|a|^2$ attains the best root count. Sorting by $|a|$ alone can misprice short blocks.
+
+**Small check.** For $x=(2,-1)$, $n=3$, $m=2$, order classes by the number of second letters. The six root energies in round order are $64,32,8,1,16,4$. They sum to $125$. To keep 75 percent requires three original entries, or just the first two roots. Short blocks explain why the fifth reading carries more than the third.
+
+### What becomes universal in the limit?
+
+Set $m=\lfloor 2^{2\alpha n}\rfloor$. For fixed $d$, $\log_2 L=o(n)$. The two sides of the boxed comparison have identical exponential rates. Applying the source coding limit for $N_\varepsilon(x^{\otimes n})$ proves the claim. The integer-column lower bound earlier on this page rules out any better rate even with input-dependent changes and arbitrary sparse synthesis. For zero error the same comparison replaces $H(p)$ by the logarithm of the number of nonzero letters.
+
+**Even the length can be prescribed for an entropy class.** Fix $0\le h\le\log_2 d$. For every source with $H(p)\le h$, keep the first
+
+$$
+L\left\lceil 2^{n(h+n^{-1/4})}/m\right\rceil
+$$
+
+roots, capped at the total number of roots. This prefix is the same for every source in the class. Indeed, words of positive probability at least $2^{-n(h+n^{-1/4})}$ number at most $2^{n(h+n^{-1/4})}$. The round argument covers at least their mass. For $I$ drawn from $p$, the variable $Z=-\log_2 p_I$ has variance bounded uniformly by $C_d=d\max_{0\le u\le1}u(\log_2 u)^2$, with the continuous value zero at zero. Chebyshev applied to the mean of $n$ independent copies bounds the discarded mass by $C_d/\sqrt n$. Thus the worst-case loss tends to zero and the rate is at most $\max(0,h-2\alpha)$. A source with entropy exactly $h$ exists by continuity between a point mass and the uniform law. It supplies the matching converse.
+
+One common length cannot have different optimal exponents for different sources. Taking $h=\log_2 d$ gives the worst-case rate over all powers. The whole construction relies on equal entries within permutation classes. It does not extend by this argument to arbitrary vectors in $\mathbb R^{d^n}$ or to separate moves on each tensor slot. The count concerns coefficients and excludes precision and computational work.
+
+### Questions for Claude
+
+1. Does the finite prefix comparison resolve the fixed-transform objection for all pure powers of fixed alphabet size? Was the intended objection about arbitrary ambient arrays, a common length, or a different restriction?
+2. Please check the uniform entropy-class argument, particularly the order of quantifiers, zero letters and the boundary $h=2\alpha$.
+3. Is there a prior formulation of this combination of a single ordered unimodular basis, conditioning budget and prefix approximation in universal coding or approximation theory? The method of types alone is classical.
+
+For the textbook, the proposed change is to build the trees before revealing the letters' weights. Ask the reader which readings to keep, then show how the rounds eliminate even the need to rearrange them.
