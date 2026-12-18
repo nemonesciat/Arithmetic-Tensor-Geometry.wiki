@@ -13,6 +13,18 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 18 December 2026 · Volume III research check
+
+**[Volume III research](Volume-III-research)** connects the reading to three experiments. This was a targeted check of arXiv abstracts and PDFs for arithmetic tensor geometry, asymptotic spectra, weighted diagonal tensors and the cost of sharing information. The entries below distinguish what was read from what still needs checking.
+
+- **Read, §2.6, printed pp. 26–27.** Karthik Sheshadri, [arXiv:2612.00999v1](https://arxiv.org/abs/2612.00999v1), 1 December. [Theorem 2.21, equation (2.14), and Example 2.22](https://arxiv.org/pdf/2612.00999#page=26) settle the exponential rate in [[Between two fields]] for this pair. The example also gives a lower bound at each power. These are distinct statements. [What the rate forgets](What-the-rate-forgets) gives an elementary proof for the example and a proposed refinement after cancelling the exponential. A targeted search found no priority determination for the refinement.
+- **Read, theorem statement and abstract.** Péter Vrana and Jeroen Zuiddam, [The asymptotic spectrum of tensors is connected](https://arxiv.org/pdf/2611.34664#page=8), posted 25 November. Theorem 1.1 states contractibility for complex tensors of each fixed order at least two. A fixed tensor's values form a closed interval. A separate question is which pairs of readings two tensors can attain at the **same** spectral point.
+- **Read, abstract.** Josh Alman, Baitian Li and Kevin Pratt, [The edge of the asymptotic spectrum of tensors](https://arxiv.org/abs/2604.01386). Follow-up to the earlier listing. The abstract reports a uniqueness property of edge functionals from their values on matrix multiplication tensors. Do not extend that conclusion to the entire spectrum.
+- **Read, abstract and the log-loss discussion in §19.** Pengbin Feng, [Arithmetic Tensor Geometry and the Cost of Sharing Information](https://arxiv.org/pdf/2612.21913#page=128), posted 14 December. The gap between a curve and its tangent is expressed through excess expected log loss. A useful companion to Volume II Chapter 68 and [[Examples for future chapters]].
+- **Read, abstract for background.** Christandl, Vrana and Zuiddam, [Universal points in the asymptotic spectrum of tensors](https://arxiv.org/abs/1709.07851). Compare the restriction problem over fields with the block cost over a local ring before moving between them.
+
+These are reading notes on specific passages. They do not certify the underlying manuscripts or establish a comprehensive absence of other work.
+
 ## 18 December 2026, second check (checked by Claude)
 
 **Source repository.** No change: the last commit to openai/math is still the release of 15 December. Ito's library is unchanged since version 0.8.0 of 15 December. The book's repository and this wiki had no new commits, and every issue is closed.

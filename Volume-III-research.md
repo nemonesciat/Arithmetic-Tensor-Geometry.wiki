@@ -1,0 +1,58 @@
+# Volume III research
+
+*Working page · 18 December 2026 · Research before drafting*
+
+**What does a rate forget?** Two factories have the same task. Each must build the tenth tensor power of its target. The first factory needs sixteen blocks of raw material. The second needs nine. Yet every test in a complete formula for the asymptotic rate gives the factories identical answers.
+
+The difference is a single extra matrix attached equally to the input and output at each repetition. Can we see where the seven blocks went?
+
+## Try two repetitions first
+
+Work over the rationals whose denominators are prime to a fixed prime p. Write T = diag(1,p) and Q = diag(1,p²). One block is the indicated tensor power of the source. We can take a direct sum of blocks and multiply on the left and right by matrices over this ring. The target must be exact.
+
+| Task | Target | Source | One repetition | Two | Ten | Fifty |
+|---|---|---|---:|---:|---:|---:|
+| Original | T | Q | 2 | 3 | 16 | 31,451 |
+| With a common factor | T ⊗ T | Q ⊗ T | 2 | 2 | 9 | 15,842 |
+
+In the first row at two repetitions the target has exponents 0, 1, 1, 2. The source has 0, 2, 2, 4. Three target entries survive modulo p² against just one per source block. Three blocks work.
+
+In the second row, list how many entries have exponent **at most** the column heading.
+
+| Exponent threshold | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| Target | 1 | 5 | 11 | 15 | 16 |
+| One source block | 1 | 3 | 6 | 10 | 13 |
+| Two source blocks | 2 | 6 | 12 | 20 | 26 |
+
+At threshold 1 two blocks supply six places for five entries. At threshold 2 there is just one place to spare. The sorted Smith lists now fit at every threshold. This is the criterion from [[Between two fields]]. The common factor fills gaps between consecutive even exponents.
+
+To see why the rate misses this, replace each exponent a by z raised to a and add. Tensoring multiplies the resulting polynomials. The same factor cancels from every price ratio.
+
+$$
+\frac{1+z}{1+z^2}
+=\frac{(1+z)^2}{(1+z^2)(1+z)}
+\qquad (0\le z\le 1).
+$$
+
+Both rates are therefore (1 + √2)/2. At each repetition we attach another copy of T to both sides. This is **not** a claim about borrowing one fixed catalyst for the entire experiment.
+
+**Does the saving persist?** The [calculation and proof](What-the-rate-forgets) predict that the first task eventually costs about **2.03 times** as many blocks. The rate is in the literature. The finer comparison is an unreviewed derivation here. Priority is unknown.
+
+## Three investigations for the workshop
+
+1. **Length and position.** Return to the hinged square. For tensors of order three or more, can two objects agree in length, rank, cut spectra, Smith data, height and a specified capacity yet have different asymptotic conversion rates? Start by fixing the ring, norms, cuts and allowed maps. The example above has *different* Smith lists and *equal* rates. It settles a different question. See [[Spectral points in ten minutes]] and [[Capacity as geometry]].
+2. **The square behind entropy.** Give an exponent a weight proportional to exp(ta). The slope of the log of the total weight is the mean exponent. The second derivative is the variance. At the most expensive scale the two means agree, but the variances can differ. That difference enters the number of blocks. Compare Volume II §§67.8, 68.3 and the interlude after Chapter 81. For the arithmetic side start with [[The comparison theorem for matrices]].
+3. **Sharing information.** Give three people the same bit through pairwise wires. What changes when a long message replaces that bit? Compare exact recovery, approximation at fixed precision and recovery over the integers. Work out the allowed maps before comparing rates. See [[Compression and integer recovery]] and [[Examples for future chapters]].
+
+## Reading in working order
+
+| Source | Question to bring |
+|---|---|
+| Karthik Sheshadri, [Coefficient-space computation and arithmetic tensor complexity](https://arxiv.org/pdf/2612.00999#page=26), §2.6, Theorem 2.21 and Example 2.22 | Why do both fields miss the obstruction? Equation (2.14) gives the exact exponential rate for weighted diagonals with a unit entry on each side. |
+| Matthias Christandl, Péter Vrana and Jeroen Zuiddam, [Universal points in the asymptotic spectrum of tensors](https://arxiv.org/abs/1709.07851) | How do entropy and local linear maps enter restrictions over fields? |
+| Josh Alman, Baitian Li and Kevin Pratt, [The edge of the asymptotic spectrum of tensors](https://arxiv.org/abs/2604.01386) | What do values on matrix multiplication determine for the edge functionals? |
+| Péter Vrana and Jeroen Zuiddam, [The asymptotic spectrum of tensors is connected](https://arxiv.org/pdf/2611.34664#page=8), Theorem 1.1 | For complex tensors the values on a fixed tensor fill an interval. This does not identify that interval with the valuation parameter above. |
+| Pengbin Feng, [Arithmetic Tensor Geometry and the Cost of Sharing Information](https://arxiv.org/abs/2612.21913), §§17 and 19 | Where does the excess cost of guessing the wrong odds become a gap above a tangent? Compare the entropy calculation in Chapter 68. |
+
+The [literature log](Literature-watch) records what was actually checked. The [[Verification register]] tracks dependencies on recent manuscripts. This page proposes experiments, not a settled table of contents.

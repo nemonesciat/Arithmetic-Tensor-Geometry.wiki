@@ -36,6 +36,8 @@ Q can be produced from T: multiply the second row of T by p. In the other direct
 
 Over the rationals the answer is one, for every n. Modulo p it is one. We shall see that over the p-integers it grows like 1.207ⁿ.
 
+**Follow-up, 18 December.** [[What the rate forgets]] proves the rate from the counts below and studies the factor left over. The general rate formula is [Sheshadri, Theorem 2.21](https://arxiv.org/pdf/2612.00999#page=26).
+
 ## The count that decides it
 
 For a matrix M and a whole number k ≥ 1, let **N_k(M)** be the number of Smith exponents of M at p that are less than k. So N₁ is the rank modulo p, N_k is non-decreasing in k, and for large k it is the rank. Call N_k the rank at precision k.
@@ -133,7 +135,7 @@ It does not, yet. Volume II has the three ingredients: Smith exponents (Chapters
 | The example: at least ((1 + √2)/2)ⁿ copies | Sheshadri, Example 2.22, read. Proved above for matrices by a different route |
 | The lemma on N_k | Proved above from the structure of modules modulo p^k, which is classical and quoted. I expect the lemma is standard; no source found |
 | The exact number of copies, and the table | Mine. Follows from the lemma; computed exactly for n up to 4000 |
-| That the rate of growth is exactly (1 + √2)/2 | Mine. The lower bound is proved above. The upper bound rests on the exact formula and is confirmed numerically (1.2074 at n = 4000, and the entropy form of the maximum evaluates to 1.20711); the limit is not proved on this page |
+| The rate is exactly (1 + √2)/2 | Sheshadri, Theorem 2.21 and Example 2.22. Direct matrix argument in [[What the rate forgets]]. The additional constant there awaits review. |
 | The four properties of φ_ρ for matrices | Proved above |
 | The same formula for diagonal tensors of any order | Sheshadri, Theorem 2.21, read; not proved here |
 | Seminorms, Berkovich, general rings, his Theorem 3.7 | From his introduction; not read in detail |

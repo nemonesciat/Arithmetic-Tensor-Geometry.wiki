@@ -19,6 +19,8 @@
 - [[Notes toward the next draft]]
 
 *Status*
+- [[Volume III research]]
+- [[What the rate forgets]]
 - [[Research ledger]]
 - [[Literature watch]]
 
