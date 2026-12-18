@@ -18,6 +18,10 @@
 - [[Compression and integer recovery]]
 - [[Notes toward the next draft]]
 
+*Status*
+- [[Research ledger]]
+- [[Literature watch]]
+
 *Working notes*
 - [[The cost of a cube at an inert prime]]
 

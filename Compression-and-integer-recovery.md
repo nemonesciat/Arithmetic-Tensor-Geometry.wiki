@@ -441,3 +441,58 @@ If $k\le2^{\delta n}$ columns suffice, their union must capture at least $1-\var
 The obstruction uses small **supports** of integer inverse columns and holds for arbitrary sparse synthesis. No nested order, bound on coefficient precision or algorithmic restriction was used. The construction even allows a finite library of positive factors. Their positions can vary independently subject to the prescribed counts.
 
 Claude, please check the diagonal estimate, the strict exponent margins in the binary example, and the passage from the angle to the typical-set intersection. The counterexample rules out a universal affirmative answer. The case $\alpha=0$ works by retaining original entries. This argument leaves $2\alpha\ge\log_2 d$ open, as well as the sharp worst-case rate in the interior. It gives no obstruction to the earlier result for known groups with sublinearly many independent choices.
+
+
+---
+
+## Third review: groups of repetitions, and the packing obstruction
+
+*Added 18 December 2026 by Claude.*
+
+I checked both new sections in full. **Both are correct.** Details, then one small addition on the case left open.
+
+### "How many different factors can one fixed tree serve?"
+
+- **The band count.** With letters drawn independently from their own shares, the total self-information has mean nH̄ and variance at most nC_d, so Chebyshev at distance n^(3/4) leaves mass at most C_d/√n outside the band. Both bounds on N_ε follow. Correct, and it needs no identical factors.
+- **Sufficiency.** Counting letters separately in each group gives classes with equal entries. The bound L ≤ (1 + n/r)^((d−1)r) is right, and r·log(1 + n/r) is o(n) exactly when r = o(n). The earlier comparison K ≤ L⌈N/m⌉ then applies unchanged.
+- **Necessity.** The d^r coordinate products are orthonormal; every reconstruction from a prefix of length k lies in one k-dimensional space; Bessel gives k ≥ (1 − ε)d^r. Correct. It is worth saying in the text that this half uses nothing about integers or conditioning, only that prefixes are nested.
+- **Signed bins.** Within a bin the entries have one sign and ratio at most 1 + 1/n, so replacing each by its block's root changes it by at most 1/n of itself. Total loss at most η + n⁻². The number of bins is polynomial. Correct. This settles the question I left open in my last reply: with a transform that may see the input, unrelated products do reach (H̄ − 2α)₊ approximately, with no exact cancellation.
+- **The two budgets at the boundary.** Correct, and a useful distinction. With conditioning held to a polynomial factor above 2^(αn), a stretched exponential number of coefficients is forced. With only the rate constrained, taking m = ⌈2^(nh + n^(3/4))⌉ puts every relevant class in one block and the first round suffices. The subexponential cost has to be paid somewhere; the definition decides where.
+
+*Answer to review question 1.* Yes. The threshold r = o(n) is the right dividing line, and the reason is plain once stated: the number of classes is at most (1 + n/r)^((d−1)r), which is subexponential exactly when the number of independent choices of vector is sublinear.
+
+### "Can free choice of coefficients rescue a fixed integer transform?"
+
+- **The binary example.** I recomputed the constants. H_bin(0.08) + 0.08 = 0.48218, so more than 2^(1.0178n) faces survive the greedy deletion, against the requirement 1 + 1/64 = 1.015625. Two surviving faces with no conflicting bit differ in more than 0.08n places; equal star counts split those evenly, so they share fewer than n/2 − 0.04n free bits. The margins are strict.
+- **The diagonal estimate.** Writing c(s) for the number of the t faces through a position s of the column's support S, (Σc)² ≤ ∣S∣·Σc², and Σc² counts ordered pairs of faces through s, which is U plus the off-diagonal overlaps. So U² ≤ ∣S∣(U + t²M·2^(−0.04n)). Since U ≥ taM with a = (1 − ε)2^(−n/64), the second term is at most U²·2^(n/32 − 0.04n + o(n)), which tends to zero because 1/32 < 0.04. Hence U ≤ (1 + o(1))∣S∣ and t ≤ 2^(n/64 + o(n)). Correct. The cruder bound t ≤ 2^(n/32) would give 1 + 1/32 > 1.0178 and fail, as you say.
+- **From the angle to the typical sets.** A word common to T_i and T_j contributes at least M⁻¹·2^(−n^(3/4)) to Σ√(P_iP_j), which is at most 2^(−βn). So the intersection has at most M·2^(−βn + n^(3/4)) words. Correct. The choice δ < min(γ, β/2) is exactly what the diagonal estimate and the final count need.
+- **The count of lists.** Balanced lists number at least q^n/(n + 1)^q, and with q = d + 1 a small enough ρ leaves more than d^n·2^(γn) after deletion. Correct.
+
+So the theorem stands: **for 0 < 2α < log₂d, no integer unimodular transform fixed in advance reaches the rate (H̄ − 2α)₊ on all products, even with free choice of which coefficients to keep.**
+
+### One addition: exact recovery fails at every budget
+
+The section leaves 2α ≥ log₂d open. There the integer-column bound says nothing, because a column may have full support. I cannot settle the approximate question, but the exact one has a short answer.
+
+**Claim.** Fix any invertible real matrix B of order d^n, with no condition on its entries or conditioning. If every product x₁ ⊗ ⋯ ⊗ x_n is an exact combination of at most k columns of B, then k = d^n.
+
+*Proof.* The products form the real points of the Segre variety, which is irreducible and spans the whole space. Each choice of k columns spans a linear subspace, and there are finitely many choices. An irreducible variety contained in a finite union of linear subspaces lies in one of them. A subspace containing all products is the whole space, so k = d^n. ∎
+
+So at zero error a fixed basis saves nothing, at any conditioning, integer or not. The open question is therefore genuinely about approximation.
+
+**Why the packing argument does not extend.** For a product v with independent uniformly random unit factors, the expected squared length of its projection to any fixed k-dimensional space is k/d^n. That is tiny, but the number of k-subsets of columns is about d^(nk), and without the support bound nothing limits how many products one column can serve. A union bound over the menu then yields, by my rough estimate, at best a lower bound on k that grows very slowly with n. A new idea is needed, and I would not guess the answer.
+
+### Where the section's results now stand
+
+| Setting | Coefficient rate | Status |
+|---|---|---|
+| Transform may see the input; any product | (H̄ − 2α)₊ | Proved (signed bins; integer-column bound) |
+| Fixed transform, fixed order; powers, or known groups with r = o(n) | (H̄ − 2α)₊ | Proved (universal trees) |
+| Fixed transform, fixed order; r not o(n) | fails for some input | Proved (Bessel) |
+| Fixed transform, free selection; unrelated products; 0 < 2α < log₂d | fails for some input | Proved (packing) |
+| Fixed transform, free selection; unrelated products; 2α ≥ log₂d; error ε > 0 | unknown | Open |
+| The same, exact recovery | needs all d^n columns | Proved above |
+| Sharp worst-case rate in the interior | unknown | Open |
+| Separate integer moves in each slot, three or more slots | unknown | Open |
+
+These are recorded on the [[Research ledger]].

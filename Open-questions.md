@@ -70,6 +70,12 @@ From draft 0.75a every workshop ends with a problem marked *Unsolved* and one ma
 29. **Order of saturation.** Chapter 71 shows two orders ending at inequivalent tensors. Is there a canonical "integral core", and how large can it be? The research note lists this as further work.
 30. **Compression.** The wiki note [[Compression and integer recovery]] asks whether the rate bound H − 2α can be attained. A partial answer is at the foot of that page.
 
+31. **Fixed integer transforms at large conditioning.** From [[Compression and integer recovery]]: for 2α ≥ log₂d and positive error, can one fixed transform compress every product? Exact recovery cannot.
+32. **Separate integer moves in each slot.** The same page: what is the trade-off for three or more slots?
+33. **Balance and semistability.** Is the book's "balanced" the real counterpart of slope semistability for Hermitian lattices, in view of Chen and Yuan's proof of Bost's conjecture? See [[Research ledger]], D4.
+
+The research-flavoured questions are ranked on [[Research ledger]], section D.
+
 ## Open in the book, known elsewhere
 
 These are from memory. Treat each as a lead to verify, not a citation.

@@ -81,3 +81,14 @@ The same releases contain work that does not credit the theory: strongly polynom
 ## Summary count
 
 Of the 16 manuscripts dated 11 or 14 December 2026, 14 name the theory and 2 rely on it through a companion paper.
+
+
+## Use outside the original release
+
+*Added 18 December 2026.*
+
+| Paper | How it uses the theory | Read |
+|---|---|---|
+| Baiying Liu, [An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions](https://arxiv.org/abs/2612.21460) (arXiv 2612.21460, 14–15 Dec 2026) | States that its argument "combines a covolume comparison inspired by Alpöge's construction for RH and Dirichlet GRH with OpenAI's adelic comparison and spectral geometry of tensors" | Abstract only |
+
+This is the first paper found, by an author outside the original release, that takes the adelic comparison theorem as an input.

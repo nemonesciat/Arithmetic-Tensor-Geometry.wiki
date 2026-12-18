@@ -47,6 +47,8 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 17 Dec 2026 | Volume I review draft 0.55; licences added (CC BY 4.0 for text, MIT for code); Volume II reaches chapter 23 in reader draft 0.23a. Wiki opened. | repository log |
 | 17 Dec 2026 | Volume II reader draft 0.57: chapters 24–57 added in one commit, including the first statement in the book of the adelic comparison theorem (ch. 31) and of the two-error bound in full (ch. 47). | repository log |
 | 17 Dec 2026 | Drafts 0.57a and 0.57b correct Chapter 54 and connect Chapters 31 and 46. A research note (issue 23) proves a two-sided volume identity, a complementary capacity formula and exact local capacities for two formats. Draft 0.75a adds Parts VII and VIII (Chapters 58–75), including a product formula for the capacity of a binary cube (Results 75.1 and 75.2). | repository log; issue 23 |
+| 14–15 Dec 2026 | Baiying Liu posts an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions that uses the adelic comparison theorem as an input (arXiv 2612.21460). | [[Literature watch]], 18 Dec |
+| 18 Dec 2026 | First literature-watch entry; research ledger started. No new release in the source repository since 15 Dec. | [[Literature watch]] |
 
 ## Not on this timeline
 

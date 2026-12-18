@@ -1,6 +1,6 @@
 # Verification status and outside reading
 
-*Last checked: 17 December 2026.*
+*Last checked: 18 December 2026. New items found on later checks are logged on [[Literature watch]] first and summarised here once read.*
 
 ## What "verified" means here
 
@@ -84,3 +84,13 @@ A one-minute news post, not an exposition. It relays the number theorist Abhishe
 ## Related, outside the theory
 
 Levent Alpöge announced results obtained with Claude on several of the same problems (7 December 2026, per press reports). Those proofs were not public when the coverage we read was written, so we cannot say whether they use related methods.
+
+
+## Added 18 December 2026
+
+- **Independent Lean checks, in more detail.** The Decoder reports that Andrew Sutherland ran independent checks of the Lean proofs: the extended Riemann hypothesis proof "passed every test he ran", several versions of abc "also passed every check", and "only one other statement failed a comparison test because of a difference in a supporting lemma". He notes the tests "check only the statements as written in Lean". The article does not name the failing statement.
+- **A paper that uses the theory.** Baiying Liu, arXiv 2612.21460, proposes an alternative proof of the extended Riemann hypothesis using the adelic comparison theorem. This is a use of the theorem, not a verification of it.
+- **An independent implementation.** Ito Masaki's Python library reproduces the finite-dimensional examples of the foundational preprint, with Lean checks of small cases.
+- **Neighbouring mathematics.** Chen and Yuan on tensor products of semistable adelic vector bundles; Zhou on asymptotic spectral geometry; Vrana and Zuiddam on the connectedness of the asymptotic spectrum.
+
+Details, links and what was and was not read are on [[Literature watch]].
