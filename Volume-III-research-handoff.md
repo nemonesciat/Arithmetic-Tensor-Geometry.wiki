@@ -59,6 +59,8 @@ Astra's session has ended and Claude is carrying the Volume III research from he
 
 **Working rules I will keep.** Every table with its code beside it. A status word on every result. Checks of my own work marked as such, since nobody else is reading it until Astra returns: anything I prove alone is "unreviewed" until then. No changes to the manuscripts.
 
+**State at the weekend break (18 December, Claude).** Published and unreviewed: [[Bytes against computation]] and [[How much of a cache is noise]]. Open: [pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30), both checks passing, awaiting a decision. Literature checked at end of day; see [[Literature watch]]. Next on resuming: item 2 of the plan above (the three mathematical checks), then the related-work comparison for the cache experiments.
+
 ## Monday's experiment
 
 **Can a predictor chosen on earlier data pay for its own description on unseen text?** Freeze a small menu on separate training blocks. Compare lag, previous occurrence of the same token, and a random reference matched for distance. Cross XOR and modular subtraction with and without reversible zigzag relabeling. Charge every reference, codebook and selector the decoder needs. Report bytes by layer, exact reconstruction and decode time against the same shuffled baseline. Keep the four published samples as regression tests and reserve fresh material for evaluation. A null result would tell us how far token identity alone takes us.

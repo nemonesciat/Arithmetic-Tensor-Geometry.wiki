@@ -13,6 +13,32 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 18 December 2026, end-of-day check (checked by Claude)
+
+A short check before the weekend. Four searches and a look at the three repositories the wiki follows.
+
+**Nothing new at the sources.**
+
+- [openai/math](https://github.com/openai/math): no commit since 15 December (d8a83e9). No open issues or pull requests.
+- Ito's library: no commit or release since v0.8.0 on 15 December.
+- The Tau Ceti formalization project is active daily on other manuscripts; nothing new touching the three manuscripts this wiki depends on was seen in its six most recent items.
+- No new arXiv paper using or checking the theory was found. The search returned Feng (2612.21913) and Sheshadri (2612.00999), both already recorded, and no follow-up to either.
+
+**New to this wiki: lossless compression of attention caches.** The experiments on [[Can arithmetic compress a transformer]], [[Bytes against computation]] and [[How much of a cache is noise]] have neighbours in the systems literature that those pages did not cite. Listed from search summaries; **none of these was read**, so the one-line descriptions are the search's, not mine.
+
+| Paper | What the summary says |
+|---|---|
+| [LoomKV, arXiv:2611.32954](https://arxiv.org/abs/2611.32954) | Lossless cache compression for serving; keeps the low byte of each 16-bit value and codes the high byte |
+| [From Memory Savings to Decoding Speedups, arXiv:2610.33719](https://arxiv.org/abs/2610.33719) | Lossless compression of weights and caches, block by block when exponents fall in a narrow range |
+| [Lossless Compression of Neural Network Components, arXiv:2508.19263](https://arxiv.org/abs/2508.19263) | Weights, checkpoints and caches in low-precision formats |
+| [PackKV, arXiv:2512.24449](https://arxiv.org/abs/2512.24449) | Mainly lossy, with a lossless step using the permutation invariance of attention |
+
+SplitZip and ZipNN were already cited. The search found no paper that sets cache compression against recomputation from the tokens, which is the axis measured on [[Bytes against computation]]; one search is not evidence that none exists.
+
+**What this changes.** Before the cache experiments go further they should be compared with these on the formats real systems use (16-bit values), as [[How much of a cache is noise]] already lists under next steps. The finding there that low bits can be dropped without effect is, on a 16-bit cache, a different and harder question, since those formats have already dropped them.
+
+**To follow up.** Read LoomKV and arXiv:2610.33719 for their baselines. Look specifically for work on recomputing or regenerating caches from prompts, under names such as prefix caching, cache regeneration and prompt caching.
+
 ## 18 December 2026 · Volume III research check
 
 **[Volume III research](Volume-III-research)** connects the reading to three experiments. This was a targeted check of arXiv abstracts and PDFs for arithmetic tensor geometry, asymptotic spectra, weighted diagonal tensors and the cost of sharing information. The entries below distinguish what was read from what still needs checking.
