@@ -14,7 +14,8 @@ Which edition contains what, and what has been corrected. When citing the book, 
 | Volume II, reader draft 0.23a | 17 Dec 2026 | Chapters 1–23, 476 pages | superseded |
 | Volume II, reader draft 0.57 | 17 Dec 2026 | Chapters 1–57 and two interludes, 1,167 pages | superseded |
 | Volume II, reader drafts 0.57a and 0.57b | 17 Dec 2026 | Connects Chapters 31 and 46; corrects Chapter 54; names the two five-lamp examples; adds text tables, chapter numbers on page references, glossary and prerequisite entries for Chapters 24–57 | superseded |
-| Volume II, reader draft 0.75a | 17 Dec 2026 | Current. Chapters 1–75. Adds Part VII (Chapters 58–66, measurement by evaluation) and Part VIII (Chapters 67–75, heights, entropy, complementary capacity and local costs), with numbered results and unsolved problems | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
+| Volume II, reader draft 0.75a | 17 Dec 2026 | Superseded. Chapters 1–75. Adds Part VII (Chapters 58–66, measurement by evaluation) and Part VIII (Chapters 67–75, heights, entropy, complementary capacity and local costs), with numbered results and unsolved problems | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
+| Volume II, reader draft 0.97a | 17 Dec 2026 | Current. Chapters 1–97, about 1,640 pages. Adds Part IX (Chapters 76–85, the geometry of compression) and Part X (Chapters 86–97, the arithmetic of interference), a companion note to Chapter 31 on the adelic comparison theorem, four workshop supplements, a note on graph volume, and a two-volume audit of open questions | [PDF](/blob/main/volume-ii/Volume-II.pdf), [AUDIT.md](/blob/main/AUDIT.md) |
 
 **Page numbers move between editions.** Draft 0.53 has 865 pages and 0.55 has 868; a page reference is only good for the draft it names.
 
@@ -87,3 +88,17 @@ What was done, so a reader knows how far to trust the entries above.
 | Volume II ch. 58, "A message with three entries" | "If the third lamp were dark ... the answer would be 82": with the third lamp dark the report is 32; 82 is the straight-line prediction from the first two reports | Open, [issue 24](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/24) |
 
 - **Not done.** The new Python modules were not run beyond what the check script runs; the PDF was not viewed; Chapters 24–57 were not re-read in full.
+
+## Editorial review of draft 0.97a (18 December 2026)
+
+Written by Claude. The full report is [issue 25](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/25).
+
+- **Run.** `check.py`, `audit_checks.py`, `compression_checks.py` and `interference_checks.py` in Volume II, and `tools/check.py` and `tools/audit.py` at the root, all pass on commit d93a5c1.
+- **Read in full.** Chapters 76–97, with every calculation, table, problem and printed solution reworked by hand. Also the companion to Chapter 31, the four workshop supplements and the graph-volume note, with every formula rederived.
+- **Read by diff.** Chapter 31. Chapters 1–30 and 32–75 are unchanged since draft 0.75a and were not re-read; a script compared their structure.
+- **Not done.** The PDF was not opened. The proofs of the main results were followed step by step, not attacked.
+- **Result.** No mathematical or arithmetic error found in the 22 new chapters or the three notes. The Chapter 58 sentence from the last review is still in the text, as are the other four points of issue 24.
+- **Main editorial findings.** The chapter format has drifted (Part X chapters average 1,200 words and 1.5 figures against 4,000 and 14 in Part I, and have no numbered results). "Unsolved" labels exercises that have answers. New, classical and quoted results are not tagged uniformly. The companion notes hold results that belong in the printed text. Part X is the return to Volume I's analytic thread and sits between two statements of the same closing question.
+- **One addition.** The leading constant that Chapter 91 leaves undetermined is 12/π², from the chapter's own exact formula.
+
+**The wiki's reference pages stop at Chapter 75.** [[Notation by chapter]], [[Results in Volume II]], [[Running examples]], [[Teaching units]], [[Classical names]] and the hand table in [[Prerequisites map]] have not been extended to Parts IX and X.

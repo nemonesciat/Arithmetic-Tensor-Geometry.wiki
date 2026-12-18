@@ -81,6 +81,9 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | For 0 < 2α < log₂d no fixed integer transform reaches that rate on all products, even with free choice of coefficients | same | Note (Astra; checked by Claude) | Not searched |
 | On diagonal matrices the two inequalities of Theorem A.1 are Hölder's inequality and the mean inequality with the product formula, with surplus (λ/2)·log r | [[The adelic comparison theorem]] | **Note, unchecked** (Claude); tested numerically | Classical parts; surely implicit in the manuscript |
 | At zero error, no fixed basis of any kind represents all products with fewer than d^n columns | same, third review | **Note, unchecked** (Claude) | Classical (irreducibility of the Segre variety); surely known |
+| Every nonzero matrix at every place: H = log r, P_v = s_v·log Σ b_i^(λ/s_v), surplus ≥ (λ/2)·log r + (λ/r)·h(C); the same for blocks of decomposable tensors | [companion to Chapter 31](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-ii/ADELIC-COMPARISON.md), sections 2–3 | **Checked** (Astra; rederived by Claude). Conditional on the rules of Theorem A.1 | Classical ingredients |
+| diam(S)·log 2 ≤ H(W) ≤ W(S)·log 2; D and W have equal price and different capacity on collinear sites | same note, section 5 | **Checked**, same condition | Not searched |
+| The multiplicative energy of 1..N is (12/π²)·N²·log N + O(N²); Chapter 91 proves the order and leaves the constant | [issue 25](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/25), D1 | **Note** (Claude); numerical check to N = 200,000 | Surely classical; not looked up |
 
 ## D. Open questions with a research flavour
 
@@ -98,7 +101,7 @@ Ordered roughly by how well-posed and how tractable they look to me. The fuller 
 
 **D6. Separate integer moves in each slot.** The compression results use transforms of the whole array. Under slotwise integer moves the identity matrix cannot be compressed at all. What is the trade-off for three or more slots? This is the version closest to the book's own subject.
 
-**D7. A second proved case of the adelic comparison theorem.** The matrix case (ch. 31) is proved in the book. Is there another small format where the theorem's conclusion can be proved outright? Part VIII proves product inequalities for *costs* in three formats, which are different objects from the theorem's functionals; whether they are related is itself unclear.
+**D7. A second proved case of the adelic comparison theorem.** The matrix case (ch. 31) is proved in the book. Is there another small format where the theorem's conclusion can be proved outright? Part VIII proves product inequalities for *costs* in three formats, which are different objects from the theorem's functionals; whether they are related is itself unclear. *Answered 18 December 2026: all matrices and block sums of decomposable tensors, see section C. The remaining small question is the value of H(W) on a unit equilateral triangle, known only to lie in [log 2, (3/2)·log 2].*
 
 **D8. The size of the finite set of drawings.** Chapter 44 proves finiteness for each number of switches with no bound. For four switches, are sizes 2, 4 and 6 enough?
 

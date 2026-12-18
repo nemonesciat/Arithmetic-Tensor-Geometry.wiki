@@ -94,6 +94,12 @@ These come from reading chapters far apart side by side.
 - **Does the planar price see capacity?** The measurements H of chapters 31 and 46 are monotone under all restrictions; capacity is invariant only under determinant-one moves. D and W have the same cut ranks and different capacities (2 and 0). Is there any inequality between a tensor's capacity and its prices, or are the two theories independent? The last paragraph of chapter 32 raises the contrast and leaves it.
 - **Why six, twice?** The capacity of the first five-lamp example is 6, and the second needs 6 copies and has capacity 6/∛2. I looked for a reason and found none; the first six is 2H and the second is a least common multiple of denominators. A sentence in the book saying it is a coincidence would save other readers the search.
 
+## Added after the review of draft 0.97a
+
+- **The price of W on a triangle.** For the three-lamp tensor W with legs at the corners of a unit equilateral triangle, the geometric functional of the adelic comparison theorem satisfies log 2 ≤ H(W) ≤ (3/2)·log 2. The value is not known, and it is not known whether it depends on the choice of minimal functional. Source: the companion to Chapter 31, section 5. See [[The adelic comparison theorem]].
+- **Free supports at large conditioning, and slotwise rates.** Result 85.2 settles the coefficient rate for whole-array integer changes of basis on powers of one list. The book's audit lists two questions it does not settle: arbitrary families of inputs at a large conditioning budget, and the rate when each slot must be changed separately.
+- **The cheapest listening window.** Chapter 93 proves the fourth mean of a shelf through N is reached with listening time N³ and fails with time N^(3/2) starting from zero. The threshold between them, and what happens on a window away from zero, are left open.
+
 ## How to use this page
 
 If you settle one of these, or find it in the literature, edit the entry: say what is true, where it is shown, and move it out of the open list. If you are writing the next draft, entries 4, 8 and 13 are the ones a student is most likely to ask about in class.

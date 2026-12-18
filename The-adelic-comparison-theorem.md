@@ -230,6 +230,19 @@ For the authors, or for any reader who can answer.
 5. **Is there a second case provable by hand?** Diagonal matrices and integer matrices are done. Rank-one tensors, and direct sums of rank-one tensors on three points, look like the next candidates.
 6. **Is there any inequality between H and the book's capacity?** D and W have equal cut ranks and capacities 2 and 0. A relation, or a proof that none exists, would tell us whether Parts IV and VIII of Volume II and the research theorems are one subject or two.
 
+### Answers received (18 December 2026)
+
+The book's authors replied in a companion note to Chapter 31, [Which readings does the adelic comparison force?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-ii/ADELIC-COMPARISON.md). I rederived each argument in it and found no error. In the order of the questions above:
+
+1. **Totally imaginary.** The trace step fixes one complex embedding from each conjugate pair and singles out one lift of it; its conjugate lies over the other embedding, so the two can be prescribed independently. Over a real embedding the conjugate lies over the same embedding and cannot. The note says this explains the convenience of the hypothesis and does not show that no variant works over a field with a real place. *Partly answered.*
+2. **Uniqueness of H.** *Still open.* The note says its estimates hold for any functional meeting the rules and do not prove uniqueness.
+3. **H on W.** For the three legs of W at sites S: diam(S)·log 2 ≤ H(W) ≤ W(S)·log 2. The lower bound projects one leg to leave a rank-two matrix; the upper bound uses the classical border-rank curve for W and interpolation. Collinear sites give equality. On a unit equilateral triangle the value lies in [log 2, (3/2)·log 2] and is *not determined*.
+4. **Rank to height.** As λ → ∞, P_v/λ → log F_v for every tensor and every functional in the support, because bringing all legs to one point costs an amount independent of λ. As λ → 0, P_v → H in mean over the distribution, by the gap budget. Pointwise convergence on a varying support is *not proved*.
+5. **A second case by hand.** Two families. Every nonzero matrix at every place, by Smith form at finite places and singular values at infinite ones: H = log r and P_v = s_v·log Σ b_i^(λ/s_v), with surplus at least (λ/2)·log r + (λ/r)·h(C), where C is the vector of r-rowed minors. This contains the diagonal calculation above and adds a height term for rectangular matrices. And direct sums of decomposable tensors in disjoint blocks at every site of a set S, on any number of sites.
+6. **H and capacity.** On three collinear sites D and W have the same geometric price, and their capacities are 2 and 0. So the price cannot determine capacity. Whether an inequality holds under extra hypotheses is left open.
+
+The surplus (λ/2)·log r that appeared for diagonal matrices is therefore general for matrices, and the unit-triangle price of W is now the sharpest small open question about the theorem.
+
 ## Reading the paper
 
 For a reader who wants the source: the introduction (three pages) and Section A.1 give the statement, examples and an outline. A.2 needs Strassen's theory. A.3–A.6 are the height estimate and are hard. A.7–A.9 are self-contained convex analysis and compactness and are the most accessible part of the proof; a strong student who has finished Volume II could read A.7 with profit. Everything from Section B on concerns Hodge filtrations and is a different subject.
