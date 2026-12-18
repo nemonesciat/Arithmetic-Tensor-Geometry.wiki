@@ -130,6 +130,8 @@ Converting Q back to T has its own rate and constant. The product of the two rat
 
 The missing step in the formal proof is a statement about one binomial law: the mass of a window of width ε√n about the mean, to leading order, and the size of the largest atom. This is the local form of the de Moivre–Laplace theorem. Proving it once in Lean, from Stirling's formula, would serve this project and would be worth offering to the library.
 
+**Compression follow-up · [[What the decoder already knows]]** separates how much information is missing from the cost of conveying it through a linear map.
+
 ## Suggested order
 
 Originally: directions 1 and 2 first. Both are now done. Next I would take 8 (the price of a digit), because it is the honest notion of approximation here and should be quick to compute; then 3, which gives Part III its theory; then 5. Direction 12 runs alongside 6.

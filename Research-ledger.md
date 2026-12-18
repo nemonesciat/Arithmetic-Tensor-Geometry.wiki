@@ -70,6 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
+| Side information for a fixed observation, target-only labels and minimum linear message size over prime-power rings | [[What the decoder already knows]] | Working arguments for review, especially the simultaneous lift in §5 | Classical zero-error graph coding, group entropy and Smith reduction. Priority of optimization unknown |
 | Exact width, standalone residual digits and conditional message digits at finite precision | [[How many coordinates must travel separately]] | Working proofs for independent review, including a half-budget asymptotic | Smith counts and finite linear images. Priority unknown |
 | First surviving term for flat peaks on matching grids | [[When the quadratic term disappears]] | Working proof, including exclusion of distant thresholds | Fourier inversion and Hermite polynomials. Priority unknown |
 | Cumulative lattice quotient correction on arbitrary grids, with separate flat-peak analysis | [[What the third and fourth derivatives remember]] | Working argument for independent review, especially §6 | Fourier inversion and local cumulant expansion. Priority unknown |

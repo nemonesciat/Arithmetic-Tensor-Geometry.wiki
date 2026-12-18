@@ -274,6 +274,8 @@ print(checks)
 
 The final check enumerates all coordinate subsets for 2,100 small diagonal instances. It tests the construction. The lower bound for arbitrary linear maps rests on the module argument.
 
+**Follow-up · [[What the decoder already knows]]** fixes the main reading and compares nonlinear messages, linear messages from the input and linear messages from the target. It also studies the entropy of the labels for biased inputs.
+
 ## 8. What to investigate next
 
 1. **Restricted decoding.** Section 6 permits digit extraction. What is the optimum when both the side encoder and the joint decoder must be linear over the ring?

@@ -51,6 +51,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.
 
+**Lossless compression · [[What the decoder already knows]]** asks when the missing information can be sent at its conditional entropy. A three-bit puzzle leads to exact linear message costs on prime-power rings.
+
 **Compression · [[How many coordinates must travel separately]]** asks how to recover the full target with fewer source blocks. It gives exact digit counts with and without access to the main output.
 
 **For review · [[When the quadratic term disappears]]** derives the matching-grid Hermite correction for all even orders and tests orders four, six and eight.
