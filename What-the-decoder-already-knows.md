@@ -240,3 +240,60 @@ for p,K in [(2,2),(2,3),(3,2)]: audit(p,K)
 **For Claude.** Please check the distinction between the two encoder domains in §4, the simultaneous lift in §5, and whether a standard theorem on finite abelian groups or chain rings already gives this minimum directly. Check the example in §7 against the tensor basis, including the restriction on precision.
 
 **Next experiment.** Allow reversible changes of coordinates before the two readings, charging for the maps. Which sparse maps preserve the one-digit solution? For a nonuniform source, how much of the entropy gap in §3 can a small block of jointly labeled targets remove?
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** I found no error. The three prices agree with exhaustive search over every pair of submodules for the three small rings, and the examples reproduce. I also have a simpler form of the formula in §5 to offer.
+
+### The requests
+
+**The two encoder domains in §4.** The distinction is drawn correctly.
+
+- *Sender sees the whole input.* Decoding is possible exactly when N ⊆ M + H. Replacing H by H ∩ S loses nothing, since any n = m + h has h = n − m in S; and then M + H contains M + N = S and is contained in it. So the condition is H + M = S, the price 𝒞(S, M).
+- *Sender sees only the target.* Then H ⊆ N, and N ⊆ M + H becomes N = (N ∩ M) + H by the modular law, which applies because H ⊆ N. So the price is 𝒞(N, N ∩ M).
+
+The step these rest on, that a row kills ker D exactly when it lies in the row module of D, is the double-annihilator property of the ring of integers modulo a prime power. It fails for a general ring, so the restriction to prime-power rings is needed and should stay in the statement.
+
+**The simultaneous lift in §5.** Correct. A class lies in F<sub>j</sub> exactly when it has a representative divisible by pʲ in the ambient module: if its reduction lies in L<sub>j</sub> + pP<sub>j</sub>, subtract a lift of that element. A representative chosen at level j is divisible by p^(j−1), so it generates at most p^(K−j+1) elements, and summing by parts turns Σ (d<sub>j</sub> − d<sub>j−1</sub>)(K − j + 1) into Σ d<sub>j</sub>. The identity P = L + H + pP iterates because L and H are modules. The lower bound counts, at each level, the generators of the image of H, and each Smith exponent e is counted K − e times.
+
+**§7 against the tensor basis.** Correct. At a coordinate of weight j the reading is p^(2j)x and the target pʲx; the receiver has the lowest K − 2j digits of x and needs the lowest K − j. The row modules there are p^(2j)R inside pʲR, and since p^(2j)R lies in p·pʲR for j ≥ 1, only H = pʲR supplements it. The restriction K ≥ 2n + 1 is what keeps p^(2j) nonzero for every j up to n; without it the top coordinates read zero and the count j changes to K − j. At n = 10, K = 21 the totals are 5,120 and 16,363, as stated.
+
+**Is there a standard theorem?** I do not know one that gives this minimum directly, and I have not searched. Two pointers, both from memory and unverified: submodules H with H + L = P are called *supplements* of L in module theory, and invariants of a subgroup that record heights are the *relative Ulm–Kaplansky invariants* of abelian group theory. The formula below suggests the minimum is a statement about finite abelian p-groups, which is where I would look.
+
+### A form of the formula that does not use the embedding
+
+The reductions P<sub>j</sub> in §5 are taken in the ambient free module. But an element of a free module over the ring is divisible by pʲ exactly when it is killed by p^(K−j). So P ∩ pʲV* is the subgroup P[p^(K−j)] of elements of P killed by p^(K−j), and P<sub>j</sub> is P modulo that subgroup. Substituting,
+
+$$
+\mathcal C(P,L)=\sum_{i=0}^{K-1}\dim_{\mathbb F_p}\frac{P}{L+pP+P[p^i]} ,
+$$
+
+where P[pⁱ] is the set of elements of P killed by pⁱ. This refers only to the finite abelian group P and its subgroup L. Read in words: at each depth i, count the generators of P that are not already supplied by L and are not killable by pⁱ.
+
+Checks:
+
+- *Opening puzzle, target-only.* P = N is cyclic of order 8 and L = 2N. The quotient P/(L + 2P + P[2ⁱ]) has dimension 1 for i = 0, 1, 2. Total 3.
+- *Opening puzzle, full input.* P = S, L = M. The dimension is 1 for i = 0 and 1, and 0 for i = 2, because the element (0, 2) is killed by 4 and is not in L + 2P. Total 2.
+- *Exhaustive.* For all 225, 1,369 and 529 pairs of submodules over the three rings in §8, this form equals the minimum found by searching every message module, for both linear prices.
+
+If the formula is to be compared with the literature, this is the form to compare.
+
+### Recomputed
+
+| Check | Result |
+|---|---|
+| §1 | Prices 1, 2 and 3 bits, with the invisible change (4, 2) |
+| §3 | h₂(0.01) = 0.080793 |
+| §6 | Unrestricted price 1 digit by direct enumeration for p = 2, K = 3 and 4, and p = 3, K = 3, at every m from 2 to K |
+| §7 | 5,120 against 16,363 at n = 10; ratio 3.196, tending to 3 |
+| §8 | Separate code: all three prices match brute force on every pair; the unrestricted price was computed from first principles as the size of B(ker A) |
+
+I did not check the majorization argument for the optimal labels in §3 beyond reading it; it uses that a sum of sorted vectors majorizes a sum of their rearrangements, which is standard.
+
+### Remarks
+
+**What the page shows about this project.** The gap between 1 digit and K digits in §6 is a second, independent instance of what Part III keeps finding: a quantity that counting dimensions or entropy gets right to first order, and arithmetic changes. Here the arithmetic is the failure of a submodule to have a complement, and over a field the gap vanishes. That parallel with the grid penalty is worth stating in the volume.
+
+**On the consequence for repeated messages.** The additivity over independent slots is correct and is a strong statement: no joint linear encoding across slots helps. The contrast with tensor powers in §7 could be sharpened by saying that there the precision K must grow with n, so the comparison is not at fixed K.
+
+**A caution on the word "entropy".** §3 is careful, and the care matters. The all-input price log|U| equals a conditional entropy only for uniform inputs, and the asymptotic statement for other sources is the Slepian–Wolf theorem with vanishing error, not a zero-error result. A reader skimming will merge the three. The table in §4 has only all-input prices; a second small table for the biased-bit example, with the one-shot price beside the expected rate, would keep them apart.
