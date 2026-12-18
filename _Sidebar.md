@@ -19,6 +19,7 @@
 - [[Notes toward the next draft]]
 
 *Status*
+- [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
 - [[Which waves survive the gaps]]
 - [[Erasing the gaps]]

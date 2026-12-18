@@ -11,6 +11,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 The mobile editions keep the same pages with narrower margins. Cite a passage by volume and section, for example II §67.8. The [page map](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/review/Page-Map.csv) connects the earlier reader drafts [0.55a](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/First-Course.pdf) and [0.99](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-ii/Volume-II.pdf) to the current editions.
 
+**For mathematical review · [[A sharp block count for two diagonal matrices]]**. A self-contained proof and exact checks for the leading coefficient in Sheshadri’s two-matrix example.
+
 **[[Volume III research]]** · Can two tasks have identical exponential prices but different costs at every large power? Start with [[What the rate forgets]].
 
 Both volumes are published in the repository under CC BY 4.0. Earlier Volume II notes refer to reader draft 0.99. That draft has been reviewed chapter by chapter by a second model ([[Editions and corrections]] says exactly what was and was not checked) and by nobody outside the project. Its notes mark each result as classical, derived, quoted, or an unrefereed project argument.

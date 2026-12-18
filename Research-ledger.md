@@ -70,6 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
+| Sharp block-count coefficient for Sheshadri’s Example 2.22 with a common diagonal factor | [[A sharp block count for two diagonal matrices]] | Standalone binomial proof for review, consolidating the parity results below | Pair and exponential rate due to Sheshadri. Priority of coefficient and optimization unsettled |
 | Fourier criterion for eliminating grid penalties at arbitrary spacings | [[Which waves survive the gaps]] | Working proof for review. Residual gcd formula and finite-menu criterion | Classical Fourier inversion, diagonal local limit estimates. Priority of application unknown |
 | Sharp leading cost under sublinear added Fisher information for T, Q | [[Erasing the gaps]] | Working proof for review. Fixed-factor obstruction, growing construction and counterexample to parity bias alone | Uses both diagonal local limit arguments. Priority unknown |
 | Optimal fixed two-entry gap for the diagonal pair T, Q. Once versus every repetition | [[The speed of a price]] | Working corollary of the leading constant proof. Reviewed by Claude on 18 December: results correct, one citation in §6 to repair | Classical Fisher geometry and sufficiency. Priority of the application unknown |

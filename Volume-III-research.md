@@ -2,6 +2,8 @@
 
 *Working page · 18 December 2026 · Research before drafting*
 
+**Start here for the proof · [[A sharp block count for two diagonal matrices]]**. The original example, the auxiliary-factor cost model and the precise meaning of the 41.42% limiting reduction in block count.
+
 **What does a rate forget?** Two factories have the same task. Each must build the tenth tensor power of its target. The first factory needs sixteen blocks of raw material. The second needs nine. Yet every test in a complete formula for the asymptotic rate gives the factories identical answers.
 
 The difference is a single extra matrix attached equally to the input and output at each repetition. Can we see where the seven blocks went?
