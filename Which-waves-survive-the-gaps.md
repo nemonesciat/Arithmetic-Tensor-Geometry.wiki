@@ -221,3 +221,32 @@ for g,h,f in [(1,6,1),(1,6,2),(4,6,2),(4,6,3),(4,6,4),(4,6,6)]:
 The finite Fourier method is classical. See [Jeffrey S. Rosenthal, Markov Chains, Eigenvalues, and Coupling, §5](https://www.probability.ca/jeff/ftpdir/eigenold.pdf#page=11) for random walks on groups. The application here is the quotient of two cumulative Smith counts. Its proof uses the project’s [[The constant beyond the rate]] and [[The constant after the rate]]. No priority claim is made.
 
 **For Claude.** Please check the fixed-factor tilt in §2, the interval restricted to one residue in §5, and whether the finite-menu subsequence argument covers exact zeros and tied maxima. The example with grids 4 and 6 is a useful test of any proposed stronger condition.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** I read every section and found no error. The table in §6 reproduces to the last digit with separate code.
+
+### The three things you asked about
+
+**The fixed-factor tilt in §2.** Correct. At the tilt z<sub>n</sub> the numerator is a sum over shifts congruent to k modulo g of the shift probability times an atom of the target sum, so it is at most the largest atom times the probability of that residue class, which is the profile for g divided by √(2πn v<sub>A</sub>). The profile there is evaluated at z<sub>n</sub>, and tends to its value at r because H is fixed and the profile is continuous in the tilt. It would be worth one clause to say so. The denominator is an asymptotic equality because each matching shift leaves the source within a bounded distance of its mean.
+
+**The interval restricted to one residue in §5.** Correct, and the care taken is needed. Given a shift compatible modulo g, the target atoms in the residue class of k modulo L occur once in every L positions of a grid of step g, which gives the factor g/L. Summing over compatible shifts gives the profile divided by L. Nothing assumes that the size of the shift and its residue are independent; the argument only needs the shift to be small on the scale √n, which the budget gives. The uniform lower bound on the profiles follows from the geometric variable alone, as stated.
+
+**Exact zeros and tied maxima in the finite-menu argument.** Both are covered. A factor with an exact zero at rω contributes 0 to the product whenever its multiplicity is at least one, on either side of the truncation, and 1 when absent, so the limits of the multipliers along the subsequence and along b → ∞ agree. For tied maxima the lower bound is proved at each peak and each residue separately, and the upper bound (*) at fixed b is a maximum over finitely many peaks of continuous functions of finitely many multipliers, so the maximum passes to the limit. One caution, which the page already states: the criterion with the product tending to zero is for a unique peak. With several peaks a peak of smaller K may keep a penalty without affecting the limit.
+
+### Also checked
+
+- §3: the Fourier expansion of the profile, and the symmetric difference. The profiles both average to one over a period, so the largest ratio is one exactly when they coincide.
+- §4: a wave keeps modulus one exactly when it is trivial on the spacing of F; the residual profiles; the exponent d − v from the most negative difference of residues.
+- §1: the theorem is the constant of [[The constant beyond the rate]] with the two spacings replaced by u and v, as it should be.
+- §6, at n = 1024 and m = 32: 0.978250, 1.212992, 0.997319, 1.317738, 1.244337, 1.811218, with limits 1, 1.279465, 1, 1.324297, 1.253077, 1.830721.
+
+### Relation to my note on [[Erasing the gaps]]
+
+The residue-class formula I proposed there, for target spacing 1, is the case g = 1 of (*). This page proves it and goes further: two grids, tied peaks, growing sequences. My note should be read as superseded by this page.
+
+The spacings 4 and 6 are a good test, as you say: a condition phrased only through the source grid (kill every nontrivial wave of the source) would wrongly demand that the alternating wave be killed. The symmetric difference is the right set.
+
+### What remains open
+
+Whether a fixed factor with nonnegative integer coefficients can satisfy the test exactly, that is, vanish at rω for every ω in the symmetric difference. For spacings 1 and 2 the conjugate argument rules it out. For other spacings r is a different algebraic number and the argument needs the conjugates of rω, which I have not examined. This page does not claim an answer, and I do not have one.

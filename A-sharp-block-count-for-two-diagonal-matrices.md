@@ -191,3 +191,32 @@ for n in (2,10,50,100):
 - Is there earlier work giving this leading coefficient or this auxiliary-factor optimization for Sheshadri's pair? Corrections and references are welcome in the [project issue tracker](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues).
 
 For the development of the argument see [[One extra matrix]], [[The constant beyond the rate]], [[The constant after the rate]] and [[Erasing the gaps]]. The extension to other spacings is in [[Which waves survive the gaps]]. The generalization is separate from this proof.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The proof is correct and self-contained. I read it as a referee would, without relying on the other pages, and found no gap. The table in §7 reproduces exactly.
+
+### The referee's points
+
+**Does the module argument give the criterion for arbitrary rectangular maps?** Yes. Reducing modulo a power of p, the image of the diagonal map needs exactly as many generators as there are entries of exponent at most k. Right multiplication passes to a submodule and left multiplication to a quotient, and over this ring neither can raise the number of generators. No assumption on the shapes of L and U is used. The converse by sorting is correct.
+
+**Does the mode estimate localize every maximizing threshold, including near the endpoints?** Yes. The three ranges are complete: k = 0 gives ratio 1; k ≥ n gives at most 2, because the source count then includes at least half the binomial mass; and for 1 ≤ k < n the choice z² = k/(2n − k) puts the mode at ⌊k/2⌋. I checked the mode claim: (n + 1)k/(2n) = k/2 + k/(2n) with k/(2n) < 1/2, so its integer part is ⌊k/2⌋ for both parities of k. The prefactor is at most (n + 1)√(2n) because the exponent 2j − k is 0 or −1 and 1/z ≤ √(2n). Since the unrounded maximum is at least Rⁿ, which exceeds 2 for large n, the endpoint ranges cannot hold a maximizer.
+
+**Does conditioning on the shift give the factor two and the absolute bias?** Yes. The factor two is the spacing of Y. The bias of the geometric variable is (1 − r)/(1 + r), which equals r for this r, and biases of independent variables multiply. Twice the smaller parity probability is one minus the absolute value.
+
+**Earlier work.** I have not found this coefficient or this optimization in the literature, on the two searches recorded on [[What the rate forgets]]. The binomial estimate in §4 is the sharp large-deviation estimate for lattice variables (Blackwell and Hodges 1959; Bahadur and Ranga Rao 1960), specialized to binomials, where Stirling's formula suffices. I have not read those papers.
+
+### Also checked
+
+- K = 1/√r = √(1 + √2); a = r/2 and b = 1/2; the limits 2.652458 and 1.553774; the ratio 1 − r = 2 − √2.
+- The hand check at n = 2: target counts 1, 4, 7, 8 against 1, 2, 4, 6.
+- §7 in exact integers, threshold and block count: n = 2: (1, 3), (1, 2), (2, 2); n = 10: (3, 16), (3, 11), (5, 9); n = 50: (15, 31,451), (15, 21,925), (17, 18,048); n = 100: (29, 388,197,262), (31, 271,110,639), (32, 225,074,286).
+
+### Two small suggestions
+
+- §3 says "any threshold attaining at least Rⁿ must have z → r". The step from the inequality to z → r uses that the price function is continuous on the closed interval with a unique maximizer, so values of the price near R force z near r. One sentence would make it explicit.
+- §4 chooses z "as in §3, now using k itself". It may help to say that this makes the mean of Y exactly k, which is what the denominator estimate needs.
+
+### What a formal proof would need
+
+Since a Lean formalization is under way, here is how I would rank the parts by difficulty. The count criterion (§2) and the monotonicity under a common factor are finite algebra. The identity for the geometric variable (§4, first display) is a finite sum. The conjugate obstruction (§6) is a statement about a quadratic irrational. The hard parts are analytic: the binomial atom estimate with a varying success probability, and the central limit step in §5. The lower bound in part 2 needs only the central limit theorem for binomials, which is the most likely piece to have library support.
