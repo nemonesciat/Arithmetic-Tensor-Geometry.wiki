@@ -1,6 +1,6 @@
 # Classical names for the book's vocabulary
 
-*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; the last two tables were added the same day.*
+*Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; the tables for chapters 58–75 were added the same day and those for chapters 76–97 on 18 December.*
 
 The book builds its mathematics from lamps, switches, wires, chairs, rooms and visitors, and mostly avoids the standard names. That works while reading it. It stops working the moment a student opens one of the papers the chapter notes cite, because none of those words appear there. This page gives, for each of the book's terms, the name a textbook or paper would use, so that a chapter can be followed by further reading.
 
@@ -229,3 +229,60 @@ See also [[Terminology across sources]], which compares the book with the 2026 m
 | white and ochre | forms f and p·f(x, y/p): same discriminant, different class of represented values | the Hilbert symbol separates them; my gloss |
 | the conservation law | a product formula over all places; an adelic formulation | |
 | a ticket with more than one address | the method of types; the asymptotic equipartition property | book's notes, ch. 75 |
+
+## Compression (chapters 76–85)
+
+| The book says | The literature says | Notes |
+|---|---|---|
+| drawer, address | coordinate, index | |
+| share | squared amplitude; the probability x_i²/‖x‖² | |
+| a shelf of k drawers | best k-term (k-sparse) approximation | |
+| N(x, ε) | size of the smallest ε-support; a smoothed support size | roughly; the logarithm is a smooth entropy of order zero |
+| layer | type class of a binary word; Hamming-weight class | |
+| type of a word | type, or empirical distribution; the method of types | |
+| charge of a letter | self-information, or surprisal, −log p | |
+| the band; a typical word | the typical set | book's notes |
+| Result 77.1 | Chebyshev's inequality | book says so |
+| Result 78.1 | asymptotic equipartition; the fixed-length source coding theorem and its converse | book says so |
+| switches of an address | bits of a fixed-length index | |
+| overlap of two desks | Bhattacharyya coefficient | book says so |
+| half the squared chord | squared Hellinger distance | book says so |
+| guessing which desk sent it | binary hypothesis testing with equal priors; the Bayes error | |
+| stretches of a board | singular values | |
+| Result 81.1 | Eckart–Young theorem, Frobenius norm | book says so |
+| rate across a cut | entropy of the squared singular values; for a unit vector, the entanglement entropy across that cut | roughly; the second name is my gloss |
+| price of recovery | spectral condition number | book says so |
+| a projection that leans | oblique projection | book says so |
+| a board with integer inverse | unimodular matrix | same word |
+| conditioning budget | growth rate of the logarithm of the condition number | no standard name that I know |
+| the observers' separate spaces | multilinear (Tucker) ranks; truncated higher-order singular value decomposition | book says so |
+| the tree of differences | an integer differencing transform on a binary heap; in spirit a lifting scheme | roughly |
+| piles under shuffles | orbits of the symmetric group permuting the copies | |
+| exchange rate between two tensors | asymptotic restriction rate; Strassen's asymptotic spectrum bounds it | book cites spectral points |
+
+## Interference (chapters 86–97)
+
+| The book says | The literature says | Notes |
+|---|---|---|
+| filing by the sum of the digits | polynomial multiplication; setting the two variables equal | book says so |
+| a drawer | a fibre of the addition (or multiplication) map | |
+| the bill | squared ℓ² norm | |
+| sliding a strip | convolution | book says so |
+| the strip bound | Young's convolution inequality, the case ℓ¹ ∗ ℓ² → ℓ² | book says so |
+| prime dials | the Bohr lift: one variable on the unit circle for each prime | book says "finite Bohr lift" |
+| the drawer sum on the integers | Dirichlet convolution | book says so |
+| a shop; how many products share an address | a finite set A; its multiplicative energy | book says so |
+| the room a product needs | the size of the product set A·A; the Cauchy–Schwarz bound ∣A·A∣ ≥ ∣A∣⁴/E(A) | |
+| collision entropy | Rényi entropy of order two | book says so |
+| first point of a ray | primitive, or visible, lattice point | |
+| the count of integers prime to m | Euler's totient φ | |
+| second mean, fourth mean | second and fourth moments (mean values) of a Dirichlet polynomial | |
+| the listening bound of chapter 93 | a weak form of the Montgomery–Vaughan mean value theorem | my gloss; theirs removes the logarithm |
+| the opening chord | large values near t = 0; failure of uniformity in the length of the polynomial | |
+| a strip at a prime | an Euler factor | |
+| the number of divisors | the divisor function d(n) or τ(n) | |
+| the divisor bill ζ(2σ)⁴/ζ(4σ) | Ramanujan's formula for the Dirichlet series of d(n)² | from memory |
+| testing row | reproducing kernel of the Hilbert space of Dirichlet series with square-summable coefficients | book says so |
+| reference lamp | a phase reference; interferometric (heterodyne) measurement | roughly |
+| the mirror of a lattice | the dual lattice; the functional equation of its theta function, from Poisson summation | |
+| the frame's two diagonals | the parallelogram law | book says so |

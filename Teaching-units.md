@@ -1,8 +1,8 @@
-# Teaching units from Volume II, chapters 24–75
+# Teaching units from Volume II, chapters 24–97
 
-*Reader draft 0.57. Written 17 December 2026 by Claude.*
+*Written 17 December 2026 by Claude from reader draft 0.57; Units 7 and 8 added for draft 0.75a, Units 9 and 10 on 18 December for draft 0.97a.*
 
-Eight units a teacher could run from Volume II after chapter 23, each with what students need first, a session-by-session plan, problems to assign, and what to watch for. They are built from the dependency table on [[Prerequisites map]] and from having worked every workshop problem in these chapters.
+Ten units a teacher could run from Volume II after chapter 23, each with what students need first, a session-by-session plan, problems to assign, and what to watch for. They are built from the dependency table on [[Prerequisites map]] and from having worked every workshop problem in these chapters.
 
 **What this page is and is not.** These are proposals from a reader, not a tested syllabus; nobody has taught from them. Session lengths assume about ninety minutes and a class that has done the reading. Problem numbers refer to each chapter's two workshops, which are numbered 1–8 and all have worked solutions in the book, so they suit practice more than assessment; each unit therefore ends with a question that has no solution in the book.
 
@@ -187,6 +187,49 @@ Before teaching any unit, check [[Editions and corrections]] for open errata. Th
 
 **A question with no solution in the book.** Result 75.1 leaves an integer N that "the discriminant does not calculate". For the ochre cube N = 2. Find a rational cube with N = 3, and one with N = 6. What do their pencils have in common with the ochre one? Then find a cube with N = 2 whose displayed pencil is the white cube's. (Answers and the theory behind them are on [[The cost of a cube at an inert prime]]; set the question before pointing students there.)
 
+## Unit 9. How much room does a tensor need?
+
+**Chapters 76–85 (Part IX).** Seven sessions. Needs the two relations of the five visitors as examples only (chapters 66 and 75), the stretches of chapter 67 for session 5, and Smith steps (Unit 1) for one section of chapter 83. It does not need Units 2–8.
+
+**For whom.** The most self-contained unit after chapter 23, and the one closest to a standard course: it is information theory and matrix approximation, arrived at from tensors. The last two sessions are new material.
+
+| Session | Reading | In class | Assign |
+|---|---|---|---|
+| 1 | 76, 77 | Sort the shares; why two good shelves make a poor joint shelf; the heaviest word, the heaviest layer and the most crowded layer are three different things | 76: 1, 2, 3, 5; 77: 1, 2, 3 |
+| 2 | 78 | The band of typical words; the two shelf arguments | 78: 1, 2, 3, 6 |
+| 3 | 79 | A rate is not a count: 91 bits where the entropy says 81 | 79: 1, 2, 4, 5 |
+| 4 | 80 | Whose coordinates? The angle between two sources | 80: 1, 2, 3, 4 |
+| 5 | 81, 84 | The best cut; several observers at once | 81: 1, 2, 3; 84: 1, 2, 3 |
+| 6 | 82, 83 | Undoing a change of basis has a price; what an integer inverse can light | 82: 1, 2, 3, 6; 83: 1, 2, 3, 4 |
+| 7 | 85 | Trees of differences; the exact rate max(0, H − 2α) | 85: 1, 2, 4, 5, 6 |
+
+**The idea to leave them with.** How much room an object needs depends on who may change the coordinates and on what it costs to change them back. Free rotations: none. Fixed coordinates: the entropy. Integer changes with a budget for the return journey: the entropy less twice the budget.
+
+**Watch for.** Logarithms are base two here and natural before and after. E is a drawer, then an average. The problems headed "Unsolved" have answers; they are exercises without printed solutions. Result 85.2 is new and unrefereed, and students should be told so.
+
+**A question with no solution in the book.** For the first relation at loss one quarter the least number of drawers is 2, 4, 22, 124 at n = 1, 2, 4, 6. Find it at n = 3 and n = 5. Then compare (log₂ of the count)/n with the entropy 1.252 at all six values. From which side does it approach, and why does chapter 79 predict that? (The counts are 8 and 47.)
+
+## Unit 10. What does multiplication do to length?
+
+**Chapters 86–97 (Part X).** Six sessions. Needs Volume I: chapter 15 (two squares), 21 (prime boxes), 26 (the moving spike), 44 (the six-place board and the second mean), 45 (the Gaussian exchange). From Volume II it needs only the angle of chapter 80, for one comparison in chapter 96. It is independent of Units 1–9.
+
+**For whom.** A sequel to Volume I's analytic chapters more than to Volume II. A class that has read Volume I can go straight here.
+
+| Session | Reading | In class | Assign |
+|---|---|---|---|
+| 1 | 86, 87 | Four slips, three drawers: where two units came from; the gap from the ceiling is a sum of squares | 86: 1, 2, 4, 6; 87: 1, 2, 4, 5 |
+| 2 | 88, 89 | What two hands can and cannot reach; the integers as boards of prime exponents | 88: 1, 2, 3, 6; 89: 1, 3, 5 |
+| 3 | 90, 91 | Equal products counted as points on rays; where the logarithm comes from | 90: 1, 2, 5, 6; 91: 1, 2, 3, 5 |
+| 4 | 92, 93 | A fourth mean is the bill of a square; the same statement true for one order of limits and false for another | 92: 2, 4, 5, 6; 93: 1, 3, 4, 6 |
+| 5 | 94, 95 | Infinite strips; the divisor bill ζ(2σ)⁴/ζ(4σ) | 94: 1, 2, 3, 5; 95: 1, 2, 3, 6 |
+| 6 | 96, 97 | Testing rows and their angles; measuring a hidden diagonal with four lamps | 96: 1, 2, 5, 6; 97: 1, 2, 3, 4, 5 |
+
+**The idea to leave them with.** When different routes arrive at the same address their readings add before they are squared. Everything in the part is an account of that: how much can be gained, how much lost, how to count the routes, and how long one must listen before the unequal routes stop mattering.
+
+**Watch for.** E changes sides: in chapters 87–88 it is the bill before filing, and in chapters 90–91 the energy E(A) is the bill after. Session 4 has two parameters, N and T; keep a column for each. Chapter 96 proves a mean for the zeta function only where its series converges absolutely, and says so; students will want it to say more.
+
+**A question with no solution in the book.** Chapter 91 shows that the energy of 1, …, N lies between two multiples of N² log N and leaves the constant open. Compute E_N from the ray formula at N = 10 and N = 100. Then use the fact that the sum of φ(m)/m² up to N is (6/π²)·log N plus a bounded amount to find the constant. (It is 12/π².)
+
 ## A one-semester course
 
 Fourteen weeks, two sessions a week, for students who have finished Volume II chapters 1–23.
@@ -202,8 +245,10 @@ Fourteen weeks, two sessions a week, for students who have finished Volume II ch
 
 This reaches the null cone theorem, the statement of the comparison theorem, and the classification of chapter 57, and it omits chapters 34, 40, 46–51 and 55–56. A course aimed at the research papers would instead drop Unit 2 and Unit 6 and teach all of Unit 5.
 
+**Two shorter courses from the later parts.** Unit 9 alone is a seven-session course on compression for students who know linear algebra and have read Volume II to chapter 23. Unit 10 alone is a six-session sequel to Volume I. Neither needs the other.
+
 ## What a course would still need
 
-- **Problems without solutions.** Every workshop problem in the book is solved in the book. The six questions above are a start; see [[Open questions]] for ones the text itself leaves open.
+- **Problems without solutions.** Through chapter 57 every workshop problem in the book is solved in the book; from chapter 58 two problems per chapter are left without printed solutions. The six questions above are a start; see [[Open questions]] for ones the text itself leaves open.
 - **Stated outcomes.** The repository has a skills curriculum (CURRICULUM.md); it does not yet cover these chapters ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)).
 - **A trial.** If you teach any of this, please record what happened on this page: which sessions ran long, which problems failed, what students asked.

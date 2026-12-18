@@ -1,6 +1,6 @@
-# Results in Volume II, chapters 24–75
+# Results in Volume II, chapters 24–97
 
-*Reader draft 0.75a. Written 17 December 2026 by Claude, after reading and reworking these chapters. From Chapter 58 the book numbers its main results; those numbers are used below.*
+*Reader draft 0.97a; Parts IX and X and the companion notes added 18 December 2026. Written 17 December 2026 by Claude, after reading and reworking these chapters. From Chapter 58 the book numbers its main results; those numbers are used below.*
 
 A list of what the second half of Volume II establishes, one row per result, with how each is established. The book is careful about this distinction but records it chapter by chapter in its notes; here it is in one place.
 
@@ -201,3 +201,75 @@ A list of what the second half of Volume II establishes, one row per result, wit
 | 75.1: C∞ times the product of the local costs is √∣d∣·N², where Δ = d·a⁴ with d free of fourth powers and N a positive integer | 75 | Proved; N is not computed from Δ |
 | 75.2: the product is 1 exactly when Δ is a positive rational fourth power | 75 | Proved |
 | The number of lists of n letters with frequencies (3/4, 1/4) lies between exp(nH)/(n + 1) and exp(nH) | 75 | Proved |
+
+## Part IX: the geometry of compression (Chapters 76–85)
+
+Scope for this part: a finite real list in fixed product coordinates, n independent copies, and loss measured as a fraction of squared length. Rates are in bits per copy. Rows marked **new here** are, as far as this wiki knows, not taken from a source; nobody outside the project has checked them.
+
+| Result | Ch. | Status |
+|---|---|---|
+| 76.1: the fewest coordinates keeping 1 − ε of the squared length are found by taking shares in decreasing order | 76 | Proved |
+| Keeping shelves separately in two copies keeps the product of the two retained shares | 76 | Proved |
+| The layers of n copies carry binomial weights; the number of light letters has mean n/3 and mean square departure 2n/9 for the first relation | 77 | Proved |
+| 77.1: the share with ∣h/n − 1/3∣ ≥ t is at most 2/(9nt²) | 77 | Proved (Chebyshev's inequality) |
+| 78.1: (log N_n)/n tends to the entropy H(p), at every fixed loss strictly between 0 and 1 | 78 | Proved (asymptotic equipartition, with converse) |
+| At zero loss the rate is log d for d occupied letters; it equals H exactly when the positive shares are equal | 78 | Proved |
+| Exact shelf sizes for the scores √3 and 1 at 99 percent, n = 4 to 100; at n = 100 the shelf needs 91 address bits where 100·H is 81 | 79 | Computed |
+| 79.1: the fewest address switches per copy tend to H; below H the retained share tends to 0 | 79 | Proved |
+| 80.1: the square-root arrows of two distributions have cosine c^n after n copies | 80 | Proved |
+| The best error in guessing which of two sources sent a word is at most c^n/2 | 80 | Proved |
+| 81.1: the least squared error of a rank-k approximation is the sum of the squared stretches beyond the kth; the same value is reached by keeping k entries after orthogonal changes on the two sides | 81 | Proved, given the real spectral theorem (Eckart–Young) |
+| 81.2: across one cut, (log r_n)/n tends to the entropy of the squared stretch shares | 81 | Proved |
+| 82.1: an error fraction δ after a change of basis costs at most κ²δ after undoing it, with equality possible | 82 | Proved |
+| Condition numbers multiply under tensor products | 82 | Proved |
+| An integer shear with integer inverse can make deleting one entry cost 1 + m² times the whole message | 82 | Proved |
+| 83.1: N(x, ε) ≤ k·s ≤ k·‖B‖² ≤ k·κ(A)² for an integer receiver B with column support at most s and k stored coefficients | 83 | Proved; **new here** |
+| 83.2: with conditioning budget α, the coefficient rate is at least max(0, H − 2α) | 83 | Proved; **new here** |
+| With inverse entries of denominator q the bound becomes k·q²·‖B‖²; the least q is the last Smith step | 83 | Proved |
+| 84.1: the joint loss of commuting slot projections lies between the largest and the sum of the separate losses | 84 | Proved |
+| With a fixed number of slots, every slot can reach its own optimal dimension rate H_i at once | 84 | Proved (truncated higher-order singular values) |
+| 85.1: the tree of differences on m places has √m ≤ κ ≤ √(6m(h + 1)); problem 6 removes the depth | 85 | Proved |
+| 85.2: for whole-array unimodular changes at conditioning rate α, the optimal coefficient rate is exactly max(0, H − 2α), with the board and the reading order fixed before the list is seen | 85 | Proved; **new here**. Developed on [[Compression and integer recovery]] |
+| A spectral point f bounds every exchange rate: m/n ≤ log f(T)/log f(S) | 85 | Proved, given the spectral points of chapter 31 |
+
+## Part X: the arithmetic of interference (Chapters 86–97)
+
+The book does not number the results of this part; the descriptions are mine. "Mean" is a limit of time averages for a fixed finite list unless the row says otherwise.
+
+| Result | Ch. | Status |
+|---|---|---|
+| Filing two readings u, v together changes the bill by 2uv; for a product of two lists of length two the discriminant recovers the hidden pair up to order, and the unfiled bill is B² + (A − C)² | 86 | Proved |
+| M·E − F is a sum of squares: a payment for each drawer smaller than the fullest, and the squared gap of each pair inside a drawer. So F ≤ M·E, with equality described exactly | 87 | Proved |
+| For two hands of length two, E/2 ≤ F ≤ 3E/2, both sharp | 88 | Proved |
+| ‖a ∗ b‖ ≤ (sum of ∣a_i∣)·‖b‖; a strip of r ones against a long strip approaches gain r; no lower bound holds uniformly for long strips | 88 | Proved (Young's inequality, one case) |
+| Multiplying lists on the integers is polynomial multiplication in one dial per prime; the six-place board has bill 8 and its square has bill 116 | 89 | Proved |
+| N⁴/M ≤ E(A) ≤ N³, and E(A) ≥ 2N² − N with equality for a set of primes; N powers of two have energy (2N³ + N)/3 | 90 | Proved |
+| E_N = N² + 2·Σ φ(m)·⌊N/m⌋² over m from 2 to N | 91 | Proved |
+| N²·⌊log₂ N⌋/72 ≤ E_N ≤ N²(1 + 2 log N) | 91 | Proved. The constant is left open in the book; it is 12/π² ([issue 25](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/25), D1) |
+| The limiting fourth mean of a finite Dirichlet polynomial is the bill of its square; independent prime dials give the same value | 92 | Proved |
+| On 0 to T, the observed second mean of a polynomial on 1, …, M differs from its limit by at most 4M·H_(M−1)/T of that limit | 93 | Proved |
+| For unit scores through N: listening time N³ gives a fourth mean of order N² log N; listening time N from zero gives at least N³/(16 log N) | 93 | Proved |
+| The strips at the primes multiply to squared length ζ(2σ) for σ > 1/2; the share at address 1 is 1/ζ(2σ); exponents at different primes are independent under the law n^(−2σ) | 94 | Proved |
+| Σ τ(n)²·n^(−2σ) = ζ(2σ)⁴/ζ(4σ) for σ > 1/2, and cutting the lists before or after multiplying gives the same limit | 95 | Proved |
+| The largest reading of a unit list at σ > 1/2 is √ζ(2σ); at σ ≤ 1/2 no bound holds | 96 | Proved |
+| Two testing rows at distances a and ca from the line σ = 1/2 approach an angle of cosine 2√c/(1 + c) | 96 | Proved |
+| The mean of ∣ζ(σ + it)∣⁴ is ζ(2σ)⁴/ζ(4σ) for σ > 1 | 96 | Proved (classical). Nothing is claimed for σ ≤ 1 |
+| For scores 1, 1, 1, q at 1, 2, 3, 6: the fourth mean is V = 20 + 4∣1 + q∣², V + 4∣1 − q∣² = 36, and the frame is square exactly when V = 28 | 97 | Proved |
+| Every even mean is unchanged by reflecting the frame; one reference lamp gives 5 + 2·Im(q) and detects the reflection | 97 | Proved |
+| The reciprocal of a plane lattice of area one is its quarter turn, so Θ(t) = Θ(1/t)/t for every such lattice | 97 | Proved, given the Gaussian exchange of Volume I, chapter 45 |
+
+## The companion notes to draft 0.97a
+
+These are in the repository beside the chapters, not in the printed pages. I rederived each.
+
+| Result | Where | Status |
+|---|---|---|
+| For any functionals obeying the rules of Theorem A.1, every nonzero matrix of rank r has H = log r and P_v = s_v·log Σ b_i^(λ/s_v), with b_i the Smith sizes or singular values; the surplus is at least (λ/2)·log r + (λ/r)·h(C) | ADELIC-COMPARISON.md, section 2 | Proved, given the rules of Theorem A.1 |
+| The same for direct sums of decomposable tensors in disjoint blocks | section 3 | Proved, given the rules |
+| P_v/λ → log F_v as λ → ∞, for every tensor; P_v → H in mean as λ → 0 | section 4 | Proved, given the rules |
+| diam(S)·log 2 ≤ H(W) ≤ W(S)·log 2; on collinear sites D and W have the same price and capacities 2 and 0 | section 5 | Proved, given the rules |
+| The signed Jacobian of the seven-product recipe has rank 61 over every field, with all Smith factors one | AUDIT-SOLUTIONS.md, section 1 | Proved; the triangular minor is also Computed |
+| A fifth visitor off both diagonals of the square keeps the four readings independent through every turn | section 2 | Proved |
+| The invariant floor: capacity times the product of local minima is at least L^(−2/d) | section 3 | Proved |
+| The heaviest type of n visits is the one from which no single transfer gains | section 4 | Proved |
+| The graph of a matrix has squared volume det(I + AᵀA), the sum of the squares of all minors; its logarithmic slope under scaling is the mean order of minor | TENSOR-HYPOTENUSE.md | Proved (Cauchy–Binet) |

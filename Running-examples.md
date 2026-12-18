@@ -1,6 +1,6 @@
 # Running examples
 
-*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; the examples from Chapters 58–75 were added the same day.*
+*Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; the examples from Chapters 58–75 were added the same day and those from Chapters 76–97 on 18 December.*
 
 The second half of Volume II returns again and again to about a dozen small tensors and boards. Each time, a new measurement is tried on an old example. This page collects, for each example, what it is, where it appears, and everything the book establishes about it.
 
@@ -303,3 +303,107 @@ From the interlude after ch. 63 and chs. 73 and 75. Over a field containing √5
 **The grey cube.** U = identity, V = rows (0, −2), (1/2, 1). Its pencil is x² + xy + y², the same as the white cube's, but its cost at 2 is 4. The other two ways of slicing it give forms whose values have odd valuation at 2. It is not in the book; it comes from [[The cost of a cube at an inert prime]], where the three cubes are compared.
 
 **A reader's note.** The two also differ at 3, where the cost does not show it: the ochre pencil represents 2, which is not a norm from the 3-adic field with √−3 adjoined. By Hilbert reciprocity a rational cube cannot differ from another in this way at exactly one place. This is my observation, posted on [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23); the book does not make it.
+
+# Examples from Parts IX and X (Chapters 76–97)
+
+## The first relation and the turned relation
+
+**What they are.** The two checks of the five visitors of Chapter 66, as lists on drawers A to E: (1, 1, 0, 0, −2) before the square turns and (1, −1, −1, 1, 0) after. The turned relation is the shorter arrow, and Part IX opens by showing that it is the more expensive to store.
+
+| Property | First | Turned | Where |
+|---|---|---|---|
+| Squared length | 6 | 4 | ch. 76 |
+| Shares | 2/3, 1/6, 1/6 | four of 1/4 | ch. 76 |
+| Drawers needed to keep three quarters, one copy | 2 | 3 | ch. 76 |
+| The same, two copies | 4 of 25 | 12 of 25 | ch. 76 |
+| The same, four copies | 22 | 192 | ch. 76, problem 6; the second by the same count |
+| The same, six copies | 124 | 3,072 | ch. 77, problem 3; the second by the same count |
+| Entropy, bits per copy | log(3/2) + 2/3 ≈ 1.252 | 2 | ch. 78 |
+| Variance of the charge | 8/9 | 0 | ch. 78, problem 1 |
+| Rate when nothing may be lost | log 3 ≈ 1.585 | 2 | ch. 78, problem 6 |
+| Rate with integer changes at conditioning budget 1/4 | ≈ 0.752 | 1.5 | ch. 85, problem 4 |
+| Budget at which the rate reaches zero | ≈ 0.626 | 1 | ch. 85, problem 4 |
+
+The two entries marked "by the same count" are not printed; every occupied drawer of the turned relation carries the same share, so three quarters of 4^n are needed.
+
+## The scores √3 and 1
+
+**What it is.** A list of two entries with shares 3/4 and 1/4, entropy about 0.811 bits. Chapter 79 counts its shelves exactly; Chapter 80 turns it onto one axis; Chapter 81 reads it as a diagonal board.
+
+| Property | Value | Where |
+|---|---|---|
+| Entries kept for 99 percent at n = 4, 8, 16 | 15, 205, 37,547 | ch. 79 |
+| Address bits at n = 100 | 91, against 100·H ≈ 81 | ch. 79 |
+| After one rotation by thirty degrees in every copy | a single entry; entropy 0 | ch. 80 |
+| As the diagonal board with those scores, rate across the cut | ≈ 0.811, and no turn by the two sides lowers it | ch. 81 |
+| Cosine between it and its reversal (1, √3) after n copies | (√3/2)^n | ch. 80 |
+
+## The squeeze and the shear
+
+**What they are.** Two changes of basis of determinant one in Chapter 82. The squeeze has stretches 10 and 1/10; a share of 1/10001 is discarded and half the message is lost. The shear has rows (1, m) and (0, 1), with integer inverse; on the input (0, 1), keeping the larger reading and undoing the shear loses 1 + m² times the whole squared length. For m = 3: keeping the larger costs 10, keeping the smaller costs 9, keeping nothing costs 1.
+
+## W with three owners
+
+**What it is.** W again, as lamps 211, 121, 112 with a one apiece and one switch per observer (Chapter 84).
+
+| Property | Value | Where |
+|---|---|---|
+| Squared shares at each desk | 2/3, 1/3 | ch. 84 |
+| Entropy at each desk | log 3 − 2/3 ≈ 0.918 bits | ch. 84 |
+| Loss if every desk keeps only its first setting | each alone 1/3; together everything | ch. 84 |
+| Rate of the smaller full box | ≈ 2.755 | ch. 84 |
+| Rate of the lit addresses | log 3 ≈ 1.585 | ch. 84 |
+| Six visits, two second letters per desk | 90 lit addresses in a box of 3,375; share 90/729 | ch. 84, problem 2 |
+| Geometric price with legs at sites S | between diam(S)·log 2 and W(S)·log 2 | companion to ch. 31 |
+
+## The tree of seven
+
+**What it is.** Seven places, with the parent of j at the integer part of j/2; each place but the root reports its difference from its parent (Chapter 85). On seven equal readings only the root survives. A unit error at the root, at vertex two, at vertex six costs 7, 3, 1 after recovery. On the input (4, 7, 2, 8, 6, 3, 1) the readings are (4, 3, −2, 1, −1, 1, −1); dropping the last four costs 4 in either room.
+
+## The four slips
+
+**What it is.** Four ones labelled 00, 01, 10, 11, filed under the sum of the digits (Chapter 86). The bill rises from 4 to 6. With the sign reversed on the slips ending in 1 it falls to 2. These are the two extremes E/2 and 3E/2 of Chapter 88.
+
+## The six-place board
+
+**What it is.** The board of Volume I, Chapter 44: scores 1, 2, 1 at 1, 2, 4 and 1, 0, −1 at 3, 6, 12. As a polynomial, 1 + 2z + z² + w − z²w.
+
+| Property | Value | Where |
+|---|---|---|
+| Bill (second mean) | 8 | ch. 89, 92 |
+| Bill of the ordered pairs before filing | 64 | ch. 89 |
+| Bill of its square, by rows | 70 + 40 + 6 = 116 | ch. 89 |
+| Score at 6 after squaring (empty before) | 4 | ch. 89 |
+| Score at 12 after squaring (−1 before) | 0 | ch. 89 |
+| Fourth mean | 116 | ch. 92 |
+| Mean square departure of ∣F∣² from 8 | 52 | ch. 92 |
+| With the sign at 12 reversed, bill of the square | 70 + 56 + 6 = 132 | ch. 89, problem 5 |
+
+## Two shops, and the shelf through six
+
+**What they are.** The sets {1, 2, 3, 4} and {1, 2, 4, 8} of Chapter 90, and the integers 1 to 6 of Chapter 91.
+
+| Property | {1, 2, 3, 4} | {1, 2, 4, 8} | 1 to 6 | Where |
+|---|---|---|---|---|
+| Distinct products | 9 | 7 | — | ch. 90 |
+| Energy | 32 | 44 | 86 | ch. 90, 91 |
+| Lower bound N⁴/E for the number of products | 8 | 6 | — | ch. 90 |
+
+The 86 is found twice: as 36 + 2(9 + 8 + 2 + 4 + 2) from rays, and as a count of equal products.
+
+## Lamps at 100 and 101
+
+**What it is.** Two unit lamps whose relative angle moves by log(101/100) per unit time (Chapter 93). Their squared magnitude is 2 + 2 cos(t·log(101/100)); the long mean is 2 and an early reading is near 4. One exact period is 2π/log(101/100).
+
+## The hinge with four lamps
+
+**What it is.** The leaning frame of Volume I, Chapter 1, with scores 1, 1, 1, q at addresses 1, 2, 3, 6, where q is the moving tip (Chapter 97).
+
+| Property | Value | Where |
+|---|---|---|
+| Second mean | 4, whatever q is | ch. 97 |
+| Fourth mean V | 20 + 4∣1 + q∣² = 28 + 8·Re(q) | ch. 97 |
+| Range of V | 20 (q = −1) to 36 (q = 1, the separable board) | ch. 97 |
+| Square frame | V = 28 | ch. 97 |
+| With a reference lamp i at six, second mean W | 5 + 2·Im(q) | ch. 97 |
+| Reports (V, W) that can occur | ((V − 28)/8)² + ((W − 5)/2)² = 1 | ch. 97, problem 5 |

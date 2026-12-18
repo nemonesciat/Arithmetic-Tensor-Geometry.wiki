@@ -1,6 +1,6 @@
 # Notation by chapter
 
-*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; chapters 58–75 added the same day.*
+*Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; chapters 58–75 added the same day and chapters 76–97 on 18 December.*
 
 The book reuses letters freely: D, W, B, P and H each mean five or more things across chapters 24–57. Draft 0.57b removed the worst collisions and the book's own reference.md now has a notation section; this page remains as a chapter-by-chapter key. This page says what each letter means **in each chapter**, so a reader who opens the book in the middle, or returns after a break, can get their bearings.
 
@@ -106,3 +106,39 @@ Conventions for these chapters: a **visitor** is an evaluation point and its **a
 | 73 | **I_p** = √∣Δ∣_p. **C_p**: cost over the p-adic numbers. **G_p**: cost allowing finite extensions. **A, B, C**: coefficients of the pencil. **L**: matrix of left factors. **a, b**: scores of two opposite lamps; **h** = v_p(a) + v_p(b). **r**: a fourth root of Δ. **e**: ramification index. |
 | 74 | **White, Ochre**: the two cubes. **j**: smaller valuation of x and y. **z**: a root of z² + z + 1. **c**: a parameter in the pencil x² + cy². |
 | 75 | **m**: largest attainable least valuation at p. v_p(Δ) = 4k + r; **j** = k − m. **d**: fourth-power-free part of Δ with its sign; **a**: with Δ = d·a⁴; **N**: product of p^j. **n**: number of tickets; **h**: visits to the smaller pile; **H**: entropy. |
+
+## Chapters 76–85 (Part IX)
+
+Conventions for these chapters: a **drawer** or **address** is a coordinate, and a **word** is an address of n copies; a **share** is a squared entry divided by the squared length; logarithms are to base two from chapter 78 to chapter 85, and the unit is the bit. **The first relation** is (1, 1, 0, 0, −2) and **the turned relation** is (1, −1, −1, 1, 0), both from chapters 66 and 75. The capital letters A, B, C, D, E are also the names of the five drawers, so E is a drawer, an average and (in Part X) a bill.
+
+| Ch. | Letters |
+|---|---|
+| 76 | **x**: the list; **y**: what is put back. **p_i**: share at i. **ε**: allowed fraction of squared length lost. **N(x, ε)**: fewest coordinates that keep 1 − ε. **n**: number of copies. |
+| 77 | **h**: number of light letters (A or B) in a word. **C(n, h)**: binomial coefficient. **M_h**: share of layer h. **X_i**: mark at position i. **E[ ]**: average weighted by shares (the chapter warns that E is also a drawer). **t**: tolerance on h/n. |
+| 78 | **L_i** = −log p_i: charge of a letter. **S(w)**: charge of a word; **P(w)**: its share. **H**: entropy in bits. **V**: variance of the charge. **t**: half-width of the band; **b**: share outside it. **M**: number of typical words. **s** = n(H + t), **r** = n(H − t). **N_n**: N for n copies. |
+| 79 | **h**: number of the smaller letter. **R**: running shortage. **B_n**: fewest binary switches addressing the shelf. **D, k**: positions and places kept, in C(D, k). **a**: rounding error per stored entry. |
+| 80 | **p, q**: two distributions. **a, b**: the unit arrows of their square roots. **c**: their dot product. **θ_n**: angle after n copies. **P, Q**: shares of one word at the two desks. **t**: a small departure (problems 5–6). |
+| 81 | **M**: the board across a cut (a matrix, not a count). **u, v**: unit arrows. **L**: a space of dimension at most k; **P**: projection onto it. **σ_i**: stretches. **a_i** = ‖Pu_i‖². **w_i**: squared stretch shares. **r_n**: least rank at the allowed loss. |
+| 82 | **A**: an invertible board; **B**: its inverse. **e**: error in the stored list. **‖ ‖_o**: operator norm. **κ**: condition number. **δ**: error fraction at the transformed desk. **m**: size of the shear. |
+| 83 | **B**: the integer receiver; **z**: stored list with at most **k** nonzero entries. **s**: largest column support. **A**: unimodular board. **κ_n**, **k_n**: condition number and count at n copies. **α**: conditioning budget. **q**: common denominator of B. |
+| 84 | **d**: number of slots. **L_i**: space kept at slot i. **e_i**: loss from projection i alone; **e**: joint loss. **H_i**: entropy across cut i. **k_i**: dimension at desk i. |
+| 85 | **m**: block size (and, in the last section, a number of copies). **h**: depth of the tree, the integer part of log m. **A**: the differencing board; **B**: its inverse. **d**: number of letters, dark ones included. **M**: number of typical words; **t** = n^(−1/4). **R(α)**: the rate. **f**: a spectral point; **S, T**: two tensors. |
+
+## Chapters 86–97 (Part X)
+
+Conventions for these chapters: **filing** adds the entries whose addresses have the same sum (or, on the integers, the same product); a **drawer** is now the set of entries filed together; a **bill** is a sum of squared magnitudes. Logarithms are natural, declared in chapter 91; the one exception is the base-two logarithm in chapter 90, problem 8, and log₂ N written out in chapter 91. **A mean** is a time average, or an average over independent dials, and the chapter says which.
+
+| Ch. | Letters |
+|---|---|
+| 86 | **z, w**: the dials of the two hands. **u, v**: the two readings that meet in the middle drawer. **(a, b), (c, d)**: the two hands' lists. **A, B, C**: the three drawer readings (problem 6). |
+| 87 | **x_j**: readings in one drawer of size **m**. **s**: their sum; **u** = s/m. **M**: size of the fullest drawer. **E**: bill before filing. **F**: bill after filing. |
+| 88 | **E, F** as in 87. **a, b**: two strips; **c_k**: their convolution. **r, s**: lengths of two strips of ones (s is no longer a sum). |
+| 89 | **z**: dial of the prime 2; **w**: dial of 3. **F(z, w)**: the six-place board as a polynomial (not the bill F). **A** = (1 + z)², **B** = 1 − z². **a, b**: lists on the positive integers; **c(n)**: their Dirichlet convolution. **e**: the list with a one at address 1. |
+| 90 | **A**: a finite set of positive integers. **r(n)**: number of ordered pairs from A with product n. **E(A)**: multiplicative energy. This is the *filed* bill, the F of chapter 87 for a board of ones; the unfiled bill is N². **N**: size of A. **M**: number of distinct products. |
+| 91 | **N**: the shelf is 1, …, N. **r_N(n)**: orders reaching n. **E_N**: energy of the shelf. **(u, v)**: first integer point on a ray; **m**: its larger coordinate. **φ**: Euler's count. **L**: side of a square border. |
+| 92 | **F**: the board of 89. **D(t)**: sum of a(n) exp(−it log n). **c(m)**: coefficients of D². **U, V**: second and fourth means (problem 5). |
+| 93 | **B**: a polynomial on addresses 1, …, **M**; **b(j)**: its scores. **S**: sum of squared magnitudes. **h** = k − j: distance in places. **H_j**: sum of reciprocals through j. **V**: observed mean on 0 to **T**. |
+| 94 | **σ**: real exponent. **q** = p^(−2σ). **J**: largest exponent kept. **r**: number of primes kept. **L**: an initial shelf. **ζ(u)**: sum of n^(−u). |
+| 95 | **τ(n)**: number of divisors. **S**: local squared bill, 1 + 4q + 9q² + …. **r_N(n)** as in 91. |
+| 96 | **s** = σ + it. **a**: a list of squared length one, and later a small distance to the line σ = 1/2. **k_s**: the testing row. **D_a(s)**: the reading. **u, v**: two real positions. **c**: ratio of two distances. **B**: a bound. |
+| 97 | **q**: the moving tip, a complex number of magnitude one (not p^(−2σ)). **θ**: its angle. **a(n)**: scores at 1, 2, 3, 6. **V**: limiting fourth mean. **W**: mean with the reference lamp (problem 5). **L**: a lattice of area one; **u, v**: its generators; **J**: a quarter turn. **Θ(t)**: its Gaussian sum. |

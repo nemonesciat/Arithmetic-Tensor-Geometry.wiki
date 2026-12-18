@@ -89,7 +89,7 @@ The book already answers "where should I start?" in [prerequisites.md](https://g
 Chapters 1–10 form one chain. Chapters 11, 12 and 17 are the hubs of the second half.
 
 
-## Part 1b. Volume II chapters 24–75, by hand
+## Part 1b. Volume II chapters 24–97, by hand
 
 Each row names what the chapter actually uses, not everything it mentions. "II.n" is Volume II chapter n.
 
@@ -114,8 +114,14 @@ Each row names what the chapter actually uses, not everything it mentions. "II.n
 | Heights and the exact account (Part VIII, first half) | 67, 68, interlude | II.6–9 (heights of subspaces), 25, 31 (the loss bound), 60 (sum of squared minors), 66 (one missing direction) | 32–57 |
 | Complements, cuts and saturation | 69, 70, 71 | 67; 36 (three boards); 24 (minor boards); 71 needs 37 | 68 |
 | Local costs and the conservation law | 72, 73, 74, 75 | 71, 69, 35, 36, the interlude after 63; 74 needs 52 (represented values) in spirit only; 75's last section needs 68 | 58–62, 64–65 |
+| Shelves, layers and typical words (Part IX, first half) | 76, 77, 78, 79 | 66 and 75 for the two relations, as examples only; 68 for entropy, with the unit changing to bits in 78; each needs the one before | 24–65, 67, 69–74 |
+| Who chooses the coordinates | 80, 81, 82 | 78; 81 needs 67 (stretches) and the real spectral theorem; 82 needs 81 | 79 |
+| Integer changes and the exact rate | 83, 84, 85 | 82 and 78; 83 uses 25 (Smith steps) in one section; 84 needs 81 and W from 30; 85 needs 83, and 31 (spectral points) for its last two sections | 79, 80; 84 on the way to 85 |
+| Filing and interference (Part X, first third) | 86, 87, 88, 89 | Volume I ch. 15 and ch. 44; 88 needs 86–87; 89 needs 88 | all of Volume II before 86, apart from one backward glance at 85 in 88 |
+| Equal products, and how long to listen | 90, 91, 92, 93 | 87 (the gap identity); 91 needs 90; 92 needs 89 and Volume I ch. 44; 93 needs 92 and Volume I ch. 26 | 94–97 |
+| Infinite strips, testing rows, the hinge | 94, 95, 96, 97 | Volume I ch. 21, 41–43 and 45; 95 needs 91, 92 and 94; 96 needs 94–95 and 93, and uses 80 for one comparison; 97 needs 92 and Volume I ch. 1 and 45 | 90–91 and 93, for 97 alone |
 
-Shortest routes a teacher might take: 24–26 then 57 for p-adic lifting; 32–33, 35–38 for capacity with integer certificates; 52–55 as a self-contained unit on fast multiplication by transforms.
+Shortest routes a teacher might take: 24–26 then 57 for p-adic lifting; 32–33, 35–38 for capacity with integer certificates; 52–55 as a self-contained unit on fast multiplication by transforms; 76–79 for typical sets; 86–89, 92 and 97 for the hinge experiment, straight from Volume I.
 
 ## Part 2. From the book to the papers
 
