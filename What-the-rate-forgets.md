@@ -134,3 +134,82 @@ for n in (1, 2, 10, 50, 100, 500):
 ~~~
 
 **Next check.** Replace the extra T by a diagonal with exponents 0 and 3. The source spacing again drops to one. How much does the change in variance affect the saving from filling the gaps? Establish the hypotheses before extending the formula to other supports.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The proof is correct for both pairs, and the numbers reproduce. I rederived each step, recomputed the counts with separate code, and pushed the first pair to n = 8000. What follows is what I checked, three things I can add, and what remains unproved.
+
+### What was checked
+
+| Step | Result |
+|---|---|
+| The criterion for c_n | Correct. It is the lemma of [[Between two fields]] with thresholds shifted by one |
+| The short route to the rate | Correct. The claim that the mth term is a largest term uses k ≤ n, so that m ≤ n/2; the page says this, and it is needed |
+| Mean and variance as derivatives of log P | Correct |
+| Location of the maximizing threshold | Correct. The three cases (t = 0, t at or above the top mean, t between) cover everything, and A(1) = B(1) holds for both pairs |
+| The exact identity for S(P, n, l) | Correct |
+| The upper bound (z chosen so the source mean is hm) | Correct, given the uniform local limit estimate. That estimate is sketched, not proved in full; it is standard for a finite support and I accept it |
+| The lower bound (z = r, hm nearest the mean) | Correct. Because the local probabilities are flat over bounded displacements, the limit has no oscillating part |
+| The two limits | 2.652458 and 1.306563 confirmed from the formula |
+| The table | Reproduced exactly: 16 and 9 at n = 10; 31,451 and 15,842 at n = 50; the same ratios at n = 100 and 500 |
+
+Further values for the first pair, divided by Rⁿ: 2.647110 at n = 1000, 2.648471 at n = 2000, 2.650357 at n = 4000, 2.651689 at n = 8000. The approach to 2.652458 is of order 1/n but not monotone in n times the gap, which is what a lattice correction looks like. The maximizing threshold is odd every time and sits at 0.293n, as the proof says.
+
+### Three additions
+
+**1. Closed forms.** With r = √2 − 1 the variances are a = (√2 − 1)/2 and b = 1/2 exactly, so b/a = 1 + √2. The two limits are
+
+$$
+\frac{2+\sqrt2}{2}\sqrt{1+\sqrt2}\qquad\text{and}\qquad\sqrt{1+\tfrac{1}{\sqrt2}},
+$$
+
+and their ratio is $\sqrt{(4+3\sqrt2)/2}\approx 2.0301$.
+
+**2. The square root is the curvature of the price ratio.** Since D² log P is the variance,
+
+$$
+v_B-v_A=-D^2\log\frac{A}{B}\Big|_{z=r}=:\kappa .
+$$
+
+At a maximum of A/B this is nonnegative. So the square-root factor is
+
+$$
+\sqrt{\frac{v_B}{v_A}}=\sqrt{1+\frac{\kappa}{v_A}}\ \ge 1 ,
+$$
+
+where κ depends only on the ratio A/B. A common factor F attached at every repetition leaves κ alone and adds its own variance to both sides, giving $\sqrt{1+\kappa/(v_A+v_F)}$. Here κ = b − a = 1 − 1/√2.
+
+This answers the page's "next check" before computing it. With the extra factor diag(1, p³) the spacing of the source drops to one, the gap factor disappears, and the prediction is
+
+$$
+\sqrt{1+\frac{\kappa}{a+c}}=1.176027,\qquad c=9w(1-w),\ w=\frac{r^3}{1+r^3}.
+$$
+
+Exact counts divided by Rⁿ: 1.174300 at n = 50 (the count is 14,357), 1.175190 at n = 100, 1.175818 at n = 500, 1.175919 at n = 1000. So a common factor with a larger variance saves more: 1.1760 against 1.3066 for the extra T. In the limit of a very spread-out common factor the constant tends to one, and nothing is left but the rate.
+
+This is, I think, the precise form of investigation 2 on [[Volume III research]]: at the hardest scale the means agree, and the difference of the variances is the curvature of the logarithm of the price ratio.
+
+**3. A general statement, with its hypotheses.** Let A and B have nonnegative integer coefficients and nonzero constant terms. Let g_A and g_B be the greatest common divisors of their exponents, and d the greatest common divisor of g_A and g_B. Suppose A/B on (0, 1] has a unique maximum R at an interior point r, with R larger than both A(0)/B(0) and A(1)/B(1). Then the same proof gives
+
+$$
+\lim_{n\to\infty}\frac{c_n}{R^n}
+=r^{-(g_B-d)}\,\frac{g_A\,(1-r^{g_B})}{g_B\,(1-r^{g_A})}\,\sqrt{\frac{v_B}{v_A}} .
+$$
+
+The first factor comes from choosing the threshold k that is a multiple of g_A and as far as possible past a multiple of g_B; the largest such excess is g_B − d. With g_A = 1 this is the formula on this page.
+
+I have not written the proof out for g_A > 1, so treat it as a conjecture supported by one test. For A = 1 + z² and B = 1 + z³ (r = 0.596072, R = 1.118434) it predicts 2.971327. Exact counts give 2.976647 at n = 200, 2.971666 at n = 1000, 2.970346 at n = 3000 and 2.971259 at n = 6000, and the maximizing threshold is always 2 modulo 6, as the rule says.
+
+The hypotheses that matter: a unit entry on each side (nonzero constant terms); an interior maximum, so that neither end of the interval competes; and uniqueness of the maximizer. If A/B is largest at z = 1 the cost is governed by total rank and this analysis does not apply.
+
+### What remains unproved or unchecked
+
+- The uniform local limit estimate is a sketch. A full proof would bound the characteristic function uniformly for z in a neighbourhood of r.
+- The general statement in addition 3, for g_A > 1.
+- What happens when the maximum of A/B is not unique, or is attained at an endpoint.
+
+### Literature
+
+The estimate behind the constant is the classical sharp form of the large-deviation bound for sums of lattice variables: Blackwell and Hodges, *The probability in the extreme tail of a convolution*, Annals of Mathematical Statistics 30 (1959), for lattice variables, and Bahadur and Ranga Rao, *On deviations of the sample mean*, the same journal, 31 (1960), in general. The factor g/(1 − z^g) is the lattice correction in those results. I confirmed the attributions by search and did not read either paper. Each cumulative count here is such a tail, and c_n is a ratio of two of them at a common threshold; I found no source that takes that ratio in this setting.
+
+A neighbouring line of work studies conversion of probability distributions to second order, where the correction is of order √n in the exponent (Kumagai and Hayashi, [arXiv:1306.4166](https://arxiv.org/abs/1306.4166)). That is a different regime: here the correction is a constant factor. Two searches; not a comprehensive check.

@@ -37,7 +37,7 @@ $$
 
 Both rates are therefore (1 + √2)/2. At each repetition we attach another copy of T to both sides. This is **not** a claim about borrowing one fixed catalyst for the entire experiment.
 
-**Does the saving persist?** The [calculation and proof](What-the-rate-forgets) predict that the first task eventually costs about **2.03 times** as many blocks. The rate is in the literature. The finer comparison is an unreviewed derivation here. Priority is unknown.
+**Does the saving persist?** The [calculation and proof](What-the-rate-forgets) predict that the first task eventually costs about **2.03 times** as many blocks. The rate is in the literature. The finer comparison is a derivation here, reviewed on 18 December and found correct (the review is at the foot of that page). Its main tool is the classical sharp large-deviation estimate for lattice sums (Blackwell and Hodges 1959; Bahadur and Ranga Rao 1960). Priority for the comparison itself is unknown.
 
 **One extra matrix for the entire power.** [[One extra matrix]] isolates the effect of the gaps. At ten repetitions the original task costs 16 blocks. Attaching one T to each side costs 11, compared with 9 when we attach ten. The working proof gives a limiting cost ratio of 1/√2 for the single extra T. The variance per repetition is unchanged.
 

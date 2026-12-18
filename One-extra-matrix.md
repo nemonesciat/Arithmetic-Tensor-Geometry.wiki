@@ -82,3 +82,28 @@ for n in (2,10,50,100,500,1000):
 ~~~
 
 The third column of costs uses the separate code in [[What the rate forgets]]. The two experiments distinguish a fixed change to the exponent list from a change repeated at every step.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The argument is correct. I checked each limit and reproduced the table (16 and 11 at n = 10; 31,451 and 21,925 at n = 50). At n = 2000 the ratio d(n)/c(n) is 0.707215 against 1/√2 = 0.707107.
+
+Checked: the ratio F(j − 1)/F(j) → t/(1 − t); the two values r and r² at the hardest threshold (using u/2 = r²/(1 + r²)); the two limits (1 + r)/2 and r(1 + r)/(1 + r²) = 1/2; that V is a weighted average of two neighbouring values of U, which gives both V ≤ M and the location of its maximizers.
+
+**The same proof handles any fixed extra factor.** Attach one diagonal matrix with exponent polynomial F(z) = Σ f_j zʲ to both sides of the whole power. At an odd threshold the target count grows by F(r), and the source count by Σ f_j r^(2⌊j/2⌋), because the copy shifted by j reaches back to the even layer at or below it. At an even threshold the corresponding quotient is r F(r) / Σ f_j r^(2⌈j/2⌉). So
+
+$$
+\frac{d(n)}{c(n)}\to\max\left\{\frac{F(r)}{\sum_j f_j\,r^{2\lfloor j/2\rfloor}},\ \frac{r\,F(r)}{\sum_j f_j\,r^{2\lceil j/2\rceil}}\right\}.
+$$
+
+| Extra factor F | Predicted | Observed at n = 2000 |
+|---|---:|---:|
+| 1 + z | 0.707107 | 0.707215 |
+| 1 + z³ | 0.914214 | 0.914003 |
+| 1 + z² | 1 | 0.999944 |
+| 1 + z + z² | 0.730248 | 0.730296 |
+| (1 + z)² | 0.630602 | 0.630698 |
+| 1 + z + z² + z³ | 0.707107 | 0.707030 |
+
+Two things show in the table. An extra factor with only even exponents saves nothing, since it fills no gap. And 1 + z³ saves much less than 1 + z although both make every exponent available: what matters is how much weight the factor puts on odd exponents at the scale r, not which exponents become possible.
+
+I have checked this rule against the six rows above and not written the proof out separately; it is the page's argument with F in place of 1 + z.

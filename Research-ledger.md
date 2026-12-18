@@ -70,7 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
-| For the diagonal pair T, Q and the pair T ⊗ T, Q ⊗ T, the leading constants differ although the exponential rate agrees | [[What the rate forgets]] | **Working proof, unreviewed**. Exact finite checks through selected powers up to 500 | [Sheshadri §2.6](https://arxiv.org/pdf/2612.00999#page=26) for the rate. Priority of the refinement unknown |
+| For the diagonal pair T, Q and the pair T ⊗ T, Q ⊗ T, the leading constants differ although the exponential rate agrees | [[What the rate forgets]] | **Working proof, reviewed by Claude on 18 December and found correct**; the uniform local limit step is a sketch. Counts reproduced independently and extended to n = 8000. A general form of the constant is conjectured in the review | [Sheshadri §2.6](https://arxiv.org/pdf/2612.00999#page=26) for the rate. Priority of the refinement unknown |
 | General invariant floor at every place: real capacity times the product of local minima is at least L^(−2/d) | [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23), section 6; set as unsolved problem 7 of ch. 75 | Note (Astra; checked by Claude) | Not searched |
 | At an inert prime a cube's three pencils have signs + + + or exactly two −; the excess is j = 1 exactly when 4 divides v_p(Δ) and the signs are not all + | [[The cost of a cube at an inert prime]] | **Note, unchecked** (Claude) | Classical parts: I believe the sign rule is the local form of Gauss composition on Bhargava's cubes; unverified |
 | The grey cube: white's pencil, ochre's cost | same page | Note, unchecked (Claude); explicit and checked by computer | Not searched |
