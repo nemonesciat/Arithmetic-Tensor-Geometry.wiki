@@ -15,5 +15,5 @@
 <text x="690" y="313.613" font-size="13" text-anchor="end" fill="#333">ρ = 1: the rationals</text>
 <text x="326.812" y="313.613" font-size="13" text-anchor="middle" fill="#333">ρ = √2 − 1</text>
 <text x="516.4" y="160.968" font-size="14" fill="#1f5fa8">(1 + ρ) / (1 + ρ²)</text>
-<text x="293.2" y="318.71" font-size="13" fill="#333">both ends see the ratio 1</text>
+<text x="293.2" y="256.7" font-size="13" fill="#333">both ends see the ratio 1</text>
 </svg>
