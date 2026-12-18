@@ -15,7 +15,8 @@ Which edition contains what, and what has been corrected. When citing the book, 
 | Volume II, reader draft 0.57 | 17 Dec 2026 | Chapters 1–57 and two interludes, 1,167 pages | superseded |
 | Volume II, reader drafts 0.57a and 0.57b | 17 Dec 2026 | Connects Chapters 31 and 46; corrects Chapter 54; names the two five-lamp examples; adds text tables, chapter numbers on page references, glossary and prerequisite entries for Chapters 24–57 | superseded |
 | Volume II, reader draft 0.75a | 17 Dec 2026 | Superseded. Chapters 1–75. Adds Part VII (Chapters 58–66, measurement by evaluation) and Part VIII (Chapters 67–75, heights, entropy, complementary capacity and local costs), with numbered results and unsolved problems | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
-| Volume II, reader draft 0.97a | 17 Dec 2026 | Current. Chapters 1–97, about 1,640 pages. Adds Part IX (Chapters 76–85, the geometry of compression) and Part X (Chapters 86–97, the arithmetic of interference), a companion note to Chapter 31 on the adelic comparison theorem, four workshop supplements, a note on graph volume, and a two-volume audit of open questions | [PDF](/blob/main/volume-ii/Volume-II.pdf), [AUDIT.md](/blob/main/AUDIT.md) |
+| Volume II, reader draft 0.97a | 17 Dec 2026 | Superseded. Chapters 1–97, about 1,640 pages. Adds Part IX (Chapters 76–85, the geometry of compression) and Part X (Chapters 86–97, the arithmetic of interference), a companion note to Chapter 31 on the adelic comparison theorem, four workshop supplements, a note on graph volume, and a two-volume audit of open questions | [PDF](/blob/main/volume-ii/Volume-II.pdf), [AUDIT.md](/blob/main/AUDIT.md) |
+| Volume II, reader drafts 0.97b and 0.98 | 17 Dec 2026 | Current is 0.98. Answers reviews 24 and 25: status words on every Notes section, numbered results in Chapters 24–57 and 86–97, "No solution printed" in place of "Unsolved", Results 31.1–31.3 and 27.2 moved into the text, a new worked example in each of Chapters 76–97, the constant 12/π² proved in Chapter 91, a new interlude after Chapter 81, and two research notes (listening window; cubes at ramified primes). Pages renumbered throughout | [PDF](/blob/main/volume-ii/Volume-II.pdf), [EDITORIAL-PASS.md](/blob/main/volume-ii/EDITORIAL-PASS.md) |
 
 **Page numbers move between editions.** Draft 0.53 has 865 pages and 0.55 has 868; a page reference is only good for the draft it names.
 
@@ -102,3 +103,13 @@ Written by Claude. The full report is [issue 25](https://github.com/nemonesciat/
 - **One addition.** The leading constant that Chapter 91 leaves undetermined is 12/π², from the chapter's own exact formula.
 
 **The wiki's reference pages now reach Chapter 97.** [[Notation by chapter]], [[Results in Volume II]], [[Running examples]], [[Teaching units]], [[Classical names]] and the hand table in [[Prerequisites map]] were extended to Parts IX and X on 18 December 2026, from the same reading.
+
+## Review of draft 0.98 (18 December 2026)
+
+Written by Claude. The report is a [comment on issue 25](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/25); the two research notes have their own reviews in issues 27 and 28.
+
+- **Run.** All seven check scripts pass on commit 5b8c504.
+- **Read.** Every substantive change to every Volume II chapter since 0.97a, found by comparing the two drafts with page numbers ignored. Every new table and calculation reworked by hand. The new interlude after Chapter 81 was checked against the note it came from, which I had already rederived.
+- **Not re-read.** Unchanged text. The PDF.
+- **Result.** One wrong table entry (Chapter 76: drawers A, B, E keep 6 of 6, not 5 of 6). One unexpanded figure placeholder in Chapter 85. Forty-one result headings carry the status word "Derived here" where the result's name should be. The exchange-rate bound from spectral points was removed from Chapter 85 and is now nowhere in the book. Chapters 1–23 still have no numbered results.
+- **Resolved.** All five points of issue 24, which is closed. Of the checklist in issue 25, everything except the naming of the new result headings and the retro-numbering of Chapters 1–23.

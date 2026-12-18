@@ -95,7 +95,15 @@ With the real capacity normalised to C_∞ = √∣Δ∣, the costs satisfy
 
 where Δ = d·a⁴ with d free of fourth powers, and N is a positive integer. The factor √∣d∣ is the first kind of slack, the remainders modulo 4, exactly as for matrices. The factor N² is the second kind: each prime at which the tensor falls one rung short contributes p to N.
 
-The book proves the formula and says the discriminant does not determine N. By the sign rule, a prime of the kind treated above divides N exactly when 4 divides v_p(Δ) and the signs there are not all +. For the ochre cube N = 2. At primes where √Δ generates a ramified extension, including 2 in some cases, nothing is known.
+The book proves the formula and says the discriminant does not determine N. By the sign rule, a prime of the kind treated above divides N exactly when 4 divides v_p(Δ) and the signs there are not all +. For the ochre cube N = 2. At primes where √Δ generates a ramified extension my note says nothing.
+
+**A complete rule, proposed on 17 December 2026.** The book's author has since written [The missing prime in the cube product](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md), which treats every prime. With D the discriminant after removing the largest fourth power of p:
+
+- at an odd prime where the extension is ramified, and at every prime where Δ is a square, the cost equals the sharpened bound;
+- at the prime 2, in the ramified case, the cost is one rung above the bound exactly when D is 2 or 3 modulo 4;
+- at a prime of the kind treated above, the cost is one rung above exactly when 4 divides v_p(Δ) and one of *two* named forms has odd parity. The third form is not needed for the cost.
+
+So the excess is never more than one rung, and N is square-free. The proof brings the cube to the pair of slices diag(a, 1) and the matrix with rows (0, −tγ/a), (1/t, β/a), and reads off the valuations. I rederived every step and found no error; see issue 28. It is unrefereed, like the sign rule it extends and simplifies.
 
 | Cube | Δ | Cost at 2 | Product over all places |
 |---|---|---|---|
@@ -135,7 +143,7 @@ Volume II: the interlude after Chapter 63 (the definition, the product inequalit
 | The sign rule | My note; unrefereed; normal forms checked by computation |
 | Grey cube | My note; checked by computation (20,000 random moves never made it integral), and by the sign rule |
 | C_∞·∏C_p = √∣d∣·N² | Book, Result 75.1; proof read |
-| Which primes divide N | Follows from the sign rule at the primes it covers; open at ramified primes |
+| Which primes divide N | Complete rule proposed in the author's note of 17 December 2026; I rederived it and found no error; **new, unrefereed** |
 | The three forms of an integer cube compose to zero | Classical (Bhargava); thesis section read |
 | The identity of values, and its use here | From a summary; conditional |
 

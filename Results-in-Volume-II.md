@@ -230,7 +230,7 @@ Scope for this part: a finite real list in fixed product coordinates, n independ
 | With a fixed number of slots, every slot can reach its own optimal dimension rate H_i at once | 84 | Proved (truncated higher-order singular values) |
 | 85.1: the tree of differences on m places has √m ≤ κ ≤ √(6m(h + 1)); problem 6 removes the depth | 85 | Proved |
 | 85.2: for whole-array unimodular changes at conditioning rate α, the optimal coefficient rate is exactly max(0, H − 2α), with the board and the reading order fixed before the list is seen | 85 | Proved; **new here**. Developed on [[Compression and integer recovery]] |
-| A spectral point f bounds every exchange rate: m/n ≤ log f(T)/log f(S) | 85 | Proved, given the spectral points of chapter 31 |
+| A spectral point f bounds every exchange rate: m/n ≤ log f(T)/log f(S) | 85 in draft 0.97a | Proved there, given the spectral points of chapter 31. **Removed in draft 0.98**; see [[Spectral points in ten minutes]] for the proof |
 
 ## Part X: the arithmetic of interference (Chapters 86–97)
 
@@ -273,3 +273,18 @@ These are in the repository beside the chapters, not in the printed pages. I red
 | The invariant floor: capacity times the product of local minima is at least L^(−2/d) | section 3 | Proved |
 | The heaviest type of n visits is the one from which no single transfer gains | section 4 | Proved |
 | The graph of a matrix has squared volume det(I + AᵀA), the sum of the squares of all minors; its logarithmic slope under scaling is the mean order of minor | TENSOR-HYPOTENUSE.md | Proved (Cauchy–Binet) |
+
+## Added or renumbered in draft 0.98
+
+Draft 0.98 numbers the results of Chapters 24–57 and 86–97. Most of the new headings read "Result n.1  Derived here", with the status where a name would be, so the descriptions on this page remain the way to find a result. Results that are new to the printed text:
+
+| Result | Ch. | Status |
+|---|---|---|
+| 27.2: the signed derivative of the seven-product recipe has rank 61 over every field, and all its nonzero Smith factors are 1 | 27 | Proved; the triangular minor is also Computed. Was in the workshop supplement |
+| 31.1: under the rules of Theorem A.1, every matrix of rank r has H = log r and P_v = s·log Σ b_i^(λ/s); the surplus is at least (λ/2)·log r + (λ/r)·h(C) | 31 | Proved, given the rules. Was in the companion note |
+| 31.2: ℓ·log 2 ≤ H(W) ≤ W(S)·log 2, with ℓ the largest distance between two sites | 31 | Proved, given the rules |
+| 31.3: on a line D and W have the same price and least squared lengths 2 and 0 | 31 | Proved; the bound 2 for D by a new elementary argument, which I checked |
+| 91.3: E_N = (12/π²)·N²·log N + O(N²) | 91 | Proved, given the value of Σ 1/j², which is quoted |
+| A fifth seat off both diagonals works through every turn | 66 | Proved. Was in the workshop supplement |
+| The invariant alone: the product of the unnormalised local minima is at least L^(−2/d) | 75 | Proved. Was in the workshop supplement |
+| The heaviest pile is the one from which no single transfer gains | 77 | Proved. Was in the workshop supplement |

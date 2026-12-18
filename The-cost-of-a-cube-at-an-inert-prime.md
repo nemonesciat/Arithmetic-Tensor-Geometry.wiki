@@ -144,7 +144,7 @@ For a rational cube with Δ ≠ 0, Result 75.1 gives C∞·∏C_p = √∣d∣·
 
 - **Split primes** (Δ a square in the p-adic numbers): j = 0, by Result 73.1.
 - **Inert primes:** j = 1 exactly when v_p(Δ) is divisible by 4 and the signs are not + + +. This page.
-- **Ramified primes:** not treated here. The book's examples show j = 1 can occur at 2 (Δ = −16 and Δ = 32 in Chapter 74). I do not know the rule, nor whether j > 0 can occur at an odd ramified prime.
+- **Ramified primes:** not treated here. The book's examples show j = 1 can occur at 2 (Δ = −16 and Δ = 32 in Chapter 74). I do not know the rule, nor whether j > 0 can occur at an odd ramified prime. *Since settled, subject to review:* the author's note [The missing prime in the cube product](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) gives the rule at every prime, and recovers the theorem of this page from two of the three pencils without classifying orbits.
 
 So the inert part of N is the product of the inert primes with 4 dividing v_p(Δ) at which the cube is not in the all-plus class.
 
@@ -166,7 +166,7 @@ Each column has an even number of minus signs. The prime 2 appears in N; the pri
 
 - *Proved here, given facts 1 and 2:* the sign dichotomy, the four normal forms, and the value of j at inert primes with r = 0. I am confident of these; the computer check covers the explicit representatives but not the reduction steps.
 - *Proved here in the same way:* j = 0 at inert primes with r = 2.
-- *Not done:* ramified primes, including 2 when Δ/2^v ≡ 3 modulo 4. A complete formula for N needs them.
+- *Not done:* ramified primes, including 2 when Δ/2^v ≡ 3 modulo 4. A complete formula for N needs them. *Done since, in the note linked above.*
 - *Connection to Bhargava's cubes, read on 18 December 2026.* I read the relevant section of Bhargava's thesis (section 2.1). It attaches to an integer cube the same three forms as here, up to sign: −Q_i(x, y) = det(M_i·x − N_i·y) for the three ways of slicing. It states that the three have the same discriminant, which is the one invariant of the cube under the three special linear groups, and it states the **Cube Law**: the classes of the three forms sum to zero, and this law is Gauss composition (its Theorems 2.1 and 2.2). A recent paper of Chinta and Nair (arXiv 2602.06898) writes the law as an identity of values: a value of Q₂ times a value of Q₃ is a value of Q₁, at a point depending bilinearly on the other two. *If that identity holds for rational cubes as a polynomial identity, it gives a second proof of the first assertion of the theorem above*: the sign of a form is the parity of the valuation of its values, parities add under multiplication, so the three signs multiply to +. Changing a form by a sign or by y ↦ −y does not change the parity, so the difference in conventions does not matter. What I did not read: the value identity itself (I have it from a summary of that paper, not from the paper), and anything on cubes over the p-adic integers, which neither source treats. The second assertion of the theorem, which says when the cost exceeds the discriminant bound, has no counterpart in what I read.
 
 ## For the book
