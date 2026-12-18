@@ -1,6 +1,6 @@
 # Running examples
 
-*Volume II, chapters 24–57, reader draft 0.57. Written 17 December 2026.*
+*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; the examples from Chapters 58–75 were added the same day.*
 
 The second half of Volume II returns again and again to about a dozen small tensors and boards. Each time, a new measurement is tried on an old example. This page collects, for each example, what it is, where it appears, and everything the book establishes about it.
 
@@ -91,7 +91,7 @@ Squared length 14. The three gaps are 12, 6 and 4, so the first switch is the be
 
 **Warning.** Chapter 41 uses the letters A and B for a different pair: the two-by-two board of all ones and the same board with −1 at the lower right.
 
-## The five lamps, first set — "the pyramid"
+## The pyramid (the first five-lamp example)
 
 **What it is.** Four switches. Score 1 at 1111, 1112, 1212 and 2121; score 2 at 2222. Introduced on page 777.
 
@@ -108,7 +108,7 @@ Squared length 14. The three gaps are 12, 6 and 4, so the first switch is the be
 
 **Why it matters.** The lamp at 1112 is invisible to every closed drawing and can be dimmed as far as one likes but never removed. This is the book's example of a positive infimum that is not attained.
 
-## The five lamps, second set — "the star"
+## The corner and four neighbors (the second five-lamp example)
 
 **What it is.** Four switches. Unit lamps at 1111 (called P) and at the four addresses with a single 1: 1222, 2122, 2212, 2221 (called A, B, C, D). Introduced in the solutions of chapter 39 and on page 899.
 
@@ -125,7 +125,7 @@ Squared length 14. The three gaps are 12, 6 and 4, so the first switch is the be
 
 **The family.** With n switches (P at all ones, plus n lamps with a single 1), a nonzero term needs 2(n − 1) copies. Giving P the score √(n − 2) makes the board balanced with capacity 2(n − 1), so the number of copies needed grows without bound among genuine survivors (ch. 43).
 
-**Warning.** The book calls both this and the previous example "the five lamps" and tells them apart by page number ([issue 21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21)). The names "pyramid" and "star" are this wiki's, not the book's.
+**Names.** Until draft 0.57 the book called both this and the previous example "the five lamps". From 0.57b they are "the pyramid" and "the corner and four neighbors". An earlier version of this page called the second one "the star"; the book's name is the one to use.
 
 ## The square and the signed square
 
@@ -215,3 +215,89 @@ Every one-site cut gives rank d on both. Y has price exactly (3/2)·log d. U is 
 **What they are.** Two lists of eight scores, (1, 2, 0, 0, 0, 0, 0, −1) and (2, −1, 1, 0, 0, 0, 0, 0), multiplied cyclically modulo 17 using the eighth root of unity 2.
 
 Reports of the first: 2, 13, 13, 2, 0, 6, 6, 0. Reports of the second: 2, 4, 14, 7, 4, 8, 5, 6. Products: 4, 1, 12, 14, 0, 14, 13, 0, which add to 58. Result: (3, 2, 16, 2, 0, 0, 0, 15), where 16 and 15 stand for −1 and −2. The text on page 1110 prints 48 for the sum; 58 is correct ([issue 20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20)).
+
+---
+
+# Examples from Parts VII and VIII (Chapters 58–75)
+
+## Visitors at 0, 5 and 10
+
+**What it is.** Three evaluation points for a quadratic a + bx + cx².
+
+Smith factors 1, 5, 50, product 250 = the product of the three gaps (ch. 58). With reports modulo 25 there are 125 invisible messages; four base-five digits sent return 4, 3 and 2 digits of a, b and c. Moving the middle visitor to 1 changes the determinant to 90: two digits gained at 5, two lost at 3, and the ordinary size falls by 25/9, in agreement with the product formula.
+
+## The board with rows (1, 1, 0) and (1, 7, 12)
+
+**What it is.** A 2 × 3 integer matrix, first met in the research note of issue 23 and used throughout Part VIII.
+
+| Property | Value | Where |
+|---|---|---|
+| Minors | 6, 12, 12 | ch. 67 |
+| Index δ (gcd of minors) | 6 | ch. 67 |
+| Volume V | 18 | ch. 67 |
+| Height of the row space | 3; the forgotten message is (2, −2, 1) | ch. 67 |
+| V = δ·E(C)·E(R) | 18 = 6 · 1 · 3 | Result 67.1 |
+| With a third report equal to the sum | V = 18√3; the relation (1, 1, −1) has length √3 | ch. 67 |
+| Saturation | rows (1, 1, 0), (0, 1, 2); capacity multiplier 6 | ch. 71 |
+| Row-player product over all places | 18: height 3 times remainders 2 and 3 | Result 72.1 |
+
+## The five visitors of Chapter 66
+
+**What it is.** Four corners of a square of side 2 and the midpoint of its bottom edge, reporting a + bx + cy + dxy; then the same after a turn-and-stretch (x, y) → (x − y, x + y).
+
+Primitive relation before the turn (1, 1, 0, 0, −2), squared length 6; after, (1, −1, −1, 1, 0), squared length 4. Index 8 and Smith factors 1, 1, 2, 4 in both. The volume of the four columns is 8√6 before and 16 after (Result 66.1). The same two relations open the wiki note [[Compression and integer recovery]].
+
+## The seven boards
+
+**What it is.** Format 2 × 2 × 2 × 7: six boards each with one unit lamp, and a seventh with +1 at 111 and −1 at 222.
+
+Squared length 8. The space perpendicular to all seven is spanned by the cube D. By the exchange of Result 69.2 the capacity is 7 · 2^(1/7) ≈ 7.729. Tripling the seventh board triples the index and gives 7 · 18^(1/7) ≈ 10.578.
+
+## Minus and Plus — every cut agrees
+
+**What they are.** Format 2 × 2 × 3. Three boards with a unit at 11, 12 and 21 respectively, and −1 (Minus) or +1 (Plus) at 22 on every board.
+
+| Property | Minus | Plus | Where |
+|---|---|---|---|
+| Squared length | 6 | 6 | ch. 70 |
+| Board cut: Smith list, volume, height | 1, 1, 1; 2; 2 | the same | ch. 70 |
+| Row cut and column cut: Smith list, volume, height | 1, 1; √7; √7 | the same | ch. 70 |
+| Squared stretches on each cut | 4, 1, 1 and 3 ± √2 | the same | ch. 70 |
+| Primitive normal | (1, 1, 1, 1) | (1, 1, 1, −1) | ch. 70 |
+| Folded determinant | 0 | −2 | ch. 70 |
+| Capacity | 0 | 3·∛4 ≈ 4.762 | Result 70.1 |
+
+**Why they matter.** Every scalar reading on every cut, at every prime and at the ordinary place, is the same; one tensor can vanish and the other cannot. The height of the missing direction is the same; how its four coordinates fold into a square is not.
+
+## The two collectors
+
+**What it is.** Format 2 × 2 × 3 with scores u at 11 on the first board, 1 at 22 on the first board, v at 12 on the second board and 1 at 21 on the third.
+
+∣P∣ = uv² and capacity 3·∛(2uv²). With u = v = p, removing the common factor from the rows first leaves ∣P∣ = 1; from the boards first leaves ∣P∣ = p with every slot already primitive. The order of saturation matters, and a prime can divide an invariant although no unfolding shows it (ch. 71).
+
+## One and five; one and twenty-five
+
+**What they are.** Cubes with two opposite lamps.
+
+| Scores | Δ | Real cost C∞ | Cost at 5 | Product over all places |
+|---|---|---|---|---|
+| 1 and 5 | 25 | 5 | 1 (no half step is available) | 5 |
+| 1 and 25 | 625 | 25 | 1/25 | 1 |
+
+From the interlude after ch. 63 and chs. 73 and 75. Over a field containing √5 the first product also becomes 1.
+
+## White and ochre — same discriminant, different local cost
+
+**What they are.** Two rational cubes with pencils x² + xy + y² (white) and 2x² + xy + y²/2 (ochre). Slices in reading order: white U = (1, 0, 0, 1), V = (1, −1, 1, 0); ochre U = (2, 0, 0, 1), V = (1, −1/2, 1, 0).
+
+| Property | White | Ochre | Where |
+|---|---|---|---|
+| Discriminant | −3 | −3 | ch. 74 |
+| Real minimum squared length | 2√3 | 2√3 | ch. 74 |
+| Valuations at 2 of the values of the pencil | all even | all odd | ch. 74 |
+| Cost at 2 over the 2-adic numbers | 1 | 4 | Result 74.1 |
+| Cost at 2 allowing field extensions | 1 | 1 | ch. 74 |
+| Cost at 3 | 1 | 1 | ch. 75 |
+| Product over all places | √3 | 4√3 | Result 75.1 |
+
+**A reader's note.** The two also differ at 3, where the cost does not show it: the ochre pencil represents 2, which is not a norm from the 3-adic field with √−3 adjoined. By Hilbert reciprocity a rational cube cannot differ from another in this way at exactly one place. This is my observation, posted on [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23); the book does not make it.

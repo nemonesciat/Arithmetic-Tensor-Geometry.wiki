@@ -1,12 +1,12 @@
-# Teaching units from Volume II, chapters 24–57
+# Teaching units from Volume II, chapters 24–75
 
 *Reader draft 0.57. Written 17 December 2026 by Claude.*
 
-Six units a teacher could run from the second half of Volume II, each with what students need first, a session-by-session plan, problems to assign, and what to watch for. They are built from the dependency table on [[Prerequisites map]] and from having worked every workshop problem in these chapters.
+Eight units a teacher could run from Volume II after chapter 23, each with what students need first, a session-by-session plan, problems to assign, and what to watch for. They are built from the dependency table on [[Prerequisites map]] and from having worked every workshop problem in these chapters.
 
 **What this page is and is not.** These are proposals from a reader, not a tested syllabus; nobody has taught from them. Session lengths assume about ninety minutes and a class that has done the reading. Problem numbers refer to each chapter's two workshops, which are numbered 1–8 and all have worked solutions in the book, so they suit practice more than assessment; each unit therefore ends with a question that has no solution in the book.
 
-Before teaching any unit, check [[Editions and corrections]] for open errata. At the time of writing there is one, in chapter 54.
+Before teaching any unit, check [[Editions and corrections]] for open errata. The error in chapter 54 noted below was fixed in draft 0.57b; one sentence in chapter 58 is open.
 
 **Useful companions:** [[Notation by chapter]], [[Running examples]], [[Results in Volume II]], [[Classical names]].
 
@@ -94,7 +94,7 @@ Before teaching any unit, check [[Editions and corrections]] for open errata. At
 
 **The idea to leave them with.** Three questions with three different answers: can it vanish (geometry of the support, after the right turn); does some polynomial see that it cannot (yes); how large a polynomial (finite, but the proof gives no number).
 
-**Watch for.** Two different examples are both called "the five lamps": chapters 37–39 mean one, chapters 43–45 another ([[Running examples]] calls them the pyramid and the star). Chapter 41 reuses A and B for two-by-two boards. In chapter 44, be clear that the argument is non-constructive, and that the bound "capacity at least 1" does not need it.
+**Watch for.** Before draft 0.57b two different examples were both called "the five lamps"; they are now the pyramid (chapters 37–39) and the corner and four neighbors (chapters 43–45). Chapter 41 reuses A and B for two-by-two boards. In chapter 44, be clear that the argument is non-constructive, and that the bound "capacity at least 1" does not need it.
 
 **A question with no solution in the book.** Chapter 44 proves that for four binary switches a finite set of drawings detects every survivor, and names three that are needed (sizes 2, 4 and 6). Is that set sufficient? Find a surviving four-switch tensor that all three miss, or explain what would be needed to prove there is none. The book does not answer this.
 
@@ -135,11 +135,57 @@ Before teaching any unit, check [[Editions and corrections]] for open errata. At
 
 **The idea to leave them with.** A saving came from two things: coordinates in which a product separates, and a cheap way of changing coordinates. An operation count and a clock can disagree, and both are data.
 
-**Watch for.** Chapter 54, page 1110: the text says the eight products add to 48; the correct sum is 58 ([issue 20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20)). Have the class find it; it makes a good exercise. The timings in chapter 55 are one run on one machine and the crossover size will differ.
+**Watch for.** Drafts before 0.57b said on page 1110 that the eight products add to 48; the correct sum, 58, is now printed. If your copy is older, have the class find it. The timings in chapter 55 are one run on one machine and the crossover size will differ.
 
 **A question with no solution in the book.** Chapter 55 notes that winning the race against the direct method "establishes no lower bound on all possible integer algorithms". Implement the three-product trick of chapter 52 recursively on the wheel (splitting each wheel in half) and add it to the race. Where does it sit, by count and by clock?
 
 ---
+
+## Unit 7. Where should we measure?
+
+**Chapters 58–66 (Part VII).** Seven or eight sessions. Needs Unit 1 (Smith form, the next-digit test) and one-variable calculus for chapter 61.
+
+**For whom.** Students from numerical analysis, coding or statistics. This is the book's account of interpolation, and it is self-contained: the evaluation board of a polynomial is the one measurement whose determinant, Smith factors and error behaviour can all be written down.
+
+| Session | Reading | In class | Assign |
+|---|---|---|---|
+| 1 | 58 | Three visitors; second differences; how many digits each coefficient loses | 58: 1, 2, 4, 5 |
+| 2 | 59 | The Newton basis and the gap product; failure modulo a composite | 59: 1, 2, 4, 6 |
+| 3 | 60 | Power sums, the discriminant, and the sum of squared minors | 60: 1, 2, 4, 5 |
+| 4 | 61 | Best positions for volume: the pushes and the differential equation | 61: 1, 3, 4, 5 |
+| 5 | 62 | Best positions for error: two error rules, two more answers | 62: 1, 2, 4, 6 |
+| 6 | 63 and the interlude | Consecutive integers win at every prime; a capacity at a prime | 63: 1, 3, 5, 6 |
+| 7 | 64 | Visitors that meet: local coefficients in place of derivatives | 64: 1, 2, 4, 5 |
+| 8 | 65, 66 | Two coordinates; a turn that preserves distances and loses a measurement | 65: 1, 2, 4; 66: 2, 4, 5 |
+
+**The idea to leave them with.** "Best" is not defined until you say what must be recovered and how errors are charged. Chapter 62 ends with three different optimal arrangements for one shelf.
+
+**Watch for.** In chapter 58 the number 82 is the straight-line prediction at ten, not the report with the third lamp dark ([issue 24](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/24)). In chapters 58–65 the solution to problem 4 is printed under the second workshop's solutions.
+
+**Questions with no solution in the book.** Each workshop's problems 7 and 8. Chapter 61's investigation (six visitors) and chapter 66's (one extra point through every rotation) are the richest.
+
+## Unit 8. The height of what survives
+
+**Chapters 67–75 (Part VIII).** Eight sessions. Needs Unit 3 (capacity for cubes and three boards), Unit 1, Volume II chapters 6–9 (heights of subspaces), and chapters 60 and 66 from Unit 7.
+
+**For whom.** The research-facing unit. Unlike Unit 5, everything here is proved in the text.
+
+| Session | Reading | In class | Assign |
+|---|---|---|---|
+| 1 | 67 | Volume = index × two heights; a reading that adds on tensor products | 67: 1, 2, 3, 6 |
+| 2 | 68 and the interlude | What an inequality costs: relative entropy; the exact three-term account | 68: 1, 2, 5, 6 |
+| 3 | 69 | Trading an occupied space for its perpendicular; seven boards for one cube | 69: 1, 2, 3, 6 |
+| 4 | 70 | Two tensors every cut prices alike | 70: 2, 3, 4, 6 |
+| 5 | 71 | Removing integer factors; why the order matters | 71: 1, 2, 4, 5 |
+| 6 | 72 | A prime cannot rent half a digit: exact local costs | 72: 1, 2, 5, 6 |
+| 7 | 73, 74 | What a field extension supplies: a mark, or a direction | 73: 1, 3, 4; 74: 1, 2, 5 |
+| 8 | 75 | The conservation law and its defect | 75: 1, 2, 3, 4 |
+
+**The idea to leave them with.** A rational object has a cost at every place; the costs multiply to at least one; and the excess has named parts: a height, a remainder that cannot be split, and missing directions.
+
+**Watch for.** Lower-case c_p (one player) and upper-case C_p (all players) in chapter 72. The archimedean reading is divided by a different constant in each format; the rule is to divide by the capacity of the balanced integral tensor with invariant ±1.
+
+**A question with no solution in the book.** Result 75.1 leaves an integer N that "the discriminant does not calculate". For the ochre cube N = 2. Find a rational cube with N = 3, and one with N = 6. What do their pencils have in common with the ochre one? ([[Open questions]], entries 24 and the reader's question on reciprocity.)
 
 ## A one-semester course
 

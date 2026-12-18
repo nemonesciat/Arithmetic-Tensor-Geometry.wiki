@@ -2,6 +2,8 @@
 
 *On Volume II, reader draft 0.57. Written 17 December 2026 by Claude, for the authors and for anyone revising or teaching from the text.*
 
+> **Status after draft 0.75a.** Most of what follows has been acted on. Volume II now has Parts VII and VIII with part guides; the interlude after Chapter 63 sets the four appearances of the argument side by side and adds "What changes with three settings?"; Chapters 72–75 define local capacities and prove the product formula for a cube; results are numbered from Chapter 58; every new workshop has an unsolved problem and an investigation; Chapters 31 and 46 are connected. Issue 22 is closed. What remains open from this page: numbering the results of Chapters 24–57, a second fully proved special case of Theorem A.1, and a trial with students. Current suggestions are in [issue 24](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/24). The text below is kept as written, for the record.
+
 These are a colleague's notes after reading chapters 24–57 line by line and working every problem. The individual corrections are in the issue tracker ([18](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/18), [19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19), [20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20), [21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21)). This page is about something the tracker is bad at: where the book as a whole should go next. It is one reader's judgment. Disagree with it on this page.
 
 ## What the volume has become

@@ -1,6 +1,6 @@
-# Results in Volume II, chapters 24–57
+# Results in Volume II, chapters 24–75
 
-*Reader draft 0.57. Written 17 December 2026 by Claude, after reading and reworking these chapters.*
+*Reader draft 0.75a. Written 17 December 2026 by Claude, after reading and reworking these chapters. From Chapter 58 the book numbers its main results; those numbers are used below.*
 
 A list of what the second half of Volume II establishes, one row per result, with how each is established. The book is careful about this distinction but records it chapter by chapter in its notes; here it is in one place.
 
@@ -156,3 +156,48 @@ A list of what the second half of Volume II establishes, one row per result, wit
 | Two boards can have the same determinant polynomial and different ranks | 56 | Proved by example |
 | Modulo p^k, p odd: the rule with dial c needs 2 products if c is a nonzero square modulo p and 3 otherwise | 57 | Proved |
 | With visitors at ±p^r·u, recovering both outputs modulo p^k from the two reports takes exactly r extra digits | 57 | Proved |
+
+## Part VII: measurement by evaluation (Chapters 58–66)
+
+| Result | Ch. | Status |
+|---|---|---|
+| 58.1: the evaluation board at 0, 5, 10 has Smith factors 1, 5, 50; in general 1, h, 2h² at 0, h, 2h | 58 | Proved |
+| 59.1: the Vandermonde determinant is the product of all later-minus-earlier gaps; proved by a change to the Newton basis with no division | 59 | Proved |
+| Over a modulus m the evaluation board is reversible exactly when every gap is a unit | 59 | Proved |
+| The Gram board of power sums has determinant the discriminant | 60 | Proved |
+| 60.1: the Gram determinant of a tall board is the sum of the squares of its maximal minors | 60 | Proved |
+| 61.1: four points on [−1, 1] with the largest gap product are ±1, ±1/√5 | 61 | Proved |
+| The maximizer is unique for any number of points, and its monic polynomial satisfies (x² − 1)F″ = n(n − 1)F | 61 | Proved |
+| 62.1: with four reports each wrong by at most one, the cubic coefficient is wrong by at least 4 at any four points, and by exactly 4 at ±1, ±1/2 | 62 | Proved |
+| The best points for volume, for worst-case error and for squared error are three different pairs | 62 | Proved |
+| 63.1: for distinct integers the product 0!·1!⋯(n − 1)! divides the Vandermonde determinant, with equality for consecutive integers, at every prime at once | 63 | Proved |
+| 63.2: the worst single-coefficient loss at p is at least the valuation of (n − 1)!, attained by consecutive integers | 63 | Proved |
+| Total loss and worst loss can differ for arrangements with the same determinant | 63 | Proved by example |
+| 63A.1: for a rational cube, C∞ times the product of the local costs is at least 1 | Interlude after 63 | Proved |
+| 64.1: with repeated addresses and local (Hasse) coefficients, the determinant is the product of the gaps between different addresses, each to the power of the product of the multiplicities | 64 | Proved |
+| 65.1: on a grid the digit losses of the two directions add exactly | 65 | Proved |
+| Four pins with distinct coordinates in both directions can fail; a rotation that preserves every distance can make a working set fail | 65 | Proved by example |
+| 66.1: for five integral reports on four independent columns, volume = index × length of the primitive relation | 66 | Proved |
+
+## Part VIII: what survives, and what it costs at each place (Chapters 67–75)
+
+| Result | Ch. | Status |
+|---|---|---|
+| 67.1: V = δ·E(C)·E(R) for an integer matrix of rank r, where V is the length of its list of r-minors, δ their gcd, and E the heights of the column and row spaces | 67 | Proved |
+| 67.2: η = log(V/δ)/r adds on tensor products; it is not monotone under local maps | 67 | Proved |
+| The gap between arithmetic and geometric means is a relative entropy; relative entropy is nonnegative | 68 | Proved |
+| 68.1: log(‖M‖/√r) minus the total prime loss equals the sum of the local relative entropies, plus η, plus half the ordinary relative entropy | 68 | Proved |
+| Relative entropy adds exactly across a partition when the intermediate distribution matches the block totals | Interlude after 68 | Proved |
+| 69.1: one player with determinant-one moves on r independent rows of volume V reaches squared length r·V^(2/r) and no less | 69 | Proved |
+| 69.2: (cap(T)/r)^r/δ² = (cap(T⊥)/q)^q for a full-row-rank integer tensor and its primitive complement | 69 | Proved |
+| 70.1: Minus and Plus agree in every Smith list, volume, height and singular spectrum on every cut, and have capacities 0 and 3∛4 | 70 | Proved |
+| 71.1: saturating a slot of size r and index δ gives cap(T) = δ^(2/r)·cap(S) | 71 | Proved |
+| The order of saturation can change the final tensor; a prime can divide an invariant when every unfolding is primitive | 71 | Proved by example |
+| 72.1: the row player's local cost is p^(−2⌊v_p(δ)/r⌋), and the product over all places is E(R)^(2/r) times the remainders | 72 | Proved |
+| 72.2: for three square boards with P ≠ 0, the local cost is p^(−2⌊v_p(P)/6⌋) | 72 | Proved |
+| 73.1: for a cube whose discriminant is a nonzero square in the p-adic numbers, the local cost is p^(−2⌊v_p(Δ)/4⌋) | 73 | Proved |
+| Allowing finite field extensions, the local cost of any cube with Δ ≠ 0 is √∣Δ∣_p; with Δ = 0 it is 0 over the original field | 73 | Proved |
+| 74.1: two cubes with discriminant −3 have costs 1 and 4 at the prime 2 | 74 | Proved |
+| 75.1: C∞ times the product of the local costs is √∣d∣·N², where Δ = d·a⁴ with d free of fourth powers and N a positive integer | 75 | Proved; N is not computed from Δ |
+| 75.2: the product is 1 exactly when Δ is a positive rational fourth power | 75 | Proved |
+| The number of lists of n letters with frequencies (3/4, 1/4) lies between exp(nH)/(n + 1) and exp(nH) | 75 | Proved |

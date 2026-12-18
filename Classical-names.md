@@ -1,6 +1,6 @@
 # Classical names for the book's vocabulary
 
-*Volume II, chapters 24–57, reader draft 0.57. Written 17 December 2026.*
+*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; the last two tables were added the same day.*
 
 The book builds its mathematics from lamps, switches, wires, chairs, rooms and visitors, and mostly avoids the standard names. That works while reading it. It stops working the moment a student opens one of the papers the chapter notes cite, because none of those words appear there. This page gives, for each of the book's terms, the name a textbook or paper would use, so that a chapter can be followed by further reading.
 
@@ -179,3 +179,53 @@ See also [[Terminology across sources]], which compares the book with the 2026 m
 | contact with the surface | tangency to the determinantal hypersurface; the zero matrix is its singular point | |
 | paying with a digit | working to higher p-adic precision before dividing | |
 | the small classification (ch. 57) | the rank of a quadratic algebra over **Z**/p^k is decided by reduction modulo p | roughly |
+
+## Measurement by evaluation (chapters 58–66)
+
+| The book says | The literature says | Notes |
+|---|---|---|
+| visitor; address | evaluation point; node | |
+| evaluation board | Vandermonde matrix | book's notes, ch. 59 |
+| new lamps that hide from earlier visitors | Newton basis; divided differences | book's notes |
+| the polynomial L_t; weights w(t) | Lagrange basis polynomial; barycentric weights | book names Lagrange interpolation |
+| the gap product squared | discriminant | same word |
+| sums of powers from coefficients | Newton's identities | book's notes |
+| sum of squared minors | Cauchy–Binet formula, Gram case | book's notes |
+| best seats for volume | Fekete points (on an interval: zeros of (1 − x²)P′) | book's notes, ch. 61 |
+| the pushes on a visitor | electrostatic equilibrium (Stieltjes) | |
+| the wave no visitor can catch | Chebyshev polynomial; Chebyshev extreme points | book's notes, ch. 62 |
+| worst error with blunt pencils | the norm of a row of the inverse; a Lebesgue-type constant for one coefficient | roughly |
+| one shared allowance | least squares; the minimum-norm estimator | book's notes |
+| consecutive integers win at every prime | the superfactorial divides every integer Vandermonde determinant; a p-ordering in Bhargava's sense | the second is my gloss |
+| floors; meetings in a box | Legendre's formula for the valuation of a factorial | book's notes |
+| the divided lamp that counts subsets | binomial coefficient polynomials; integer-valued polynomials | |
+| local coefficients D_k | Hasse derivatives | book's notes, ch. 64 |
+| visitors that meet; a queue with repeats | Hermite interpolation; confluent Vandermonde matrix | book's notes |
+| two combs | tensor-product interpolation; Kronecker product of Vandermonde matrices | book's notes |
+| pins that silence a message | a non-unisolvent set of nodes | |
+| a relation among reports | a parity check; a syzygy of the evaluation map | |
+
+## Heights, complements and local costs (chapters 67–75)
+
+| The book says | The literature says | Notes |
+|---|---|---|
+| height E of a space | height of a rational subspace (Schmidt); covolume of its integer lattice; norm of the primitive Plücker vector | cited in the research note, issue 23 |
+| index δ | index of a lattice in its saturation; gcd of maximal minors; product of invariant factors | |
+| saturation | saturation (primitive closure) of a sublattice | same word |
+| surviving volume V | product of the nonzero singular values; norm of the top exterior power | |
+| the stretches | singular values | book says so |
+| relative entropy K | Kullback–Leibler divergence | book's notes |
+| matching cost H | Shannon entropy | book's notes |
+| drawers | the chain rule for relative entropy; an information projection | book's notes |
+| trade an occupied space for its missing space | castling transform (Sato–Kimura) | book's notes, ch. 69 |
+| the partner move | the contragredient (inverse transpose) action; Hodge star duality on Plücker coordinates | |
+| every receipt agrees | equal flattening spectra and equal one-body data; a pair not separated by local unitary or cut invariants of that kind | roughly |
+| the collectors | successive saturation; passing to a primitive form | |
+| cost at a prime | a p-adic analogue of capacity; minimal sup-norm on an orbit of SL over the p-adic numbers | the book's own definition |
+| cannot rent half a digit | the value group of an unramified field is the integers | book says *unramified* |
+| making a mark | passing to a ramified extension | book names the ramification index |
+| changing the directions alone | passing to an unramified extension that splits the form | |
+| represented values of the pencil | the set of values of a binary quadratic form; its class modulo norms | |
+| white and ochre | forms f and p·f(x, y/p): same discriminant, different class of represented values | the Hilbert symbol separates them; my gloss |
+| the conservation law | a product formula over all places; an adelic formulation | |
+| a ticket with more than one address | the method of types; the asymptotic equipartition property | book's notes, ch. 75 |

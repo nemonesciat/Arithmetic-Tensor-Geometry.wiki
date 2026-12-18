@@ -1,8 +1,8 @@
 # Notation by chapter
 
-*Volume II, chapters 24–57, reader draft 0.57. Written 17 December 2026.*
+*Volume II, chapters 24–75, reader draft 0.75a. Written 17 December 2026; chapters 58–75 added the same day.*
 
-The book reuses letters freely: D, W, B, P and H each mean five or more things across these chapters ([issue 21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21)). This page says what each letter means **in each chapter**, so a reader who opens the book in the middle, or returns after a break, can get their bearings.
+The book reuses letters freely: D, W, B, P and H each mean five or more things across chapters 24–57. Draft 0.57b removed the worst collisions and the book's own reference.md now has a notation section; this page remains as a chapter-by-chapter key. This page says what each letter means **in each chapter**, so a reader who opens the book in the middle, or returns after a break, can get their bearings.
 
 **How this page was made.** By hand, from a full reading of the chapters. It lists the letters that carry a chapter's argument, not every letter that appears in a workshop. It is interim: the book's own [reference.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/reference.md) should eventually hold this ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)). If a line here disagrees with the chapter, the chapter is right; please correct the line.
 
@@ -79,3 +79,30 @@ The book reuses letters freely: D, W, B, P and H each mean five or more things a
 | 55 | **p, q**: the primes 12,289 and 40,961. **n** = 2^k: the wheel size. **Home, Away**: the two operation counts. |
 | 56 | **c**: the dial, with determinant x² − cy². **h**: with c = h². **F(z)**: the quadratic xa + (xb + ya)z + ybz². **e**: the marker with e² = 0 (not the list e). **d**: an error allowance. **A, B, C, D**: increments of the four entries on page 1146. |
 | 57 | **h** = p^r u: the visitors' position. **k**: digits wanted. **m**: a root; **j**: its next digit. **D** = f(m)/p^k. **v**: with m = 5v. |
+
+## Chapters 58–75
+
+Conventions for these chapters: a **visitor** is an evaluation point and its **address** is the point; a **lamp** is a basis polynomial and its **score** a coefficient; **v_p(x)** is the exponent of p in x; logarithms are natural from chapter 67 on.
+
+| Ch. | Letters |
+|---|---|
+| 58 | **a, b, c**: coefficients of a + bx + cx². **f**: that polynomial. **h**: the spacing of three visitors. |
+| 59 | **x₁, …, x_n**: addresses. **t**: the visitor now entering; **a, b, c**: earlier addresses (not coefficients). **V**: the evaluation (Vandermonde) board. From "The height above a chord": **a, t, b** are three addresses in order and **h** a height. |
+| 60 | **V**: evaluation board; **G** = VᵀV, the Gram board of power sums. **s_k**: sum of kth powers of the addresses. **F**: the monic polynomial with those roots; **Q(t)**: its reversal. |
+| 61 | **s**: inner visitors at ±s; **m**: midpoint of the inner pair. **V(s)**: the gap product (not a board). **F**: monic polynomial of the addresses; **G** = F/(x − t). **q**: square of an interior address. |
+| 62 | **L_t**: the polynomial that is 1 at t and 0 at the other addresses. **w(t)**: its leading coefficient, the weight of the report at t. **T(x)** = 4x³ − 3x. **q** = s². **A, B, C, D**: the four columns of the evaluation board; **e**: the part of D perpendicular to the others. |
+| 63 | **v_p(d)**: exponent of p in d. **m**: population of a remainder box (also a modulus). **d(t)**: product of the gaps from t to the other visitors. **e**: extra digits; **k**: digits wanted. |
+| Interlude | **Δ**: discriminant of a cube. **C∞** = cap/2. **C_p**: infimum of the squared largest p-adic entry size over determinant-one moves at p. **M**: largest entry size. |
+| 64 | **u**: a small step, x = t + u. **D_k f(t)**: coefficient of u^k in f(t + u). **d** = b − a. **h**: separation of two visitors about to meet. **U, V**: residual value and slope (solution 5). |
+| 65 | **a, b, c, d**: coefficients of a + bx + cy + dxy. **h, k**: side lengths of a rectangle. **T**: an array of coefficients; **V, U**: evaluation boards for the two directions. **e, g**: worst losses in the two directions. **t** = 1/√2. |
+| 66 | **A, B, C, D, E**: the five pins and their reports. **M**: the 5 × 4 board with rows (1, x, y, xy). **z**: a primitive relation. |
+| 67 | **M**: integer board of rank **r**. **C, R**: its rational column and row spaces. **U, W**: integer bases of the full lattices in C and R; **L, K**: their integer left inverses; **A** = LMKᵀ. **δ**: gcd of the r-minors (this is the Δ of chapter 31). **V**: length of the list of r-minors (not a board). **E( )**: Euclidean height of a subspace. **η** = log(V/δ)/r. |
+| 68 | **a_i**: pile sizes; **A**: their sum; **q_i** = a_i/A. **p**: demand frequencies; **q**: allowances. **K(p, q)**: relative entropy. **H(p)**: entropy (not a functional). **u**: the uniform distribution. **D**, **D_p**: the loss at a prime. **w**: shares of squared singular values. **L** = log(‖M‖/√r). |
+| Interlude | **p, q, m**: three distributions on four labels; m has the block totals of p and the within-block proportions of q. |
+| 69 | **r**: number of rows; **n**: their length; **q** = n − r. **V**: volume of the rows. **z**: primitive list of maximal minors, so the minors are δz. **h**: the other players' combined move; **k**: its inverse transpose. **∧^r h**: its action on r-minors. **m**: infimum of ‖(∧^r h)z‖. **T⊥**: the complementary tensor. |
+| 70 | **Minus, Plus**: the two stacks. **s**: their common sign. **a, b, c**: three signs in the workshop. |
+| 71 | **M** = AU with U a basis of the saturation; **δ** = ∣det A∣. **S**: the saturated tensor. **h** = δ^(1/r). **u, v**: two scores in the collectors' family. **F**: an integral invariant of degree **d**; **L**: its constant (not a logarithm). **P**: the degree-six invariant of chapter 36. |
+| 72 | **c_p**: row player's local cost. **C_p**: cost with all players. **a**: least valuation of the maximal minors; a = rk + b. **m**: least entry valuation. **c∞**, **C∞**: normalized real costs. **U, W**: p-adic Smith changes. |
+| 73 | **I_p** = √∣Δ∣_p. **C_p**: cost over the p-adic numbers. **G_p**: cost allowing finite extensions. **A, B, C**: coefficients of the pencil. **L**: matrix of left factors. **a, b**: scores of two opposite lamps; **h** = v_p(a) + v_p(b). **r**: a fourth root of Δ. **e**: ramification index. |
+| 74 | **White, Ochre**: the two cubes. **j**: smaller valuation of x and y. **z**: a root of z² + z + 1. **c**: a parameter in the pencil x² + cy². |
+| 75 | **m**: largest attainable least valuation at p. v_p(Δ) = 4k + r; **j** = k − m. **d**: fourth-power-free part of Δ with its sign; **a**: with Δ = d·a⁴; **N**: product of p^j. **n**: number of tickets; **h**: visits to the smaller pile; **H**: entropy. |

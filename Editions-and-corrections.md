@@ -12,7 +12,9 @@ Which edition contains what, and what has been corrected. When citing the book, 
 | Volume I, review draft 0.55 | 17 Dec 2026 | 868 pages. Adds notes pages 866–868 (what we import; a circle before the general law; which bounds do we quote), the general chain rule in Chapter 38, and Chapter 39 in two sections | [REVIEW-055.md](/blob/main/REVIEW-055.md) |
 | Volume I, reader draft 0.55a | 17 Dec 2026 | Current | [PDF](/blob/main/First-Course.pdf) |
 | Volume II, reader draft 0.23a | 17 Dec 2026 | Chapters 1–23, 476 pages | superseded |
-| Volume II, reader draft 0.57 | 17 Dec 2026 | Current. Chapters 1–57 and two interludes, 1,167 pages. Adds 34 chapters in one commit (027a13a), a folder of two reproducible experiments, and a timing program for Chapter 55 | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
+| Volume II, reader draft 0.57 | 17 Dec 2026 | Chapters 1–57 and two interludes, 1,167 pages | superseded |
+| Volume II, reader drafts 0.57a and 0.57b | 17 Dec 2026 | Connects Chapters 31 and 46; corrects Chapter 54; names the two five-lamp examples; adds text tables, chapter numbers on page references, glossary and prerequisite entries for Chapters 24–57 | superseded |
+| Volume II, reader draft 0.75a | 17 Dec 2026 | Current. Chapters 1–75. Adds Part VII (Chapters 58–66, measurement by evaluation) and Part VIII (Chapters 67–75, heights, entropy, complementary capacity and local costs), with numbered results and unsolved problems | [PDF](/blob/main/volume-ii/Volume-II.pdf) |
 
 **Page numbers move between editions.** Draft 0.53 has 865 pages and 0.55 has 868; a page reference is only good for the draft it names.
 
@@ -21,12 +23,14 @@ Which edition contains what, and what has been corrected. When citing the book, 
 | Material | Status |
 |---|---|
 | Volume I chapters 1–46, workshops, solutions | Published in 0.55a |
-| Volume II chapters 1–57 | Published in 0.57 |
+| Volume II chapters 1–75 | Published in 0.75a |
 | Triangle-versus-tripod and cut-rank examples | Published, in the Volume II research bibliography, outside the chapters |
 | Statement of the adelic comparison theorem for tensors | Published in 0.57, Volume II ch. 31, pages 656–659. Stated and tested on examples; the existence proof is not given |
 | Definitions of spectral point, mean width, placed tensor, modular spectral point | Published in 0.57, Volume II ch. 31 |
 | Planar theorem and the two-error bound, stated in full | Published in 0.57, Volume II ch. 46–47. Stated as in the manuscript; consequences derived, the estimate itself not proved |
-| Glossary, prerequisite map and curriculum for Volume II ch. 24–57 | Not yet written (issue 19) |
+| Glossary, prerequisite map, curriculum and part guides for Volume II ch. 24–75 | Published in 0.57a and 0.75a |
+| Local (p-adic) capacity and the product formula for a binary cube | Published in 0.75a, ch. 72–75 |
+| Compression and integer recovery (Part IX) | Working note on this wiki only; see [[Compression and integer recovery]] |
 | Items on [[Examples for future chapters]] | Proposals only |
 
 ## Corrections to the book
@@ -66,6 +70,20 @@ What was done, so a reader knows how far to trust the entries above.
 
 | Where | Error | Status |
 |---|---|---|
-| Volume II ch. 54, page 1110 | "The products add to 48" should read 58; the figure and the final answer are right | Open, [issue 20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20) |
+| Volume II ch. 54, page 1110 | "The products add to 48" should read 58; the figure and the final answer are right | Fixed in 0.57b ([issue 20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/20)) |
 
 - **Exposition findings.** Issues [18](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/18) (the two accounts of the planar measurement are not connected), [19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19) (glossary, prerequisite map and READMEs still describe 0.23a) and [21](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/21) (two examples both called "the five lamps", overloaded letters, proofs held in figures). Issues 15 and 16 were closed as resolved by Chapter 31.
+
+## Review of draft 0.75a (17 December 2026)
+
+- **Run.** Volume II's check script passes on commit 713c2b5, including the Part VII and Part VIII checks.
+- **Read in full.** Chapters 58–75 and the interludes after 63 and 68. Every calculation, table, problem and solution reworked by hand.
+- **Read by diff.** Chapters 24–57: every changed sentence. Issues 18, 19, 20 and 21 are resolved as asked.
+- **Also reviewed.** The research note in [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23) (two-sided volume, complementary capacity, local capacities, the equal-profile pair) and the wiki page [[Compression and integer recovery]]. Both check out; comments are on the issue and at the foot of that page.
+- **Result.** No arithmetic errors in the eighteen new chapters. One sentence in Chapter 58 describes a number wrongly.
+
+| Where | Problem | Status |
+|---|---|---|
+| Volume II ch. 58, "A message with three entries" | "If the third lamp were dark ... the answer would be 82": with the third lamp dark the report is 32; 82 is the straight-line prediction from the first two reports | Open, [issue 24](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/24) |
+
+- **Not done.** The new Python modules were not run beyond what the check script runs; the PDF was not viewed; Chapters 24–57 were not re-read in full.

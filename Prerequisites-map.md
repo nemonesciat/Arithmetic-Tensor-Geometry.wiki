@@ -2,7 +2,7 @@
 
 *Last checked: 17 December 2026, against reader drafts 0.55a (Volume I) and 0.23a (Volume II).*
 
-> **Volume II chapters 24–57.** The script-derived tables below stop at chapter 23. The book's own prerequisites.md has not been updated ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)), so Part 1b below was written by hand from a full reading of draft 0.57.
+> **Volume II chapters 24–57.** The script-derived tables below stop at chapter 23. The book's own prerequisites.md has not been updated ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)), so Part 1b below was written by hand from a full reading of draft 0.57. The book's prerequisites.md has since been extended (drafts 0.57a and 0.75a); prefer it where the two disagree. Rows for chapters 58–75 were added here after reading draft 0.75a.
 
 The book already answers "where should I start?" in [prerequisites.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/prerequisites.md), by goal, and gives a skills curriculum in [CURRICULUM.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/CURRICULUM.md). This page adds two things those do not have: which chapters lean on which, and what a reader needs beyond the book to open the research papers.
 
@@ -89,7 +89,7 @@ The book already answers "where should I start?" in [prerequisites.md](https://g
 Chapters 1–10 form one chain. Chapters 11, 12 and 17 are the hubs of the second half.
 
 
-## Part 1b. Volume II chapters 24–57, by hand
+## Part 1b. Volume II chapters 24–75, by hand
 
 Each row names what the chapter actually uses, not everything it mentions. "II.n" is Volume II chapter n.
 
@@ -108,6 +108,12 @@ Each row names what the chapter actually uses, not everything it mentions. "II.n
 | Integer boards against real bounds | 50, 51 | 41 (the two squares identity), 48 (closing pages); 51 needs 35 and 50 | 42–47 |
 | Fields, rooms and transforms | 52, 53, 54, 55 | 50; each needs the one before; 54 also uses 48 (the mixer) | 32–47 |
 | Roots that meet, roots that lift | 56, 57 | 52, 30 (W); 57 needs 26 (Hensel) and 56 | 53–55 |
+
+| Measuring by evaluation (Part VII) | 58, 59, 60, 61, 62, 63, 64, 65, 66 | 25 (Smith form), 26 (digits), II.4 (product formula); each needs the one before, except that 61–62 can be skipped on the way to 63, and 64 on the way to 65 | 27–57, apart from 52 for one remark in 65 |
+| A capacity at a prime (interlude after 63) | — | 35 (the cube's capacity), 31, 37, 44, 48–51 for the four appearances | Part VII itself |
+| Heights and the exact account (Part VIII, first half) | 67, 68, interlude | II.6–9 (heights of subspaces), 25, 31 (the loss bound), 60 (sum of squared minors), 66 (one missing direction) | 32–57 |
+| Complements, cuts and saturation | 69, 70, 71 | 67; 36 (three boards); 24 (minor boards); 71 needs 37 | 68 |
+| Local costs and the conservation law | 72, 73, 74, 75 | 71, 69, 35, 36, the interlude after 63; 74 needs 52 (represented values) in spirit only; 75's last section needs 68 | 58–62, 64–65 |
 
 Shortest routes a teacher might take: 24–26 then 57 for p-adic lifting; 32–33, 35–38 for capacity with integer certificates; 52–55 as a self-contained unit on fast multiplication by transforms.
 

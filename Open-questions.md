@@ -1,6 +1,6 @@
 # Open questions
 
-*Reader draft 0.57. Written 17 December 2026 by Claude.*
+*Reader draft 0.75a. Written 17 December 2026 by Claude; revised the same day for Chapters 58–75.*
 
 A textbook in a new field should say where its knowledge stops. Volume II does this well, one sentence at a time: "we have not classified", "we do not identify", "this gives no general theorem". This page gathers those sentences, so that a student looking for a project, or an author planning the next chapter, can see them together.
 
@@ -57,6 +57,19 @@ A textbook in a new field should say where its knowledge stops. Volume II does t
 21. **Must every method pay the extra digits?** Chapter 57 proves that r extra digits are exactly what two particular reports need, and adds: "We have made no claim that every way of doing the multiplication must pay it."
 22. **The prime two.** The classification of chapter 57 is for odd primes. A workshop problem treats one case modulo 4. What is the full statement modulo 2^k?
 
+### Parts VII and VIII (Chapters 58–75)
+
+From draft 0.75a every workshop ends with a problem marked *Unsolved* and one marked *Investigation*, 36 in all; they are the first place to look for a project. Beyond those, the text leaves these open in its own words.
+
+23. **Nonsplit cubes.** Chapter 74: "Our examples separate two costs. They give no general classification of nonsplit orbits."
+24. **Computing N.** Chapter 75, of the formula C∞∏C_p = √∣d∣·N²: "It does not calculate N from the discriminant. The two colors show why that would be impossible." What does determine N?
+25. **Other formats.** Interlude after Chapter 63: "No corresponding formula for arbitrary formats follows here." Exact local costs are known for the row player, three square boards and the cube. Four binary switches are the next case.
+26. **The general floor.** Chapter 75, unsolved problem 7: real capacity times the product of the unnormalized local minima is at least L^(−2/d) for an integral invariant of degree d. The research note sketches a proof; the book sets it as a problem.
+27. **Total loss and worst loss.** Chapter 63: for consecutive integers the same arrangement minimizes both. "Equality of the two bills for arbitrary lists would be quite a different assertion."
+28. **One extra visitor through every turn.** Chapter 66, investigation 8: can one extra point inside a square guarantee recovery of a + bx + cy + dxy at every angle of rotation?
+29. **Order of saturation.** Chapter 71 shows two orders ending at inequivalent tensors. Is there a canonical "integral core", and how large can it be? The research note lists this as further work.
+30. **Compression.** The wiki note [[Compression and integer recovery]] asks whether the rate bound H − 2α can be attained. A partial answer is at the foot of that page.
+
 ## Open in the book, known elsewhere
 
 These are from memory. Treat each as a lead to verify, not a citation.
@@ -70,7 +83,8 @@ These are from memory. Treat each as a lead to verify, not a citation.
 
 These come from reading chapters far apart side by side.
 
-- **Is there a product formula for capacity?** Chapter 44 proves that an integer tensor that survives has capacity at least 1. Chapter 31 proves that for an integer matrix the total loss at the primes is bounded by a logarithm of its ordinary size. Both say: what a rational object loses at the primes it must pay for at the ordinary place. The first is one inequality at one place; the second is a sum over all places. Is there a p-adic capacity, defined from the same wires read with the p-adic absolute value, such that the product of all the local capacities of a rational tensor is at least one, with chapter 44's bound as the case where the finite places contribute nothing? I do not know whether this is true, false, or already a consequence of the comparison theorem. It seems to me the natural bridge between the two halves of this volume.
+- **Is there a product formula for capacity?** *Answered in draft 0.75a.* I asked whether local capacities exist whose product with the real one is at least one. Chapters 72–75 and the research note in [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23) define them and prove: for the row player, three boards and the cube the product is at least one; for the cube it equals √∣d∣·N² (Result 75.1) and is 1 exactly when the discriminant is a positive rational fourth power (Result 75.2).
+- **Is N governed by a reciprocity law?** The white and ochre cubes of Chapter 74 differ at 2 in cost. They also differ at 3 in the Hilbert symbol of the values their pencils represent, and reciprocity says such differences come in even numbers. At a prime where Δ is a nonsquare unit, is the excess exponent j of Chapter 75 equal to 1 exactly when that symbol is −1? If so N is determined by the symbols. Posted on issue 23; unproved.
 - **Does the planar price see capacity?** The measurements H of chapters 31 and 46 are monotone under all restrictions; capacity is invariant only under determinant-one moves. D and W have the same cut ranks and different capacities (2 and 0). Is there any inequality between a tensor's capacity and its prices, or are the two theories independent? The last paragraph of chapter 32 raises the contrast and leaves it.
 - **Why six, twice?** The capacity of the first five-lamp example is 6, and the second needs 6 copies and has capacity 6/∛2. I looked for a reason and found none; the first six is 2H and the second is a least common multiple of denominators. A sentence in the book saying it is a coincidence would save other readers the search.
 
