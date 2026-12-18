@@ -4,6 +4,8 @@
 
 Volume II, Result 75.1 writes the product of all the costs of a rational binary cube as √∣d∣·N², and says of the integer N: "It does not calculate N from the discriminant." This page computes the part of N that comes from primes where the discriminant is a nonsquare with even valuation. It also corrects a conjecture I posted on [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23).
 
+*For the setting and a shorter account, see the exposition [[Cost at a single prime]].*
+
 ## Summary
 
 - A cube has **three** pencils, one for each way of slicing it. The book uses one. All three matter.

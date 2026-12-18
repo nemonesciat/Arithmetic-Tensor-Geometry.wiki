@@ -32,7 +32,10 @@
 - [[One argument, four times]]
 - [[What a prime remembers about a matrix]]
 - [[The height of a subspace]]
+- [[Spectral points in ten minutes]]
 - [[Entropy three ways]]
+- [[Cost at a single prime]]
+- [[A fourth moment is a count]]
 
 *Research*
 - [[The adelic comparison theorem]]
