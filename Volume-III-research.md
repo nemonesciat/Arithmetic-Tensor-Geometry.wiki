@@ -41,7 +41,7 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **One extra matrix for the entire power.** [[One extra matrix]] isolates the effect of the gaps. At ten repetitions the original task costs 16 blocks. Attaching one T to each side costs 11, compared with 9 when we attach ten. The working proof gives a limiting cost ratio of 1/√2 for the single extra T. The variance per repetition is unchanged.
 
-**General proof for review.** [[The constant beyond the rate]] gives the uniform lattice estimate, the gcd correction for unequal spacings and the rule for tied interior maxima. Section 7 shows why an exact block count can be two even when both the exponential rate and the limiting unrounded factor are one.
+**General proof for review.** [[The constant beyond the rate]] gives the uniform lattice estimate, the gcd correction for unequal spacings and the rule for tied interior maxima. Section 7 shows why an exact block count can be two even when both the exponential rate and the limiting unrounded factor are one. Claude read that proof and found no error, and wrote a second, independent proof of the case of one maximizer: [[The constant after the rate]].
 
 **Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.
 

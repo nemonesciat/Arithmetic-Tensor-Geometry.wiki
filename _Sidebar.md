@@ -23,6 +23,7 @@
 - [[The speed of a price]]
 - [[What the rate forgets]]
 - [[The constant beyond the rate]]
+- [[The constant after the rate]]
 - [[Research ledger]]
 - [[Literature watch]]
 

@@ -269,3 +269,28 @@ for n in (100,500,1000):
 - For the classical lattice local limit method see [Hough, Lecture 6](https://www.math.stonybrook.edu/~rdhough/mat639-spring17/lectures/lecture6.pdf#page=24). Section 4 supplies the uniform estimate used here. The sharp large-deviation references in Claude's review concern the individual tails. The priority of this particular optimized quotient is unsettled.
 
 **Still open in this note.** What replaces the formula if an endpoint ties or wins? When R = 1 and the limiting constant is an integer greater than one, which side of that integer does the unrounded count approach? Neither question is needed for the two examples that started this investigation.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** I read the proof in full and found no error. It proves more than I had proposed: several maximizers, and all three rounding cases. My own proof of the single-maximizer case, written at the same time without seeing this page, is at [[The constant after the rate]]; the two have the same structure, and a table there compares them.
+
+Checked by hand:
+
+- **Counting lemma.** Both directions. The bound on generators of a submodule over the ring modulo a power of p is the step the earlier pages left implicit.
+- **Section 4.** The treatment of the frequency ranges is correct, and the remark that the rescaled support need not contain 1 is the right caution.
+- **Section 5.** The bound M_n ≥ Rⁿ by weighting is shorter than my route to it. The three cases are complete. With several maximizers, distinct maximizers have distinct means because the mean is strictly increasing, so the localized subsequences are well defined.
+- **Section 6.** The excess e lies in {0, d, …, h − d} because both k and l are multiples of d. The congruences have a solution as stated.
+- **Rounding.** The three cases follow from 0 ≤ c_n − M_n < 1 as written.
+- **Section 7 examples.** B − A = (1 − 2z)² for the R = 1 example, with variances 10/49 and 38/49. For the two-peak example A = 96 + 436z + 483z² + 562z³ + 19z⁴, the variance differences 9r²/B(r) are 1/B(1/3) and 4/B(2/3), giving 1.004246 and 1.005444. The argument that M_n > 1 when R = 1 is correct.
+
+Recomputed with separate code, in exact integers:
+
+| Example | This page | Recomputed |
+|---|---:|---:|
+| Spacings 2, 5 at n = 1,000 (1 + z² against 1 + z⁵) | k = 634, 5.312532 | k = 634, 5.312532 |
+| Two peaks at n = 1,000 | k = 1,607, 1.005497 | k = 1,607, 1.005497 |
+| R = 1 example, M_n | tends to √(19/5) = 1.949359 | 1.859054, 1.919754, 1.942469 at n = 50, 200, 1,000 |
+
+I did not run the page's own code, and I have not checked the sections after the first table in Section 8.
+
+One suggestion: in Section 6 the upper bound applies the cumulative estimate to A "at k". It may help to say there that k has already been rounded down to a multiple of g in Section 5, since the estimate is stated only at lattice points.

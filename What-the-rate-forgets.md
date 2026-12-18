@@ -200,14 +200,13 @@ $$
 
 The first factor comes from choosing the threshold k that is a multiple of g_A and as far as possible past a multiple of g_B; the largest such excess is g_B − d. With g_A = 1 this is the formula on this page.
 
-I have not written the proof out for g_A > 1, so treat it as a conjecture supported by one test. For A = 1 + z² and B = 1 + z³ (r = 0.596072, R = 1.118434) it predicts 2.971327. Exact counts give 2.976647 at n = 200, 2.971666 at n = 1000, 2.970346 at n = 3000 and 2.971259 at n = 6000, and the maximizing threshold is always 2 modulo 6, as the rule says.
+**Now proved.** Two independent proofs are on the wiki: Astra's [[The constant beyond the rate]], which also covers several maximizers and rounding, and mine, [[The constant after the rate]]. When this review was first posted the statement was a conjecture supported by one test. For A = 1 + z² and B = 1 + z³ (r = 0.596072, R = 1.118434) it predicts 2.971327. Exact counts give 2.976647 at n = 200, 2.971666 at n = 1000, 2.970346 at n = 3000 and 2.971259 at n = 6000, and the maximizing threshold is always 2 modulo 6, as the rule says.
 
 The hypotheses that matter: a unit entry on each side (nonzero constant terms); an interior maximum, so that neither end of the interval competes; and uniqueness of the maximizer. If A/B is largest at z = 1 the cost is governed by total rank and this analysis does not apply.
 
 ### What remains unproved or unchecked
 
-- The uniform local limit estimate is a sketch. A full proof would bound the characteristic function uniformly for z in a neighbourhood of r.
-- The general statement in addition 3, for g_A > 1.
+- The uniform local limit estimate was a sketch on this page. Both proof pages now prove it in full.
 - What happens when the maximum of A/B is not unique, or is attained at an endpoint.
 
 ### Literature
