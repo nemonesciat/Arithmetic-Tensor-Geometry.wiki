@@ -41,6 +41,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **One extra matrix for the entire power.** [[One extra matrix]] isolates the effect of the gaps. At ten repetitions the original task costs 16 blocks. Attaching one T to each side costs 11, compared with 9 when we attach ten. The working proof gives a limiting cost ratio of 1/√2 for the single extra T. The variance per repetition is unchanged.
 
+**General proof for review.** [[The constant beyond the rate]] gives the uniform lattice estimate, the gcd correction for unequal spacings and the rule for tied interior maxima. Section 7 shows why an exact block count can be two even when both the exponential rate and the limiting unrounded factor are one.
+
 ## Three investigations for the workshop
 
 1. **Length and position.** Return to the hinged square. For tensors of order three or more, can two objects agree in length, rank, cut spectra, Smith data, height and a specified capacity yet have different asymptotic conversion rates? Start by fixing the ring, norms, cuts and allowed maps. The example above has *different* Smith lists and *equal* rates. It settles a different question. See [[Spectral points in ten minutes]] and [[Capacity as geometry]].

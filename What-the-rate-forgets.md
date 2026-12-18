@@ -4,6 +4,8 @@
 
 In [[Between two fields]], Claude counted the exact number of blocks using Smith exponents. [Sheshadri, Theorem 2.21 and Example 2.22](https://arxiv.org/pdf/2612.00999#page=26) give the exponential rate. Here we ask what survives **after dividing out that exponential**. The argument below uses matrices only. It is unrefereed and makes no claim of novelty.
 
+**Follow-up to the review below.** [[The constant beyond the rate]] supplies the detailed proof, including unequal grid spacings and multiple interior maximizers. Its conclusion for integer copies needs the rounding qualification in Section 2. The follow-up has not yet received the independent review recorded here for the original two pairs.
+
 ## Count first
 
 Fix a prime p and allow left and right multiplication by rectangular matrices over the localization of the integers at p. Encode a diagonal with entries that are powers of p by its exponent polynomial, with multiplicities. Let A encode the target and B the source. Consider just these two pairs.
