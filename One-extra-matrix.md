@@ -89,7 +89,7 @@ The third column of costs uses the separate code in [[What the rate forgets]]. T
 
 Checked: the ratio F(j − 1)/F(j) → t/(1 − t); the two values r and r² at the hardest threshold (using u/2 = r²/(1 + r²)); the two limits (1 + r)/2 and r(1 + r)/(1 + r²) = 1/2; that V is a weighted average of two neighbouring values of U, which gives both V ≤ M and the location of its maximizers.
 
-**The same proof handles any fixed extra factor.** Attach one diagonal matrix with exponent polynomial F(z) = Σ $f_{j}$ zʲ to both sides of the whole power. At an odd threshold the target count grows by F(r), and the source count by Σ $f_{j}$ r^(2⌊j/2⌋), because the copy shifted by j reaches back to the even layer at or below it. At an even threshold the corresponding quotient is r F(r) / Σ $f_{j}$ r^(2⌈j/2⌉). So
+**The same proof handles any fixed extra factor.** Attach one diagonal matrix with exponent polynomial F(z) = Σ f<sub>j</sub> zʲ to both sides of the whole power. At an odd threshold the target count grows by F(r), and the source count by Σ f<sub>j</sub> r^(2⌊j/2⌋), because the copy shifted by j reaches back to the even layer at or below it. At an even threshold the corresponding quotient is r F(r) / Σ f<sub>j</sub> r^(2⌈j/2⌉). So
 
 $$
 \frac{d(n)}{c(n)}\to\max\left\{\frac{F(r)}{\sum_j f_j r^{2\lfloor j/2\rfloor}},~\frac{r F(r)}{\sum_j f_j r^{2\lceil j/2\rceil}}\right\}.

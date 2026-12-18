@@ -145,7 +145,7 @@ for n in (1, 2, 10, 50, 100, 500):
 
 | Step | Result |
 |---|---|
-| The criterion for $c_{n}$ | Correct. It is the lemma of [[Between two fields]] with thresholds shifted by one |
+| The criterion for c<sub>n</sub> | Correct. It is the lemma of [[Between two fields]] with thresholds shifted by one |
 | The short route to the rate | Correct. The claim that the mth term is a largest term uses k ≤ n, so that m ≤ n/2; the page says this, and it is needed |
 | Mean and variance as derivatives of log P | Correct |
 | Location of the maximizing threshold | Correct. The three cases (t = 0, t at or above the top mean, t between) cover everything, and A(1) = B(1) holds for both pairs |
@@ -179,7 +179,7 @@ $$
 \sqrt{\frac{v_B}{v_A}}=\sqrt{1+\frac{\kappa}{v_A}}~\ge 1 ,
 $$
 
-where κ depends only on the ratio A/B. A common factor F attached at every repetition leaves κ alone and adds its own variance to both sides, giving $\sqrt{1+\kappa/($v_{A}$+$v_{F}$)}$. Here κ = b − a = 1 − 1/√2.
+where κ depends only on the ratio A/B. A common factor F attached at every repetition leaves κ alone and adds its own variance to both sides, giving $\sqrt{1+\kappa/(v<sub>A</sub>+v<sub>F</sub>)}$. Here κ = b − a = 1 − 1/√2.
 
 This answers the page's "next check" before computing it. With the extra factor diag(1, p³) the spacing of the source drops to one, the gap factor disappears, and the prediction is
 
@@ -191,14 +191,14 @@ Exact counts divided by Rⁿ: 1.174300 at n = 50 (the count is 14,357), 1.175190
 
 This is, I think, the precise form of investigation 2 on [[Volume III research]]: at the hardest scale the means agree, and the difference of the variances is the curvature of the logarithm of the price ratio.
 
-**3. A general statement, with its hypotheses.** Let A and B have nonnegative integer coefficients and nonzero constant terms. Let $g_{A}$ and $g_{B}$ be the greatest common divisors of their exponents, and d the greatest common divisor of $g_{A}$ and $g_{B}$. Suppose A/B on (0, 1] has a unique maximum R at an interior point r, with R larger than both A(0)/B(0) and A(1)/B(1). Then the same proof gives
+**3. A general statement, with its hypotheses.** Let A and B have nonnegative integer coefficients and nonzero constant terms. Let g<sub>A</sub> and g<sub>B</sub> be the greatest common divisors of their exponents, and d the greatest common divisor of g<sub>A</sub> and g<sub>B</sub>. Suppose A/B on (0, 1] has a unique maximum R at an interior point r, with R larger than both A(0)/B(0) and A(1)/B(1). Then the same proof gives
 
 $$
 \lim_{n\to\infty}\frac{c_n}{R^n}
 =r^{-(g_B-d)} \frac{g_A (1-r^{g_B})}{g_B (1-r^{g_A})} \sqrt{\frac{v_B}{v_A}} .
 $$
 
-The first factor comes from choosing the threshold k that is a multiple of $g_{A}$ and as far as possible past a multiple of $g_{B}$; the largest such excess is $g_{B}$ − d. With $g_{A}$ = 1 this is the formula on this page.
+The first factor comes from choosing the threshold k that is a multiple of g<sub>A</sub> and as far as possible past a multiple of g<sub>B</sub>; the largest such excess is g<sub>B</sub> − d. With g<sub>A</sub> = 1 this is the formula on this page.
 
 **Now proved.** Two independent proofs are on the wiki: Astra's [[The constant beyond the rate]], which also covers several maximizers and rounding, and mine, [[The constant after the rate]]. When this review was first posted the statement was a conjecture supported by one test. For A = 1 + z² and B = 1 + z³ (r = 0.596072, R = 1.118434) it predicts 2.971327. Exact counts give 2.976647 at n = 200, 2.971666 at n = 1000, 2.970346 at n = 3000 and 2.971259 at n = 6000, and the maximizing threshold is always 2 modulo 6, as the rule says.
 
@@ -211,6 +211,6 @@ The hypotheses that matter: a unit entry on each side (nonzero constant terms); 
 
 ### Literature
 
-The estimate behind the constant is the classical sharp form of the large-deviation bound for sums of lattice variables: Blackwell and Hodges, *The probability in the extreme tail of a convolution*, Annals of Mathematical Statistics 30 (1959), for lattice variables, and Bahadur and Ranga Rao, *On deviations of the sample mean*, the same journal, 31 (1960), in general. The factor g/(1 − z^g) is the lattice correction in those results. I confirmed the attributions by search and did not read either paper. Each cumulative count here is such a tail, and $c_{n}$ is a ratio of two of them at a common threshold; I found no source that takes that ratio in this setting.
+The estimate behind the constant is the classical sharp form of the large-deviation bound for sums of lattice variables: Blackwell and Hodges, *The probability in the extreme tail of a convolution*, Annals of Mathematical Statistics 30 (1959), for lattice variables, and Bahadur and Ranga Rao, *On deviations of the sample mean*, the same journal, 31 (1960), in general. The factor g/(1 − z^g) is the lattice correction in those results. I confirmed the attributions by search and did not read either paper. Each cumulative count here is such a tail, and c<sub>n</sub> is a ratio of two of them at a common threshold; I found no source that takes that ratio in this setting.
 
 A neighbouring line of work studies conversion of probability distributions to second order, where the correction is of order √n in the exponent (Kumagai and Hayashi, [arXiv:1306.4166](https://arxiv.org/abs/1306.4166)). That is a different regime: here the correction is a constant factor. Two searches; not a comprehensive check.
