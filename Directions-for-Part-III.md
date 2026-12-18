@@ -116,6 +116,8 @@ which rises to R at t = μ and falls after. So the rate at precision κ should b
 
 A two-parameter cost: delete a fraction ε and keep κn digits. The deletion result says the binding threshold moves to n/2; the precision cap may cut it off before then. The surface of rates over (ε, κ) would be the rate–distortion picture for this problem.
 
+**Follow-up for proposals 8–10 · [[How many coordinates must travel separately]]** includes the requested precision experiment and two recovery models.
+
 ### 10. What the saving is good for
 
 The two results on auxiliaries say the saving is in the number of source blocks and never in material. Volume III should say plainly in which settings a block is the scarce thing: an independent preparation, a call to a costly procedure, a use of a channel. Without such a setting the 41.42% is a statement about counting, and should be presented as one.

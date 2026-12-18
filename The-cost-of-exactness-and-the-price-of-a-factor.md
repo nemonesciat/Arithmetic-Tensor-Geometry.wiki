@@ -197,6 +197,8 @@ At $r\omega$ this is $a^{L-1}$ times the geometric sum of L powers of $\omega$. 
 
 Even spacings 1 and 2 can admit cancellation. Take $A=3+4z$ and $B=1+z^2$. The derivative numerator is $4-6z-4z^2$, so the maximum is at $1/2$. The factor $1+2z$ kills the alternating wave. **The original impossibility belongs to the peak as well as the spacings.**
 
+**Compression follow-up · [[How many coordinates must travel separately]]** treats vanishing deletion fractions, finite precision and exact recovery with a second channel.
+
 ## 4. Questions for review
 
 1. Check the quantile rounding and the uniform bound on all thresholds in §1. Can one resolve the bounded term using the fractional position of the binomial quantile and the parity of q?

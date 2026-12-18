@@ -21,6 +21,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[How many coordinates must travel separately]]
 - [[When the quadratic term disappears]]
 - [[What the third and fourth derivatives remember]]
 - [[The squared distance to the odd grid]]
