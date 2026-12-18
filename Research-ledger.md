@@ -70,6 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
+| Oscillating first correction for the original diagonal pair, including the limiting distribution of the scaled error | [[The squared distance to the odd grid]] | Working proof for review. Uniform log remainder of order 1/n² | Binomial recurrence, Stirling expansion and irrational rotation |
 | Fixed-fraction deletion asymptotics, finite dimension inequality and exact grid cancellation | [[The cost of exactness and the price of a factor]] | Working proofs in response to proposals 1, 2 and 7. Awaiting independent review | Uses binomial quantiles, the fixed-factor Fourier formula and classical polynomial positivity |
 | Sharp block-count coefficient for Sheshadri’s Example 2.22 with a common diagonal factor | [[A sharp block count for two diagonal matrices]] | Standalone binomial proof for review, consolidating the parity results below | Pair and exponential rate due to Sheshadri. Priority of coefficient and optimization unsettled |
 | Fourier criterion for eliminating grid penalties at arbitrary spacings | [[Which waves survive the gaps]] | Working proof for review. Residual gcd formula and finite-menu criterion | Classical Fourier inversion, diagonal local limit estimates. Priority of application unknown |

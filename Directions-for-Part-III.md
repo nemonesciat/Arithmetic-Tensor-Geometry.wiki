@@ -58,6 +58,8 @@ independent of the fraction. The slow convergence in the table, from above for s
 
 **First step.** Compute the 1/n term for the pair T, Q, including its dependence on the position of n·μ relative to the grid, and compare with the tables.
 
+**Follow-up for review · [[The squared distance to the odd grid]]** gives a proposed proof for the original pair and identifies the contributions from the cumulative sums and the half-step.
+
 ## 4. Other rings with one prime
 
 **Observation.** The proofs use only that the ring is a discrete valuation ring: the criterion in §2 of [[A sharp block count for two diagonal matrices]] needs a principal ideal domain with one prime, and everything after is counting.

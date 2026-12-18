@@ -185,6 +185,8 @@ for n in (2,10,50,100):
     print(n, [audit(n,m) for m in (0,1,n.bit_length())])
 ~~~
 
+**Next term · [[The squared distance to the odd grid]]** develops the oscillating correction beyond C for the unassisted pair.
+
 ## Points for a referee
 
 - Does the module argument give the stated criterion for arbitrary rectangular maps over V?

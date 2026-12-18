@@ -51,6 +51,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.
 
+**For review · [[The squared distance to the odd grid]]** derives the first correction for the exact block count. The cost remembers the squared distance to the odd grid even when the nearest threshold loses.
+
 **For review · [[The cost of exactness and the price of a factor]]** gives the deletion rate and its square-root correction, a finite bound on total dimension and an algebraic test for exact cancellation.
 
 **Where next · [[Directions for Part III]]**. Seven proposals, with what is known, what is only computed and a first step for each. The first asks what exactness costs: dropping a fixed fraction of the target appears to lower the rate from 1.2071 to 1.1398.
