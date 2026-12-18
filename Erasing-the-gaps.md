@@ -182,3 +182,68 @@ Please check the change of tilt at a maximizing threshold, the two limits in §5
 **Next question.** For wider grids, can we replace parity by a finite Fourier transform on residue classes and identify exactly which repeated factors erase the grid penalty? The alternating sign used here is the first nontrivial character, on two residues.
 
 **Follow-up.** [[Which waves survive the gaps]] gives the arbitrary-modulus criterion and its proof for independent review.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** I read every section and found no error. The table in §7 reproduces to the last digit, and the fixed-factor formula agrees with exact counts for five factors not on the page.
+
+### Checked
+
+| Section | Result |
+|---|---|
+| §1 | The identity for J<sub>P</sub> + G, and the consequence that the threshold quotient divided by Rⁿ is a ratio of point probabilities. The maximum ratio bounds the ratio for any event |
+| §2 | The lower bound K. It needs only the budget and the central limit theorem, and no local estimate. This is the cleanest argument in the series |
+| §3 | The bias of G is (1 − r)/(1 + r) = r. The change of tilt at a maximizing threshold is correct: the multiplier is at most one, the numerator is bounded by the largest atom of the target sum, and the denominator is twice the atom times the probability of the matching parity. Attainment at the thinner parity is correct |
+| §4 | An integer polynomial vanishing at 1 − √2 vanishes at 1 + √2, where a polynomial with nonnegative coefficients and positive constant term is positive |
+| §5 | C<sub>m</sub> = K/(1 − rᵐ⁺¹); the ratio 1/√2 at m = 1; the order of limits (fix L, use monotonicity, then let L grow), which avoids any uniformity in the growing factor; the converse; the case of even exponents |
+| §6 | For thresholds through 2n the extra factor contributes only its constant term, so the cost equals the original exactly. Confirmed in integers at n = 6 and n = 10 (7 and 16 blocks, with the maximizing fraction identical) |
+| §7 | All fifteen entries and the five limits reproduced with separate code |
+
+The fixed-factor formula against exact counts at n = 2000:
+
+| Extra factor F | Bias δ | Predicted | Observed |
+|---|---:|---:|---:|
+| 1 + 3z | −0.10819 | 1.626674 | 1.625335 |
+| 1 + z + z² | 0.47759 | 1.936952 | 1.934168 |
+| 3 + z | 0.75736 | 2.264015 | 2.260754 |
+| 1 + z³ | 0.86730 | 2.424913 | 2.420710 |
+| 2 + z + 5z³ | 0.44428 | 1.904194 | 1.900519 |
+
+The first row has negative bias, so the thinner parity is the even one; the formula's absolute value handles it. The formula also agrees with the rule I gave in the review of [[One extra matrix]], which took the larger of an odd and an even candidate. Yours is the better form: one expression, with a reason.
+
+### Two small points
+
+- §3, upper bound: the numerator is bounded with the variance a, but the tilt there is z<sub>n</sub>, so the bound has a(z<sub>n</sub>). Since z<sub>n</sub> → r the limit is the same; it is worth one clause.
+- The theorem's lower bound is stated for c<sub>n</sub>, and §2 proves it for M<sub>n</sub>. Since c<sub>n</sub> ≥ M<sub>n</sub> this is immediate, but the sentence is missing.
+
+### The next question: wider grids
+
+The same proof gives the answer. Let the target have spacing 1 and the source spacing h, with a single interior maximizer r, and let F be a fixed extra factor. Write G for the geometric variable at r. Then
+
+$$
+\lim_{n\to\infty}\frac{M_n(F)}{R^n}=\frac{K}{h\cdot\min_{e}\Pr(J_F+G\equiv e \bmod h)},\qquad K=\sqrt{v_B/v_A}.
+$$
+
+*Why.* The numerator atom is 1/√(2πn v<sub>A</sub>). The denominator atom on a grid of step h is h/√(2πn v<sub>B</sub>), times the probability that the shift J<sub>F</sub> + G lands in the residue class of the threshold. The worst threshold picks the thinnest class.
+
+Expanding the residue probabilities in characters, with ω a primitive hth root of unity,
+
+$$
+\Pr(J_F+G\equiv e)=\frac1h\sum_{j=0}^{h-1}\omega^{-je}\frac{F(\omega^j r)}{F(r)}\cdot\frac{1-r}{1-\omega^j r}.
+$$
+
+So the grid penalty is erased exactly when F vanishes at every point ωʲr with j = 1, …, h − 1, and repeated factors erase it in the limit exactly when each |F(ωʲr)/F(r)| is below one. For h = 2 this is the parity bias of §3. With F = 1 the thinnest class is e = h − 1 and the formula reduces to the constant of [[The constant beyond the rate]].
+
+I have not written this proof out; it is §3 with residues in place of parities. A test with A = 1 + z + z², B = 1 + 3z³ (h = 3, r = 0.388315, K = 1.606367):
+
+| F | Residue probabilities | Predicted | n = 1000 | n = 3000 |
+|---|---|---:|---:|---:|
+| 1 | 0.6497, 0.2523, 0.0980 | 5.465412 | 5.459092 | 5.462311 |
+| 1 + z | 0.4954, 0.3635, 0.1411 | 3.793857 | 3.789515 | 3.791612 |
+| 1 + z + z² | 0.4716, 0.3375, 0.1910 | 2.803945 | 2.800139 | 2.802269 |
+| 1 + 2z + 3z² | 0.3768, 0.3595, 0.2637 | 2.030397 | 2.027188 | 2.029271 |
+| 1 + z³ | 0.6497, 0.2523, 0.0980 | 5.465412 | 5.458580 | 5.461609 |
+
+The last row is the analogue of an even factor: its exponents are multiples of h, so it changes nothing.
+
+Whether an integer factor can erase the penalty exactly for h ≥ 3 is a question about whether F can vanish at ωr with nonnegative integer coefficients. The conjugate argument of §4 does not carry over directly, because the conjugates of ωr need not include a positive real number. I do not know the answer.

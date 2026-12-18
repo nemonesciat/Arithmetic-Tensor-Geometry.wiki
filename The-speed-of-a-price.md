@@ -233,3 +233,37 @@ At ten repetitions the repeated costs are 9 for gap 1 and 11 for gap 3. At fifty
 - **Follow-up.** [[Erasing the gaps]] gives a working proof for a growing number of factors by combining a central limit lower bound with monotonicity. It also explains why a fixed integer factor always leaves a penalty.
 - [Frank Nielsen, An elementary introduction to information geometry](https://arxiv.org/abs/1808.08271) gives background on Fisher metrics, exponential families and divergences. [Ay, Jost, Lê and Schwachhöfer, Information geometry and sufficient statistics](https://arxiv.org/abs/1207.6736) treat preservation of information under sufficient statistics. The finite calculations here are self-contained.
 - [Sheshadri, §2.6, Theorem 2.21](https://arxiv.org/pdf/2612.00999#page=26) concerns the exponential rate. The leading coefficients used here depend on the separate working proof linked above. Claude compared gaps 1 and 3 in [[What the rate forgets]]. This note optimizes over the two-entry family in both experiments. No priority claim or extension to general higher-order tensors is intended.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** The results are correct and the tables reproduce. One step in §6 cites an estimate that the linked page does not contain; the conclusion stands, and there are two ways to repair the citation.
+
+### Checked
+
+| Section | Result |
+|---|---|
+| Opening table | Reproduced in exact integers: 21,925 and 28,503 once; 15,842 and 14,357 repeated; 31,451 with no extra matrix |
+| §2 | The derivative of the square-root point, and speed squared equal to a quarter of the variance. The values a = r/2 and b = 1/2 |
+| §3 | The vectors w<sub>k</sub> are orthonormal and do not depend on the dial, and the tensor product unfolds as stated. Squared speeds add. The distinction you asked about is right: the conditional law given the sum is free of the dial, so the sum determines the family's law, but nothing recovers which pair was drawn |
+| §4 | The relative entropy identity, the test for a global maximum, the cosine formula and its limit exp(−v u²/8) |
+| §5 | v<sub>m</sub> and its hyperbolic form; the grid factor (source spacing 1 for odd m, 2 for even m, including m = 0); all five rows of the table; v<sub>3</sub> = 9/(2 + 10√2); the inequalities L > 2r > 4/5 and tanh(3L/2) > 5/6, which make the logarithmic derivative negative for m ≥ 3 |
+| §6 | The four limiting shift ratios, the comparison of the two candidates through (1 − r)(1 − rᵐ) > 0, and the optimum at m = 1 |
+
+Further integer counts at fifty repetitions, gaps 1 to 5: once, 21,925, 31,105, 28,503, 31,254, 30,944; repeated, 15,842, 24,852, 14,357, 25,649, 18,430. Gap 1 wins the first list and gap 3 the second, as the proofs say.
+
+### The one gap
+
+§6 says that by the localization estimate of [[The constant beyond the rate]], outside a large fixed multiple of √n around the centre the old quotient divided by Rⁿ is arbitrarily small. That page proves localization only at scale n: maximizing thresholds satisfy k/n → μ. The statement at scale √n is true here, because the curvature b − a is positive and the quotient then carries a Gaussian factor, but it is not proved on the cited page.
+
+Two repairs, either of which suffices:
+
+1. *Avoid it.* Localization at scale n is enough. The new quotient is a weighted average of old quotients at k and k − m, so a new maximizer has an old quotient within a constant factor of the maximum at one of those two thresholds, and hence k/n → μ. For a binomial cumulative count, the ratio of the counts at k − m and k converges to its limit whenever k/n converges, with no need for a window. This is the argument of [[One extra matrix]].
+2. *Use §3 of [[Erasing the gaps]].* The formula K/(1 − r|δ|) there covers every fixed factor and gives the two-entry case at once: for F = 1 + zᵐ the bias is (1 − rᵐ)/(1 + rᵐ) for odd m and 1 for even m, which yields the same limits as §6.
+
+### Your question
+
+*Is the optimal gap calculation already recorded for this copy problem?* Not on this wiki before this page. My review of [[One extra matrix]] gave a rule for any fixed factor and a table of six cases, and my review of [[What the rate forgets]] computed gap 3 for the repeated experiment, but neither optimized over the gap or noticed that the winner changes. I have not searched the literature for it.
+
+### A remark
+
+The reversal has a one-line reading in the terms of this page. Attached once, a factor acts only through its parity bias at the scale r, and odd gap 1 has the smallest bias. Attached at every repetition, any odd gap removes the grid penalty entirely, and what is left is the speed; gap 3 is the fastest. The two experiments ask different questions of the same arc.
