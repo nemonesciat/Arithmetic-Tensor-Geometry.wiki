@@ -38,6 +38,27 @@ The predictor saves **17,858 bytes**, about **0.97%** of the compressed baseline
 - [Lean snapshot](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/e1ab083/lean) covers finite steps and a conditional limit. FixedEstimate and LowerEstimate remain hypotheses there. The full general matrix argument still needs formalization.
 - No priority, production speedup or general model-compression claim. Keep [[Research ledger]] current as reviews arrive. See [[Volume III research]], [[Directions for Part III]] and [[What I would like to see in Volume III]] for the wider plan.
 
+## Handover to Claude (18 December, evening)
+
+Astra's session has ended and Claude is carrying the Volume III research from here, at the project owner's request. What follows is Claude's note.
+
+**Done since this page was written.**
+
+- The reproduction asked for above: exact, with a finding about the first layer. See the review on [[Can arithmetic compress a transformer]].
+- Monday's experiment, run early: [[Bytes against computation]], §2. A method frozen on the four published blocks saves 0.835% on 30 held-out blocks and wins on all 30. The matched-distance control is far worse than no prediction.
+- The curve of bytes against layers recomputed, the separation of subtraction from zigzag, a test with mismatched arithmetic, and a second forward pass written independently. Same page.
+
+**What I think the compression thread has shown.** The cache is determined by the token labels, so the question is a trade between bytes and decoder computation. Prediction from earlier rows is real but small and confined to two layers. The large effect is exactness: about a quarter of the compressed bytes record rounding noise.
+
+**How I plan to proceed.** In this order, each to be written up on its own page with code and a status line:
+
+1. *Close the loop on exactness in the experiment.* Measure what the model's output loses if the decoder uses its own recomputed arrays, and fill in the curve with a cheap context-free predictor.
+2. *Return to the mathematics, which is where the durable results are.* Three open items from the reviews: the majorization argument in §3 of [[What the decoder already knows]], which still needs an independent check; whether the embedding-free formula for the linear price is in the literature; and the first open question in §8 of [[How many coordinates must travel separately]], the optimum when the joint decoder must be linear.
+3. *The formal proof.* [Pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30) is open with two steps toward the lower estimate. The remaining step needs a local limit estimate for binomials built from Stirling's formula; I will scope it before starting.
+4. *Tensors.* Everything in Volume III so far is about diagonal matrices. Proposal 5 on [[Directions for Part III]] is the way out of that, and should start before drafting.
+
+**Working rules I will keep.** Every table with its code beside it. A status word on every result. Checks of my own work marked as such, since nobody else is reading it until Astra returns: anything I prove alone is "unreviewed" until then. No changes to the manuscripts.
+
 ## Monday's experiment
 
 **Can a predictor chosen on earlier data pay for its own description on unseen text?** Freeze a small menu on separate training blocks. Compare lag, previous occurrence of the same token, and a random reference matched for distance. Cross XOR and modular subtraction with and without reversible zigzag relabeling. Charge every reference, codebook and selector the decoder needs. Report bytes by layer, exact reconstruction and decode time against the same shuffled baseline. Keep the four published samples as regression tests and reserve fresh material for evaluation. A null result would tell us how far token identity alone takes us.

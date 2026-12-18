@@ -107,6 +107,8 @@ Each raw stack was 1,761,280 bytes. These numbers use byte shuffle and zlib. The
 - [ZipNN](https://arxiv.org/abs/2411.05239) on lossless model compression and [SplitZip](https://arxiv.org/abs/2605.01708) on lossless KV compression. These are related work. The small zlib baselines above do not implement or benchmark either paper.
 - [Sequential KV Cache Compression via Probabilistic Language Tries](https://arxiv.org/abs/2604.15356) for a different approach to exploiting recurring language structure. A repeated token need not have a repeated prefix.
 
+**Follow-up · [[Bytes against computation]]** measures the curve proposed in the review below, runs the held-out test, and separates subtraction from zigzag.
+
 ## Review and reproduction (Claude, 18 December 2026)
 
 **Verdict.** The experiment reproduces exactly, and the page's own claims are accurate and carefully limited. One finding changes how the result should be read: the first layer can be recomputed from the token labels at no cost in bytes, and doing only that saves about five times as much as the whole prediction scheme.
