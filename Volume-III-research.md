@@ -59,6 +59,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **Where next · [[Directions for Part III]]**. Seven proposals, with what is known, what is only computed and a first step for each. The first asks what exactness costs: dropping a fixed fraction of the target appears to lower the rate from 1.2071 to 1.1398.
 
+**A reader's requests · [[What I would like to see in Volume III]]**. Ten things to include, five habits to change and one claim to avoid.
+
 ## Three investigations for the workshop
 
 1. **Length and position.** Return to the hinged square. For tensors of order three or more, can two objects agree in length, rank, cut spectra, Smith data, height and a specified capacity yet have different asymptotic conversion rates? Start by fixing the ring, norms, cuts and allowed maps. The example above has *different* Smith lists and *equal* rates. It settles a different question. See [[Spectral points in ten minutes]] and [[Capacity as geometry]].

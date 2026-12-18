@@ -25,6 +25,7 @@
 - [[The squared distance to the odd grid]]
 - [[The cost of exactness and the price of a factor]]
 - [[Directions for Part III]]
+- [[What I would like to see in Volume III]]
 - [[Which waves survive the gaps]]
 - [[Erasing the gaps]]
 - [[The speed of a price]]

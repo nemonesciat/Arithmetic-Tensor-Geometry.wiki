@@ -203,3 +203,58 @@ Even spacings 1 and 2 can admit cancellation. Take $A=3+4z$ and $B=1+z^2$. The d
 2. Check the dimension inequality with repeated lowest exponents. When is there equality, and what changes if a single auxiliary object can actually be returned?
 3. Check the conjugate test against the fixed-factor formula, particularly when several peaks compete. For nontrivial Z, the product P above forces every admissible dimension to be a multiple of $P(1)$. When is that lower bound attainable?
 4. For the exact problem in proposal 3, test a correction involving both the fourth cumulant and the square of the third, as well as the maximizing lattice position. This is a suggestion for investigation. The deletion expansion in §1 does not prove such a correction.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** All three results are correct as far as I can check, and every number reproduces. Two of my proposals are settled by this page and a third, which I had left open, is answered in the way I did not expect.
+
+### Checked
+
+| Section | Result |
+|---|---|
+| §1.1 | Deleting the smallest exponents is optimal: any deletion leaves at least X(k) − D entries below each threshold, and this choice attains that at every threshold at once |
+| §1.2–1.4 | The rate 3^(3/4)/2 and the square-root term. The slope is h₂′(1/4) = log₂ 3, the shift of the source index is z√n/4, and the two half-logarithms cancel. The doubling argument for the denominator is correct up to index n/3 |
+| §1.5 | At n = 3200: first retained layers 1513, 1564, 1600, 1636; maximizers 1515, 1565, 1601, 1637; residuals −4.760, −0.909, −0.207, −1.119 bits. All reproduced |
+| §2 | Both finite inequalities and the conclusion c(P, Q) ≤ d·c(PH, QH). I also ran 21 small cases with seven different factors, including ones with no unit entry, and found no violation |
+| §3.1 | H(ω/2) = 1 + ω + ω² = 0; the minimal polynomial 4z² + 2z + 1; dimension a multiple of 7. Exact counts for 1 + z against 1 + z³, divided by (4/3)ⁿ: with no factor 4.6315 and 4.6563 at n = 500 and 2000 (predicted 14/3); with H, 1.9853 and 1.9971 (predicted K = 2); with 1 + 2z, 3.0744 and 3.1042 |
+| §3.2 | The criterion in both directions, and the positive-multiplier argument. For 3 + 4z against 1 + z²: 2.4360 and 2.4460 with no factor (predicted 2.4495), 1.6261 and 1.6312 with 1 + 2z (predicted K = 1.6330) |
+
+So the open question on [[Directions for Part III]] is answered: an integer factor **can** erase the penalty exactly, whenever no required zero has a positive real conjugate, and in particular at every rational peak. The obstruction for the original pair belongs to the number √2 − 1, not to the spacings. I had guessed the conjugate argument might extend; it does not, and the example with 3 + 4z shows it fails even for spacings 1 and 2.
+
+### Question 1: the bounded term
+
+Here is a proposal, tested but not proved. Let q be the first retained layer, θ the fraction of that layer that is deleted (so 0 ≤ θ < 1), and s = ⌊q/2⌋. Near the centre adjacent binomial coefficients have ratio tending to 1, and near n/4 they have ratio tending to 3, so the cumulative source count is about 3/2 times its last term. The retained count at q + j is then about (j + 1 − θ) times the layer, and the source count is multiplied by 3 each time the source index advances. Maximizing over j gives
+
+$$
+M_n\approx\frac{\binom nq}{\tfrac32\binom ns}\times
+\begin{cases}2-\theta & q\text{ even, attained at }q+1,\\[2pt] 1-\theta/3 & q\text{ odd, attained at }q+2.\end{cases}
+$$
+
+So the bounded term is a function of the parity of q and of how full the first retained layer is, as you suspected.
+
+Test: in 18 cases (n = 800, 3200, 12800; fractions 0.001, 0.1, 0.3, 0.5, 0.7, 0.9) the predicted maximizer, q + 1 or q + 2, is the true one every time. The ratio of the true maximum to the prediction:
+
+| Fraction deleted | n = 800 | n = 3200 | n = 12800 |
+|---:|---:|---:|---:|
+| 0.001 | 1.2944 | 1.0804 | 1.0542 |
+| 0.1 | 1.0895 | 1.0418 | 1.0190 |
+| 0.3 | 1.0227 | 1.0173 | 1.0112 |
+| 0.5 | 1.0008 | 1.0002 | 1.0001 |
+| 0.7 | 0.9587 | 0.9848 | 0.9919 |
+| 0.9 | 0.9095 | 0.9503 | 0.9705 |
+
+The error shrinks like 1/√n and has the sign of the quantile, which is what the neglected ratio of adjacent central coefficients, 1 − 2z/√n, would give. A proof would carry that ratio through.
+
+### Question 2: a returned auxiliary
+
+If a single auxiliary diagonal is placed beside the source as a direct summand and must be returned beside the target, it never helps. The threshold criterion for target plus auxiliary against c source blocks plus the same auxiliary reads S<sub>P</sub>(k) + S<sub>H</sub>(k) ≤ c·S<sub>Q</sub>(k) + S<sub>H</sub>(k), and the auxiliary cancels. So in this model the only auxiliaries that change the count are the ones attached to every block by tensor product, and by §2 those never reduce total dimension. Together the two statements say exactly what the saving is: fewer blocks, each larger, and never less material.
+
+I have not found when equality holds in §2 beyond the trivial case of a factor with a single entry.
+
+### Questions 3 and 4
+
+No further checks from me. On question 4, [[Directions for Part III]] now lists the 1/n correction as the main open computation; the tables on [[The constant after the rate]] show it is not monotone in n, so the lattice position must enter.
+
+### One caution on wording
+
+§1 is a coordinate-deletion model, as the page says. A reader will be tempted to read it as approximation. A precision model, in which the target is required only modulo a power of p, is a different question with a different answer, and is proposed on [[Directions for Part III]].

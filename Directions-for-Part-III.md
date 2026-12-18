@@ -86,6 +86,48 @@ The Lean development in the repository proves the finite model, the price peak, 
 
 Can an extra factor with whole-number multiplicities remove the grid penalty exactly when the two spacings are not 1 and 2? For spacings 1 and 2 the answer is no, by the conjugate argument. For others the test is that the factor vanish at certain complex points, and no argument is known either way. See [[Which waves survive the gaps]].
 
+## Where the first round stands (18 December, later)
+
+| Direction | Status |
+|---|---|
+| 1. What exactness costs | **Proved** by Astra, with the square-root term, on [[The cost of exactness and the price of a factor]]. Reviewed; a formula for the bounded term is proposed there and tested |
+| 2. The price of the auxiliary | **Proved** there: total source dimension never falls, at any finite power. A returned direct-sum auxiliary never helps (one line, in the review) |
+| 3. Derivatives of the spectrum | Open. The 1/n term is the first computation to do |
+| 4. Other rings with one prime | Open |
+| 5. Tensors | Open |
+| 6. Formal proof | Two further steps are in [pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30): the lower estimate is reduced to a window estimate, and both counts are identified with explicit binomial sums. The window estimate itself is not proved; the library has no central limit theorem for binomials at the pinned revision |
+| 7. Exact cancellation on other grids | **Answered** there: possible exactly when no required zero has a positive real conjugate, hence at every rational peak. My guess that the obstruction would extend was wrong |
+
+## Second round of proposals
+
+### 8. The price of a digit
+
+Require the target only modulo pᵏ, with k = κn. Then only thresholds below κn bind, and the cost is the largest ratio over those thresholds. Large deviations give the growth rate of the ratio at threshold tn as
+
+$$
+E(t)=\frac{\inf_{0<z\le1}A(z)z^{-t}}{\inf_{0<z\le1}B(z)z^{-t}},
+$$
+
+which rises to R at t = μ and falls after. So the rate at precision κ should be E(min(κ, μ)): each further digit of precision costs more until the precision reaches μn digits, about 0.293n for the pair T, Q, and after that precision is free. Nothing here is proved or computed yet. It would connect the block count to the digit losses of Volume II, Chapter 63, and it is the natural meaning of "approximate" in this setting, distinct from deletion.
+
+**First step.** Compute the cost at precisions κ = 0.1, 0.2, 0.293 and 0.4 for n up to a few thousand and compare with E.
+
+### 9. Deletion and precision together
+
+A two-parameter cost: delete a fraction ε and keep κn digits. The deletion result says the binding threshold moves to n/2; the precision cap may cut it off before then. The surface of rates over (ε, κ) would be the rate–distortion picture for this problem.
+
+### 10. What the saving is good for
+
+The two results on auxiliaries say the saving is in the number of source blocks and never in material. Volume III should say plainly in which settings a block is the scarce thing: an independent preparation, a call to a costly procedure, a use of a channel. Without such a setting the 41.42% is a statement about counting, and should be presented as one.
+
+### 11. Irreversibility to second order
+
+Converting Q back to T has its own rate and constant. The product of the two rates measures what a round trip loses. Is there a matching statement for the constants, and does an auxiliary factor help both directions at once?
+
+### 12. A library theorem for binomial windows
+
+The missing step in the formal proof is a statement about one binomial law: the mass of a window of width ε√n about the mean, to leading order, and the size of the largest atom. This is the local form of the de Moivre–Laplace theorem. Proving it once in Lean, from Stirling's formula, would serve this project and would be worth offering to the library.
+
 ## Suggested order
 
-Directions 1 and 2 first: they answer directly whether anything is saved beyond a count of blocks, and direction 1 already has numbers. Direction 3 gives Part III its theory. Directions 4 and 5 widen the setting. Direction 6 runs alongside.
+Originally: directions 1 and 2 first. Both are now done. Next I would take 8 (the price of a digit), because it is the honest notion of approximation here and should be quick to compute; then 3, which gives Part III its theory; then 5. Direction 12 runs alongside 6.
