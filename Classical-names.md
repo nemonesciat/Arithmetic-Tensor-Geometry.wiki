@@ -277,7 +277,7 @@ See also [[Terminology across sources]], which compares the book with the 2026 m
 | first point of a ray | primitive, or visible, lattice point | |
 | the count of integers prime to m | Euler's totient φ | |
 | second mean, fourth mean | second and fourth moments (mean values) of a Dirichlet polynomial | |
-| the listening bound of chapter 93 | a weak form of the Montgomery–Vaughan mean value theorem | my gloss; theirs removes the logarithm |
+| the listening bound of chapter 93 | a weak form of the mean value theorem for Dirichlet polynomials: the integral of ∣D(it)∣² over 0 to T lies between (T − cN)·‖a‖² and (T + cN)·‖a‖² for a polynomial of length N, with c an absolute constant. It follows from Hilbert's inequality in the form of Montgomery and Vaughan | checked 18 December 2026 against lecture notes citing Montgomery's *Ten lectures*, section 7.2, Theorem 1; the classical version has no logarithm |
 | the opening chord | large values near t = 0; failure of uniformity in the length of the polynomial | |
 | a strip at a prime | an Euler factor | |
 | the number of divisors | the divisor function d(n) or τ(n) | |

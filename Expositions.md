@@ -38,6 +38,8 @@ Much of this field was written in the last weeks, so many statements have no lit
 | 10 | What the integers permit in compression | The rate max(0, H − 2α) in one picture |
 | 11 | A fourth moment is a count | Interference, equal products, and the order of limits |
 
+The background reading for numbers 7, 9 and 11 was done on 18 December 2026 and is recorded on [[Literature watch]].
+
 ## Corrections
 
 These pages are meant to be checked. If a statement is wrong, or a "quoted" theorem is misattributed, edit the page and record the change at its foot, or open an issue. Each page's status table says what was verified and how.
