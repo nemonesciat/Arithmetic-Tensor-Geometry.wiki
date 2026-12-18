@@ -71,7 +71,7 @@ If m copies of S come from n copies of T, then φ(S)^m ≤ φ(T)ⁿ for every sp
 
 > m/n ≤ log φ(T) / log φ(S).
 
-That is proved by the easy half. It was in the book's Chapter 85 in draft 0.97a and was removed in draft 0.98, so at present the book does not state it. The duality theorem says more: the best achievable rate is the smallest of these ratios over the whole spectrum. *I state that as a consequence of the theorem without having read its derivation.*
+That is proved by the easy half. It is the book's Result 85.3 (draft 0.99). The duality theorem says more: the best achievable rate is the smallest of these ratios over the whole spectrum. *I state that as a consequence of the theorem without having read its derivation.*
 
 For T = W and S = D the bound from the special point above is h(1/3) ≈ 0.918 copies of D per copy of W. In the other direction, D to W, every ratio is at least 1, and one copy of W per copy of D is achievable asymptotically.
 
@@ -102,7 +102,7 @@ The first stage of that theorem's proof re-proves a duality theorem for a notion
 
 ## Where the book does this
 
-Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), and the closing pages of Chapter 97, which ask the exchange question. Draft 0.97a also had a section on rates at the end of Chapter 85; draft 0.98 replaced it.
+Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, the asymptotic rank of W, and the comparison theorem), Result 85.3 (the bound on exchange rates), and the closing pages of Chapter 97, which ask the exchange question.
 
 **Where I would put it differently.** Chapter 31 introduces spectral points and the comparison theorem together, and a reader can come away thinking spectral points are part of the new theory. They are forty years old and have their own duality theorem, which Chapter 31 does not state. I would state it there, as quoted, in two lines: it tells the reader what kind of theorem the comparison theorem is trying to be.
 
