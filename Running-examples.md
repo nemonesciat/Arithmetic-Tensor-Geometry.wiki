@@ -2,6 +2,8 @@
 
 *Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; the examples from Chapters 58–75 were added the same day and those from Chapters 76–97 on 18 December.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.*
+
 The second half of Volume II returns again and again to about a dozen small tensors and boards. Each time, a new measurement is tried on an old example. This page collects, for each example, what it is, where it appears, and everything the book establishes about it.
 
 **How this page was made.** By hand, from a full reading. Every number below is taken from the chapter named beside it, and was reworked during the review recorded on [[Editions and corrections]]. "Proved" means the book gives an argument; "quoted" means the book cites it. Page numbers are those of draft 0.57 and will move.
@@ -300,7 +302,7 @@ From the interlude after ch. 63 and chs. 73 and 75. Over a field containing √5
 | Cost at 3 | 1 | 1 | ch. 75 |
 | Product over all places | √3 | 4√3 | Result 75.1 |
 
-**The grey cube.** U = identity, V = rows (0, −2), (1/2, 1). Its pencil is x² + xy + y², the same as the white cube's, but its cost at 2 is 4. The other two ways of slicing it give forms whose values have odd valuation at 2. It is not in the book; it comes from [[The cost of a cube at an inert prime]], where the three cubes are compared.
+**The grey cube.** U = identity, V = rows (0, −2), (1/2, 1). Its pencil is x² + xy + y², the same as the white cube's, but its cost at 2 is 4. The other two ways of slicing it give forms whose values have odd valuation at 2. It entered the book in draft 0.99 (Chapter 74, "Turn the grey cube"); it comes from [[The cost of a cube at an inert prime]], where the three cubes are compared.
 
 **A reader's note.** The two also differ at 3, where the cost does not show it: the ochre pencil represents 2, which is not a norm from the 3-adic field with √−3 adjoined. By Hilbert reciprocity a rational cube cannot differ from another in this way at exactly one place. This is my observation, posted on [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23); the book does not make it.
 

@@ -49,6 +49,10 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 17 Dec 2026 | Drafts 0.57a and 0.57b correct Chapter 54 and connect Chapters 31 and 46. A research note (issue 23) proves a two-sided volume identity, a complementary capacity formula and exact local capacities for two formats. Draft 0.75a adds Parts VII and VIII (Chapters 58–75), including a product formula for the capacity of a binary cube (Results 75.1 and 75.2). | repository log; issue 23 |
 | 14–15 Dec 2026 | Baiying Liu posts an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions that uses the adelic comparison theorem as an input (arXiv 2612.21460). | [[Literature watch]], 18 Dec |
 | 18 Dec 2026 | First literature-watch entry; research ledger started. No new release in the source repository since 15 Dec. | [[Literature watch]] |
+| 17 Dec 2026 | Volume II reader drafts 0.75a, 0.97a, 0.98 and 0.99 in one day: Parts VII to X (Chapters 58–97), an interlude on graph volume, results numbered and named throughout, and status words on every notes section. Draft 0.99 is 1,684 pages with 118 numbered results and is the released edition. | [[Editions and corrections]] |
+| 17 Dec 2026 | Two research notes by the book's author: the sharp listening scale N²/log N for the fourth mean of the shelf 1..N, and a rule for the local cost of a binary cube at every prime. Both reviewed the same day (issues 27 and 28). | [[Research ledger]] |
+| 18 Dec 2026 | Literature search for the two notes. The listening scale and its constant are in a preprint of 8 December (Dong, Wang, Zhang and Zhao, arXiv 2612.12677). The cube rule was not found; its orbit count is in Gan and Savin (2014). The constant 12/π² of Result 91.3 is classical. | [[Literature watch]] |
+| 18 Dec 2026 | The wiki's series of twelve expositions is complete. | [[Expositions]] |
 
 ## Not on this timeline
 

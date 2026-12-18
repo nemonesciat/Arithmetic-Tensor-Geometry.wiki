@@ -2,7 +2,7 @@
 
 *Last checked: 17 December 2026, against reader drafts 0.55a (Volume I) and 0.23a (Volume II).*
 
-> **Volume II chapters 24–57.** The script-derived tables below stop at chapter 23. The book's own prerequisites.md has not been updated ([issue 19](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/19)), so Part 1b below was written by hand from a full reading of draft 0.57. The book's prerequisites.md has since been extended (drafts 0.57a and 0.75a); prefer it where the two disagree. Rows for chapters 58–75 were added here after reading draft 0.75a.
+> **Volume II after chapter 23.** The script-derived tables below stop at chapter 23. Part 1b below was written by hand from full readings of drafts 0.57 to 0.97a and covers chapters 24–97; it was checked against draft 0.99, whose chapter numbers are unchanged. The book's own prerequisites.md now covers the whole volume and is the authority where the two differ.
 
 The book already answers "where should I start?" in [prerequisites.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/prerequisites.md), by goal, and gives a skills curriculum in [CURRICULUM.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/CURRICULUM.md). This page adds two things those do not have: which chapters lean on which, and what a reader needs beyond the book to open the research papers.
 

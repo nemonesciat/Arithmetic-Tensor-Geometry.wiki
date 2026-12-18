@@ -115,7 +115,7 @@ So the excess is never more than one rung, and N is square-free. The proof bring
 | ochre | −3 | 4 | 4√3 |
 | grey | −3 | 4 | 4√3 |
 
-The first two rows are from the book's interlude after Chapter 63; the next two from Chapters 74 and 75; the last from my note.
+The first two rows are from the book's interlude after Chapter 63; the next two from Chapters 74 and 75; the last from my note, and in Chapter 74 since draft 0.99.
 
 ## What it is not
 
@@ -132,7 +132,7 @@ The first two rows are from the book's interlude after Chapter 63; the next two 
 
 Volume II: the interlude after Chapter 63 (the definition, the product inequality, the example with 1 and p), Chapter 71 (saturation), Chapter 72 (exact costs for the row player and for three boards), Chapter 73 (cubes with square discriminant; field extensions), Chapter 74 (white and ochre), Chapter 75 (the conservation law).
 
-**Where I would put it differently.** The book takes the three formats in the order it solves them, and the reader meets the floor ⌊v/n⌋ three times. I would open with the square matrix as above. It is one page, it shows the floor and the remainders with nothing else in the way, and it makes plain that the cube's second obstruction is something new, since matrices do not have it. I would also show all three forms of a cube in Chapter 74, not one; the grey cube shows that one is not enough.
+**Where I would put it differently.** The book takes the three formats in the order it solves them, and the reader meets the floor ⌊v/n⌋ three times. I would open with the square matrix as above. It is one page, it shows the floor and the remainders with nothing else in the way, and it makes plain that the cube's second obstruction is something new, since matrices do not have it. I would also show all three forms of a cube in Chapter 74, not one; the grey cube shows that one is not enough. Draft 0.99 does both: Chapter 74 now turns the grey cube, and Chapter 75 has a section on which primes can enter N.
 
 ## Status
 

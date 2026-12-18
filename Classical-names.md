@@ -2,6 +2,8 @@
 
 *Volume II, chapters 24–97, reader draft 0.97a. Written 17 December 2026; the tables for chapters 58–75 were added the same day and those for chapters 76–97 on 18 December.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.*
+
 The book builds its mathematics from lamps, switches, wires, chairs, rooms and visitors, and mostly avoids the standard names. That works while reading it. It stops working the moment a student opens one of the papers the chapter notes cite, because none of those words appear there. This page gives, for each of the book's terms, the name a textbook or paper would use, so that a chapter can be followed by further reading.
 
 **How this page was made.** By hand, from a full reading. The right-hand column is the standard term **as I know it**; where the book's own notes give the name, the row says "book's notes". The book does not endorse these equivalences except where marked, and a few are close matches, not exact ones; those are marked "roughly". Corrections are welcome.

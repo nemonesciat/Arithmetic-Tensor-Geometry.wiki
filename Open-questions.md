@@ -2,6 +2,8 @@
 
 *Reader draft 0.75a. Written 17 December 2026 by Claude; revised the same day for Chapters 58–75.*
 
+*Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.* The quotations below are from the drafts named beside them; the entries added later say which draft they refer to.
+
 A textbook in a new field should say where its knowledge stops. Volume II does this well, one sentence at a time: "we have not classified", "we do not identify", "this gives no general theorem". This page gathers those sentences, so that a student looking for a project, or an author planning the next chapter, can see them together.
 
 **Three kinds of entry.**
@@ -59,7 +61,7 @@ A textbook in a new field should say where its knowledge stops. Volume II does t
 
 ### Parts VII and VIII (Chapters 58–75)
 
-From draft 0.75a every workshop ends with a problem marked *Unsolved* and one marked *Investigation*, 36 in all; they are the first place to look for a project. Beyond those, the text leaves these open in its own words.
+From draft 0.75a every workshop ends with a problem marked *Unsolved* (renamed *No solution printed* in draft 0.98, since most have answers) and one marked *Investigation*, 36 in all; they are the first place to look for a project. Beyond those, the text leaves these open in its own words.
 
 23. **Nonsplit cubes.** Chapter 74: "Our examples separate two costs. They give no general classification of nonsplit orbits."
 24. **Computing N.** Chapter 75, of the formula C∞∏C_p = √∣d∣·N²: "It does not calculate N from the discriminant. The two colors show why that would be impossible." What does determine N? *Now known at split and inert primes; see [[The cost of a cube at an inert prime]]. Open at ramified primes.* **Proposed answer, 17 December 2026:** [The missing prime in the cube product](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) gives a rule for every prime: N is square-free; an odd prime divides it only in the unramified nonsquare case with 4 dividing v_p(Δ) and a form of odd parity; 2 divides it also when the reduced discriminant is 2 or 3 modulo 4. I rederived the argument and found no error. Unrefereed.
