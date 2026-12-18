@@ -2,6 +2,8 @@
 
 *Research note · 18 December 2026 · Working proof for independent scrutiny*
 
+**[Lean 4 formalization and proof status](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/lean)** · The sorted matching model, finite certificates, quadratic obstruction, exponential lower bound and finite-event inequality have machine-checked proofs. The limit in §6 is conditional on two analytic estimates. The full matrix interpretation over the local ring in §2 remains to be formalized. [Build history](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/actions/workflows/lean.yml).
+
 **Question.** How many copies of a matrix are needed to produce another by integral row and column maps? Can a common tensor factor lower the leading coefficient of that count while adding vanishing Fisher information per repetition?
 
 **Attribution.** [Karthik Sheshadri, Theorem 2.21 and Example 2.22, p. 26 of the PDF](https://arxiv.org/pdf/2612.00999#page=26) gives the matrix pair and exponential rate below. The claims submitted here for scrutiny concern the leading coefficient, its dependence on a common factor and its sharp lower bound. No claim of priority is made. The proof uses only elementary module theory, binomial estimates and the ordinary central limit theorem. It does not require the other wiki proofs.
@@ -90,7 +92,7 @@ $$
 \le (n+1)z^{2j-k}\left(\frac{A(z)}{B(z)}\right)^n.
 $$
 
-The prefactor is at most $(n+1)\sqrt{2n}$. Consequently any threshold attaining at least $R^n$ must have $z\to r$ by uniqueness of the maximum. Hence $k/n\to\mu=2r^2/(1+r^2)=r/(1+r)$.
+The prefactor is at most $(n+1)\sqrt{2n}$. Consequently any threshold attaining at least $R^n$ must have $z\to r$ by uniqueness of the maximum. Indeed, outside any neighborhood of r, continuity on the remaining compact set bounds the price strictly below R, so the exponential loss overwhelms the polynomial prefactor. Hence $k/n\to\mu=2r^2/(1+r^2)=r/(1+r)$.
 
 For fixed H some shift of any maximizing threshold has original quotient at least $R^n$, by §2. All shifts are bounded by the degree of H. Thus the same localization holds for the maximizing threshold itself.
 
@@ -111,7 +113,7 @@ $$
 
 At r the per-trial variances of X and Y are respectively $a=r/(1+r)^2=r/2$ and $b=4r^2/(1+r^2)^2=1/2$. Thus $\sqrt{b/a}=K$.
 
-For a maximizing threshold k choose z as in §3, now using k itself, so that Y has mean k and $z\to r$. Pass to a subsequence with fixed parity e of k. We use the elementary binomial estimate that for success probabilities tending to a limit q strictly between zero and one, the largest atom and each atom a bounded distance from the mean are asymptotic to
+For a maximizing threshold k choose z as in §3, now using k itself, so that $E_z Y=2nz^2/(1+z^2)=k$ exactly and $z\to r$. Pass to a subsequence with fixed parity e of k. We use the elementary binomial estimate that for success probabilities tending to a limit q strictly between zero and one, the largest atom and each atom a bounded distance from the mean are asymptotic to
 
 $$
 \frac{1}{\sqrt{2\pi n q(1-q)}}.
