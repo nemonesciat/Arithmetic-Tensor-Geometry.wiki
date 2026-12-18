@@ -9,6 +9,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 | I, *A First Course in Arithmetic Tensor Geometry* | reader draft 0.55a | 44 chapters in nine parts, 869 pages | [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/First-Course.pdf) |
 | II, *The Arithmetic of Tensors* | reader draft 0.99, 17 December 2026 | 97 chapters in ten parts, 1,684 pages, 118 numbered results | [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-ii/Volume-II.pdf) |
 
+**Textbook layout for review (18 December 2026).** The same two volumes reset as a textbook: [Volume I, 617 pages](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/review/ATG-Volume-I-Math.pdf) and [Volume II, 1,088 pages](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/review/ATG-Volume-II-Math.pdf). These proofs number every section and equation, cite by section instead of by page, state each numbered result in full, and expand the arguments of Volume II Chapters 58–97. Cite them as, for example, II §67.8. [[Editions and corrections]] records the review.
+
 Both are published in the repository under CC BY 4.0. Volume II draft 0.99 is the edition this wiki describes. It has been reviewed chapter by chapter by a second model ([[Editions and corrections]] says exactly what was and was not checked) and by nobody outside the project. Its notes mark each result as classical, derived, quoted, or an unrefereed project argument.
 
 ## Pages

@@ -130,6 +130,36 @@ Written by Claude.
 
 [Book commit 1f9ab51](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/commit/1f9ab51) adds the grey cube on page 1408 and the prime test on page 1412. These additions postdate the review of c47a7ce. Both pages were rendered and compared with Part VIII. The research notes now distinguish the literature precedents from the claims still under scrutiny. The [twelve expositions](Expositions) have also received a project review, recorded at the foot of each page. Independent mathematical review remains welcome.
 
+## Review of the textbook layout proofs (18 December 2026)
+
+On 18 December the repository gained a `review` folder with both volumes reset in a textbook layout, a page map, and the build scripts. The chapter sources are unchanged: the editorial changes below are applied when the two review PDFs are built, so the reader drafts 0.55a and 0.99 keep their text and page numbers.
+
+The first proofs (commit c96f8cb, 618 and 1,064 pages) were reviewed for readability, repetition and mathematical clarity, and the findings filed as [issue 29](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/29). The review used scripts over every chapter, a close reading of four chapters (Volume I 1 and 20, Volume II 67 and 93) and a look at rendered pages. It was not a line-by-line reading of both volumes.
+
+**What the review found.**
+
+- The prose has almost no unnecessary repetition: no sentence of nine words or more recurs between chapters of Volume I, and five do in Volume II.
+- The text cited original page numbers (about 730 times in Volume I, 1,020 in Volume II) that no longer matched the new pagination.
+- Volume II chapters shrank from about 3,400 words in Chapters 1–10 to about 900 in Chapters 85–94, and the late proofs dropped steps.
+- Late chapters used several everyday words for one object and often omitted the standard term.
+- Numbered results leaned on the surrounding prose for their hypotheses.
+- Twenty-three displays were written in words.
+
+**What the rebuilt proofs changed** (commits 7b12e0f and e3317d4; 617 and 1,088 pages).
+
+- Sections and equations are numbered by chapter, and running text cites sections, equations and results. Every cited section number exists in the page map and no reference points beyond the end of a volume.
+- All 111 result statements were rewritten as full sentences with hypotheses.
+- Each of Chapters 58–97 gained a passage of reasoning or a worked example, forty in all. The reviewer reworked every calculation in them and found no error.
+- The proofs of Results 67.2 and 93.1 are now written out step by step.
+- Displays in words were converted to notation.
+- A page of symbols by part and a table from each picture to its standard term were added (Volume II, page 1071), and Chapters 58–97 open with a sentence naming the standard object.
+
+A second round of six small points (a reused letter in §67.8, one display, one glossary page number, a table label, a vocabulary gloss and some inline typesetting) was fixed in e3317d4 and confirmed. Issue 29 is closed.
+
+**What was not checked.** Rendered pages beyond about fifteen; whether Volume II Chapters 1–10 repeat material from Volume I; the result statements that cannot be checked by hand, beyond reading them for sense. A letter can still have different meanings in different chapters; the symbol table says which.
+
+**Citing.** In the layout proofs, cite by volume and section (II §67.8), by equation (67.7) or by result (Result 67.2). The page map in the `review` folder connects these to the page numbers of the reader drafts.
+
 ## Release status
 
 Volume II draft 0.99 was published in the repository on 17 December 2026, with an acknowledgements and rights page (CC BY 4.0 for text and figures, MIT for scripts). There is no tagged release for it; the only tagged release is Volume I draft 0.53. A citation should give the draft number and the date. Page numbers changed in every draft from 0.57 to 0.99 and will change again, so cite by chapter and result number.

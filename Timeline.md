@@ -55,6 +55,7 @@ Every line carries its source. **[H]** is the [release history](https://github.c
 | 18 Dec 2026 | The wiki's series of twelve expositions is complete. | [[Expositions]] |
 | 18 Dec 2026 | A second literature check finds a second textbook on the subject, a paper on tensors over rings (Sheshadri, 1 Dec), and a formalization target merged by the Tau Ceti project on 16 Dec. | [[Literature watch]] |
 | 18 Dec 2026 | Expositions 13 and 14 published: the comparison theorem for matrices, and the measurements between two fields. | [[Expositions]] |
+| 18 Dec 2026 | Both volumes published in a textbook layout for review (617 and 1,088 pages), with numbered sections and equations. A readability review (issue 29) led to section references, full result statements and expanded arguments in Volume II Chapters 58–97. | [[Editions and corrections]] |
 
 ## Not on this timeline
 
