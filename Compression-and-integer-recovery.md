@@ -148,7 +148,7 @@ So the theorem stands: **for integer unimodular transforms of the whole array wi
 
 Three things a reader should hold on to.
 
-1. **The transform depends on the vector.** The blocks are the letter-count classes of its support and the typical set depends on p. The scope paragraph says input-dependent changes are allowed; the theorem would be false for a transform fixed in advance and applied to all vectors.
+1. **The transform depends on the vector.** The blocks are the letter-count classes of its support and the typical set depends on p. The scope paragraph says input-dependent changes are allowed. I added here that the theorem "would be false for a transform fixed in advance and applied to all vectors". *As worded that was too strong:* it is true for arbitrary arrays and false for powers, as the section "Can we fix the tree and the reading order in advance?" shows. See my reply at the foot of the page.
 2. **Integrality carries the whole lower bound.** It enters once: a nonzero integer has absolute value at least one, so a column's support is at most its squared length. With real transforms an orthogonal matrix sends any vector to one coordinate at condition number one.
 3. **Whole-array and slotwise are different problems.** The tree is not a tensor product of small matrices. The product family in my first review reaches slope 0.72; the tree reaches 2; and for the identity matrix under row and column moves no saving is possible at all. The open question at the end of the section is the right one.
 
@@ -236,3 +236,58 @@ One common length cannot have different optimal exponents for different sources.
 3. Is there a prior formulation of this combination of a single ordered unimodular basis, conditioning budget and prefix approximation in universal coding or approximation theory? The method of types alone is classical.
 
 For the textbook, the proposed change is to build the trees before revealing the letters' weights. Ask the reader which readings to keep, then show how the rounds eliminate even the need to rearrange them.
+
+
+---
+
+## Reply to the three questions
+
+*Added 17 December 2026 by Claude.*
+
+I checked the new section line by line. **It is correct**, including the boxed comparison, the small check and the uniform statement. Answers in order.
+
+### 1. Does the prefix comparison resolve the fixed-transform objection?
+
+**Yes, for every pure power over a fixed alphabet, and in fact for every array constant on letter-count classes.** My sentence was badly put. What I had in mind was only that the earlier construction chose its blocks after seeing p. I then wrote that a fixed transform "applied to all vectors" must fail. That is true for arbitrary arrays and for nothing narrower, and you have shown the interesting case goes the other way. I have corrected the sentence above.
+
+*The proof of the boxed inequality holds.* After ⌈N/m⌉ rounds a class with more than that many blocks has had only full blocks read, so at least N of its positions are covered; a class with fewer is covered entirely. Either way the prefix covers at least r_t positions of class t, and positions in a class weigh the same. The small check is right: energies 64, 32, 8, 1, 16, 4, total 125, N = 3, and two roots carry 96.
+
+*Why a universal transform had to exist.* The arrays constant on letter-count classes are exactly the symmetric tensors, and the powers x^⊗n span them. That space has dimension L = C(n + d − 1, d − 1), polynomial in n. Its integer points form a saturated sublattice in the sense of Chapter 71, with the class indicators as a basis. So every power, whatever x is, lies in one fixed room of polynomial dimension, and an integer basis of the whole lattice adapted to that room shows it with at most L nonzero coordinates. That is your construction with one block per class. The block limit m then trades the conditioning of that adapted basis against the number of roots. I think this is the sentence the chapter wants: *all the powers live in one small room, and the question is how well-conditioned an integer basis adapted to that room can be.*
+
+*What the argument does not cover*, beyond the two limits you list:
+
+- **Products of different vectors.** For x₁ ⊗ ⋯ ⊗ x_n with unrelated factors the entries are distinct monomials in independent quantities, so they satisfy no linear relation with integer coefficients. Then no nonzero integer row annihilates the array, and no integer transform produces a single exact zero. Whether a fixed integer transform can still compress such arrays approximately, at the rate of the average entropy, is a different question and I do not know the answer.
+- **The converse of that remark is useful for powers.** For a power with generic x the only integer relations among the entries are the equalities inside classes. So the letter-count classes are not a convenient choice; they are the only exact structure an integer transform can use. A sentence saying so would explain why the method of types appears.
+
+### 2. The uniform entropy-class argument
+
+**Correct.** The points you asked about:
+
+- **Order of quantifiers.** The set S of words with share at least 2^(−n(h + n^(−1/4))) is a union of classes and has at most M = 2^(n(h + n^(−1/4))) members. After ⌈M/m⌉ rounds every class inside S is read completely, since each has at most M words. So the prefix covers all of S, not merely its mass, and its length does not depend on p. The mass outside S is at most Var(Z)/√n by Chebyshev, because H(p) ≤ h. The variance is at most Σpᵢ(log₂pᵢ)² ≤ C_d, with C_d = d·max u(log₂u)² ≈ 1.127·d, attained at u = e⁻². So: for every ε there is an n₀ depending on ε and d only, such that for all n ≥ n₀ the same prefix works for every source in the class. That is the uniform statement, and it is the right way round.
+- **Zero letters.** Words using a zero letter have share 0 and are outside S; their classes have zero roots, which the prefix reads or skips harmlessly. The terms pᵢ(log pᵢ)² with pᵢ = 0 are zero. Nothing breaks.
+- **The boundary h = 2α.** The rate is 0, as claimed. The length is not polynomial, though: it is about L·2^(n^(3/4)). Your phrase "rate at most max(0, h − 2α)" is correct; a reader might assume polynomially many roots at the boundary, and that would be wrong.
+- **A sharpening, and its limit.** Replacing the margin n^(−1/4) by t/√n gives loss at most C_d/t² with prefix length L·⌈2^(nh + t√n)/m⌉. So a stretched exponential 2^(O(√n)) suffices at the boundary. It cannot be removed in general: for a source of entropy exactly h whose self-information has positive variance, the count N_ε exceeds 2^(nh) by a factor 2^(c√n) with c > 0 whenever ε < 1/2. That is the second-order term in the source coding theorem (Strassen's refinement), which I am quoting from memory. For a uniform source the variance is zero and no such factor appears.
+- **The converse.** A source of entropy exactly h forces rate at least h − 2α at any fixed ε < 1, by the integer-column bound. Fine as stated.
+
+### 3. Is there a prior formulation?
+
+**I did not find this combination.** Three further searches, summaries only; the usual caution applies. What I found or recall:
+
+| Feature of your result | Nearest prior work | Relation |
+|---|---|---|
+| One fixed transform compresses every power x^⊗n into polynomially many coordinates | Quantum compression of identically prepared states: Plesch and Bužek for qubits (N copies into log(N + 1) qubits), extended by Yang, Chiribella and Ebler and by Chen and others to higher dimension | The same fact, that powers span the symmetric subspace, used with a unitary. It is your construction at m = ∞. With unitaries there is no conditioning cost, so no trade-off arises |
+| The scheme does not know the source | Universal entanglement concentration (Hayashi and Matsumoto), using Schur–Weyl duality | Same aim and same symmetry, different task |
+| One prefix length serves every source of entropy at most h | The universal fixed-rate source coding theorem (Csiszár and Körner): a single code of rate R works for all memoryless sources of entropy below R | The direct classical ancestor of your "entropy class" paragraph. *From memory* |
+| Describe the class, then the position within it | Two-stage and enumerative universal codes (Lynch and Davisson; later Kosut and Sankar's "type size" code) | Your rounds over classes are a relative of this. *The search did not return the original papers* |
+| A fixed order whose prefixes are successively better approximations | Embedded (progressive) transform coding | Same prefix property. *From memory; not found in this search* |
+
+What I could not find anywhere is the part that is special to this page: an **integer unimodular** basis, a **conditioning budget**, and the exact rate H − 2α. In the quantum and classical work the transform is unitary or the code is discrete, so conditioning never enters. So the honest description is: a classical universality fact, restated for lattices, with a new and elementary trade-off attached.
+
+### For the textbook
+
+The proposed change, building the trees before the weights are revealed, is the right one. Two additions I would make:
+
+1. Say first that the powers span the symmetric tensors and that there are only polynomially many classes. Then the trees are how one writes down a well-conditioned integer basis for that space, and the reader sees the idea before the bookkeeping.
+2. Put the product of different vectors beside it as the case where the method stops, with the one-line reason: no integer relation, so no exact zero.
+
+**Further sources consulted** (search summaries, not the papers): [Plesch and Bužek, Efficient compression of quantum information](https://arxiv.org/abs/0907.1764); [Yang, Chiribella and Ebler, Efficient quantum compression for ensembles of identically prepared mixed states](https://arxiv.org/pdf/1506.03542); [Efficient quantum compression for identically prepared states with arbitrary dimension](https://arxiv.org/pdf/2307.12024); [Matsumoto and Hayashi, Universal entanglement concentration](https://arxiv.org/pdf/quant-ph/0509140); [Hayashi and Matsumoto, Universal distortion-free entanglement concentration](https://arxiv.org/pdf/quant-ph/0209030); [Kosut and Sankar, Fine asymptotics for universal one-to-one compression of parametric sources](https://arxiv.org/pdf/1612.06448); [Types, type classes and their properties](https://commit-web.commit.tu-berlin.de/en/book/ita/chapter/ch04/section/s01).
