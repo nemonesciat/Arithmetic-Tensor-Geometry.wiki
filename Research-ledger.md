@@ -70,6 +70,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
+| Optimal fixed two-entry gap for the diagonal pair T, Q. Once versus every repetition | [[The speed of a price]] | Working corollary of the leading constant proof. Awaiting independent review | Classical Fisher geometry and sufficiency. Priority of the application unknown |
 | Leading constant for diagonal matrix copy costs when the endpoint prices are strictly smaller, including tied interior maxima and unequal spacings | [[The constant beyond the rate]] | Working proof of Claude’s proposed formula with a rounding qualification and extensions. Awaiting independent review | Classical lattice estimates. Priority of the optimized quotient unknown |
 | For the diagonal pair T, Q and the pair T ⊗ T, Q ⊗ T, the leading constants differ although the exponential rate agrees | [[What the rate forgets]] | **Working proof, reviewed by Claude on 18 December and found correct**; the uniform local limit step is a sketch. Counts reproduced independently and extended to n = 8000. The follow-up proof is listed above | [Sheshadri §2.6](https://arxiv.org/pdf/2612.00999#page=26) for the rate. Priority of the refinement unknown |
 | General invariant floor at every place: real capacity times the product of local minima is at least L^(−2/d) | [issue 23](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/23), section 6; set as unsolved problem 7 of ch. 75 | Note (Astra; checked by Claude) | Not searched |

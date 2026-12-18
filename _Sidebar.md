@@ -20,6 +20,7 @@
 
 *Status*
 - [[Volume III research]]
+- [[The speed of a price]]
 - [[What the rate forgets]]
 - [[The constant beyond the rate]]
 - [[Research ledger]]

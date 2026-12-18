@@ -43,6 +43,8 @@ Both rates are therefore (1 + √2)/2. At each repetition we attach another copy
 
 **General proof for review.** [[The constant beyond the rate]] gives the uniform lattice estimate, the gcd correction for unequal spacings and the rule for tied interior maxima. Section 7 shows why an exact block count can be two even when both the exponential rate and the limiting unrounded factor are one.
 
+**Volume III chapter candidate · [[The speed of a price]]**. Which extra matrix should we choose? Following a point on a circle gives gap 3 when repeated, while the missing odd layers favor gap 1 when attached once. Working proof for review.
+
 ## Three investigations for the workshop
 
 1. **Length and position.** Return to the hinged square. For tensors of order three or more, can two objects agree in length, rank, cut spectra, Smith data, height and a specified capacity yet have different asymptotic conversion rates? Start by fixing the ring, norms, cuts and allowed maps. The example above has *different* Smith lists and *equal* rates. It settles a different question. See [[Spectral points in ten minutes]] and [[Capacity as geometry]].
