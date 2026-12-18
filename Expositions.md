@@ -25,18 +25,17 @@ Much of this field was written in the last weeks, so many statements have no lit
 | 3 | [[One argument, four times]] | An integer read from below at the primes and from above by geometry: the argument behind most of the book's lower bounds |
 | 4 | [[What a prime remembers about a matrix]] | Smith form as the shape of one lattice inside another, and the twin of singular values at every prime |
 | 5 | [[The height of a subspace]] | The cell of integer points of a subspace; volume equals index times two heights |
+| 6 | [[Limits that are not moves]] | D against W: a tensor of rank 3 that is a limit of rank 2, and why a limit of reversible changes need not be reversible |
 | 7 | [[Spectral points in ten minutes]] | What Strassen's theory measures: obstructions to converting many copies of one tensor into another, and the theorem that they are complete |
 | 8 | [[Entropy three ways]] | The slack in the inequality of means, the size of a typical set, and what a cut remembers: one quantity, in a family that runs from rank to size |
 | 9 | [[Cost at a single prime]] | Capacity with a prime's ruler: why a prime cannot rent half a digit, and the second obstruction that cubes have and matrices do not |
+| 10 | [[What the integers permit in compression]] | Integer changes of basis with a budget for the return journey: the rate max(0, H − 2α), its obstruction and its construction |
 | 11 | [[A fourth moment is a count]] | The fourth mean of a wave counts equal products; rays, interference, and how long one must listen |
 | 12 | [[The adelic comparison theorem]] | The theorem most applications cite: statement, computable cases, proof outline, status |
 
 ## Planned
 
-| | Working title | The idea |
-|---|---|---|
-| 6 | Limits that are not moves | D against W: rank, border rank, and why a limit of reversible changes need not be reversible |
-| 10 | What the integers permit in compression | The rate max(0, H − 2α) in one picture |
+The twelve pages first planned are all published. Suggestions for further topics are welcome on the issue tracker.
 
 The background reading for numbers 7, 9 and 11 was done on 18 December 2026 and is recorded on [[Literature watch]].
 

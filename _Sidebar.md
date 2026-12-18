@@ -32,9 +32,11 @@
 - [[One argument, four times]]
 - [[What a prime remembers about a matrix]]
 - [[The height of a subspace]]
+- [[Limits that are not moves]]
 - [[Spectral points in ten minutes]]
 - [[Entropy three ways]]
 - [[Cost at a single prime]]
+- [[What the integers permit in compression]]
 - [[A fourth moment is a count]]
 
 *Research*
