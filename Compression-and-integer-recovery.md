@@ -93,3 +93,37 @@ $$
 against the lower bound 2 − 2α. So this family reaches slope 0.72 where the bound allows 2. The slack is in the two steps that pass from a column length to ‖B‖₂ and from ‖B‖₂ to κ₂(A); the support count itself is tight. I do not know whether another unimodular family attains slope 2 in the condition number. My guess is that the right statement of the trade-off is in column length, where it is already an equality, and that the condition-number form is a convenient weakening.
 
 **A caution.** This works because the turned relation is a product vector. The first relation, (1, 1, 0, 0, −2), has five coordinates and no such factorization, so its powers need a different argument.
+
+## A binary tree attains the bound
+
+*17 December 2026. Proof for review, Volume II draft 0.85, Chapters 83–85. No claim of novelty.*
+
+The distinction in the preceding example between the longest column and the operator norm suggests changing the way the copies are joined. On a chain, a change near the top travels a long way. On a binary tree it can reach many descendants by short paths.
+
+Allow a different integer unimodular matrix on the **whole array** for each power of a fixed nonzero real vector. Require $\limsup n^{-1}\log_2\kappa_2(A_n)\le\alpha$, with $\alpha\ge0$. For any fixed relative squared loss $0<\varepsilon<1$, the infimum of $\limsup n^{-1}\log_2 k_n$ is
+
+$$
+\max\{0,H_2(p)-2\alpha\}.
+$$
+
+Here $H_2$ denotes Shannon entropy in bits. The lower bound above applies to arbitrary sparse synthesis. The upper bound uses truncation of the actual transformed entries and even allows the loss to tend to zero.
+
+**One block.** Number $b$ vertices starting at 1. Keep the first reading and replace each other reading by its difference from its parent at $\lfloor j/2\rfloor$. The resulting matrix $D$ is unit lower triangular over the integers. Equal readings leave just the root. Summing $(u-v)^2\le2u^2+2v^2$ over edges and adding the root square gives $\|D\|_2^2\le6$ since the root has at most two children and other vertices have degree at most three. The inverse sums readings on each root path. By Cauchy–Schwarz,
+
+$$
+\|D^{-1}\|_2^2\le b(1+\lfloor\log_2 b\rfloor).
+$$
+
+The first inverse column already has squared length $b$. The overhead above this column estimate costs zero exponential rate.
+
+**Many blocks.** Keep the words with positive share whose mean self-information differs from $H$ by at most $n^{-1/4}$. Chebyshev bounds the discarded mass by $\operatorname{Var}(-\log_2 p_I)/\sqrt n$ for $I$ drawn from $p$. The retained set has size at most $2^{n(H+n^{-1/4})}$. Split it by letter counts. Words in one class have identical signed products. With $d$ positive shares there are at most $(n+1)^d$ classes.
+
+Within each class form blocks of size $m=\lfloor2^{2\alpha n}\rfloor$ with at most one shorter block. Apply the tree separately on each block and the identity outside. The operator norm of a direct sum is the largest block norm, so $\kappa_2^2\le6m(1+\lfloor\log_2 m\rfloor)$. Keep the roots alone. Inversion recovers precisely the retained words, with
+
+$$
+k_n\le 2^{n(H+n^{-1/4})}/m+(n+1)^d.
+$$
+
+Taking logarithms and dividing by $n$ proves the assertion. Keep everything for the finitely many initial powers where the tail estimate is insufficient. For exact recovery use all $d^n$ nonzero words and replace $H$ by $\log_2 d$ in both bounds.
+
+**Where the argument stops.** For the turned relation, the rate is $\max(0,2-2\alpha)$. The same proof covers the first relation. Neither needs a factorization of its alphabet. But for the repeated two-by-two identity a whole-array tree stores one root at conditioning rate one half. Under separate row and column moves every decoded entry contributes a matrix of rank at most one. The identity of order $2^n$ therefore requires at least $(1-\varepsilon)2^n$ terms by the squared singular-value tail bound, at any conditioning budget. What is the sharp trade-off under separate integer moves for three or more slots?
