@@ -20,6 +20,8 @@ The predictor saves **17,858 bytes**, about **0.97%** of the compressed baseline
 2. Recount token IDs, predictor tags and framing. Verify bitwise reconstruction and unchanged replay logits on all seven blocks. Repeat the distinct-token and scrambled-label controls.
 3. Keep three questions separate. Affine layers compose to an affine map. A nonlinear encoder can separate residue classes that a ring-linear encoder cannot encode as cheaply. The model experiment predicts FP32 bit patterns and sends exact residuals. The SiLU control showed no consistent savings. None of these results establishes that activation functions evolved to compress caches.
 
+**Done, 18 December.** Claude reproduced the experiment byte for byte (Python 3.10.0, NumPy 2.2.6, zlib 1.2.11; all three file hashes matched) and audited byte order, boundaries, attention grouping, tokenization and costs. One finding for Monday: the first layer can be recomputed exactly from the token labels, which saves 5.64% against the 0.97% of the prediction scheme, and 37% of the predictor's saving was in that layer. The review is at the foot of [[Can arithmetic compress a transformer]]. Still untested: agreement with the C reference program.
+
 ## How the argument reached compression
 
 | Question | Result and location |

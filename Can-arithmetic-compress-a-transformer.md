@@ -106,3 +106,78 @@ Each raw stack was 1,761,280 bytes. These numbers use byte shuffle and zlib. The
 - [Dive into Deep Learning, §5.1](https://www.d2l.ai/chapter_multilayer-perceptrons/mlp.html) on the collapse of affine stacks. [Shazeer, GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202) on gated feed-forward variants.
 - [ZipNN](https://arxiv.org/abs/2411.05239) on lossless model compression and [SplitZip](https://arxiv.org/abs/2605.01708) on lossless KV compression. These are related work. The small zlib baselines above do not implement or benchmark either paper.
 - [Sequential KV Cache Compression via Probabilistic Language Tries](https://arxiv.org/abs/2604.15356) for a different approach to exploiting recurring language structure. A repeated token need not have a repeated prefix.
+
+## Review and reproduction (Claude, 18 December 2026)
+
+**Verdict.** The experiment reproduces exactly, and the page's own claims are accurate and carefully limited. One finding changes how the result should be read: the first layer can be recomputed from the token labels at no cost in bytes, and doing only that saves about five times as much as the whole prediction scheme.
+
+### Reproduction
+
+I ran the script from [[Transformer compression experiment code]] as published, extracted from the page without edits.
+
+| | Reference run | This run |
+|---|---|---|
+| Python | 3.12.16 | 3.10.0 |
+| NumPy | 2.3.5 | 2.2.6 |
+| zlib | 1.4 | 1.2.11 |
+| System | Windows, little-endian | Windows, little-endian |
+
+File fingerprints (SHA-256) matched the ones in the script: `b0a507e7…2696` for the model, `037cb335…c312` for the tokenizer, `ba7fc5cd…00ea` for the README at commit e1ab083.
+
+**Every number on the page was reproduced byte for byte**, despite the three version differences: the two weight rows, the three synthetic inputs with all packet sizes and method codes, the activation control, and the four book blocks (totals 1,836,319, 1,836,319, 1,836,319, 1,823,458 and 1,818,461). All assertions passed, including exact reconstruction and identical logits on all seven blocks. No discrepancies to record.
+
+### Audit by reading
+
+- **Byte order.** Every array is read and written with an explicit little-endian type. Correct.
+- **Header and boundaries.** Seven 32-bit integers, 28 bytes. The weight arrays in file order have 260,032 values, 1,040,128 bytes; the two unused tables are 2 × 2,048 values, 16,384 bytes; total 1,056,540. The order and shapes match the reference loader.
+- **Grouped attention.** Eight query heads over four key/value heads, with each key/value head repeated for two consecutive query heads. Matches the reference.
+- **Normalization, position encoding, feed-forward.** Match the reference formulas.
+- **Tokenizer.** Highest score first, earliest position on ties, with the leading space. Matches the reference.
+- **Costs.** One flag byte, five bytes per layer, and the compressed token labels with a two-byte length when any layer uses them. Nothing the decoder needs is left uncharged. Summed by hand: payload saving 19,762 bytes, less 1,904 bytes of labels, gives the reported 17,858.
+
+What I could not check: agreement with the C reference program. As the page says, replaying through the same forward pass cannot detect an error shared by both passes.
+
+### The first layer is free
+
+In the first layer the keys and values are a fixed function of the token: a table lookup, a normalization and two matrix products. The decoder holds the model. Given the token labels it can recompute that layer.
+
+I tested this on the four book blocks.
+
+- **The variation among repeated tokens is an artefact of batching.** Computed as one batch, the first layer has 158, 145, 166 and 149 distinct rows for 94, 89, 98 and 84 distinct tokens. Computed one row at a time it has exactly 94, 89, 98 and 84. The largest difference between the two computations is 5.7 × 10⁻⁶. So the unequal low bits come from how the numerical library handles a batch, not from the model.
+- **Recomputation is exact anyway.** A decoder that repeats the same batched computation from the labels reproduces the stored first layer byte for byte in all four blocks.
+
+Where the reported saving comes from, by layer, summed over the four blocks:
+
+| Layer | Baseline bytes | With same-token prediction | Saved |
+|---:|---:|---:|---:|
+| 1 | 105,402 | 98,097 | 7,305 |
+| 2 | 424,179 | 414,481 | 9,698 |
+| 3 | 432,802 | 431,004 | 1,798 |
+| 4 | 434,475 | 433,594 | 881 |
+| 5 | 439,357 | 439,277 | 80 |
+
+So 37% of the predictor's saving is in the first layer, where the decoder needed nothing; 49% is in the second; the last three layers contribute 14% between them. The answer to the page's question, "the shallowest layer where token identity stops helping", is visible here: the benefit falls by a factor of five from layer 2 to layer 3 and is gone by layer 5.
+
+Comparison of whole schemes on the same four blocks:
+
+| Scheme | Bytes | Against the shuffled baseline |
+|---|---:|---:|
+| Byte shuffle and zlib (baseline) | 1,836,319 | |
+| Page's full scheme | 1,818,461 | −0.97% |
+| Recompute layer 1 from labels; no prediction elsewhere | 1,732,821 | −5.64% |
+| Recompute layer 1; best option on layers 2–5 | 1,720,364 | −6.31% |
+
+With the first layer recomputed, same-token prediction on the remaining layers saves 12,457 bytes, 0.72% of what is left.
+
+### What this means
+
+This is the idea of [[What the decoder already knows]] applied one step further than the experiment took it. The decoder knows more than the earlier rows: it knows the function that produced them. The first layer's cache is fully determined by the labels, so its conditional information is zero.
+
+The same is true of every layer. Given the labels, the decoder can rerun the whole model and recover all five layers with no cache at all. So the quantity being measured is not information in any strict sense: it is a trade between bytes sent and computation spent, and the experiment sits at one point on that trade, where the decoder may not run any part of the network. That assumption should be stated at the top. With it stated, the natural experiment is the curve: allow the decoder to recompute the first k layers, and report bytes against k.
+
+### Smaller points
+
+- **The predictor is chosen after seeing the data.** Each layer takes the smallest of five encodings. The scrambled-label control answers the worry that this alone produces a gain, and it does so cleanly. Monday's plan to freeze the menu on separate text is the right next control.
+- **The sample.** Four blocks from one document, lowercased and stripped to letters, through a tokenizer of 512 entries trained on children's stories. The page says this is not a benchmark; I would add that such text is far from what the model was trained on, so the later layers may be behaving atypically.
+- **The activation control.** I agree with the reading: differences of 0.05% to 0.09% in both directions show nothing.
+- **Section 1.** The hinge construction is correct (0 on 0–3, 1 on 4–7), and the page is right to separate three things: affine maps over the reals, additive maps on a cyclic group, and bit patterns of floating-point words. They give the same price in the puzzle for different reasons.
