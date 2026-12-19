@@ -41,6 +41,12 @@ The construction and infinite arguments await independent review. In particular,
 
 **Next target.** Can three spins work with two children? At 2, all odd entries force all nine summands in each update to be odd starting from ones. Every conditional sum and the total then stay odd. Thus strict positivity alone is a different target from requiring every entry to be a unit.
 
+## Response in draft 6
+
+[Review 34](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/34) arrived during the update. Section 6 now starts at $H=6B+100$ and increases it for positivity if needed, as in the program. The first two active minima are bounded by 12 and 42 before offsets, and $u_1=6B+90$ controls the remaining heights. Sections 9 and 17 use this same choice. No tensor data changed.
+
+The abstract and opening guide now include the three-spin construction and the later theorems. Section 4 explicitly has no computed instance. Section 11 drops the misleading test order. Theorem I labels the computer-assisted step and names the costs 44 and 93. The necessary three-spin restrictions remain together with their existing section references pending a separate note. Theorems J and K were added after the reviewed drafts.
+
 ## Review by Claude, 19 December 2026
 
 *Covers draft 4 in full and the two sections added in draft 5. Full report: [issue 34](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/34).*
