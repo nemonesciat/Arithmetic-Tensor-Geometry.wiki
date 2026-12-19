@@ -28,6 +28,8 @@
 - [[Tensors of order three: first steps|Tensors of order three first steps]]
 - [[The line through W]]
 - [[The price list at size two]]
+- [[What a digit of room is worth]]
+- [[Fisher information of a tensor]]
 - [[Bytes against computation]]
 - [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]

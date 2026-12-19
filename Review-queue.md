@@ -43,6 +43,8 @@ Everything here was written or extended by Claude on 18 and 19 December and has 
 | 11 | [[Tensor powers draw fractals]] | The dictionary in the last section: is each row a fair translation? | Small | not started |
 | 12 | [[A chain of tensors draws a curve]] | That the joint spectral radius multiplies under tensor product; the two conditions for a limit | Small | not started |
 | 13 | [[The dynamics toolkit]] | Written from memory. Each statement against a standard text, especially §3, §8 and §9 | Small | not started |
+| 13a | [[What a digit of room is worth]] | An essay, not a result. Is the table of §2 right, in particular that room is worthless for diagonal tensors? Is the guess of §3 plausible to the author of thread A? | Small | not started |
+| 13b | [[Fisher information of a tensor]] | Facts 1 and 2; the table; whether §4 states thread A's Fisher information correctly; the classical attributions, made from memory | Small | not started |
 | 14 | [[Open problems in the Volume III research]] and [[Sources wanted]] | Completeness. Items already settled that are still listed | Small | not started |
 | 15 | [[A readers guide to the Volume III research]] and [[Glossary for the Volume III research]] | One-line descriptions of Astra's pages: are they fair? Definitions against first use | Small | not started |
 

@@ -172,6 +172,9 @@ Ordered roughly by how well-posed and how tractable they look to me. The fuller 
 | At the Feigenbaum parameter the parameter derivative grows by the factor δ/α per doubling | Claude, 19 Dec | Observed to four digits; not proved |
 | The growth rate of rank over the local ring equals that over the rationals, for every tensor | Claude, 19 Dec | A question more than a conjecture; true for W<sub>p</sub> |
 | The joint spectral radius of the slices, minimised over the chain index, is an invariant worth having | Claude, 19 Dec | A proposal; nothing computed |
+| Room changes the constant of a tensor's cost and never its rate | Claude, 19 Dec, [[What a digit of room is worth]] | Guess; true on the line through W |
+| Precision and room correspond to the scale and mixing blocks of a p-adic Fisher form | Claude, 19 Dec, [[Fisher information of a tensor]] | Speculation; the form is not yet defined |
+| A tensor is balanced exactly when the trace of its Fisher form is maximal | Claude, 19 Dec, same page | One-line proof for 2 × 2 × 2; surely classical |
 
 Refuted guesses are kept on purpose. Three of mine fell within a day, each to an explicit construction; a reader deciding how much weight to give the unchecked entries in section C should know that.
 

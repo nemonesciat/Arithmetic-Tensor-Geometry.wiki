@@ -96,4 +96,10 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I10. A forbidden range at size three.** *Unknown.* At size two, five products never suffice. Is there a corresponding gap between 8 and the next attainable count at size three?
 
+**I11. What a digit of room is worth.** *Unknown; proposed as a central question.* The least number of products for a tensor as a function of the room and the precision allowed. Three forms of the question are on [[What a digit of room is worth]]; the first open case is the cube of W<sub>p</sub>.
+
+**I12. Does room ever change a rate?** *Unknown.* Guessed not. Equivalent to asking whether the local ring has the same rates as the rationals.
+
+**I13. A p-adic Fisher form.** *Unknown.* A form whose scale block is the variance used in thread A and whose mixing block measures room. [[Fisher information of a tensor]], §5.
+
 **I8. Cubes off the line, and p = 2.** *Unknown.* Cubes with non-trivial ideal classes; quadratic rings at 2.
