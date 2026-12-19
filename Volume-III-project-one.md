@@ -1,5 +1,7 @@
 *First research project for [[Volume III research]] · Working chapter plan and verification record*
 
+Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]
+
 Inverse question · [[Recovering a tensor from its own growth]] asks when the observation identifies its source.
 
 # What does it cost to preserve a property?

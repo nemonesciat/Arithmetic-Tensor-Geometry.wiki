@@ -4,6 +4,8 @@
 
 *19 December 2026 · [[Volume III research]] · [[Open problems in the Volume III research]]*
 
+**Composition and observation** · [[A proposal for arithmetic tensor dynamics]] develops the inverse problem into a theory of contraction and repeated observations.
+
 I rank these leads by how much I want to find out the answer, giving extra weight to questions with a decisive next test. The lead numbers retain the order of the original twelve topics. For a first reading start with 1, 3 and 8. For research I would start at the top of the table.
 
 | Interest | Lead | Article | Question |

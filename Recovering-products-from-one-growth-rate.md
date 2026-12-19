@@ -1,5 +1,7 @@
 *[[Recovering a tensor from its own growth]] · [[A family of independent transcendentals]] · Proposed theorem and decoder*
 
+Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]
+
 ## A scalar that recovers several factors
 
 Fix a prime $p$. Use the ordered cyclic tensors $T_B$ of the preceding page with exponents $(1,3,B)$, $B\ge30$. Choose a catalogue of seeds with disjoint forward orbits under the Paper I phase map $C$. One infinite, decidable choice is to keep all $B\ge30$ outside the image of $C$ on integers at least 30. Strict increase makes their orbits disjoint, and quadratic growth leaves infinitely many omitted integers.

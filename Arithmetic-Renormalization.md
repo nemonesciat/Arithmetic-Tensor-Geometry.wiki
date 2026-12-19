@@ -1,5 +1,7 @@
 *Research programme · proposed results for review · [[Arithmetic tensor dynamics]] · [[What I would pursue]]*
 
+Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]
+
 > **Can the geometry of a tensor determine which of its properties survive repeated changes of scale, and which corrections must be introduced to preserve its invariants?**
 
 [[Properties of tensors and questions]] organizes the experiments by invariance, detectability, repair and cost. [[When the boundaries disappear]] treats a hidden interface explicitly.

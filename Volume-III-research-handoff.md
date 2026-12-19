@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Dynamics proposal** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]. Compare exact alignment, residue compatibility and the cost of retaining state. Seek a mixing example beyond the initial-form comparison.
+
 **19 December · Inverse problems.** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
 
 A known prime and two binary positions recover a nonconstant cyclic triple up to rotation. Test the limits of this result under changes of support. For products, seek smaller realizations of additive rates. For contraction, measure the precision needed after repeated coefficient selection. These extend Paper I. The one-bit project remains open. The independent check of the price lattice is recorded in [[The price of one bit]].

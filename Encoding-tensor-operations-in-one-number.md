@@ -1,5 +1,7 @@
 *[[A language for observations]] · [[Recovering a tensor from its own growth]] · Exact representation and cost*
 
+Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]
+
 ## What one multiplication does
 
 Take
