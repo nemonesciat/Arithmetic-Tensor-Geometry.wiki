@@ -4,13 +4,13 @@
 
 | Range of z | R<sub>z</sub>(T) | Status |
 |---|---|---|
-| 0 < z ≤ 4/7 ≈ 0.571 | exactly 7 | proved (was known only for z ≤ 2/7) |
-| 4/7 < z < 1 | between L(z) and min(7, 4/z²), with L below | proved bounds; the exact value is open |
+| 0 < z ≤ 2/3 | exactly 7 | proved (§3 gives it up to 4/7; §8 extends it to 2/3) |
+| 2/3 < z < 1 | between the bound of Proposition 4 (§8) and min(7, 4/z²) | proved bounds; the exact value is open |
 | z = 1 | exactly 4 | proved |
 
 $$L(z) = \min\Bigl( 7,\ \frac{2}{z} + 4,\ \frac{3}{z} + 2,\ \frac{4}{z},\ \frac{2}{z^2} + 2 \Bigr).$$
 
-The gap is widest at z = √(4/7) ≈ 0.756, where the bounds are 5.29 and 7. I found three new exact decompositions while looking for something cheaper than min(7, 4/z²) in the middle; none is. My guess is that the upper bound is the truth, and §4 says exactly what would have to exist for it to be false.
+The first bound found was L(z) below; §8 improves it. The gap is widest at z = √(4/7) ≈ 0.756, where the bounds are now 5.82 and 7. I found three new exact decompositions while looking for something cheaper than min(7, 4/z²) in the middle; none is. My guess is that the upper bound is the truth, and §4 says exactly what would have to exist for it to be false.
 
 ## 1. The tensor in coordinates
 
@@ -95,7 +95,7 @@ The minimum over the cases is L(z). Each of the five expressions is at least 7 w
 
 The proof shows where the slack is. Three kinds of list are not excluded and would, if they existed with a cheap enough remainder, cost less than min(7, 4/z²) somewhere:
 
-1. **Four terms of exponent −1 reproducing T modulo p**, plus a remainder of positive exponent. The case analysis stops at "β ≥ 4 costs at least 4/z" and does not ask how much of W ⊗ W four such terms can produce. If they can produce all of it, the list costs 4/z plus the remainder: 5.29 plus the remainder at z = 0.756.
+1. *(Excluded in §8.)* **Four terms of exponent −1 reproducing T modulo p**, plus a remainder of positive exponent. The case analysis stops at "β ≥ 4 costs at least 4/z" and does not ask how much of W ⊗ W four such terms can produce. If they can produce all of it, the list costs 4/z plus the remainder: 5.29 plus the remainder at z = 0.756.
 2. **Two terms of exponent −2 together with terms of exponent −1.** The bound 2/z² + 2 does not use the structure of such lists at all.
 3. **Three terms of exponent −2 and one of exponent 0**, reproducing T modulo p: cost 3/z² + 1, which is 6.25 at z = 0.756.
 
@@ -117,11 +117,69 @@ So a list cheaper than 7 must be degenerate in every slot: its terms of exponent
 
 ## 6. Open
 
-1. Decide the three cases of §4. The first is a concrete question about tensors over the integers modulo p: can W ⊗ W be the first-order part of four products that sum to zero?
+1. Decide the three cases of §4. ~~The first is a concrete question about tensors over the integers modulo p: can W ⊗ W be the first-order part of four products that sum to zero?~~ No: Theorem 3 of §8. The next is whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce T modulo p.
 2. Turn the degeneracy forced by Lemma 2 into a bound.
 3. The same question for the cube, where the two ends are 15 or more and 8.
 
-## 7. Checks
+## 8. The first case of §4 decided: four products cannot do it
+
+*Added later on 19 December.*
+
+**Theorem 3.** Over the integers modulo p, W ⊗ W is not the first-order part of four products that sum to zero. That is: there are no four primitive products t₁, …, t₄ over V with t₁ + t₂ + t₃ + t₄ divisible by p and (t₁ + t₂ + t₃ + t₄)/p congruent to W ⊗ W modulo p.
+
+The proof has two steps: a classification of the ways four products can sum to zero, and one fact about the ring behind W ⊗ W.
+
+**Step 1: four products that sum to zero.** Let four nonzero products sum to zero over a field. Then either
+
+- **(B)** they fall into two pairs, each pair cancelling; or
+- **(I)** all four have the same vector in one of the three slots: they are x ⊗ m<sub>i</sub> with m<sub>i</sub> matrices of rank one and m₁ + m₂ + m₃ + m₄ = 0.
+
+*Proof.* t₁ + t₂ = −(t₃ + t₄). Count the slots in which t₁ and t₂ have proportional vectors. *Three:* t₁ + t₂ is a multiple of t₁; if zero we are in (B), and if not, t₃ + t₄ is a product, so t₃ and t₄ agree in two slots and those two slots agree with t₁: (I). *Two:* t₁ + t₂ is a product and the same argument gives (I). *One, say the first:* t₁ + t₂ = x ⊗ M with M of rank two; then t₃ + t₄ has the same first-slot span, and since it is not a single product its first vectors are both proportional to x: (I). *None:* t₁ + t₂ is a tensor of rank two that uses two dimensions in every slot, and such a tensor has only one decomposition into two products; so {t₃, t₄} = {−t₁, −t₂}: (B). ∎
+
+**Step 2: what the first-order part can be.**
+
+*Type (B).* A cancelling pair, lifted, is x ⊗ y ⊗ z and −(1 + pκ)(x + pa) ⊗ (y + pb) ⊗ (z + pc); its sum divided by p is a sum of three products modulo p (as in the proof of Proposition 1). Two pairs give rank at most 6. W ⊗ W has rank 7.
+
+*Type (I).* Lift the four products as (x + pa<sub>i</sub>) ⊗ M<sub>i</sub> with M<sub>i</sub> of rank one reducing to m<sub>i</sub>; the sum of the M<sub>i</sub> is p times some matrix N. The first-order part is
+
+$$S = x \otimes N + \sum_i a_i \otimes m_i .$$
+
+Suppose S = W ⊗ W. Regard W ⊗ W as the trilinear form "coefficient of ε₁ε₂ in uvw" on the ring Ā = F<sub>p</sub>[ε₁, ε₂] with ε₁² = ε₂² = 0, and write B<sub>u</sub> for the bilinear form (v, w) ↦ coefficient of ε₁ε₂ in uvw. Contract the first slot of the equation with an element u of the hyperplane H on which x vanishes:
+
+$$B_u = \sum_i a_i(u) \cdot m_i .$$
+
+So the three-dimensional space of forms B<sub>u</sub>, u in H, lies in the span of the m<sub>i</sub>. That span has dimension at most 3, because the m<sub>i</sub> sum to zero. So the two spaces are equal, and the space {B<sub>u</sub> : u in H} is spanned by matrices of rank one.
+
+But the rank of B<sub>u</sub> is the dimension of the ideal generated by u: it is 4 if u is invertible, 2 if u is a nilpotent outside the line of ε₁ε₂, and 1 only on that line. So among all the forms B<sub>u</sub> there is a single line of rank one, and no three-dimensional space of them is spanned by matrices of rank one. Contradiction. The same argument applies with the common vector in the second or third slot, since the form is symmetric. ∎
+
+The ranks of the B<sub>u</sub> were confirmed by enumeration for p = 5 and 7: every invertible u gives rank 4, the nilpotents outside the socle give rank 2, and the socle gives rank 1.
+
+**What it buys.** In the proof of Proposition 1 the case β = 4 now needs at least one term of exponent 0, so it costs at least 4/z + 1, and β ≥ 5 costs at least 5/z. Two further improvements by the same kind of argument:
+
+- *β = 3 needs γ ≥ 3, not 2.* The three terms are x ⊗ y ⊗ z<sub>i</sub>. If x does not vanish on the nilpotents alone, there is an invertible e with x(e) = 0; contracting the first slot with e and the second with the three-dimensional kernel of y leaves an injective map that the terms of exponent 0 must supply, so there are at least three. The same if y is of that kind. If both x and y are the residue map, restrict the first two slots to the nilpotents: the form is (u₁v₂ + u₂v₁)·o, of rank two, so with only two terms of exponent 0 both have third vector o; then the slices of the remaining tensor in the third slot span three dimensions, and the three terms of exponent −1 allow only two.
+- *Least exponent −2 with exactly two terms there.* If there is no term of exponent −1, the pair must agree to second order and at least four terms of exponent 0 are needed. If there is one, at least four terms have exponent at most 0 in all, so the cost is at least 2/z² + 1/z + 1.
+
+**Proposition 4 (improved bounds).** For p ≥ 5,
+
+$$R_z(T) \ge \min\Bigl( 7,\ \tfrac{2}{z} + 4,\ \tfrac{3}{z} + 3,\ \tfrac{4}{z} + 1,\ \tfrac{5}{z},\ \tfrac{2}{z^2} + \tfrac1z + 1,\ \tfrac{3}{z^2} + 1,\ \tfrac{4}{z^2},\ \tfrac{2}{z^3} + 2 \Bigr).$$
+
+Every term is at least 7 for z ≤ 2/3, and three of them equal 7 exactly there. So
+
+> **R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for every z ≤ 2/3.**
+
+| z | lower bound before | lower bound now | binding term | upper bound |
+|---|---:|---:|---|---:|
+| 0.60 | 6.67 | **7.00** | | 7.00 |
+| 0.667 | 6.00 | **7.00** | 2/z + 4 | 7.00 |
+| 0.70 | 5.71 | 6.51 | 2/z² + 1/z + 1 | 7.00 |
+| 0.756 | 5.29 | 5.82 | 2/z² + 1/z + 1 | 7.00 |
+| 0.80 | 5.00 | 5.38 | 2/z² + 1/z + 1 | 6.25 |
+| 0.90 | 4.44 | 4.58 | 2/z² + 1/z + 1 | 4.94 |
+| 1.00 | 4.00 | 4.00 | | 4.00 |
+
+The exact range now ends at 2/3, the same critical price as for W<sub>p</sub> itself. I do not know whether that is a coincidence. Above 2/3 the binding case is a single kind of list: two terms of exponent −2, one of exponent −1 and one of exponent 0, reproducing T modulo p. Excluding it, and the list with three terms of exponent −2 and one of exponent 0, is what remains.
+
+## 9. Checks
 
 Exact rational arithmetic, p = 5 and 7; script below, a few seconds.
 
@@ -132,7 +190,7 @@ Exact rational arithmetic, p = 5 and 7; script below, a few seconds.
 | The five-term list sums to T with exponents (−2, −2, −2, 0, 0) | both primes |
 | The tables of §2 and §3 | computed from the formulas |
 
-Proposition 1 and Lemma 2 are arguments and were not checked by computation.
+The ranks of the forms B<sub>u</sub> used in §8 were enumerated for p = 5 and 7 (second script). Proposition 1, Lemma 2, Theorem 3 and Proposition 4 are arguments and were not otherwise checked by computation.
 
 ~~~python
 """The tilted rank of T = C_s (x) C_s, s = p^2 (the square of W_p up to a unit): new exact decompositions and the bounds.
@@ -210,4 +268,52 @@ for z in (0.30, 0.40, 0.50, 4/7, 0.60, 0.65, 0.70, math.sqrt(4/7), 0.80, 0.85, 0
     lower = min(7, 2/z + 4, 3/z + 2, 4/z, 2/z/z + 2)
     lists = [7, 4/z/z, 3/z/z + 2, 2/z/z + 4, 6/z, 2/z + 4 + z*z]
     print('   %.3f  %.3f   %.3f    %s' % (z, lower, min(lists), '  '.join('%.3f' % v for v in lists)))
+~~~
+
+Second script, for §8 (pure Python, a few seconds):
+
+~~~python
+"""Ingredients for: W (x) W is not the first-order part of four products that sum to zero.
+Ring A = F_p[e1, e2]/(e1^2, e2^2), basis 1, e1, e2, e1e2.  B_u(v, w) = coefficient of e1e2 in u v w."""
+from itertools import product
+import math
+def mul(u, v, p):
+    c = [0]*4
+    T = {(0,0):0,(0,1):1,(0,2):2,(0,3):3,(1,2):3}
+    for i in range(4):
+        for j in range(4):
+            k = T.get((min(i,j), max(i,j)))
+            if k is not None: c[k] = (c[k] + u[i]*v[j]) % p
+    return c
+def rank_mod(M, p):
+    M = [r[:] for r in M]; r = 0
+    for c in range(len(M[0])):
+        piv = next((i for i in range(r, len(M)) if M[i][c] % p), None)
+        if piv is None: continue
+        M[r], M[piv] = M[piv], M[r]; inv = pow(M[r][c], -1, p); M[r] = [(x*inv) % p for x in M[r]]
+        for i in range(len(M)):
+            if i != r and M[i][c] % p: M[i] = [(x - M[i][c]*y) % p for x, y in zip(M[i], M[r])]
+        r += 1
+    return r
+E = [[int(i == j) for j in range(4)] for i in range(4)]
+for p in (5, 7):
+    counts = {}
+    for u in product(range(p), repeat=4):
+        if not any(u): continue
+        B = [[mul(mul(list(u), E[i], p), E[j], p)[3] for j in range(4)] for i in range(4)]
+        r = rank_mod(B, p)
+        kind = 'unit' if u[0] else ('socle' if not (u[1] or u[2]) else 'other nilpotent')
+        counts[(kind, r)] = counts.get((kind, r), 0) + 1
+    print('p=%d  rank of the form B_u by kind of u: %s' % (p, sorted(counts.items())))
+print()
+print('bounds for the tilted rank of the square after this result')
+terms = [('7', lambda z: 7.0), ('2/z+4', lambda z: 2/z + 4), ('3/z+3', lambda z: 3/z + 3), ('4/z+1', lambda z: 4/z + 1), ('5/z', lambda z: 5/z),
+         ('2/z^2+1/z+1', lambda z: 2/z/z + 1/z + 1), ('3/z^2+1', lambda z: 3/z/z + 1), ('4/z^2', lambda z: 4/z/z), ('2/z^3+2', lambda z: 2/z**3 + 2)]
+print('   z       old lower   new lower   (binding term)        upper')
+for z in (0.55, 4/7, 0.60, 2/3, 0.70, math.sqrt(4/7), 0.80, 0.85, 0.90, 0.95, 1.00):
+    old = min(7, 2/z + 4, 3/z + 2, 4/z, 2/z/z + 2)
+    vals = [(f(z), n) for n, f in terms]; new = min(vals)
+    print('   %.4f  %.3f       %.3f       %-18s    %.3f' % (z, old, new[0], new[1], min(7, 4/z/z)))
+import fractions
+print('   each term of the new lower bound is at least 7 up to z =', ', '.join('%s: %.4f' % (n, max(z/10000 for z in range(1, 10001) if f(z/10000) >= 7)) for n, f in terms[1:]))
 ~~~

@@ -148,6 +148,11 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for z ≤ 4/7; in general at least min(7, 2/z + 4, 3/z + 2, 4/z, 2/z² + 2) and at most min(7, 4/z²) | [[The tilted rank of the square]], Proposition 1 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
 | W<sub>p</sub> ⊗ W<sub>p</sub> = four cubes + a unit times a binary tensor of depth 2; a five-term decomposition with exponents (−2, −2, −2, 0, 0) | same, §2 | **Note, unchecked** (Claude, 19 Dec); verified exactly | Not searched |
 
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Four nonzero products summing to zero either cancel in two pairs or share a vector in one slot | [[The tilted rank of the square]], §8 Step 1 | **Note, unchecked** (Claude, 19 Dec) | Elementary; surely known |
+| W ⊗ W modulo p is not the first-order part of four products that sum to zero; hence R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for z ≤ 2/3 | same, Theorem 3 and Proposition 4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+
 ## D. Open questions with a research flavour
 
 Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.

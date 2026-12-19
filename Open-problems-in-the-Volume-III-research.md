@@ -100,7 +100,7 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I12. Does room ever change a rate?** *Unknown.* Guessed not. Equivalent to asking whether the local ring has the same rates as the rationals.
 
-**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 4/7 and 1, where it is bounded between 4/z and min(7, 4/z²) ([[The tilted rank of the square]]); ★ in particular whether W ⊗ W modulo p is the first-order part of four products that sum to zero; the form for D mixed in several slots; the form beyond two-term cubes.
+**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 2/3 and 1, where it is bounded ([[The tilted rank of the square]], §8); ★ in particular whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce W<sub>p</sub> ⊗ W<sub>p</sub> modulo p (four products of exponent −1 cannot: Theorem 3 there); the form for D mixed in several slots; the form beyond two-term cubes.
 
 **I14. Is the regularised tilted rank a flattening polynomial?** *Unknown.* For every tensor on the line through W it is. This is question I12 in a sharper form, and connects to Sheshadri's Theorem 2.21.
 
