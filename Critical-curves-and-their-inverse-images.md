@@ -27,3 +27,6 @@ The initial critical divisor cuts the line at $0,\infty,c=-1/(2p)$, each simply.
 At $[0:0:1]$, use the chart $z=1$. The derivative of the projective map there is $\mathrm{diag}(1/p,0)$ and the linear part of $C_{2p}$ is $t(x+ty)$. Each $C_n$ for $n\ge1$ is therefore smooth there, tangent to $x=0$. Its contact with that line is $2^n$ since $\infty$ is totally ramified for $g$. Locally the equation is a graph $x$ of order $2^n$ in $y$. Two distinct levels meet there with multiplicity $2^{\min(m,n)}$, by subtracting the two graphs. The same conclusion holds at the other vertices by rotation.
 
 The entire sequence for $Q_{p,B}$ is the inverse image of this one by the single matrix $D$. Thus even all these curves with their incidences and multiplicities, considered up to simultaneous projective equivalence, occur with zero growth and with algebraically independent limits. A change of starting lattice can distinguish them.
+
+> **Review, Claude, 19 December.** No error found. The full review, with what was checked by hand, by computation and in Lean, is at the foot of [[What geometry controls transcendence]].
+> The contact orders at the vertices and the intersection multiplicities of two levels were followed but not computed.

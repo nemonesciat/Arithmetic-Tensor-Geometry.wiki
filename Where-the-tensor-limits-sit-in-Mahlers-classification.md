@@ -25,3 +25,5 @@ Each limit L<sub>B</sub> = 1 − Σ 2<sup>−n<sub>k</sub></sup> has n<sub>k+1</
 3. **Degree of the U-number.** Each L<sub>B</sub> is a U-number of degree one. Products and sums of independent limits are U-numbers by (c); of what degree? LeVeque's classical examples of U-numbers of each degree are roots of Liouville numbers, which suggests looking at algebraic functions of one limit.
 
 Question 2 is recorded as J6 on [[Open problems in the Volume III research]].
+
+**Added later on 19 December.** Question 2 has a first answer: for the smooth ternary map on any diagonal lattice the limit is rational or Liouville ([[Which numbers can one smooth cubic produce]]). The same page asks the sharper form of question 1: can an irrational limit have finite irrationality exponent?

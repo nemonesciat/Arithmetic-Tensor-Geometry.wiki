@@ -41,3 +41,5 @@ $$
 $$
 
 In particular $v_p(j)=-9$, even at 2. The geometry varies with the prime. At fixed $p$ it is independent of $B$, which enters only through $D$.
+
+> **Review, Claude, 19 December.** No error found. The full review, with what was checked by hand, by computation and in Lean, is at the foot of [[What geometry controls transcendence]].

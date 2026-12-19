@@ -33,3 +33,5 @@ $$
 $$
 
 The new ratio is $4r^2/(4r-1)$, again nonconstant, and the new difference of squares is a unit. The generic input starts this induction. The increments repeat $0,1$, giving $L_p=1/3$. Thus repeated cancellation alone does not answer the split question.
+
+> **Review, Claude, 19 December.** No error found. The full review, with what was checked by hand, by computation and in Lean, is at the foot of [[What geometry controls transcendence]].

@@ -87,6 +87,9 @@
 
 | Source | Where | Cited on |
 |---|---|---|
+| Belmans, Presotto and Van den Bergh, Comparison of two constructions of noncommutative surfaces with exceptional collections of length 4 (for nets of conics) | [arXiv 1811.08810](https://arxiv.org/abs/1811.08810) | [[What geometry controls transcendence]] |
+| Bugeaud, Approximation by Algebraic Numbers, Cambridge Tracts 160 (2004); cited from memory | book | [[Where the tensor limits sit in Mahlers classification]] |
+| Fisher, On binary quartics and the Cassels–Tate pairing | [link at www.dpmms.cam.ac.uk](https://www.dpmms.cam.ac.uk/~taf1000/papers/bq-ctp.pdf) | [[One smooth cubic for all the starts]] |
 | BinaryVerse article | [link at binaryverseai.com](https://binaryverseai.com/grothendieck-period-conjecture-openai-proof/) | [[Which constants can join the tensor limits]] |
 | Cijsouw, Theorems 1 and 2, p. 164 | [link at numdam.org](https://www.numdam.org/article/CM_1974__28_2_163_0.pdf) | [[Which constants can join the tensor limits]] |
 | Cluckers, Presburger sets and p-minimal fields, Theorem 6 | [arXiv math/0206197](https://arxiv.org/abs/math/0206197) | [[The price just before one]] |

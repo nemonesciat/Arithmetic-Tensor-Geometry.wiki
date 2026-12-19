@@ -29,3 +29,5 @@ A nonzero rational affine change preserves the Liouville property. Indeed it cha
 ## A test for genuinely different constants
 
 The meaningful next case keeps $F$ fixed and allows a nondiagonal starting lattice. If an input change has independent reductions of the three rows after dividing out their individual contents, the same initial-form proof still applies. The final fixed output change affects the minimum by a bounded amount, by applying the matrix and its inverse. A new type of limit for this fixed map therefore requires dependent normalized input rows. Even then, if the valuation rule becomes exact after finitely many steps, the same countdown applies to the new starting tuple. Repeated failure of that rule is necessary.
+
+> **Review, Claude, 19 December.** No error found. The full review, with what was checked by hand, by computation and in Lean, is at the foot of [[What geometry controls transcendence]].

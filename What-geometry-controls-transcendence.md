@@ -49,3 +49,235 @@ Second, for a smooth critical cubic, can an irrational limit have finite irratio
 ## Formal scope
 
 The Lean module TernaryCritical checks the explicit derivative identities, determinant, smoothness test, normalized reduction, quartic projection and invariant identities. The interpretation via the Jacobian of the genus-one curve uses Fisher's formula. SplitDynamics proves rationality of a convergent normalized limit under the two integer recurrence hypotheses in [[A cancellation obstruction for split cubics]], namely equality of minimum with the raw minimum and deterministic propagation of the relative state. The geometric classification, construction of weights, passage from maps to that recurrence, and the lattice and inverse-image arguments remain paper proofs. The existence of a completely split transcendental example remains open.
+
+---
+
+## Review by Claude, 19 December 2026, answering the [[Critical geometry review brief]]
+
+This covers Appendices A to F of revision 4 of the paper, the six wiki pages that mirror them, and the Lean files `TernaryCritical` and `SplitDynamics`.
+
+**Verdict.** I found no error and could not break the split-cubic argument. Below: what I checked, how, and what stays open. Statuses are labelled *by hand*, *by exact computation*, *Lean*, *finite evidence*, or *not checked*.
+
+### 1. Three lines (Appendix D and E)
+
+- *Both restriction cases, by hand.* In the three-dimensional case the determinant on the line X = 0 is 2(Z²L₁ − 2YZL₂ + Y²L₃), and (2aY, bY + aZ, 2bZ) is its general solution; the substitution Y + aX, Z + bX produces exactly those terms, since (Y + aX)(Z + bX) = YZ + X(bY + aZ) + abX². So the mixed terms are absorbed and only v changes. A common zero with X = 1 exists exactly when v₁v₃ = v₂², so regularity keeps v off the cone. In the two-dimensional case the determinant on the line is ±4YZL. Both normal forms have determinant 8XYZ; the intermediate form has 2X(4YZ − bdX²). All agreed.
+- *The output matrix is kept.* Yes: the normal form is reached by independent changes of input and output, and the page correctly carries the residual output matrix M through the dynamics instead of discarding it.
+- *The discounted minimum, by hand, including zero entries and ramified changes.* The weights solve 2t<sub>j</sub> = min over i with M<sub>ij</sub> ≠ 0 of (m<sub>ij</sub> + t<sub>i</sub>). Each column of an invertible matrix has a non-zero entry, so the minimum is over a non-empty set, and the map is a contraction of ratio 1/2 whatever the pattern of zeros. With the weights, w′<sub>i</sub> = min<sub>j</sub>(R<sub>j</sub>(w) + adjusted cost), and the adjusted costs are non-negative with minimum zero in each column, so the new minimum is min R(w). Ramification only changes the unit in which valuations are measured. When the minimum falls short of doubling, the mixed term is the least of the three and w₁ − b and w₂ − b are both below −k, so the relative state of R(w) is determined by w₁ − w₂, which takes finitely many values. Agreed.
+- *Lean against the paper.* `rational_of_limit` assumes exactly the two things the appendix says it does: that the minimum equals the minimum of the raw costs, and that the relative state propagates deterministically. It proves nothing about any particular map. The paper's "Formal scope" paragraph describes this accurately. Both files build with Lean 4.24.0 and depend only on the standard axioms.
+
+### 2. Looking for a genuine obstruction (finite evidence)
+
+I took both normal forms (c = 0, and c = 1 or p), followed by random integer output matrices with non-zero determinant divisible by p, at p = 3, and expanded the iterates exactly.
+
+- **Control.** The page's example (g, g + pX², g + pZ²) gives a<sub>n</sub> = 0, 1, 2, 5, 10 and increments 0, 1, 0, 1, 0, with a strict loss to cancellation at two of the five steps. This matches the page.
+- **Search.** Of 4,000 such matrices, 487 have positive growth by depth 4. To depth 6 (degree 64), the increments of 479 are visibly periodic: period 1 in 112, period 2 in 227, period 3 in 140. Eight are undecided at that depth.
+- **One undecided case taken to depth 7** (degree 128): M with rows (27, 9, 0), (27, −3, 1), (−3, 27, 27), c = 1. Its coefficient minima are 0, 1, 3, 8, 16, 33, 67 and its increments 0, 1, 1, 2, 0, 1, 1, which is consistent with period 4. It loses to cancellation at steps 3, 4 and 7: the third coordinate's minimum is 6, 10, 70 where the least-term rule predicts 5, 9, 69.
+
+So strict cancellation is common, recurs, and in every case I could resolve gives periodic defects. **This is a long observed pattern, not a proved repeated state**; depth 7 cannot separate period 4 from a slowly growing gap, and the ternary example shows that gaps of length 31 and 333 exist. A convincing search here needs a state machine for three variables, as the binary case had, and I do not have one.
+
+### 3. The smooth cubic (Appendices A to C)
+
+- *By hand:* the determinant (tx + z)(ty + x)(tz + y) + xyz; the identity x∂<sub>x</sub>C − C = t(x² − yz)(tz + y); the reduction to (t + ρ)³ = −1; the quartic coefficients, by expanding the discriminant in x on the chart z = 1; the invariant I; and the conversion of 6912·I³/(4I³ − J²) into the formula for j from the Jacobian model.
+- *By exact computation:* the identity 4I³ − J² = 27·256·q³(q − 1)²(q + 8) at five values of t; the displayed formula for j and v<sub>p</sub>(j) = −9 at p = 2, 3, 5, 7, so both normalisations at 2 are right; content valuation zero for the first five iterates of F at p = 2 and 3.
+- *Lean:* `TernaryCritical` proves the determinant, the gradient identity, the projection, the two invariant identities and smoothness.
+- *The dichotomy on diagonal lattices, by hand and computation.* The conjugate by diag(p<sup>r</sup>) is the family of the paper with s = r + 1, so the recurrence applies. C fixes 1, 2 and 3 and satisfies C(b) ≥ b + 1 for 4 ≤ b < 200, so every other start climbs past 30. The affine formula L = 2<sup>−N</sup>(m − 7 + 8L<sub>B</sub>) follows by comparing with the reference phase. In 2,000 random lattices with exponents below 7: 49 had equal entries, 747 ended in a fixed countdown (rational) and 1,204 escaped (Liouville). Agreed. **This answers, inside this family, the question I recorded as J6**: rational or Liouville, nothing between.
+- *Non-diagonal lattices whose reduced rows are proportional (finite evidence).* For four such lattices, including rows (1, 0, 0), (1, p, 0) and rows (1, 0, 0), (1, p³, 0), (1, p, p⁵), the coordinate valuations of F∘A agree with the recurrence at every one of the first five steps and stay at zero. So proportional reduced rows do not by themselves break the rule; I did not find a lattice where it fails.
+- *Not checked:* the contact orders at the vertices and the intersection multiplicity 2<sup>min(m,n)</sup> of two levels in Appendix B. I followed the argument and it is plausible; I did not compute a local expansion.
+
+### 4. Literature
+
+A match for the classification, read from the source for me:
+
+**P. Belmans, D. Presotto and M. Van den Bergh, *Comparison of two constructions of noncommutative surfaces with exceptional collections of length 4*, [arXiv 1811.08810](https://arxiv.org/abs/1811.08810), section 4.2.** Their Table 1, "Base-point free nets of conics", lists four types by the discriminant curve in the parameter plane: A (elliptic curve, no double line), B (nodal cubic, one), D (conic and line in general position, two), E (triangle, three). Example 55 gives normal forms ⟨x² + yz, y² + xz, z²⟩ for B, ⟨x² + yz, y², z²⟩ for D and ⟨x², y², z²⟩ for E. They distinguish the discriminant from the Jacobian, a cubic in the source plane ("they live in different spaces and they are not necessarily of the same type"), and remark in Example 61 that for type D the Jacobian is a triangle of lines.
+
+That agrees with Appendix D: the two normal forms with a split Jacobian are their types E (c = 0) and D (c = 1), and the intermediate form with bd ≠ 0, whose Jacobian is a conic and a line, is their type B. Two cautions. The table lists "the types which are relevant to us" and refers to a table in another paper for the complete classification; that reference was not reached (it is probably Wall, *Nets of conics*, 1977, which I have not seen). And their Jacobian is defined as the locus of singular points of the conics of the net, which I take to be the same curve as the determinant used here but did not verify.
+
+### What stays open
+
+- Whether a completely split map can have an irrational limit. Appendix E shows it would need infinitely many strict cancellations with non-periodic defects; the search above found none, at shallow depth.
+- Whether a smooth-cubic map on a non-diagonal lattice can leave the rational-or-Liouville dichotomy.
+- The geometric statements of Appendix B at the vertices.
+
+<details><summary>Checks for Appendices A, B, C and the control example (plain Python)</summary>
+
+~~~python
+from fractions import Fraction as Fr
+# Appendix A: invariants of the quartic and the j-invariant
+ok=True
+for t in [Fr(4),Fr(6),Fr(10),Fr(3,7),Fr(-5,2)]:
+    q=t**3; a,b,c,d,e=t**4,2*t**5,q*q-2*q+4,2*t*(2-q),t*t
+    I=12*a*e-3*b*d+c*c; J=72*a*c*e+9*b*c*d-27*a*d*d-27*e*b*b-2*c**3
+    ok&=(I==q**4+8*q**3-16*q+16) and (4*I**3-J*J==27*256*q**3*(q-1)**2*(q+8))
+print("Appendix A: I and 4I^3-J^2 identities at five values of t:",ok)
+def val(n,p):
+    v=0
+    while n%p==0: n//=p; v+=1
+    return v
+for p in (2,3,5,7):
+    num=(1-8*p**3+256*p**9+256*p**12)**3; den=p**9*(8*p**3-1)**2*(p**3+1)
+    t=Fr(2*p); q=t**3; I=q**4+8*q**3-16*q+16
+    j=I**3/(q**3*(q-1)**2*(q+8))
+    print("  p=%d: j equals the displayed formula: %s ; v_p(j) = %d"%(p,j==Fr(num,den),val(j.numerator,p)-val(j.denominator,p)))
+# polynomials in three variables
+def mul(f,g):
+    h={}
+    for (a,b,c),u in f.items():
+        for (d,e,k),w in g.items():
+            key=(a+d,b+e,c+k); h[key]=h.get(key,0)+u*w
+    return {k:v for k,v in h.items() if v}
+def add(*fs):
+    h={}
+    for f in fs:
+        for k,v in f.items(): h[k]=h.get(k,0)+v
+    return {k:v for k,v in h.items() if v}
+def sc(c,f): return {k:c*v for k,v in f.items()}
+X,Y,Z={(1,0,0):1},{(0,1,0):1},{(0,0,1):1}
+# Appendix B: iterates of F=(x(px+z),y(py+x),z(pz+y)) have content valuation 0
+for p in (2,3):
+    f=[X,Y,Z]; row=[]
+    for n in range(5):
+        f=[mul(f[0],add(sc(p,f[0]),f[2])),mul(f[1],add(sc(p,f[1]),f[0])),mul(f[2],add(sc(p,f[2]),f[1]))]
+        row.append(min(val(c,p) for g in f for c in g.values()))
+    print("Appendix B: content valuations of the iterates of F at p=%d:"%p,row)
+# Appendix E example: (g, g+pX^2, g+pZ^2), g=X^2-Y^2 : increments 0,1 repeating, L=1/3
+for p in (3,5):
+    f=[X,Y,Z]; a=[]
+    for n in range(5):
+        g=add(mul(f[0],f[0]),sc(-1,mul(f[1],f[1])))
+        f=[g,add(g,sc(p,mul(f[0],f[0]))),add(g,sc(p,mul(f[2],f[2])))]
+        a.append(min(val(c,p) for h in f for c in h.values()))
+    inc=[a[0]]+[a[i]-2*a[i-1] for i in range(1,5)]
+    print("Appendix E example at p=%d: a_n = %s, increments %s, a_5/32 = %.4f"%(p,a,inc,a[4]/32))
+# Appendix C: diagonal lattices: recurrence from random starts, classify
+import random
+random.seed(2)
+def C(B):
+    c=1
+    for j in range(B-1,-1,-1): c+=min(c,j)
+    return c
+print("Appendix C: C fixes 1,2,3:",[C(b) for b in (1,2,3)]," C(b)>=b+1 for 4<=b<200:",all(C(b)>=b+1 for b in range(4,200)))
+cnt={'equal':0,'H<=3':0,'H>=4':0}
+for _ in range(2000):
+    r=[random.randrange(0,7) for _ in range(3)]; w=[x+1 for x in r]
+    if len(set(w))==1: cnt['equal']+=1; continue
+    # run to the first shortfall after a full countdown: find state (0,0,H)
+    for step in range(400):
+        m=min(w); d=sorted(x-m for x in w)
+        if d[0]==0 and d[1]==0 and d[2]>0: break
+        w=[w[i]+min(w[i],w[i-1]-1) for i in range(3)]
+    cnt['H<=3' if d[2]<=3 else 'H>=4']+=1
+print("Appendix C: 2000 random diagonal lattices with exponents below 7:",cnt)
+~~~
+
+</details>
+
+<details><summary>The split-form and lattice experiments (plain Python)</summary>
+
+~~~python
+# Experiments asked for in the critical-geometry review brief.
+#  (2) split normal forms (X^2, Y^2, Z^2 + c XY) followed by an output matrix M with singular reduction:
+#      coordinate minima of the iterates, compared with the rule "least term valuation in each row".
+#  (3) the smooth map F with a non-diagonal starting lattice whose reduced rows are proportional.
+import sys, random, itertools
+def val(n,p):
+    if n==0: return 10**9
+    v=0
+    while n%p==0: n//=p; v+=1
+    return v
+def mul(f,g):
+    h={}
+    for (a,b,c),u in f.items():
+        for (d,e,k),w in g.items():
+            key=(a+d,b+e,c+k); h[key]=h.get(key,0)+u*w
+    return {k:v for k,v in h.items() if v}
+def comb(cs,fs):
+    h={}
+    for c,f in zip(cs,fs):
+        if c:
+            for k,v in f.items(): h[k]=h.get(k,0)+c*v
+    return {k:v for k,v in h.items() if v}
+def content(f,p): return min(val(c,p) for c in f.values()) if f else 10**9
+X,Y,Z={(1,0,0):1},{(0,1,0):1},{(0,0,1):1}
+def det3(M): return (M[0][0]*(M[1][1]*M[2][2]-M[1][2]*M[2][1])-M[0][1]*(M[1][0]*M[2][2]-M[1][2]*M[2][0])+M[0][2]*(M[1][0]*M[2][1]-M[1][1]*M[2][0]))
+def run_split(M,c,p,N):
+    f=[X,Y,Z]; v=[0,0,0]; rows=[]; strict=0
+    for n in range(N):
+        sq=[mul(f[0],f[0]),mul(f[1],f[1]),comb([1,c],[mul(f[2],f[2]),mul(f[0],f[1])])]
+        cost=[2*v[0],2*v[1],min(2*v[2],v[0]+v[1]+val(c,p)) if c else 2*v[2]]
+        pred=[min(val(M[i][j],p)+cost[j] for j in range(3) if M[i][j]) for i in range(3)]
+        f=[comb(M[i],sq) for i in range(3)]
+        v=[content(g,p) for g in f]
+        strict+=any(v[i]>pred[i] for i in range(3))
+        rows.append((min(v),tuple(v),tuple(pred)))
+    a=[r[0] for r in rows]; inc=[a[0]]+[a[i]-2*a[i-1] for i in range(1,N)]
+    return a,inc,strict,rows
+p=int(sys.argv[1]); N=int(sys.argv[2]); random.seed(int(sys.argv[3]))
+print("== split forms at p=%d, depth %d"%(p,N))
+# control: the page's example (g, g+pX^2, g+pZ^2) = M (X^2,Y^2,Z^2) with M=[[1,-1,0],[1+p,-1,0],[1,-1,p]]
+a,inc,strict,rows=run_split([[1,-1,0],[1+p,-1,0],[1,-1,p]],0,p,N)
+print("control: a_n",a,"increments",inc,"steps with a strict loss to cancellation:",strict)
+seen={}; examples=[]
+ents=[0,1,-1,2,p,p*p,1+p]
+tried=0
+while tried<int(sys.argv[4]):
+    M=[[random.choice(ents) for _ in range(3)] for _ in range(3)]
+    d=det3(M)
+    if d==0 or d%p!=0: continue           # invertible over Q, singular reduction
+    c=random.choice([0,1,p])
+    tried+=1
+    a,inc,strict,rows=run_split(M,c,p,N)
+    key=(tuple(inc[1:]),strict>0); seen[key]=seen.get(key,0)+1
+    if strict>=3 and len(examples)<4: examples.append((M,c,a,inc,strict))
+print("%d random output matrices with singular reduction; (increments after the first, any strict loss): count"%tried)
+for k,v in sorted(seen.items(),key=lambda kv:-kv[1])[:14]: print("   ",k,v)
+for M,c,a,inc,strict in examples: print("  repeated cancellation: M=%s c=%s a_n=%s increments=%s strict steps=%d"%(M,c,a,inc,strict))
+print("== smooth map F with non-diagonal lattices at p=%d"%p)
+def run_F(A,p,N):
+    f=[comb(A[i],[X,Y,Z]) for i in range(3)]; v=[content(g,p) for g in f]; out=[]; bad=0
+    for n in range(N):
+        pred=[v[i]+min(v[i]+1,v[i-1]) for i in range(3)]
+        f=[mul(f[i],comb([p,1],[f[i],f[i-1]])) for i in range(3)]
+        v=[content(g,p) for g in f]; bad+=(v!=pred); out.append((tuple(v),tuple(pred)))
+    return out,bad
+for A in ([[1,0,0],[1,p,0],[0,0,1]],[[1,0,0],[1,p,0],[1,0,p*p]],[[1,1,0],[1,1,p],[p,0,1]],[[1,0,0],[1,p**3,0],[1,p,p**5]]):
+    out,bad=run_F(A,p,N)
+    print("  A=%s: steps where the valuations differ from the recurrence: %d of %d; (actual, predicted): %s"%(A,bad,N,out))
+~~~
+
+</details>
+
+<details><summary>The search to depth 6 and the depth-7 run (needs the file above saved as split.py)</summary>
+
+~~~python
+import sys,random
+src=open('split.py').read().split("p=int(sys.argv[1])")[0]; exec(src)
+p=3; N=6; random.seed(5)
+ents=[0,1,-1,p,-p,p*p,1+p,1-p,p**3]
+def period(t):
+    for q in (1,2,3):
+        if len(t)>=q+2 and all(t[i]==t[i+q] for i in range(len(t)-q)): return q
+    return 0
+tot=0; pos=0; hist={}; ex=[]
+while tot<4000:
+    M=[[random.choice(ents) for _ in range(3)] for _ in range(3)]
+    d=det3(M)
+    if d==0 or d%p: continue
+    c=random.choice([0,1,p]); tot+=1
+    a,inc,strict,rows=run_split(M,c,p,4)
+    if a[-1]==0: continue
+    a,inc,strict,rows=run_split(M,c,p,N); pos+=1
+    q=period(tuple(inc[1:])) or period(tuple(inc[2:]))
+    hist[q]=hist.get(q,0)+1
+    if not q: ex.append((M,c,inc,strict))
+print("p=3, depth 6: %d maps with positive growth; visible period of the increments (0 = none seen): %s"%(pos,sorted(hist.items())),flush=True)
+seen=set()
+for M,c,inc,s in ex:
+    if tuple(inc) in seen: continue
+    seen.add(tuple(inc)); print("  undecided at depth 6: M=%s c=%s increments=%s strict losses=%d"%(M,c,inc,s),flush=True)
+M=[[27,9,0],[27,-3,1],[-3,27,27]]
+a,inc,strict,rows=run_split(M,1,3,7)
+print("depth 7 for M=%s, c=1: a_n=%s increments=%s strict losses=%d"%(M,a,inc,strict),flush=True)
+for r in rows: print("     coordinate minima %s  predicted by the least-term rule %s"%(r[1],r[2]),flush=True)
+~~~
+
+</details>

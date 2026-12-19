@@ -74,6 +74,12 @@ For the arguments that recur in the book itself, see [[One argument, four times]
 
 **Where.** [[Moving the return target]], and the monodromy test on [[Searching for a disconnected approximation]].
 
+## 13. Compare a lattice with the map, not the map alone
+
+**How it works.** Two integer models of the same map differ by a change of lattice. The curves that the map ramifies along, and all their inverse images, are carried along by that change, so they cannot explain why one model has limit zero and another a Liouville number. What decides it is the valuation that the lattice puts on the generic point. Any proposed invariant must be tested on both models.
+
+**Where.** [[What geometry controls transcendence]], [[Critical curves and their inverse images]], [[Several primes in one tensor]].
+
 ## What is missing
 
 There is no recurring argument yet for lower bounds on the number of terms beyond the flattening rank plus a little (arguments 6 and 7 stop there), and none for the dynamics of a general tensor map whose coordinates mix. Those are the two places where the research currently stops.

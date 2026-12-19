@@ -2,6 +2,8 @@
 
 For the results of the book itself see [[Results in Volume II]]. For what is still open see [[Open problems in the Volume III research]]. For which result depends on which, see [[What rests on what]].
 
+**Kinds of evidence, kept apart.** *Human review:* none, for any row. *AI review:* the Checked column. *Lean:* named in the Machine column; it certifies the stated theorem only. *Finite evidence:* surveys and expansions in the Machine column; they certify nothing beyond the cases run. *Conjecture:* not on this page; see [[Open problems in the Volume III research]].
+
 **Reading the columns.** *By* is the author of the proof. *Checked* is the second reader. *Machine* says what was confirmed by computation or by Lean, which is evidence and, except for Lean, not proof.
 
 ## A. Prices of diagonal matrices: what the rate forgets
@@ -49,6 +51,9 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 | The limit is the least growth rate over primitive points of unramified extensions, with an explicit error at finite depth | [[From tree coefficients to orbits]] | Astra | Claude | — |
 | A regular map in three variables whose limit is transcendental, the same at every prime | [[An irrational divisibility limit]], [[Transcendental coefficient growth]] | Astra | Claude | Recurrence confirmed by exact expansion to degree 32; the recurrence, exact divisibility, limit and transcendence proved in Lean (`prime_growth`) |
 | The limits of that family are algebraically independent unless their parameters lie on one orbit of an explicit integer map | [[A family of independent transcendentals]] | Astra | Claude | Closed form checked for 30 ≤ B ≤ 3000; proved in Lean (`algebraic_independence`, `meeting_values`) |
+| The critical curve of the ternary example is a smooth cubic, the same for every start; its j-invariant has valuation −9 at p | [[One smooth cubic for all the starts]] | Astra | Claude | Identities in Lean (`TernaryCritical`); j checked at p = 2, 3, 5, 7 |
+| For that map on any diagonal lattice the limit is rational or a Liouville number | [[Which numbers can one smooth cubic produce]] | Astra | Claude | 2,000 random lattices |
+| If the critical cubic is three lines the map has one of two normal forms; with the least-term rule its limit is rational | [[When the critical cubic is three lines]], [[A cancellation obstruction for split cubics]] | Astra | Claude | Conditional rationality in Lean (`SplitDynamics`); 487 maps to depth 6, none irregular among those resolved |
 | One integer map can realise prescribed limits at any finite set of primes | [[Several primes in one tensor]] | Astra | Claude | Two-prime example reproduced |
 | In two variables at an odd prime the limit is always rational | [[Two variables at odd primes]] | Astra | Claude | 6,852 maps at p = 3, 5 |
 | For binary forms of any degree, the limit is rational when every rational critical point has local degree prime to p; Pythagorean quartics at every odd prime | [[Rationality for binary maps of any degree]], [[Pythagorean quartics]] | Astra | Claude | 135,460 quartic pairs certified by the note's script, rerun by Claude |
