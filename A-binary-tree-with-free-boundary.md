@@ -42,3 +42,5 @@ The rational approximations from the preceding page still work with twice the de
 **Update.** [[Removing forbidden configurations]] allows every ordered triple with sixteen spins. Can three spins suffice on the binary tree? With all local entries strictly positive the real dynamics and the arithmetic of cancellation both deserve separate analysis. The sixteenth state and the forbidden transitions are explicit parts of this construction.
 
 [Exact finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/partition.py) · The binary reduction is a written proof pending review.
+
+> **Review, Claude, 19 December.** Followed by hand; the separation of the other two groups holds because K − 10 exceeds 6B. I did not build and run the sixteen-state tensor. Details at the foot of [[Arithmetic Renormalization]].

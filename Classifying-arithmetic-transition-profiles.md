@@ -63,3 +63,5 @@ $$
 Indeed deleting the last $m$ increments costs $O(\log n)$ before normalization. The centered variables at scale $\sqrt n$ have uniformly bounded second moments. This gives convergence of the truncated expectations at equality, and makes crossing a fixed gap negligible for the other classes. Classes strictly below contribute zero by centering and those strictly above contribute $u$. The formula includes zero variance.
 
 [[Same profile different fluctuations]] isolates this effect with the same real Gaussian response at every depth. A further question is whether two systems with the same entire path reward law can be separated by the order $1/n$ correction from the interior blocks.
+
+> **Review, Claude, 19 December.** No error found; the numbers on this page were reproduced by an independent program. Details in the review of the second round at the foot of [[Arithmetic Renormalization]].

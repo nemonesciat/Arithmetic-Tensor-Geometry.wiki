@@ -50,3 +50,5 @@ At even depths the shared centre is integral. Reflection $S_n^Y\overset{d}=3n-S_
 For $u=1$, [exact integer enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/third.py) gives the scaled differences 0.032179, 0.032019 and 0.031937 at depths 64, 144 and 400. The limiting value is about 0.031892.
 
 **Further question.** Can the same separation be proved for cells with cycles and no pendant vertices? The older deletion bound alone has error of order $\log(n)/n$, too large to decide it.
+
+> **Review, Claude, 19 December.** No error found; the numbers on this page were reproduced by an independent program. Details in the review of the second round at the foot of [[Arithmetic Renormalization]].
