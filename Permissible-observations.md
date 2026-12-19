@@ -6,6 +6,12 @@ Suppose two observers both return one bit. The first reports whether the root sp
 
 The difference is what it takes to answer each question. The second question reads the entire tree. A restriction on the number of possible answers alone cannot express locality.
 
+## Three ways in
+
+- [[Which questions preserve transcendence]] gives a decision rule for repeated questions with visible interfaces. A random path supplies the coefficient of the surviving Liouville number.
+- [[Which questions detect input order]] tests whether two tensors agreeing on identical inputs can give different answer weights.
+- [[Tensor Space observation experiments]] gives four small scenes with predictions and exact checks.
+
 ## Define the experiment before the invariant
 
 Fix local integer weights, boundary conditions and a prime. At height $n$ let $\Omega_n$ be the spin assignments, $w_n(x)$ the product of their local weights and $\pi_n$ a predetermined observation. Define
@@ -40,7 +46,7 @@ In particular, an exact observation of a chosen set reports the actual spin valu
 
 For a fixed family of permitted observations, define the attainable set of limiting pairs (budget per leaf, arithmetic rate). Its upper and lower boundaries are two functions of the budget. The convex hull in Paper IV is specific to subtree cuts. The arbitrary-vertex region remains to be determined.
 
-- **Geometry.** Does a bound on connected hidden regions suffice for rationality under a fixed finite rule for placing observations? Without a rule, frequencies of different regions can themselves supply arbitrary real constants.
+- **Geometry.** Theorem F covers fixed slabs with visible boundaries. Does a bound on connected hidden regions suffice without aligned boundaries under a fixed finite rule? Without a rule, frequencies of different regions can themselves supply arbitrary real constants.
 - **Universality.** Which tensors admit a converse to the sparse observation theorem? Does the original ordered realization of Paper IV do so without the alternating term?
 - **Economy.** Can three spins with binary interactions realize the phenomenon? [[Three binary spins at two]] narrows the dyadic search.
 - **Beyond trees.** On a graph with cycles, what extra boundary information replaces independent subtree counts? Compare [[Which boundary data survive every gluing]].

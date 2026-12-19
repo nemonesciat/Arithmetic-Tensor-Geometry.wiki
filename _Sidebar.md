@@ -2,6 +2,8 @@
 - [[Volume III research handoff]]
 - [[Arithmetic Renormalization]]
 - [[Permissible observations]]
+- [[Which questions preserve transcendence]]
+- [[Tensor Space observation experiments]]
 - [[Same visibility different arithmetic]]
 - [[Two exact arithmetic transitions]]
 - [[A reader's guide to Volume III research|A readers guide to the Volume III research]]

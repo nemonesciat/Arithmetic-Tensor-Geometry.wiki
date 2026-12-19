@@ -6,6 +6,8 @@ Start by specifying what someone outside a block can measure. In a Gaussian fiel
 
 ## What may the observer distinguish?
 
+[[Which questions preserve transcendence]] computes phase limits for finite instructions. [[Which questions detect input order]] gives a different test for equality of answer weights. See [[Tensor Space observation experiments]] for reproducible examples.
+
 [[Permissible observations]] defines the measurement and separates full recovery from survival of transcendence. [[Arbitrary visible vertices]] treats observations without a cut restriction. [[Same visibility different arithmetic]] shows how geometry enters even at identical layer counts. [[Three binary spins at two]] gives the current obstruction tests.
 
 ## Current spin-system results

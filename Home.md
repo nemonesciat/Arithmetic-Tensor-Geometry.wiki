@@ -4,6 +4,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 **Research programme.** [[Permissible observations]] asks how the geometry of hidden spins changes arithmetic growth. [[Same visibility different arithmetic]] gives two observations with identical counts at every level and different limiting numbers.
 
+[[Which questions preserve transcendence]] gives a stopping criterion for a family of observation rules. [[Tensor Space observation experiments]] illustrates the calculations.
+
 ## The book, as released
 
 | Volume | Chapters | Standard | Mobile |

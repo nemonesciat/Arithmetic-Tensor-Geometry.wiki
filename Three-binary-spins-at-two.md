@@ -1,4 +1,4 @@
-*[[Permissible observations]] · [[Paper IV Transcendental arithmetic growth in integer spin systems]] · Section 11*
+*[[Permissible observations]] · [[Paper IV Transcendental arithmetic growth in integer spin systems]] · Sections 11–12*
 
 Can strictly positive ordered weights on three spins and two children produce a transcendental limit for the dyadic valuation of the total count per leaf? The question remains open.
 
@@ -9,10 +9,11 @@ Each output has three diagonal coefficients and three sums of mixed coefficients
 | Odd total recurs | 146,660 | No positive limit |
 | Three distinct nonzero even residues recur | 564 | A positive limit must be integral |
 | Invertible projective return on the remaining even cycles | 11,118 | No positive limit |
+| Rank-one return with nonzero trace after the preceding tests | 11,664 | A positive limit must be rational |
 | Orbit hits zero | 83,984 | Requires rescaling |
-| Other nonzero even fixed points or two-cycles | 19,818 | Unresolved |
+| Nilpotent projective return on the remaining even cycles | 8,154 | Unresolved |
 
-The first three rows exclude 158,342 maps from a positive irrational limit. The other 103,802 are possible residue patterns for further study. There are infinitely many lifts of each pattern.
+The first four rows exclude 170,006 maps from a positive irrational limit. The other 92,138 are possible residue patterns for further study. There are infinitely many lifts of each pattern.
 
 ## Why three points matter
 
@@ -24,6 +25,14 @@ The valuation of $M$ along the orbit is the difference of consecutive total valu
 
 At a nonzero residue $y$, compute the image of $z\mapsto F(y+z)-F(y)-F(z)$. If it has four elements and omits $F(y)$, the derivative induces an isomorphism of the two projective tangent spaces. If this holds all around the cycle, the return permutes the residue disk modulo each fixed power of two. Each finite valuation after entry must recur. This rules out a positive limit.
 
+## Why a nonnilpotent return also obstructs irrationality
+
+Suppose the total valuation $s_n$ divided by $2^n$ tends to a positive number. On a primitive orbit the projective points approach the line of zero total. Unless the scalar recurrence already settles the problem, intersecting this line with its inverse image, or with the remaining linear factor, forces approach to a cycle of at most two points at distance at most $2^{-\eta 2^n}$ for some $\eta>0$.
+
+An invertible derivative over the dyadic field contradicts this speed. For a rank-one return with nonzero trace choose coordinates diagonalizing its linear part. A fixed high iterate has first component with a nonzero linear term in the first coordinate. Solve that equation to sufficiently high finite order as a polynomial in the second coordinate. Along the orbit the substitution preserves both the current and next return valuations. Their leading orders in that one coordinate force $s_{n+r}=2^r s_n+C$ eventually on a phase of period $r$. Section 12 gives the precision argument. This new step is a proposed proof for specialist review.
+
+On the two-dimensional tangent quotient, nilpotence is tested by applying the return twice and checking whether all results are radial. The [return scene](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/scenes/return.json) shows why rank alone misses this distinction.
+
 [Enumeration and independent regeneration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) · [Lean scalar recurrence](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean)
 
-**Next test.** Study noninvertible returns at the 19,818 remaining primitive patterns. In the zero row, tracking the primitive orbit after division is essential. No fixed number of observed dyadic digits is assumed to decide a lift.
+**Next test.** Study the 5,736 fixed-point and 2,418 two-cycle patterns with nilpotent return. Test whether nilpotence lifts to characteristic zero. In the zero row, tracking the primitive orbit after division is essential. No fixed number of observed dyadic digits is assumed to decide a lift.

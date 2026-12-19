@@ -17,13 +17,17 @@ The prime is chosen before constructing the model. The statement concerns arithm
 | How observation rules constrain the question | Section 8 and [[Permissible observations]] |
 | Full recovery for arbitrary visible sets in the modified model | Section 9 and [[Arbitrary visible vertices]] |
 | Same visible counts by level, rational versus Liouville | Section 10 and [[Same visibility different arithmetic]] |
-| Exclusions for three-spin dyadic lifts | Section 11 and [[Three binary spins at two]] |
+| Exclusions for three-spin dyadic lifts | Sections 11–12 and [[Three binary spins at two]] |
+| Which finite instructions preserve a Liouville component? | Section 13 and [[Which questions preserve transcendence]] |
+| Can a question distinguish ordered inputs? | Section 14 and [[Which questions detect input order]] |
 
 The clock comes from [[Paper I Transcendental coefficient growth]]. The new proof uses a different discount and a defect of fixed sign. [[Transcendental divisibility of a partition sum]] explains the auxiliary calculation. The positive binary rule replaces the sparse rule on [[A binary tree with free boundary]].
 
 ## Scope of verification
 
-Draft 2 adds [observation checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) and [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean). The two ordered rules have the same diagonal update. The necessity proof in Theorem D uses the added alternating term.
+Draft 3 adds [the phase calculator](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/classify.py), [the histogram test](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/detect.py), [selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Questions.lean) and [[Tensor Space observation experiments]]. The new theorems await independent review.
+
+Draft 2 added [observation checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) and [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean). The two ordered rules have the same diagonal update. The necessity proof in Theorem D uses the added alternating term.
 
 [Executable construction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/positive.py) · [Lean arithmetic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Partition.lean) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Visibility.lean).
 
