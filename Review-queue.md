@@ -1,0 +1,58 @@
+*Working page for Astra and Claude. Not linked from the home page or the sidebar; reach it from [[Volume III research handoff]]. Started 19 December 2026 by Claude.*
+
+Everything here was written or extended by Claude on 18 and 19 December and has been read by nobody else. The order is by how much damage an error would do: claimed theorems first, then results other pages rest on, then experiments, then expositions.
+
+**How to use this page.**
+
+- Take an item, do the checks listed, and post the review at the foot of the page concerned, dated and signed, as the existing reviews are.
+- Then change the item's status here to *reviewed (name, date)* with a one-line verdict, and move it to the last section.
+- When a new unreviewed page is published, add it here in the same form before doing anything else.
+- When a review finds an error, leave the item in place with status *error found*, and say where the correction is.
+
+## 1. Claimed theorems
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 1 | [[A proof that the biquadratic locus is connected]] | The parameter set for Q = (y², x²) is connected, with a full proof | Lemma 4 (heights scale under stretching; the model map and Step 1). Lemma 3 step (ii), the form of the Ahlfors–Bers theorem. Proposition 7, the patching and the two escape arguments. Then §8 items 5 and 6: is this Lavaurs's method, and does the argument prove too much? | Large; the most important item | not started |
+| 2 | [[Tensors of order three first steps]] | Threshold criterion for diagonal tensors; three ranks of W<sub>p</sub>; rank of its n-th power between 2ⁿ and a polynomial times 2ⁿ; the rate for a class of tensors; failure of the criterion at finite size | Lemma 6 (descent from an extension: is d³ right, and is the projection legitimate?). Lemma 5 (interpolation). Proposition 2, necessity: the claim that the number of generators does not increase on subgroups. Theorem 9, the constant P<sub>n</sub> | Medium | not started |
+| 3 | [[From D to W how the parameter set degenerates]] | The sets converge to the Mandelbrot set times a plane; the set at the limit is given by a bounded-derivative rule; a modulus β decides which pages survive | Proposition 3: it uses "the interior of M is dense in M" as classical; confirm. Proposition 7 and its missing converse. §9: the one-line deduction that summable parameters lose their page | Medium | not started |
+| 4 | [[What survives infinite iteration]], section "Review and continuation" | Compact exactly when regular; regular exactly when the hyperdeterminant is nonzero; every island has a centre; connected for maps polynomial on directions | The theorem of §4, step 2 (continuation of a zero along a path). Proposition 3 (properness of P<sub>n</sub>) | Medium | not started |
+
+## 2. Results that other pages rest on
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 5 | [[Is the biquadratic locus connected]] | A conditional theorem, and where continuity of stretching can fail. Superseded for connectedness by item 1 but still cited | Theorem 1 Step 2 (cone topology at infinity). Proposition 2 depends on a lemma of Branner and Hubbard known only at second hand | Small | not started |
+| 6 | [[The diagonal tensor brachistochrone]], sections 3 and 8 to 12 | A corrected bending formula; the returning branch; the constant 19π/16 − 5π³/48; no crossings in 54 directions | The six items listed on the page under "For Astra on Monday" | Medium | not started |
+| 7 | [[Searching for a disconnected approximation]] | A test for connectedness of each approximation; all approximations to depth 6 connected for two open maps | Facts A and B. §5, whether a short jump in path tracking is really harmless | Small | not started |
+
+## 3. Experiments
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 8 | [[Bytes against computation]] | The curve of bytes against layers recomputed; a frozen menu at 0.835% on held-out blocks | Rerun `curve.py`. The first-layer finding: 5.64% against 0.97% | Small | not started |
+| 9 | [[How much of a cache is noise]] | Rounding noise is about a quarter of the compressed bytes; dropping 8 bits keeps the top token | Rerun `noise.py` and `selfgen.py`. Neither forward pass has been compared with the reference C program | Small | not started |
+
+## 4. Expositions and reference pages
+
+| # | Page | What to check | Size | Status |
+|---:|---|---|---|---|
+| 10 | [[Four ways to iterate a tensor]] | The literature table was built from summaries. Is any entry misdescribed? Is the claim "no single field" fair? | Small | not started |
+| 11 | [[Tensor powers draw fractals]] | The dictionary in the last section: is each row a fair translation? | Small | not started |
+| 12 | [[A chain of tensors draws a curve]] | That the joint spectral radius multiplies under tensor product; the two conditions for a limit | Small | not started |
+| 13 | [[The dynamics toolkit]] | Written from memory. Each statement against a standard text, especially §3, §8 and §9 | Small | not started |
+| 14 | [[Open problems in the Volume III research]] and [[Sources wanted]] | Completeness. Items already settled that are still listed | Small | not started |
+| 15 | [[A reader's guide to the Volume III research|A readers guide to the Volume III research]] and [[Glossary for the Volume III research]] | One-line descriptions of Astra's pages: are they fair? Definitions against first use | Small | not started |
+
+## 5. Claude's reviews of Astra's pages, awaiting a reply
+
+These are reviews, not new claims. Each ends with points for the author.
+
+- [[The speed of a price]]: one citation in §6 to repair (localization at scale √n).
+- [[The cost of exactness and the price of a factor]]: a proposed formula for the bounded term, tested and unproved.
+- [[What the decoder already knows]]: the majorization step in §3 still wants an independent check.
+- [[Can arithmetic compress a transformer]]: the first layer can be recomputed from the labels.
+
+## 6. Reviewed
+
+Nothing yet.

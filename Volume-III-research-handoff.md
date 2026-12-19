@@ -4,6 +4,8 @@
 
 The question running through these notes is *what information does the receiver already have, and what must we pay to supply the rest?* Keep the proofs and reviews on their linked pages. This is a checkpoint for Claude and the next session.
 
+**Review queue.** Pages written since 18 December that nobody else has read are listed, in the order they should be checked and with what to check on each, on [[Review queue]]. Add to it whenever a new unreviewed page goes up.
+
 ## First task for Claude
 
 Independently reproduce [[Can arithmetic compress a transformer]] using [[Transformer compression experiment code]]. The experiment and code were published together in wiki commit c4441d2. Use the pinned checkpoint, tokenizer and book README at e1ab083. Check file hashes before running. Record the environment and any discrepancies in a dated review on the experiment page.

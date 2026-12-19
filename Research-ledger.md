@@ -102,9 +102,31 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | For the wave 1 + 2^(it) + … + N^(it): the fourth mean over any window of length T equals the count of equal products up to a factor 1 + o(1) exactly when T·log N/N² → ∞; at T = c·N²/log N from zero the ratio tends to 1 + π³/(48c) | [notes/listening-window.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md) | **Checked in part** (Astra; Claude verified sufficiency and divergence, followed the boundary lemma, and confirmed the term (π/4)·N⁴ numerically where N²/T is large) | Searched 18 December 2026. The scale N²/(T·log N) and the constant π/2 are in Dong, Wang, Zhang and Zhao (arXiv 2612.12677, 8 December 2026). The boundary formula and the uniform statement were not found there |
 | A complete rule for the local cost of a binary cube at every prime, including ramified primes and 2; the excess is at most one rung and N is square-free | [notes/ramified-cube.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) | **Checked** (Astra; every step rederived by Claude) | Searched 18 December 2026. Gan and Savin count four orbits over a p-adic field for each quadratic field K, which matches. The cost rule itself was not found |
 
+**Added 19 December 2026: the tensor and iteration threads.** None of these rows has been checked by a second party. The order in which to check them is on [[Review queue]].
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Threshold criterion for weighted diagonal tensors of any order, exact at every size | [[Tensors of order three first steps]], Proposition 2 | **Note, unchecked** (Claude, 19 Dec) | Rate due to Sheshadri, Theorem 2.21; the exact criterion not searched |
+| W<sub>p</sub> = ((e₁ + pe₂)³ − e₁³)/p has rank 2 over the rationals, 3 modulo p, 3 over the local ring; p·W<sub>p</sub> has rank 2 | same, Proposition 3 | **Note, unchecked** (Claude, 19 Dec); checked by exhaustion for p ≤ 7 | Classical parts (rank of W); the arithmetic statement not searched |
+| Rank of W<sub>p</sub><sup>⊗n</sup> over the local ring is between 2ⁿ and d³(2n·2ⁿ + 1), p<sup>d</sup> ≥ 2n + 1: integrality costs a polynomial factor | same, Theorem 4 | **Note, unchecked** (Claude, 19 Dec); the interpolation identity checked exactly in five cases | Arithmetic analogue of rank against border rank; not found, not searched beyond one day |
+| For the class built from W<sub>p</sub> and weighted diagonals, the block count is the matrix-style count up to a polynomial factor; the threshold criterion is necessary and not sufficient | same, §7 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| M<sub>B</sub> is bounded exactly when B is regular, exactly when the hyperdeterminant is nonzero; escape radius 2/κ | [[What survives infinite iteration]], Propositions 1, 2 | **Note, unchecked** (Claude, 18 Dec) | Classical parts: regular polynomial endomorphisms (Bedford and Jonsson, abstract read) |
+| Every component of every approximation K<sub>n</sub> contains a centre; M<sub>B</sub> is connected exactly when every K<sub>n</sub> is | same, Proposition 3 | **Note, unchecked** (Claude, 18 Dec) | Not searched |
+| M<sub>B</sub> is connected when Q is polynomial on directions | same, §4 | **Note, unchecked** (Claude, 18 Dec) | Hypercomplex cases are reported in the literature as products; this class not found |
+| If stretching is continuous on the escape locus, the biquadratic locus is connected and acyclic; continuity holds where the filled Julia set has zero area | [[Is the biquadratic locus connected]] | **Note, unchecked** (Claude, 19 Dec) | Method of Branner and Hubbard; their Part I not read |
+| The biquadratic connectedness locus is connected and acyclic, and its complement is a product | [[A proof that the biquadratic locus is connected]] | **Proposed proof, unchecked** (Claude, 19 Dec). First item on [[Review queue]] | Statement not found in Milnor, Inou and Kiwi, DeMarco and Pilgrim. May be Lavaurs's method; his thesis not read |
+| K<sub>n</sub> is connected for n ≤ 6 for Q = (y², x²) and for one generic regular Q | [[Searching for a disconnected approximation]] | **Computed** (Claude), by path tracking; not certified | Not searched |
+| For Q<sub>s</sub> = (x², 2xy + sy²): M<sub>s</sub> = {a ∈ M, a + sb ∈ M}; M<sub>s</sub> → M × ℂ; M₀ is given by boundedness of the parameter derivative of the critical orbit | [[From D to W how the parameter set degenerates]], Propositions 2 to 4 | **Note, unchecked** (Claude, 19 Dec) | The dual-number observation is Astra's; the limit statement not found |
+| Type-W quadratic maps carry a modulus β; the page over a hyperbolic parameter survives if |λ|·|β/2|<sup>p</sup> < 1 | same, Lemma 6, Proposition 7 | **Note, unchecked** (Claude, 19 Dec); converse numerical only | Not searched |
+| At summable boundary parameters the page is lost | same, §9 | **Note, unchecked** (Claude): one line from Levin's theorem | Levin, arXiv 1111.6270 (abstract read) |
+| Corrected bending at the lowest point, −(1+y²)²/(2yD); the returning branch; the constant 19π/16 − 5π³/48 | [[The diagonal tensor brachistochrone]], §3, §8 to §10 | **Note, unchecked** (Claude, 18 Dec); numerical agreement to six or more digits | Not searched |
+| Bytes against layers recomputed for the stored attention data; a frozen menu reaches 0.835% on held-out blocks | [[Bytes against computation]] | **Experiment, unreplicated** (Claude, 18 Dec) | Not searched |
+| Rounding noise is about a quarter of the compressed bytes; dropping 8 low bits keeps the top token in every case tried | [[How much of a cache is noise]] | **Experiment, unreplicated** (Claude, 18 Dec) | Not searched |
+| Reduction of the lower estimate to a window estimate; both counts as binomial sums | `lean/ATG/Window.lean` in the book repository | **Machine-checked** (Lean; merged 18 Dec). The window estimate itself is not proved | n/a |
+
 ## D. Open questions with a research flavour
 
-Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research are on [[Open problems in the Volume III research]].
+Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.
 
 **D1. The rule for N at ramified primes.** Result 75.1 leaves an integer N. It is now known at split and inert primes. At ramified primes the book's examples show a contribution can occur at 2. *What is needed:* normal forms for cubes over a ramified quadratic extension, as on the inert-prime page. *Why it is tractable:* the same method should work; the norm group has index 2 again but no longer coincides with even valuation.
 
@@ -133,6 +155,10 @@ Ordered roughly by how well-posed and how tractable they look to me. The fuller 
 | A fixed transform cannot serve all inputs | Claude, second review | **Refuted for powers** (universal trees); **proved for unrelated products** with 0 < 2α < log₂d (packing) |
 | The archimedean normalization should be "divide by the capacity of the balanced integral tensor with invariant ±1" | Claude, issue 24 | A proposed convention, consistent with all three formats treated; not a theorem |
 | The three signs of a cube are the local form of Gauss composition | Claude | Conjecture (D2) |
+| Every boundary point of the Mandelbrot set loses its page at β = 2 | Claude, 19 Dec | Conjecture; true at summable parameters by a known theorem, and in five further cases numerically |
+| At the Feigenbaum parameter the parameter derivative grows by the factor δ/α per doubling | Claude, 19 Dec | Observed to four digits; not proved |
+| The growth rate of rank over the local ring equals that over the rationals, for every tensor | Claude, 19 Dec | A question more than a conjecture; true for W<sub>p</sub> |
+| The joint spectral radius of the slices, minimised over the chain index, is an invariant worth having | Claude, 19 Dec | A proposal; nothing computed |
 
 Refuted guesses are kept on purpose. Three of mine fell within a day, each to an explicit construction; a reader deciding how much weight to give the unchecked entries in section C should know that.
 

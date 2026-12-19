@@ -1,10 +1,12 @@
 **[[Home]]**
 - [[Volume III research handoff]]
+- [[A reader's guide to Volume III research|A readers guide to the Volume III research]]
 
 *Orientation*
 - [[Terminology across sources]]
 - [[Prerequisites map]]
 - [[The dynamics toolkit]]
+- [[Glossary for the Volume III research]]
 - [[Research-to-textbook index]]
 - [[Timeline]]
 
