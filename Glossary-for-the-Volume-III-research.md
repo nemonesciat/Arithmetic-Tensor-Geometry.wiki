@@ -44,7 +44,9 @@ Entries are grouped by thread and alphabetical within a group. A term in *italic
 
 **Line through W, C<sub>s</sub>.** The tensors W + s·e₂ ⊗ e₂ ⊗ e₂. C<sub>s</sub> is the multiplication table of the ring with x² = s; the kind of the tensor (split, inert, ramified, and its *depth*) is read off from s. [[The line through W]].
 
-**Price list.** For a tensor that is not diagonal: the different combinations of source entries from which it can be made, such as "two entries equal to 1, or three equal to p". The *threshold counts* see only the cheapest.
+**Price list.** For a tensor that is not diagonal: the different combinations of source entries from which it can be made, such as "two entries equal to 1, or three equal to p". The *threshold counts* see only the cheapest. Recorded as *exponent lists*: lists of whole numbers e with the tensor equal to a sum of p<sup>e</sup> times primitive products. [[The price list at size two]].
+
+**Room.** A factor p<sup>j</sup> in front of the target, or equivalently source entries j digits finer than the target. More room means fewer products.
 
 **Rank over the local ring.** The least number of products a ⊗ b ⊗ c of vectors over the *local ring* that sum to the tensor. At least the rank over the rationals and at least the rank modulo p.
 

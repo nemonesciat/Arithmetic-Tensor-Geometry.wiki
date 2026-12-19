@@ -80,7 +80,7 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I1. Rank rate over the local ring.** *Unknown.* Is the growth rate of the rank of T<sup>⊗n</sup> over ℤ<sub>(p)</sub> always the same as over the rationals? True for the first example.
 
-**I2. The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over the local ring.** ★ *Unknown.* Between 7 and 9 ([[The line through W]]). A finite computation.
+**I2. The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over the local ring.** *Unchecked* (settled on [[The price list at size two]], 19 December): exactly 7 for p ≥ 5. ★ *Unknown for p = 3:* 7, 8 or 9.
 
 **I3. A middle threshold for a tensor that is not diagonal.** *Unchecked* (answered on the page, §7, 19 December): yes, the flattening bound gives the rate for the class built from W<sub>p</sub> and weighted diagonals, up to a polynomial factor. *Still unknown:* whether the constant survives, that is, whether the true block count divided by the matrix-style bound stays bounded.
 
@@ -91,5 +91,9 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 **I6. The constant for the degenerate kinds.** *Unknown.* When p divides the discriminant, the rank of the n-th power over the local ring is at least 2<sup>n+1</sup> − 1 and at most a polynomial times 2ⁿ. Is it at most a constant times 2ⁿ? For the tensor W itself this is the classical question of the rank of its powers.
 
 **I7. Does depth matter under powers?** *Unknown.* Is the rank of the n-th power the same for discriminant exponent 2 and 4? *Page:* [[The line through W]].
+
+**I9. Mixed price lists at size two.** ★ *Unknown.* Can p·(W<sub>p</sub> ⊗ W<sub>p</sub>) be made from six entries of which fewer than six have size 1? The cases (5, 1), (4, 2), (3, 3), (2, 4) are open. *Page:* [[The price list at size two]].
+
+**I10. A forbidden range at size three.** *Unknown.* At size two, five products never suffice. Is there a corresponding gap between 8 and the next attainable count at size three?
 
 **I8. Cubes off the line, and p = 2.** *Unknown.* Cubes with non-trivial ideal classes; quadratic rings at 2.

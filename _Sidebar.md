@@ -27,6 +27,7 @@
 - [[Volume III research]]
 - [[Tensors of order three: first steps|Tensors of order three first steps]]
 - [[The line through W]]
+- [[The price list at size two]]
 - [[Bytes against computation]]
 - [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]

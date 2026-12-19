@@ -131,6 +131,12 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | If p divides s the rank of the n-th power is at least 2<sup>n+1</sup> − 1; so the constant of the diagonal theory does not carry over | same, Lemma 4, Theorem C | **Note, unchecked** (Claude, 19 Dec) | Lemma 4 is the classical 2N − 1 bound for local algebras; surely known |
 | In the split kind of depth k, p<sup>j</sup>·C has rank 2 exactly when j ≥ k | same, Proposition 2 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
 
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| The rank of C<sub>s</sub> ⊗ C<sub>s</sub> over the local ring is exactly 7 for every s divisible by p, p ≥ 5, by an explicit formula valid for all s | [[The price list at size two]], Proposition 3 | **Note, unchecked** (Claude, 19 Dec); the formula verified exactly | 7 for two copies of W over a field is classical (Volume II, ch. 30); the integral family not searched |
+| p<sup>j</sup>·(W<sub>p</sub> ⊗ W<sub>p</sub>) has rank 7, 6, 4 for j = 0, 1, at least 2; never 5 | same, §2 to §4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| A decomposition of the diagonal n × n × n tensor into n + 1 products contains one of the original products, for n ≥ 4 | same, Lemma 1 | **Note, unchecked** (Claude, 19 Dec) | Not searched; plausibly known |
+
 ## D. Open questions with a research flavour
 
 Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.
