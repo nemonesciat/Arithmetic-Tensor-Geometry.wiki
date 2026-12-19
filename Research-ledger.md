@@ -150,7 +150,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 | Statement | Where | Proof status | Literature |
 |---|---|---|---|
-| Four nonzero products summing to zero either cancel in two pairs or share a vector in one slot | [[The tilted rank of the square]], §8 Step 1 | **Note, unchecked** (Claude, 19 Dec) | Elementary; surely known |
+| Four nonzero products summing to zero either cancel in two pairs or share a vector in one slot | [[The tilted rank of the square]], §7 Step 1 | **Note, unchecked** (Claude, 19 Dec) | Elementary; surely known |
 | W ⊗ W modulo p is not the first-order part of four products that sum to zero; hence R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for z ≤ 2/3 | same, Theorem 3 and Proposition 4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
 
 ## D. Open questions with a research flavour

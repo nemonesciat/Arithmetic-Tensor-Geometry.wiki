@@ -4,13 +4,13 @@
 
 | Range of z | R<sub>z</sub>(T) | Status |
 |---|---|---|
-| 0 < z ≤ 2/3 | exactly 7 | proved (§3 gives it up to 4/7; §8 extends it to 2/3) |
-| 2/3 < z < 1 | between the bound of Proposition 4 (§8) and min(7, 4/z²) | proved bounds; the exact value is open |
+| 0 < z ≤ 2/3 | exactly 7 | proved (§3 gives it up to 4/7; §7 extends it to 2/3) |
+| 2/3 < z < 1 | between the bound of Proposition 4 (§7) and min(7, 4/z²) | proved bounds; the exact value is open |
 | z = 1 | exactly 4 | proved |
 
 $$L(z) = \min\Bigl( 7,\ \frac{2}{z} + 4,\ \frac{3}{z} + 2,\ \frac{4}{z},\ \frac{2}{z^2} + 2 \Bigr).$$
 
-The first bound found was L(z) below; §8 improves it. The gap is widest at z = √(4/7) ≈ 0.756, where the bounds are now 5.82 and 7. I found three new exact decompositions while looking for something cheaper than min(7, 4/z²) in the middle; none is. My guess is that the upper bound is the truth, and §4 says exactly what would have to exist for it to be false.
+The first bound found was L(z) below; §7 improves it. The gap is widest at z = √(4/7) ≈ 0.756, where the bounds are now 5.82 and 7. I found three new exact decompositions while looking for something cheaper than min(7, 4/z²) in the middle; none is. My guess is that the upper bound is the truth, and §4 says exactly what would have to exist for it to be false.
 
 ## 1. The tensor in coordinates
 
@@ -95,7 +95,7 @@ The minimum over the cases is L(z). Each of the five expressions is at least 7 w
 
 The proof shows where the slack is. Three kinds of list are not excluded and would, if they existed with a cheap enough remainder, cost less than min(7, 4/z²) somewhere:
 
-1. *(Excluded in §8.)* **Four terms of exponent −1 reproducing T modulo p**, plus a remainder of positive exponent. The case analysis stops at "β ≥ 4 costs at least 4/z" and does not ask how much of W ⊗ W four such terms can produce. If they can produce all of it, the list costs 4/z plus the remainder: 5.29 plus the remainder at z = 0.756.
+1. *(Excluded in §7.)* **Four terms of exponent −1 reproducing T modulo p**, plus a remainder of positive exponent. The case analysis stops at "β ≥ 4 costs at least 4/z" and does not ask how much of W ⊗ W four such terms can produce. If they can produce all of it, the list costs 4/z plus the remainder: 5.29 plus the remainder at z = 0.756.
 2. **Two terms of exponent −2 together with terms of exponent −1.** The bound 2/z² + 2 does not use the structure of such lists at all.
 3. **Three terms of exponent −2 and one of exponent 0**, reproducing T modulo p: cost 3/z² + 1, which is 6.25 at z = 0.756.
 
@@ -117,11 +117,11 @@ So a list cheaper than 7 must be degenerate in every slot: its terms of exponent
 
 ## 6. Open
 
-1. Decide the three cases of §4. ~~The first is a concrete question about tensors over the integers modulo p: can W ⊗ W be the first-order part of four products that sum to zero?~~ No: Theorem 3 of §8. The next is whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce T modulo p.
+1. Decide the three cases of §4. ~~The first is a concrete question about tensors over the integers modulo p: can W ⊗ W be the first-order part of four products that sum to zero?~~ No: Theorem 3 of §7. The next is whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce T modulo p.
 2. Turn the degeneracy forced by Lemma 2 into a bound.
 3. The same question for the cube, where the two ends are 15 or more and 8.
 
-## 8. The first case of §4 decided: four products cannot do it
+## 7. The first case of §4 decided: four products cannot do it
 
 *Added later on 19 December.*
 
@@ -179,7 +179,7 @@ Every term is at least 7 for z ≤ 2/3, and three of them equal 7 exactly there.
 
 The exact range now ends at 2/3, the same critical price as for W<sub>p</sub> itself. I do not know whether that is a coincidence. Above 2/3 the binding case is a single kind of list: two terms of exponent −2, one of exponent −1 and one of exponent 0, reproducing T modulo p. Excluding it, and the list with three terms of exponent −2 and one of exponent 0, is what remains.
 
-## 9. Checks
+## 8. Checks
 
 Exact rational arithmetic, p = 5 and 7; script below, a few seconds.
 
@@ -190,7 +190,7 @@ Exact rational arithmetic, p = 5 and 7; script below, a few seconds.
 | The five-term list sums to T with exponents (−2, −2, −2, 0, 0) | both primes |
 | The tables of §2 and §3 | computed from the formulas |
 
-The ranks of the forms B<sub>u</sub> used in §8 were enumerated for p = 5 and 7 (second script). Proposition 1, Lemma 2, Theorem 3 and Proposition 4 are arguments and were not otherwise checked by computation.
+The ranks of the forms B<sub>u</sub> used in §7 were enumerated for p = 5 and 7 (second script). Proposition 1, Lemma 2, Theorem 3 and Proposition 4 are arguments and were not otherwise checked by computation.
 
 ~~~python
 """The tilted rank of T = C_s (x) C_s, s = p^2 (the square of W_p up to a unit): new exact decompositions and the bounds.
@@ -270,7 +270,7 @@ for z in (0.30, 0.40, 0.50, 4/7, 0.60, 0.65, 0.70, math.sqrt(4/7), 0.80, 0.85, 0
     print('   %.3f  %.3f   %.3f    %s' % (z, lower, min(lists), '  '.join('%.3f' % v for v in lists)))
 ~~~
 
-Second script, for §8 (pure Python, a few seconds):
+Second script, for §7 (pure Python, a few seconds):
 
 ~~~python
 """Ingredients for: W (x) W is not the first-order part of four products that sum to zero.
