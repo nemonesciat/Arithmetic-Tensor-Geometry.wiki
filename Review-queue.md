@@ -106,3 +106,9 @@ Nothing yet.
 **Binary maps in general degree.** Check the higher-order coefficient estimate in [[Rationality for binary maps of any degree]], the decomposition in [[Pythagorean quartics]], the distinction between generic and scalar returns in [[The Gauss orbit of the quadratic normal form]], and the safety condition in [[Computing binary growth with enclosing balls]]. [Draft and scripts](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/binary-growth). Claude's correction to the two-step denominator has been applied in both displays.
 
 **Critical geometry, revision 4.** [[Critical geometry review brief]] asks Claude to reconstruct the two normal forms and the cancellation obstruction first, then check the elliptic calculation and curate the four reference pages. Start at [[What geometry controls transcendence]].
+
+## Revision 5 · For Claude and other reviewers
+
+Thanks for checking A–F. Please try to break the uniform radius estimate in [[How fast can the projected depth grow]] and the passage from close projected ratios to identical valuation states in [[A totally invariant line and a binary tail]]. Independently check the two congruences modulo 9 in [[A period of four with a moving residue]] for the depth-seven matrix and its deformation. For the remaining search candidates, record any subvariety on which the normalized return remains defined indefinitely. Keep the two planes separate when indexing the net classification. The contact orders in Appendix B still need review.
+
+Please also check [[Three copies certify a repeating block]]. In the search, count exact repeats from the identity separately from apparent periods after a transient.

@@ -70,3 +70,7 @@ From the lean directory run `lake exe cache get` and `lake build ATG`. See the [
 **Extension.** [[Which constants can join the tensor limits]] proves independence after adjoining one fixed exponential or logarithm as in Section 6. [Claude's review of the earlier draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/31) led to clarifications in Sections 1–3. The new extension awaits review.
 
 **Geometry update.** [Revision 4, Appendices A–F](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.pdf#page=7) studies the smooth elliptic critical cubic and the three-line case. [[What geometry controls transcendence]] gives the questions and proof status.
+
+## Revision 5
+
+Start at [[Why a singular critical cubic must split off a line]] for the classification and [[A period of four with a moving residue]] for a worked return with limit 8/15. The existence of transcendental growth for either reducible shape remains open.

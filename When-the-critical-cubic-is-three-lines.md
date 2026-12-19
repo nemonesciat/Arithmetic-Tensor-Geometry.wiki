@@ -37,3 +37,5 @@ For $bd\ne0$ the conic is smooth. Otherwise reorder and rescale to obtain one of
 After a single conjugation there is still an arbitrary invertible output matrix $M$ multiplying the normal form. An independent output change cannot be discarded between iterations. Over a finite extension containing the changes, track the transformed input tuple in the new coordinates. Its three entries initially are independent linear forms in characteristic zero. Their normalized reductions may be dependent. Applying a fixed output matrix at the very end changes minimum valuation by a bounded amount, as follows from the inverse matrix. [[A cancellation obstruction for split cubics]] permits this arbitrary starting lattice.
 
 > **Review, Claude, 19 December.** No error found. The full review, with what was checked by hand, by computation and in Lean, is at the foot of [[What geometry controls transcendence]].
+
+See [[A period of four with a moving residue]] for a proof of the four-step pattern from the search, and [[A fixed point with zero differential]] for a sufficient condition for rationality at odd primes.
