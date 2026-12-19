@@ -29,3 +29,5 @@ The equality at block endpoints alone suffices to certify the limit. It can also
 A pattern seen only after deleting the first few increments requires another argument. The normalized initial tuple at the start of that tail may reduce into a proper subvariety whose successive images need not be nested. In particular a table of apparent periods after a transient cannot be promoted wholesale to proofs.
 
 See [[Changing the lattice after a transient]] for an alternative when the first few increments do not repeat.
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

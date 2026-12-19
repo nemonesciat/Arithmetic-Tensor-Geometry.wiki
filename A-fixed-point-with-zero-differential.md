@@ -21,3 +21,5 @@ Write $b_n$ for the binary minimum and $z_n$ for the valuation of the third coor
 If the inequality occurs once it persists and $z_{n+1}=2z_n+v(a)$ forever after. The normalized limit is then $(z_n+v(a))/2^n$. Otherwise the total minimum stays within $K$ of the binary minimum. Thus the limit is rational whenever the projected binary limit is rational, in particular at every odd prime. The argument allows singular reduction and places no condition on how often the other terms cancel.
 
 Continue to [[A totally invariant line and a binary tail]].
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

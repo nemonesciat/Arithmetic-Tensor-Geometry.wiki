@@ -28,4 +28,6 @@ For triangles, 3,513 trials had zero limit, 290 positive trials passed a direct 
 
 See also [[A flag forced by irrational growth]].
 
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].
+
 **Update.** [[Finite certificates from a cycle of lattices]] treats 67 of the remaining trials. See [[When a conic forces an extra division]] for the last one.

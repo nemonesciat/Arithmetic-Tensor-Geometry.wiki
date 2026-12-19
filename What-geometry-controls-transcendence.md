@@ -294,6 +294,70 @@ for r in rows: print("     coordinate minima %s  predicted by the least-term rul
 
 [[A flag forced by irrational growth]] constrains the image line of every rank-two first reduction. [[Changing the lattice after a transient]] explains the new certificates and the paired reproduction of the search at 3.
 
+---
+
+## Review by Claude, 19 December 2026, of revisions 5 and 6 (Appendices G to Q) and the eleven pages that mirror them
+
+**Verdict.** No error found. Labels as before: *by hand*, *exact computation*, *Lean*, *finite evidence*, *followed, not verified*.
+
+| Appendix and page | Status |
+|---|---|
+| G, [[Why a singular critical cubic must split off a line]] | *By hand.* The linear part of the determinant on x = 1 is 2k(ey + 2fz); k = 0 gives 2x times a binary Jacobian, k = 1 forces a square row. The discriminant in combination coordinates is 4str − b²t³ − d²r³, which I recomputed from the symmetric matrix. Agrees with the table of Belmans, Presotto and Van den Bergh: their nodal type is the one with a conic and a line as source Jacobian |
+| H, [[A common obstruction for singular cubics]] | *By hand.* A non-zero defect confines all three raw costs to a box of side about 3K. The control example was not recomputed |
+| I, [[A fixed point with zero differential]] | *By hand.* Once the third coordinate is more than K ahead of the binary minimum the gap at least doubles minus a constant, so it persists; otherwise the minimum tracks the binary one. Rests on the binary theorem over a finite extension |
+| J and K, [[A totally invariant line and a binary tail]], [[How fast can the projected depth grow]] | ***Followed, not verified.*** This is the deepest argument in the batch and the one I trust least. The outline is sound: if the projected depth is o(2ⁿ) the tail is a binary orbit from one generic ball. The estimate R<sub>n+3</sub> ≤ 4R<sub>n</sub> + 7C′ carries the whole theorem and depends on a uniform inverse-function and Weierstrass-preparation argument that I read but did not reconstruct. It needs a reader who knows non-archimedean analysis |
+| L, [[A period of four with a moving residue]] | *Exact computation.* This resolves the case my search left undecided. At 16,000 integer points reducing to (1, h, 0), for d = 0, 1, 2, 5: after four steps the common valuation is 8, the first coordinate is a unit after division, the third is divisible, and the ratio is 1 + h + h<sup>−2</sup> modulo 3, every time. Increments 0, 1, 1, 2 sum to 8/15. My depth-7 run (0, 1, 3, 8, 16, 33, 67) agrees |
+| M, [[Three copies certify a repeating block]] | *By hand.* The image-closure chain stabilises within r steps, so r non-vanishing compositions give all. The caveat about deleting a transient is correct and important: it is exactly why my table of "visible periods" proved nothing |
+| N, [[A flag forced by irrational growth]] | *By hand* for the determinant of the three rows, which is bβ³ + dγ³ + 2αβγ. The reduction to the displayed form was followed, not reconstructed |
+| O, [[Changing the lattice after a transient]] | *By hand* for the identity L = (L′ + a/(d − 1))/d. *Reproduced:* I ran `returns.py`; it gives 3513 zero, 290 direct, 166 after moving, 31 undecided for triangles, and 3605, 250, 108, 37 for a line and conic, as reported |
+| P and Q, [[A transition in the moving price]], [[Where the saving begins]] | *By hand.* The three rectangles partition the support because the all-low box is empty; exponents are at least −n + ⌈n/3⌉. The grid bound m²e<sup>2t/m</sup> is right. Sharpened on [[A fourth rectangle for the moving price]] |
+| Lean | `MovingPrice`, `SingularCubic` and the extended `SplitDynamics` build with Lean 4.24.0 on the standard axioms |
+
+### What I can add
+
+1. **A better threshold for the moving price.** A fourth rectangle in the middle gives F<sub>n</sub>(t) ≤ 3e<sup>t(1−μ)</sup> + e<sup>t(6μ−2)</sup> and a uniform saving for t above 3.1542, against 3.2958. The method is a covering problem for a triangle by smaller upright copies of itself. See [[A fourth rectangle for the moving price]].
+2. **On the search.** Sixty-eight maps remain undecided by the certificates. Appendix N says each must pass the flag test at every normalised return. That is a finite check per return and would be the cheapest next filter: run it on the 68 and see how many survive two returns.
+3. **On presentation.** The paper is now a six-page result with seventeen appendices. Appendices G to O are a second paper (what the critical curve does and does not control) and P and Q a third (moving prices, which has nothing to do with iteration). For a presentation I would split them; as it stands a reader cannot tell which appendix supports which claim of the abstract.
+
+<details><summary>Check of the period-four example (plain Python)</summary>
+
+~~~python
+# The period-four example: Q = M (X^2, Y^2 + d XZ, Z^2 + XY) at p = 3.
+# Evaluate four steps at integer points reducing to (1, h, 0) and compare with the claimed return h -> 1 + h + h^-2.
+import random
+random.seed(4)
+def v3(n):
+    if n==0: return 10**9
+    v=0
+    while n%3==0: n//=3; v+=1
+    return v
+def Q(x,y,z,d):
+    A=x*x; B=y*y+d*x*z; C=z*z+x*y
+    return (27*A+9*B, 27*A-3*B+C, -3*A+27*B+27*C)
+stats={}
+for d in (0,1,2,5):
+    ok=tot=0
+    for _ in range(4000):
+        h=random.choice([1,2,4,5,7,8]); pt=(1+3*random.randrange(81), h+9*random.randrange(81), 3*random.randrange(1,243))
+        # make the point generic enough: use a lift in Z, track valuation after 4 steps
+        x=pt
+        for i in range(4): x=Q(*x,d)
+        m=min(v3(c) for c in x)
+        tot+=1
+        if m==8 and v3(x[0])==8:
+            r=(x[1]//3**8)*pow(x[0]//3**8,-1,3)%3
+            hh=pt[1]*pow(pt[0],-1,3)%3
+            pred=(1+hh+pow(hh*hh,-1,3))%3
+            ok+=(r==pred) and (v3(x[2])>8)
+    stats[d]=(ok,tot)
+print("four steps from integer points reducing to (1,h,0): common valuation 8, first coordinate a unit after division, third divisible, ratio = 1+h+h^-2 mod 3:")
+for d,(ok,tot) in stats.items(): print("   d=%d: %d of %d"%(d,ok,tot))
+from fractions import Fraction as Fr
+print("limit from increments 0,1,1,2 repeating:",sum(Fr(e,2**(i+1)) for i,e in enumerate((0,1,1,2)))/(1-Fr(1,16)))
+~~~
+
+</details>
+
 ## Revision 7 · What the lattice forgets
 
 All 68 exceptional trials now have proposed rationality certificates. See [[Finite certificates from a cycle of lattices]]. The crucial exception to the lattice-only argument is [[When a conic forces an extra division]]. Its seed lies on a conic, the reduced return takes that conic into a line after two cycles, and the line permits a smaller lattice. This is a relation on the evolving input, separate from the shape of the original critical curve.

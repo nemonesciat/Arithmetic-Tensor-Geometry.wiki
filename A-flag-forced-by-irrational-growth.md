@@ -35,3 +35,5 @@ Indeed a product $\ell(rX+sY+tZ)$ belongs to the net exactly when its $YZ$ coeff
 At odd residue characteristic with $bd\ne0$ this is an irreducible nodal cubic by the same linear-in-one-variable test as in Appendix G. With $b=d=0$ it is a triangle. In particular a rank-two reduction of a mixed diagonal map whose image line avoids all three coordinate points has zero limit for the primitive map. This cubic parametrizes line factors, distinct in meaning from both the source Jacobian and the discriminant in combination coordinates.
 
 See also [[Changing the lattice after a transient]].
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

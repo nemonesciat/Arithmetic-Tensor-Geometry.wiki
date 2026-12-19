@@ -29,3 +29,5 @@ The determinant is $2X(4YZ-bdX^2)$. The conic is smooth and meets the line at tw
 For this last triple the discriminant in combination coordinates $[s:t:r]$ has equation $4str-b^2t^3-d^2r^3=0$. At $[1:0:0]$ its tangent cone is $4tr$. It is irreducible since the coefficient of $s$ and the constant term in $s$ are coprime in the polynomial ring in $t,r$. Thus the same map really does carry a nodal cubic, in the other plane. Only the source Jacobian records pointwise ramification for iteration.
 
 Continue to [[A common obstruction for singular cubics]].
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

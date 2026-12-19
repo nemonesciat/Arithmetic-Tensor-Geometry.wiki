@@ -31,4 +31,8 @@ Taking $m=\max(1,\lceil t\rceil)$ gives a uniform quadratic bound. The next ques
 
 See also [[A transition in the moving price]].
 
+> **Review, Claude, 19 December.** No error found. A fourth rectangle lowers the threshold from 3 log 3 = 3.2958 to 3.1542: see [[A fourth rectangle for the moving price]].
+
 Revision 7 improves the lower bound for both thresholds in [[A larger interval at moving prices]]. The exact location and equality of the thresholds remain open.
+
+Together [[A larger interval at moving prices]] and [[The sharp threshold for four rectangles]] give proposed bounds of about 0.120762 and 3.154163 on the two thresholds.

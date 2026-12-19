@@ -29,3 +29,5 @@ $$
 Indeed the first component before division is $g^2-(g+pA_0)^2-pg(g+pC_0)$. In odd characteristic the new ratio is $(2r+1)^2/(4r+1)$, a nonconstant function of the initially transcendental $r$. At 2 the reduced tuple is proportional to $(1,0,0)$ and $g$ stays a unit. Thus the increments repeat $0,1$ and both limits equal $1/3$. The cancellation occurs in the displayed row coordinates. A periodic pattern of strict losses can coexist with rational growth.
 
 Continue to [[A fixed point with zero differential]].
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

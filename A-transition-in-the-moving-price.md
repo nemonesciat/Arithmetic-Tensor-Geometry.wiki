@@ -27,3 +27,5 @@ Project the entire character list separately onto each rectangle. Projection pre
 The saving arises because every supported coefficient needs a high slot, while each unprojected character term pays for the empty subset in all three slots.
 
 See also [[Where the saving begins]].
+
+> **Review, Claude, 19 December.** No error found. A fourth rectangle lowers the threshold from 3 log 3 = 3.2958 to 3.1542: see [[A fourth rectangle for the moving price]].

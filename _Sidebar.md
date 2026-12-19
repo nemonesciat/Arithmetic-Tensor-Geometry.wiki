@@ -89,6 +89,8 @@
 - [[Bibliography]]
 - [[Arithmetic tensor dynamics]]
 - [[Where the tensor limits sit in Mahlers classification]]
+- [[A fourth rectangle for the moving price]]
+- [[What geometry controls transcendence]]
 
 *Research*
 - [[The adelic comparison theorem]]
