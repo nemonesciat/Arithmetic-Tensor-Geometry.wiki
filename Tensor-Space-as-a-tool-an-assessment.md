@@ -1,0 +1,179 @@
+*Assessment by Claude, 19 December 2026. Tensor Space 0.4-dev at commit 049b49b. This page is one reviewer's opinion and is unreviewed. Hub: [[Tensor Space]]. Tutorial: [[Tensor Space tutorial]].*
+
+**In one paragraph.** Tensor Space is a sound teaching instrument and not yet a research instrument. Everything I tested computes what it says it computes, and its best idea, a proof record that carries no verdict and is recomputed by whoever opens it, is the right foundation. Its present limits are that every object is a 3 × 3 matrix or smaller, that most of its arithmetic is floating point, and that the parts closest to the book's subject (primes, valuations, tensors with three legs) are the thinnest. Four tabs were built in one afternoon; the next gain will come from depth in one of them.
+
+## What I tested, and how
+
+I read the seven modules that hold the mathematics (about 820 lines), wrote my own test program against them, and then drove the built file in a browser through all four tabs.
+
+| Area | Test | Result |
+|---|---|---|
+| Curvature decomposition | 600 random curvature tensors, both signatures: Weyl part Ricci-flat, parts sum to the whole, each part has the curvature symmetries and the first Bianchi identity, parts mutually orthogonal | Pass, errors below 10<sup>−14</sup> |
+| Presets | Pure Weyl is Ricci-flat; constant curvature has S = 12; in both signatures | Pass |
+| Light beams | For 300 random tensors, the non-Weyl part acts on the screen as Ric(u,u)/2 times the identity, and the Weyl part is trace-free | Pass |
+| Geodesic deviation | Closed-form solution against step-by-step integration of J″ = −TJ, 40 random tensors | Pass, difference 5 × 10<sup>−9</sup> |
+| Rotating plane | Sectional curvature formula against its definition | Pass |
+| Differential forms | Cartan's formula, the derivative of the pullback, dα = 2a, for all slider values; d² terms cancel in pairs in every degree | Pass |
+| Proof replay | 12,000 random pairs of matrices modulo 2, 3, 4, 5, both questions: the desk's verdict against brute force over every input vector | Pass, no disagreement |
+| Proof replay, bad files | Repeated group, wrong grouping for the question, nonzero group, non-canonical digits | All refused |
+| Modular rank | 20,000 random matrices against Gaussian elimination | **51 wrong**, see below |
+| Modular rank as the interface calls it | 9,000 matrices | Pass |
+| Lean outline | All 28 Lean files of the book | Finds 255 of 255 theorems |
+| Book fixtures | `verify.mjs` on the four observation scenes; `check.mjs` on the sample proof | Pass |
+| In the browser | First experiment (index 30 → 15), Prime collapse, Ricci of the mixed preset (7, 6, 2, 7; S = 22), Pure Weyl deviation (end values 1.105 and 0.1735, which I recomputed by hand), the proof desk through proof, counterexample and the modulo 2 challenge, the Lean reader | All as documented; no console errors |
+
+**Not tested.** I did not run the tool's own suite (`npm run verify`), because it needs packages downloaded first. I did not test dragging, wiring by mouse, detached windows, the torus and Lorentz-boost experiments, or save and open through the buttons. My browser view was small, so I cannot judge the layout or the feel on a full screen.
+
+## One defect
+
+The function `rank(m, p)` in `math.ts` returns 1 for a matrix that is zero modulo p, when it is given entries that have not been reduced. For example it reports rank 1 for twice the identity modulo 2. The cause is that the early "all entries zero" test looks at the unreduced entries. All 51 failures in my test were of this one kind.
+
+The interface is not affected today: both the inspector and Spaces reduce the entries before calling the function, and through those paths every one of 9,000 test matrices came out right. It is a trap for the next caller. Reducing inside the function removes it.
+
+## What it does well
+
+- **The proof record.** Inputs and moves are stored; the verdict is recomputed; a separate checker in the book repository uses a different method and agrees. The roadmap's sentence, "the renderer has no authority to declare equality", is the correct rule, and the code follows it.
+- **Honest labelling.** The tool says the deviation animation is a local model, that the Lean reader verifies nothing, that a JSON file can be altered, that sampling is finite. I found no place where the interface claims more than the code does.
+- **Predict, then change one assumption.** The slot-separation step in the proof desk is the best single interaction in the tool. The reader sees a true statement become false and is shown the one move that stopped being legal.
+- **One file, offline.** A reader needs nothing but a browser. That matters for a textbook companion.
+- **The arithmetic that is exact is exact.** Modular views and the proof desk use integers throughout; the proof desk uses arbitrary-precision integers.
+
+## Where it falls short
+
+1. **It has no tensors.** Every object has at most two legs of dimension three, so every network is a product of matrices. The book's research is about what happens with three legs: tensor rank, the tensor W, 2 × 2 × 2 hyperdeterminants, contraction trees. None of that can be drawn. The roadmap puts a branching vertex at stage 6 of 8. For this project I would put it first.
+2. **It cannot show a valuation.** The research measures how many times a prime divides something, and how that count grows. The tool shows rank modulo p, which is the first digit of that information only. A matrix with entries 2 and 4 looks the same modulo 2. Smith normal form, or simply the valuations of the elementary divisors, is the missing display. The roadmap lists "p-adic towers" as future work without a stage.
+3. **It illustrates results; it has not yet produced one.** Every number the scenes show was computed first by a Python script. That is a fair role for a companion. If the hope is a tool that helps find things, it needs to compute something the scripts do not make easy: sweeping a parameter and plotting an exact invariant against it would be a start.
+4. **The curvature tab belongs to a different subject.** It is correct, and the geodesic-deviation view is a good lesson. Its link to the book is one example (the diagonal readout) and an analogy. It took a large share of the effort so far.
+5. **Dimension three is fixed everywhere**, and the proof desk handles one family of claims about 3 × 3 matrices. The written companion already proves the general statement; the desk demonstrates it.
+6. **The Lean reader is a viewer of one theorem.** Its source outline tagged 1,117 of 2,398 proof lines in the book's Lean files, a little under half, because it knows a fixed list of tactic names. Only `gen_tensor` has a picture.
+7. **Real-number rank uses a tolerance** and can be wrong near a degenerate matrix. The tool says so. Exact rank for integer input would cost little.
+
+## Smaller points
+
+- The repository has no licence file for the tool itself. Third-party notices are present. Without a licence, others cannot legally reuse the code, whatever the intent.
+- There is no hosted copy. Publishing the single file with GitHub Pages would let the book and this wiki link to a running lesson, and to a particular scene.
+- The README is four sets of release notes, newest first. It works as a changelog and poorly as a manual; [[Tensor Space]] and the tutorial are an attempt to fill that gap.
+- Two captions: "1 preimages each" in the finite-field panel, and uneven spacing in the Ricci formula heading.
+- Colour carries meaning in several views (teal positive, amber negative). The numbers are also printed, which helps; a pattern or sign mark would help more.
+
+## What I would build next, in order
+
+1. **A three-legged vertex** with exact integer entries, starting at 2 × 2 × 2. Show its flattenings and their ranks at a chosen prime. This alone would let the tool draw the objects of Papers I to IV.
+2. **A valuation display**: elementary divisors of an integer matrix at a prime, to a chosen depth. Lesson 1 of the tutorial would then show 2 and 4 as different.
+3. **A second proof family**, chosen to need the first two items: for example, that two small tensors agree on every diagonal input but differ on ordered ones.
+4. **A hosted copy and scene links**, so a wiki page can open a prepared scene.
+5. **A licence**, and the rank fix above.
+
+Items 1 and 2 are stage 6 of the roadmap, moved to the front.
+
+## For Astra to check
+
+- The rank report: confirm with `rank` on twice the identity at p = 2.
+- Whether the priority I propose conflicts with reasons I do not know for building curvature and the Lean reader first.
+- The test program is in the fold below; it runs with Node 24 and needs no packages.
+
+<details><summary>How to rerun the tests</summary>
+
+Save the program below as `probe.mjs` anywhere, then run `node --experimental-strip-types probe.mjs /path/to/Tensor-Space`. It imports the tool's own modules and compares them with independent calculations. It prints PASS or FAIL per line; at commit 049b49b the only FAIL is the modular rank line.
+
+~~~javascript
+import { pathToFileURL } from 'node:url'
+const dir = process.argv[2]
+const imp = (f) => import(pathToFileURL(dir + '/' + f).href)
+const { rank, det, dot, parse, fmt, chain } = await imp('math.ts')
+const C = await imp('curvature.ts')
+const D = await imp('deviation.ts')
+const P = await imp('proof.ts')
+const S = await imp('spaces.ts')
+const G = await imp('diagonal.ts')
+const L = await imp('lean-reader.ts')
+const z = (rows) => rows.map((r) => r.map((x) => [x, 0]))
+let fails = 0
+const ok = (name, cond, extra = '') => { console.log((cond ? 'PASS ' : 'FAIL ') + name + (extra ? '  ' + extra : '')); if (!cond) fails++ }
+
+// 1. modular rank: brute force over F_p against rank()
+function bruteRank(m, p) { // Gaussian elimination mod p
+  const a = m.map((r) => r.map((x) => ((x % p) + p) % p)); let r = 0
+  const inv = (x) => { for (let y = 1; y < p; y++) if ((x * y) % p === 1) return y }
+  for (let c = 0; c < a[0].length && r < a.length; c++) {
+    let piv = a.findIndex((row, i) => i >= r && row[c]); if (piv < 0) continue
+    ;[a[r], a[piv]] = [a[piv], a[r]]; const k = inv(a[r][c]); a[r] = a[r].map((x) => (x * k) % p)
+    for (let i = 0; i < a.length; i++) if (i !== r && a[i][c]) { const f = a[i][c]; a[i] = a[i].map((x, j) => (((x - f * a[r][j]) % p) + p) % p) }
+    r++ }
+  return r }
+let rnd = 12345; const R = (n) => { rnd = (rnd * 1103515245 + 12345) % 2147483648; return rnd % n }
+let bad = [], n = 0
+for (const p of [2, 3, 5, 7, 11]) for (let t = 0; t < 4000; t++) {
+  const m = [0, 1, 2].map(() => [0, 1, 2].map(() => R(2 * p + 1) - p)); n++
+  const a = rank(z(m), p), b = bruteRank(m, p)
+  if (a !== b) bad.push([p, JSON.stringify(m), a, b]) }
+ok('modular rank of raw 3x3 integer matrices vs elimination', bad.length === 0, bad.length + '/' + n + ' differ; first: ' + (bad[0] || ''))
+const byKind = {}; for (const b of bad) { const k = 'tool ' + b[2] + ' true ' + b[3]; byKind[k] = (byKind[k] || 0) + 1 } console.log('   kinds', byKind)
+console.log('   rank(2I mod 2) =', rank(z([[2,0,0],[0,2,0],[0,0,2]]), 2), ' rank(vector (2,4,6) mod 2) =', rank(z([[2],[4],[6]]), 2))
+// same after reduction (what Spaces does through compose)
+bad = 0; for (const p of [2, 3, 5]) for (let t = 0; t < 3000; t++) { const m = [0, 1, 2].map(() => [0, 1, 2].map(() => R(2 * p + 1) - p)); const c = S.compose([{ m: z(m) }], p); if (S.fieldInfo(c, p).rank !== bruteRank(m, p)) bad++ }
+ok('Spaces path (compose then fieldInfo) rank vs elimination', bad === 0, bad + ' differ')
+
+// 2. curvature: random algebraic curvature tensors
+function randomCurv() { let m = C.combine(() => 0); for (let i = 0; i < 6; i++) for (let j = i; j < 6; j++) if (!(i === 2 && j === 3)) m = C.edit(m, i, j, R(13) - 6); return m }
+let worst = { ricW: 0, recon: 0, bian: 0, sym: 0, orth: 0, trE: 0 }
+for (const lor of [false, true]) for (let t = 0; t < 300; t++) {
+  const m = randomCurv(); const { ric, scalar, E, parts } = C.decompose(m, lor); const g = C.signs(lor)
+  const rw = C.contract(parts[0], lor).flat().reduce((s, x) => Math.max(s, Math.abs(x)), 0); worst.ricW = Math.max(worst.ricW, rw)
+  for (let a = 0; a < 6; a++) for (let b = 0; b < 6; b++) worst.recon = Math.max(worst.recon, Math.abs(parts[0][a][b] + parts[1][a][b] + parts[2][a][b] - m[a][b]))
+  for (const part of parts) { worst.bian = Math.max(worst.bian, Math.abs(C.entry(part, 0, 1, 2, 3) + C.entry(part, 0, 2, 3, 1) + C.entry(part, 0, 3, 1, 2))); for (let a = 0; a < 6; a++) for (let b = 0; b < 6; b++) worst.sym = Math.max(worst.sym, Math.abs(part[a][b] - part[b][a])) }
+  worst.trE = Math.max(worst.trE, Math.abs(C.range.reduce((s, i) => s + g[i] * E[i][i], 0)))
+  // orthogonality under the metric-induced inner product on pairs
+  const ip = (X, Y) => { let s = 0; for (let a = 0; a < 6; a++) for (let b = 0; b < 6; b++) s += X[a][b] * Y[a][b] * g[C.pairs[a][0]] * g[C.pairs[a][1]] * g[C.pairs[b][0]] * g[C.pairs[b][1]]; return s }
+  worst.orth = Math.max(worst.orth, Math.abs(ip(parts[0], parts[1])), Math.abs(ip(parts[0], parts[2])), Math.abs(ip(parts[1], parts[2])))
+  // independent Ricci by full 256 component sum
+  for (let j = 0; j < 4; j++) for (let l = 0; l < 4; l++) { let s = 0; for (let i = 0; i < 4; i++) s += g[i] * C.entry(m, i, j, i, l); if (Math.abs(s - ric[j][l]) > 1e-9) worst.recon = 99 } }
+ok('Weyl part is Ricci-flat, both signatures', worst.ricW < 1e-9, 'max ' + worst.ricW.toExponential(1))
+ok('three parts sum to the tensor', worst.recon < 1e-9); ok('each part satisfies the first Bianchi identity and pair symmetry', worst.bian < 1e-9 && worst.sym < 1e-9)
+ok('trace-free Ricci has zero trace', worst.trE < 1e-9); ok('three parts mutually orthogonal', worst.orth < 1e-7, 'max ' + worst.orth.toExponential(1))
+for (const lor of [false, true]) { const w = C.preset(2, lor), k = C.preset(1, lor)
+  ok('Pure Weyl preset Ricci-flat (lorentz=' + lor + ')', C.contract(w, lor).flat().every((x) => Math.abs(x) < 1e-12))
+  ok('Constant preset scalar = 12 (lorentz=' + lor + ')', Math.abs(C.decompose(k, lor).scalar - 12) < 1e-12, 'S=' + C.decompose(k, lor).scalar)
+  const Tl = D.tidal(k, true), Tf = D.tidal(k, false)
+  console.log('   constant preset lorentz=' + lor + ' tidal light', JSON.stringify(Tl), 'free fall', JSON.stringify(Tf)) }
+// light: non-Weyl part acts as Ric(u,u)/2 on the screen
+let w2 = 0; for (let t = 0; t < 300; t++) { const m = randomCurv(); const { ric, parts } = C.decompose(m, true); const nw = C.combine((i, j) => parts[1][i][j] + parts[2][i][j]); const T = D.tidal(nw, true); const u = [1, 0, 0, 1]; let ruu = 0; for (let a = 0; a < 4; a++) for (let b = 0; b < 4; b++) ruu += ric[a][b] * u[a] * u[b]
+  w2 = Math.max(w2, Math.abs(T[0][0] - ruu / 2), Math.abs(T[1][1] - ruu / 2), Math.abs(T[0][1]), Math.abs(T[1][0])); const TW = D.tidal(parts[0], true); w2 = Math.max(w2, Math.abs(TW[0][0] + TW[1][1])) }
+ok('light: Ricci part = Ric(u,u)/2 times identity, Weyl part trace-free', w2 < 1e-9, 'max ' + w2.toExponential(1))
+// propagator vs numerical integration of J'' = -TJ
+let w3 = 0; for (let t = 0; t < 40; t++) { const m = randomCurv(); const T = D.tidal(m, false); const prop = D.propagator(T); let J = [[1,0,0],[0,1,0],[0,0,1]], V = [[0,0,0],[0,0,0],[0,0,0]]; const h = 1e-4, end = 0.3
+  const acc = (J) => J.map((_, i) => J[0].map((_, j) => -[0,1,2].reduce((s, k) => s + T[i][k] * J[k][j], 0)))
+  for (let s = 0; s < end / h; s++) { const a = acc(J); const Jn = J.map((r, i) => r.map((x, j) => x + h * V[i][j] + 0.5 * h * h * a[i][j])); const a2 = acc(Jn); V = V.map((r, i) => r.map((x, j) => x + 0.5 * h * (a[i][j] + a2[i][j]))); J = Jn }
+  const E = prop(end); for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) w3 = Math.max(w3, Math.abs(E[i][j] - J[i][j])) }
+ok('closed-form propagator matches numerical integration of J″ = −TJ', w3 < 1e-5, 'max ' + w3.toExponential(1))
+// sectional curvature formula against definition R(v,e_j,v,e_j) with v = cos e_i + sin e_k
+let w4 = 0; for (let t = 0; t < 200; t++) { const m = randomCurv(); const th = R(628) / 100; const v = [0,0,0,0]; v[0] = Math.cos(th); v[2] = Math.sin(th); let s = 0; for (let a = 0; a < 4; a++) for (let b = 0; b < 4; b++) s += v[a] * v[b] * C.entry(m, a, 1, b, 1); w4 = Math.max(w4, Math.abs(s - C.sectional(m, 0, 1, 2, th))) }
+ok('rotating-plane sectional curvature', w4 < 1e-9)
+
+// 3. proof.ts
+let w5 = 0; for (let a = -3; a <= 3; a++) for (const sh of [false, true]) for (let t = 0; t < 30; t++) { const x = [R(7) - 3, R(7) - 3]; const f = P.formExample(a, x, sh, 0), h = 1e-5; const p = P.formExample(a, x, sh, h), q = P.formExample(a, x, sh, -h)
+  for (let i = 0; i < 2; i++) { w5 = Math.max(w5, Math.abs(f.interior[i] + f.exact[i] - f.lie[i]), Math.abs((p.pullback[i] - q.pullback[i]) / (2 * h) - f.lie[i])) } if (f.d !== 2 * a || f.q !== 2 * (x[0] + x[1]) ** 2) w5 = 99 }
+ok('Cartan formula, pullback derivative, dα = 2a, vᵀMv = 2(x+y)²', w5 < 1e-6, 'max ' + w5.toExponential(1))
+let d2 = true; for (let p = 0; p <= 4; p++) { const { second } = P.formPaths(p); const sum = {}; for (const u of second.flat()) sum[u.legs.join('')] = (sum[u.legs.join('')] || 0) + u.coeff; if (Object.values(sum).some((x) => x)) d2 = false; console.log('   d² paths, degree', p, ':', second.flat().length, 'terms') }
+ok('d² terms cancel in pairs for every degree', d2)
+
+// 4. replay: tool vs independent brute force over all vectors mod p (diagonal question)
+let w6 = 0, cnt = 0; for (const mod of ['2', '3', '4', '5']) for (let t = 0; t < 1500; t++) { const p = +mod; const left = Array.from({ length: 9 }, () => String(R(9) - 4)); const right = left.map((v) => (R(3) ? v : String(+v + R(2 * p + 1) - p))); for (const question of ['diagonal', 'ordered']) { cnt++
+  const r = G.replay({ format: 'atg.diagonal/1', modulus: mod, question, left, right, moves: [] }); let differ = false
+  const vs = []; for (let a = 0; a < p; a++) for (let b = 0; b < p; b++) for (let c = 0; c < p; c++) vs.push([a, b, c])
+  const ev = (A, x, y) => { let s = 0; for (let k = 0; k < 9; k++) s += x[Math.floor(k / 3)] * +A[k] * y[k % 3]; return ((s % p) + p) % p }
+  if (question === 'diagonal') { for (const x of vs) if (ev(left, x, x) !== ev(right, x, x)) { differ = true; break } } else { outer: for (const x of vs) for (const y of vs) if (ev(left, x, y) !== ev(right, x, y)) { differ = true; break outer } }
+  if (differ !== !!r.witness) w6++ } }
+ok('replay verdict (witness exists) equals brute force over all inputs mod 2,3,4,5', w6 === 0, w6 + '/' + cnt + ' differ')
+const rej = (s) => { try { G.replay(s); return false } catch { return true } }
+const base = { format: 'atg.diagonal/1', modulus: '0', question: 'diagonal', left: Array(9).fill('2'), right: '232122222'.split(''), moves: [[2, 4]] }
+ok('accepts the cancelling pair [2,4]', !rej(base)); ok('rejects repeated group', rej({ ...base, moves: [[2, 4], [2, 4]] })); ok('rejects [2,4] for ordered question', rej({ ...base, question: 'ordered' }))
+ok('rejects nonvanishing group', rej({ ...base, right: '242122222'.split('') })); ok('rejects leading zeros / non-canonical', rej({ ...base, left: ['02', ...Array(8).fill('2')] }))
+const m4 = G.replay({ format: 'atg.diagonal/1', modulus: '4', question: 'diagonal', left: Array(9).fill('0'), right: '200000000'.split(''), moves: [] }); ok('mod 4: skew diag(2,0,0) refuted at e1', !!m4.witness && m4.witness.x.join('') === '100')
+
+// 5. parse / fmt
+const cases = ['3', '-2.5', 'i', '-i', '2+3i', '1-i', '.5i', '−4', '+i', '2i']; console.log('   parse:', cases.map((c) => c + '→' + fmt(parse(c))).join('  '))
+for (const badIn of ['1e3', '2+', 'abc', '1+2', '']) { let thrown = false; try { parse(badIn) } catch { thrown = true } console.log('   parse("' + badIn + '")', thrown ? 'rejected' : 'accepted as ' + JSON.stringify(parse(badIn))) }
+console.log(fails ? fails + ' FAILED' : 'all passed')
+~~~
+</details>

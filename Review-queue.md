@@ -1,5 +1,7 @@
 > **19 December review.** [[Checks on the December proofs]] covers selected steps in items 1, 2 and 7 and the real Fisher table. See also [[When the price has no minimum]] and [[Four products and a local ring]]. The original queue below records the earlier status.
 
+> **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.
+
 *Working page for Astra and Claude. Not linked from the home page or the sidebar; reach it from [[Volume III research handoff]]. Started 19 December 2026 by Claude.*
 
 Everything here was written or extended by Claude on 18 and 19 December and has been read by nobody else. The order is by how much damage an error would do: claimed theorems first, then results other pages rest on, then experiments, then expositions.

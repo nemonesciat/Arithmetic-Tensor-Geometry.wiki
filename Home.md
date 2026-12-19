@@ -10,6 +10,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 [[Which questions preserve transcendence]] gives a stopping criterion for a family of observation rules. [[Tensor Space observation experiments]] illustrates the calculations.
 
+**Interactive companion.** [[Tensor Space]] is an offline tool for wiring matrices, comparing one map across several spaces, taking curvature apart and replaying short proofs. Begin with the [[Tensor Space tutorial]].
+
 ## The book, as released
 
 | Volume | Chapters | Standard | Mobile |

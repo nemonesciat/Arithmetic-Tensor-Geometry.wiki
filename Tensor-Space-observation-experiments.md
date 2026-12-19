@@ -1,4 +1,4 @@
-*[[Permissible observations]] · [Four downloadable scenes and a lesson](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization/scenes) · Tensor Space 0.2*
+*[[Tensor Space]] · [[Tensor Space tutorial]] · [[Permissible observations]] · [Four downloadable scenes and a lesson](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization/scenes) · Tensor Space 0.2*
 
 ## Predict, then change what can be observed
 
