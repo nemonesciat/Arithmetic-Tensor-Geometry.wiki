@@ -13,6 +13,17 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 18 December 2026, evening: the biquadratic connectedness locus (checked by Claude)
+
+A targeted search for the question on [[What survives infinite iteration]]: is the parameter set of the map (y², x²) + c connected? That set is the connectedness locus of the family (z² + b)² + a, called the biquadratic family.
+
+- **Read by reading agents:** Milnor, [Remarks on iterated cubic maps](https://arxiv.org/abs/math/9201273); Inou, [Combinatorics and topology of straightening maps II](https://arxiv.org/abs/0903.4289), sections 1 to 9; Danca, Bourke and Kuznetsov, [arXiv:1810.06982](https://arxiv.org/abs/1810.06982).
+- **Found:** the set is named and studied; the cubic connectedness locus is connected and cellular (Branner and Hubbard), and higher degrees are credited to Lavaurs; the real slice of the biquadratic locus has been described.
+- **Not found:** any statement that the complex biquadratic locus is connected.
+- **Not read:** Winters, *Of tricorns and biquadratics*; Inou and Kiwi's first paper on straightening maps; the 2007 paper on the real slice; Rădulescu's papers on template iterations.
+
+Details and the table of sources are in §8 of that page.
+
 ## 18 December 2026, end-of-day check (checked by Claude)
 
 A short check before the weekend. Four searches and a look at the three repositories the wiki follows.

@@ -136,9 +136,29 @@ The proof in §4 does not extend as it stands: it needs a coordinate whose orbit
 
 ### 7. What I would do next
 
-1. Decide the case Q = (y², x²). Its second iterate decouples, so M<sub>B</sub> is the set of (a, b) for which the polynomial (z² + b)² + a has both critical orbits bounded. Whether that set is connected may be in the literature on compositions of two quadratic polynomials; I have not searched.
+1. Decide the case Q = (y², x²). The set is the biquadratic connectedness locus (§8). The literature searched does not say whether it is connected. Either find the statement, in Winters or in Inou and Kiwi, or carry the Branner and Hubbard argument over to this family.
 2. Look for a certified split of a K<sub>n</sub>, guided by Proposition 3, across the two-parameter family of B.
 3. Prove or refute the conjecture relating the best κ to capacity.
+
+### 8. Literature on the case Q = (y², x²) (searched 18 December)
+
+**The set has a name.** With c = (a, b), the second iterate of the map decouples, and M<sub>B</sub> is the set of (a, b) for which both critical orbits of the quartic (z² + b)² + a are bounded. That is the **connectedness locus of the biquadratic family**, written C(2 × 2) in the literature on straightening maps.
+
+| Source | What it says | How I know |
+|---|---|---|
+| Milnor, [Remarks on iterated cubic maps](https://arxiv.org/abs/math/9201273) (1990), §2 | Introduces "biquadratic" maps, compositions of two quadratic maps, as the universal model for cubic maps of bitransitive type. In the real (c<sub>1</sub>, c<sub>2</sub>)-plane the family draws a "swallow", whose central body is the connectedness locus. Cites Winters, *Of tricorns and biquadratics*, in preparation | Read in full by a reading agent, with quotations |
+| The same, §3 | For **cubic** polynomials, Branner and Hubbard show the connectedness locus is compact and connected with connected complement, and more precisely cellular: an intersection of nested closed 4-dimensional discs. The corresponding statement in higher degree is credited to Lavaurs | Same |
+| Inou, [Combinatorics and topology of straightening maps II](https://arxiv.org/abs/0903.4289), §1 | Defines C(2 × 2) and names it as the target of straightening maps of bitransitive type | Sections 1 to 9 read by a reading agent; the last sections and the bibliography were not reached |
+| Danca, Bourke and Kuznetsov, [Graphical exploration of the connectivity sets of alternated Julia sets](https://arxiv.org/abs/1810.06982) (2018) | Studies the same four-dimensional set through the alternation of z² + c<sub>1</sub> and z² + c<sub>2</sub>, by pictures. Reports apparently separate "parts" and "spots" and expects that finer sampling would show them linked. States that the pictures do not replace a proof | Read in full by a reading agent |
+| A paper in the International Journal of Bifurcation and Chaos (2007) | A precise description of the locus for **real** parameters | Search summary only; not read |
+
+**What was not found.** No source read states that the complex biquadratic connectedness locus is connected, as a theorem, a conjecture or a remark. Milnor does not address it; Inou, in the parts read, does not; Danca and co-authors expect it from pictures. Five searches and three papers; this is not a comprehensive search, and Winters's paper and the work of Inou and Kiwi on straightening maps are the places most likely to contain it.
+
+**One correction to a search summary.** A search result attributed to this family the statement that its real connectedness locus is the square [−2, 1/4] × [−2, 1/4]. On reading, Milnor says that of the *product* configuration, two independent quadratic maps, not of the biquadratic family.
+
+**Why I expect it to be true, and what a proof would need.** The Branner and Hubbard argument for cubics rests on a deformation, stretching, which acts on the polynomials with an escaping critical point and scales the escape rate. The biquadratic family is closed under it: a polynomial of the form (z² + b)² + a is even, the deformation can be taken to respect the symmetry z ↦ −z, and an even monic centred quartic z⁴ + pz² + q is again of that form. If the rest of their argument carries over, the sets where the larger of the two critical escape rates is at most r are nested closed 4-dimensional discs, and their intersection is connected. I have not checked the two analytic steps this needs, continuity of stretching on this family and the shape of the level sets near infinity, so this is a programme and not a proof.
+
+The grid count of §5 and the pictures of Danca and co-authors agree: one large body, with specks that both attribute to resolution.
 
 ### Reproduce the grid count
 
