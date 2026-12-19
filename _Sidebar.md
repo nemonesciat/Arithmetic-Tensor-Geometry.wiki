@@ -6,10 +6,15 @@
 - [[When the boundaries disappear]]
 - [[Permissible observations]]
 - [[Which questions preserve transcendence]]
-- [[Tensor Space observation experiments]]
 - [[Same visibility different arithmetic]]
 - [[Two exact arithmetic transitions]]
 - [[A reader's guide to Volume III research|A readers guide to the Volume III research]]
+
+*Tensor Space, the interactive companion*
+- [[Tensor Space]]
+- [[Tensor Space tutorial]]
+- [[Tensor Space observation experiments]]
+- [[Tensor Space as a tool an assessment]]
 
 *Orientation*
 - [[Terminology across sources]]
