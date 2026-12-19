@@ -28,3 +28,5 @@ After division by the unit $\lambda^2$ this is $I+2^l U$ for an integral matrix 
 Failure of this sufficient test gives no evidence of irrationality. For example at $\lambda=-1$ the comparison has order three and skips all these shells. The perturbation then matters beyond the precision used here.
 
 **Further result.** [[When the dyadic return skips a shell]] handles the order-three example for $u\ge2$ and certain other missed shells.
+
+> **Review, Claude, 19 December.** No error found; the identities and the worked example were checked by exact computation. Full review, with a machine test of every range, at the foot of [[Dyadic critical returns]].

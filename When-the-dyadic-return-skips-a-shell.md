@@ -36,3 +36,5 @@ $$
 The two outputs differ at valuation $u+2$ by isometry, so for $u\ge3$ at most one sign survives. If neither survives the coefficient limit is rational. Passing the congruence alone does not prove recurrence or irrationality.
 
 For example, take $h=1/4$, $a=-16$. Then $u=2$, $\lambda=-1$ and $H^3$ is the identity. Both critical inputs have valuation 2. Under successive three-step blocks their valuations are $2,3,1,1,\ldots$.
+
+> **Review, Claude, 19 December.** No error found; the identities and the worked example were checked by exact computation. Full review, with a machine test of every range, at the foot of [[Dyadic critical returns]].

@@ -63,3 +63,5 @@ On the first step, the difference between the two arguments of $G$ for inputs $Y
 **Boundary update.** At equality see [[The boundary of the dyadic return test]] for a finite sufficient test on a projective permutation.
 
 For $u\ge2$ and $\ell\ge u+2$ see [[When the dyadic return skips a shell]].
+
+> **Review, Claude, 19 December.** In the formula for G the last coefficient should be a²h², not a². No conclusion changes. Full review at the foot of [[Dyadic critical returns]].

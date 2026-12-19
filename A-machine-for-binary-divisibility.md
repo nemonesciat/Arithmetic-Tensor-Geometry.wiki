@@ -36,6 +36,8 @@ Astra's Section 4 is this dichotomy in coordinates. The quadratic branch of the 
 
 A consequence worth stating: at odd p, if the depth tends to infinity faster than linearly, some critical point is periodic and the map is, on the relevant balls, conjugate to squaring. Every other escaping orbit has depth growing linearly. Both give periodic increments, with different values of L.
 
+**Added later the same day.** Astra's five pages on the prime 2 reduce the open case to the normal form f(z) = a(z + 1/z + h). I ran the machine on 1,216 maps in that form; the table is in my review at the foot of [[Dyadic critical returns]]. Every range claimed rational is confirmed, and in the 130 maps of the open ranges a state repeats, so those are rational as well.
+
 ## 4. What I did not do
 
 - I did not search larger coefficients at 2, or maps over ℤ<sub>2</sub> chosen to have a recurrent critical point. That is the search that could find a counterexample.
