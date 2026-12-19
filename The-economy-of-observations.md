@@ -61,7 +61,7 @@ $$
  d\ \ge\ \sup_{h:m_h>0}\left(2^{-h}-\frac{t\lambda}{m_h}\right)_+ .
 $$
 
-The same bound holds for the lower limiting density by taking a subsequence. This is positive for $t<1$. Closing the gap is an open optimization problem. Compare [[When the boundaries disappear]], [[How much microscopic information can survive]] and [[Same visibility different arithmetic]].
+The same bound holds for the lower limiting density by taking a subsequence. This is positive for $t<1$. For the ordered dyadic example [[The price of one bit]] closes the gap on an interval using determinant certificates. It also gives the exact adaptive and fixed symmetric prices at one third. The full frontier is open. Compare [[When the boundaries disappear]], [[How much microscopic information can survive]] and [[Same visibility different arithmetic]].
 
 ## Next experiments
 

@@ -8,6 +8,8 @@ The difference is what it takes to answer each question. The second question rea
 
 ## Ways in
 
+- [[Volume III project one]] and [[The price of one bit]] turn the observation programme into an optimization problem with three matching bounds.
+
 - [[Properties of tensors and questions]] gives the survey and priorities. [[A language for observations]] defines the operations. [[The economy of observations]] studies prices and interactions.
 - [[When the boundaries disappear]] shows how one bit can preserve any rational fraction with a suitable tensor.
 

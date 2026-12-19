@@ -5,7 +5,7 @@ The first three drafts separate the questions in the [combined research manuscri
 - [[Paper I Transcendental coefficient growth]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.pdf) · 7 pages
 - [[Paper II Critical geometry and finite tests]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-ii-geometry.pdf) · 22 pages
 - [[Paper III Moving prices in arithmetic tensor powers]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.pdf) · 11 pages
-- [[Paper IV Transcendental arithmetic growth in integer spin systems]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) · 25 pages, draft 4 · [[Permissible observations]]
+- [[Paper IV Transcendental arithmetic growth in integer spin systems]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) · 33 pages, draft 5 · [[Permissible observations]]
 
 Paper I identifies the numbers produced by a specific family. Paper II asks what information determines the growth of a general map. Paper III studies the cost of decomposing tensor powers at a moving price. Each has its own literature discussion and proof scope.
 

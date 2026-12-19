@@ -40,4 +40,6 @@ In Tensor Space begin with [[Tensor Space observation experiments]]. A useful ne
 
 ## Priorities
 
+[[Volume III project one]] now addresses the first two targets for one concrete tensor. See [[The price of one bit]] for the proved intervals and the remaining controller question.
+
 The first target is the minimum query density for a specified surviving fraction under one-bit observations. The second is the same problem under all subtree swaps. The third is to classify which boundary summaries admit a bounded repair for every legal continuation. A failure in any of these tests would delimit what a universal theory can promise.

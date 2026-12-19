@@ -47,3 +47,13 @@ Each of the 8,154 primitive nilpotent residue patterns has 262,144 possible seco
 | Two | 552 | 1,818 | 48 |
 
 Entries count residue maps. [Exact affine enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/lifts.py) leaves **300,613,632 of 2,137,522,176** lifts. All 8,154 patterns retain candidates. For 5,040 patterns the equations have full row rank and lift to all precisions over the dyadic integers. This only solves necessary equations. An integer realization with the required orbit speed remains open. The 83,984 patterns hitting zero are outside this test.
+
+## Section 18. Exact continuation of the necessary equations
+
+Which coefficient choices modulo four are reductions of dyadic solutions of the cycle, zero-sum and nilpotence equations? Of the 300,613,632 candidates, **236,544,000** extend through every precision. This removes 64,069,632 candidates while retaining all 8,154 residue maps.
+
+For a fixed point choose the limiting point as one basis vector. Four independent mixed coefficients determine the tangent matrix up to a unit. Even when its reduction is zero, the matrix divided by two must still be nilpotent. Exactly 32,768 coefficient lifts per fixed pattern pass.
+
+For a two-cycle choose its two points as the first two basis vectors. The tangent matrices share a mixed coefficient. One matrix must be singular and the product must have trace zero. After extracting a common factor and solving the determinant with a unit pivot, the exceptional trace equation is a two-term dot product. If all four entries are even, it must vanish modulo eight before division by four. This extra test suffices for continuation. Section 18 gives the proof and [jets.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/jets.py) enumerates the possibilities.
+
+**Next obstruction to seek.** Restrict the higher terms of the projective return using the required approach speed of the specified orbit. Exact solvability over the dyadic integers alone does not guarantee positive integer coefficients or irrational growth. The 83,984 zero-hit patterns still require rescaling.

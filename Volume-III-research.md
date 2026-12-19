@@ -1,5 +1,7 @@
 # Volume III research
 
+Start with [[Volume III project one]]. The worked research problem is [[The price of one bit]].
+
 **[[Arithmetic tensor dynamics]]** · Twelve research leads ranked by interest, with proposed proofs and questions about changing scale, price and feedback.
 
 **19 December review queue.** [[Two escape rates and one torus]] · [[Moving the return target]] · [[A sharp escape bound]] · [[One carpet two prices]]

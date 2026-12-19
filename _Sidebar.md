@@ -1,6 +1,8 @@
 **[[Home]]**
 - [[Volume III research handoff]]
 - [[Arithmetic Renormalization]]
+- [[Volume III project one]]
+- [[The price of one bit]]
 - [[Properties of tensors and questions]]
 - [[The economy of observations]]
 - [[When the boundaries disappear]]

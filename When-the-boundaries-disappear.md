@@ -33,3 +33,5 @@ For one bit we modify the ordered rule by an alternating term annihilating $s$ i
 ## What remains open
 
 Does a one-bit observation work for every ordered realization of this same diagonal? Can one characterize the rates of all finite-state questions with hidden interfaces? Which costs become unavoidable when swapping two children must preserve the event? See [[The economy of observations]] and [[Which questions detect input order]].
+
+**Next question.** [[The price of one bit]] optimizes the inspection cost at the one-third target for the Section 10 realization. The Section 15 modification used above is unnecessary for that optimization.

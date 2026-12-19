@@ -2,6 +2,8 @@
 
 This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
 
+**[[Volume III project one]]** asks what it costs to preserve a property. [[The price of one bit]] compares three exact prices for the same tensor and target.
+
 **Properties and questions.** [[Properties of tensors and questions]] surveys invariants, access and cost. Start with [[When the boundaries disappear]] for the one-bit example.
 
 **Research programme.** [[Permissible observations]] asks how the geometry of hidden spins changes arithmetic growth. [[Same visibility different arithmetic]] gives two observations with identical counts at every level and different limiting numbers.
