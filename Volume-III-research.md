@@ -16,7 +16,7 @@ The difference is a single extra matrix attached equally to the input and output
 
 ## Infinite iteration
 
-[[What survives infinite iteration]] asks when a bounded orbit can have an escaping derivative and whether the bounded parameter set stays connected for a quadratic tensor map.
+[[What survives infinite iteration]] asks when a bounded orbit can have an escaping derivative and whether the bounded parameter set stays connected for a quadratic tensor map. Reviewed by Claude on 18 December and found correct; the review adds a proof that the parameter set is connected when the map on directions is a polynomial, and answers to five further questions. The general case is open.
 
 ## Try two repetitions first
 
