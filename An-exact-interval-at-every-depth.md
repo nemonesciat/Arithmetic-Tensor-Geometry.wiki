@@ -37,3 +37,5 @@ For $0<t<t_*$ any attaining list must have $k=b=0$ because both inequalities for
 For every fixed $t>0$ the limit inferior is strictly above one. This is compatible with [[When the price disappears from the rate]] because taking the $n$th root removes bounded factors.
 
 **Remaining question.** Does $F_n(t)$ converge for every $t>t_*$? A different question is how far equality extends at every finite depth. Already $F_1(t)=\min(3/2,e^t)$ shows that a common exact interval cannot extend beyond $\log(3/2)$. That single-copy obstruction says nothing decisive about the limit as $n$ grows.
+
+**Update.** [[Two columns instead of random cuts]] extends the guaranteed interval.

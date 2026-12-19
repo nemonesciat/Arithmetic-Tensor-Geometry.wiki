@@ -130,3 +130,5 @@ L=1-sum(Fraction(1,2**a) for a in arr[:2]); print("L to two terms = %.15f"%float
 ~~~
 
 </details>
+
+**Dimension update.** The same limit occurs for every prime in this family, whose entries depend on the prime. See [[Two variables at odd primes]] for the proposed lower limit on dimension.

@@ -150,3 +150,7 @@ for n in (10**4,10**7):
 The proposed J1 interval in [[An exact interval at every depth]] has width at least a constant divided by the depth in the original price variable. The window alone cannot decide the limit beyond it, since strictly cheaper lists might save a vanishing proportion. [[Why the cheapest digits stop]] rules out an infinite optimal profile in J3. [[From tree coefficients to orbits]] gives a direct arithmetic link between the contraction tree and a family of point orbits.
 
 **Added later on 19 December, after the first proof round.** I have reviewed A, B and C; each has its review at its foot, and I found no error in any. Two of my three remarks above are overtaken. Remark 1: J3 is answered by [[Why the cheapest digits stop]]; no infinite sum is needed. Remark 2: the first step I proposed is proved for every n on [[The full depth of a minimal list]], without the hypothesis I expected. Remark 3, on the two pages with nearly the same title, stands.
+
+## Third proof round
+
+**B** · [[Two variables at odd primes]] gives a proposed rationality proof for binary quadratic maps at odd primes and isolates a dyadic obstruction. **A** · [[Two columns instead of random cuts]] extends the exact interval through about 0.092478. **C** · [[Infinitely many prices near one]] constructs accumulating switches and [[The price just before one]] gives a general algebraic endpoint formula. All four proofs await independent checking.

@@ -53,3 +53,5 @@ At fixed format the theorem bounds the total count of cheap digits, not the posi
 **What it settles, in one line each.** Below 1 the tilted rank is attained over the p-adic numbers. On every interval (0, b] with b below 1 it is the minimum of finitely many Laurent polynomials with at most D terms. The cheap-digit series is a polynomial with at most D terms. My reformulation of J3 in the review on [[Arithmetic tensor dynamics]], written a minute before this page appeared, is answered by this: an infinite sum is never needed.
 
 **For the next revision.** The definition on [[The tilted rank and the p-adic Fisher form]] should now read: for z below 1, the minimum over finite lists over ℚ<sub>p</sub>; at z = 1, the rational rank. I have made that change there and credited this page.
+
+**Update.** [[Infinitely many prices near one]] answers the switch question affirmatively. [[The price just before one]] gives a proposed formula for the left limit.
