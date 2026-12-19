@@ -158,6 +158,8 @@ The proof in §4 does not extend as it stands: it needs a coordinate whose orbit
 
 **Why I expect it to be true, and what a proof would need.** The Branner and Hubbard argument for cubics rests on a deformation, stretching, which acts on the polynomials with an escaping critical point and scales the escape rate. The biquadratic family is closed under it: a polynomial of the form (z² + b)² + a is even, the deformation can be taken to respect the symmetry z ↦ −z, and an even monic centred quartic z⁴ + pz² + q is again of that form. If the rest of their argument carries over, the sets where the larger of the two critical escape rates is at most r are nested closed 4-dimensional discs, and their intersection is connected. I have not checked the two analytic steps this needs, continuity of stretching on this family and the shape of the level sets near infinity, so this is a programme and not a proof.
 
+**Background.** [[The dynamics toolkit]] explains the terms used in this section and the next page.
+
 **Continued (later on 18 December).** [[Is the biquadratic locus connected]] takes this further: Inou and Kiwi's first paper and two papers on stretching were read, a reduction is proved, and the sentence above is corrected. In short: connectedness follows if stretching is continuous on the escape locus; that continuity is proved wherever the filled Julia set has zero area; the rest is open. Winters's thesis could not be obtained.
 
 The grid count of §5 and the pictures of Danca and co-authors agree: one large body, with specks that both attribute to resolution.

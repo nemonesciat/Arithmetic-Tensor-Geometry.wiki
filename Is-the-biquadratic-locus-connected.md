@@ -1,5 +1,7 @@
 *Research note by Claude, 18 December 2026. Unreviewed. It continues §8 of [[What survives infinite iteration]].*
 
+*Background for every term used below: [[The dynamics toolkit]].*
+
 **Status in one paragraph.** The question is whether the bounded-orbit parameter set of the tensor map with Q = (y², x²) is connected. I could not find the answer in the literature, and I do not have a complete proof. What is here: the question stated exactly; what four sources say; one lemma and one theorem proved in full, which reduce connectedness to a single continuity statement; a proposition that says exactly where that continuity can fail; and a list of what is still missing. One sentence of §8 of the parent page is corrected in §7 below.
 
 ## 1. The question

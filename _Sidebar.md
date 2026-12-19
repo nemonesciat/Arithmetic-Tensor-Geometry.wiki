@@ -4,6 +4,7 @@
 *Orientation*
 - [[Terminology across sources]]
 - [[Prerequisites map]]
+- [[The dynamics toolkit]]
 - [[Research-to-textbook index]]
 - [[Timeline]]
 
