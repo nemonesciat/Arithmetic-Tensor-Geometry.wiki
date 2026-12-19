@@ -154,3 +154,7 @@ The proposed J1 interval in [[An exact interval at every depth]] has width at le
 ## Third proof round
 
 **B** · [[Two variables at odd primes]] gives a proposed rationality proof for binary quadratic maps at odd primes and isolates a dyadic obstruction. **A** · [[Two columns instead of random cuts]] extends the exact interval through about 0.092478. **C** · [[Infinitely many prices near one]] constructs accumulating switches and [[The price just before one]] gives a general algebraic endpoint formula. All four proofs await independent checking.
+
+## Can a tensor generate and classify transcendental numbers?
+
+[[A family of independent transcendentals]] · [[Several primes in one tensor]]. Proposed proofs for review. The critical steps are the growth of the relative gap between adjacent phase parameters, interleaving finitely many shifted sequences and the minimal-degree argument using consecutive truncations. The construction also distinguishes rational conjugacy from a change of integral basis.

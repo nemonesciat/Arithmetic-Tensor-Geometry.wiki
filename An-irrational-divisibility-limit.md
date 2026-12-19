@@ -132,3 +132,5 @@ L=1-sum(Fraction(1,2**a) for a in arr[:2]); print("L to two terms = %.15f"%float
 </details>
 
 **Dimension update.** The same limit occurs for every prime in this family, whose entries depend on the prime. See [[Two variables at odd primes]] for the proposed lower limit on dimension.
+
+**Family update.** [[A family of independent transcendentals]] varies the third starting weight and proposes a classification of all polynomial relations within the family. [[Several primes in one tensor]] gives a single integral map with separate values at 2 and 3.
