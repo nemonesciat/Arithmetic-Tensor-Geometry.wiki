@@ -24,3 +24,5 @@ Thus if $-n\log z_n\to0$ even this quotient tends to 1. In the opposite regime, 
 **Next experiment.** At $z_n=e^{-t/n}$ the quotient lies in $[1,e^t]$. Does it have a limit at fixed $t>0$? Is that limit ever strictly above 1? Fixed-price subadditivity does not decide this moving-price question.
 
 For the square the remaining interval is $(2/3,(\sqrt{41}-3)/4)$. See [[Four products and a local ring]]. The crossing of two candidate lists alone cannot locate a transition in the full infimum.
+
+**Update.** [[The full depth of a minimal list]] proves a denominator obstruction for every power with the minimum surviving count.

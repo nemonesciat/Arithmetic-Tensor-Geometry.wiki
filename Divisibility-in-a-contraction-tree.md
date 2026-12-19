@@ -23,3 +23,5 @@ Consequently $a_{2k}=(4^k-1)/3$ and $L_p=1/3$. For $(x^2,p y^2)$ the limit is ze
 **Boundary of the claim.** At $p=2$ an off-diagonal symmetric pair can contribute twice the same monomial. Raw tensor entries and collected coefficients give different tests. A translation also destroys the doubling argument. No conclusion about the connectedness of a complex parameter locus follows here.
 
 **Next question.** For a regular map over $\mathbb Q_p$, is the finite positive value always rational? A first test is a map with several competing monomials in each output and cancellation on reduction. Compare [[Moving the return target]] for the separate translated problem.
+
+**Update.** [[An irrational divisibility limit]] gives a proposed transcendental example in three variables.

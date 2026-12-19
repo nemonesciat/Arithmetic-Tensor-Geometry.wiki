@@ -26,3 +26,5 @@ Compute the prefix through $j$ over $V/p^{j+1}$, minimizing counts in order. Enu
 For matrices the counts are Smith multiplicities by the flattening bound and uniqueness of power series. For $C_{-1}$ at 5 the series is just 2 although no rational finite list attains that cost. Termination and rational attainment are different questions.
 
 **Next tests.** Can the sequence have infinitely many nonzero counts for a rational tensor? Is there a useful lower bound on the valid price interval for $T^{\otimes n}$? Substituting $D^n$ here gives an exponentially shrinking guarantee. It cannot justify the polynomial price scales of [[When price and scale move together]].
+
+**Update.** [[Why the cheapest digits stop]] bounds the total count by the number of coordinates, settling the termination question subject to review.

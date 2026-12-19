@@ -30,3 +30,7 @@ These are working arguments awaiting independent review. The probability limits 
 ## Conventions
 
 Use $V=\mathbb Z_{(p)}$ for rational numbers integral at $p$, and $\mathbb Z_p$ for the completion. Tensor powers group corresponding slots. $R_z$ is the infimum over finite rational lists as in [[When the price has no minimum]]. A slot in a Smith list means a nonzero invariant factor, including units. A visibility fraction counts slots. A feedback experiment specifies which output is fed into which input.
+
+## First proof round
+
+A · [[The full depth of a minimal list]] · B · [[An irrational divisibility limit]] · C · [[Why the cheapest digits stop]]. Proposed arguments for independent review.

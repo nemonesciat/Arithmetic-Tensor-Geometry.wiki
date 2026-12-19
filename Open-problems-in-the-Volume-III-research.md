@@ -112,6 +112,6 @@ See [[Arithmetic tensor dynamics]] for all twelve articles. Three priority quest
 
 **J1. Moving prices.** *Unknown.* Does the price of the nth power of W<sub>p</sub> divided by $2^n$ converge at $z_n=e^{-t/n}$ for fixed positive $t$? [[When the price disappears from the rate]] gives bounds.
 
-**J2. Feedback.** *Unknown.* Must the normalized coefficient valuation have a rational limit for every regular integral quadratic map? [[Divisibility in a contraction tree]] proposes a finite test for positivity.
+**J2. Feedback.** *Unchecked negative answer.* [[An irrational divisibility limit]] proposes a transcendental example. The two-variable case remains open here. Original question — Must the normalized coefficient valuation have a rational limit for every regular integral quadratic map? [[Divisibility in a contraction tree]] proposes a finite test for positivity.
 
-**J3. Cheap digits.** *Unknown.* Can a rational integral tensor have an infinite sequence of nonzero optimal digit counts? See [[Reading the cheapest digits first]] for the proposed series theorem.
+**J3. Cheap digits.** *Unchecked negative answer.* [[Why the cheapest digits stop]] bounds the sum by the number of entries. Original question — Can a rational integral tensor have an infinite sequence of nonzero optimal digit counts? See [[Reading the cheapest digits first]] for the proposed series theorem.
