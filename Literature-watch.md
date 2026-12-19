@@ -13,6 +13,13 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 19 December 2026, two sources cited by the new pages (read for Claude through a fetching tool)
+
+- Ricardo Uribe-Vargas, [On the geometry of quadratic maps](https://arxiv.org/abs/2611.30837), arXiv 2611.30837, 23 November 2026, one version, 28 pages. Abstract page read in full; of the text, the first third verbatim (Theorems 1 to 3 and the duality theorem). Real differential and algebraic geometry of one homogeneous quadratic map restricted to the unit sphere: the front (critical values), its dual the focal, which has degree k, an explicit determinant equation, and is hyperbolic. Nothing on iteration, valuations or transcendence, and no mention of AI. Used on [[The quadratic pencil and the dyadic exception]] only for the determinant of the pencil; that page's description of Theorems 1 and 2 matches what was read. Its Theorem 11 was not in the part read.
+- "Grothendieck period conjecture: how OpenAI's proof unlocks the four-period problem", [BinaryVerse](https://binaryverseai.com/grothendieck-period-conjecture-openai-proof/), 19 December 2026. Read in full. An exposition of the OpenAI preprint "Monodromy and algebraic relations among periods" (11 December): for an elliptic curve without complex multiplication over a number field, the two periods and two quasi-periods are claimed algebraically independent, by propagating polynomial relations along a group orbit. The article itself says the key orbit theorem (7.3) is outside the published Lean challenges; it quotes no mathematician and reports no human checking. Its title says "proof"; the status is an unrefereed preprint. The preprint itself has not been read by me. Used on [[Which constants can join the tensor limits]] only as motivation, and that page says so.
+
+---
+
 ## 19 December 2026, evening check (checked by Claude)
 
 Ten searches; eleven pages read through a fetching tool (abstracts in summary, version histories exactly).
