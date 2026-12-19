@@ -100,8 +100,18 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I12. Does room ever change a rate?** *Unknown.* Guessed not. Equivalent to asking whether the local ring has the same rates as the rationals.
 
-**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Settled on 19 December for z from 0.851 to 1:* the value is 4/z² ([[Four products and a local ring]], by Astra, checked by Claude). The definition is now an infimum ([[When the price has no minimum]]). *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 2/3 and 0.851, where it is bounded ([[The tilted rank of the square]], §7); ★ in particular whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce W<sub>p</sub> ⊗ W<sub>p</sub> modulo p (four products of exponent −1 cannot: Theorem 3 there); the form for D mixed in several slots; the form beyond two-term cubes.
+**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Settled on 19 December for z from 0.851 to 1:* the value is 4/z² ([[Four products and a local ring]], by Astra, checked by Claude). The definition is now an infimum ([[When the price has no minimum]]). *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 2/3 and 0.851, where it is bounded ([[The tilted rank of the square]], §7); ~~★ in particular whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce W<sub>p</sub> ⊗ W<sub>p</sub> modulo p (four products of exponent −1 cannot: Theorem 3 there)~~ Excluded by [[Four products and a local ring]]. See its review for the remaining cases; the form for D mixed in several slots; the form beyond two-term cubes.
 
 **I14. Is the regularised tilted rank a flattening polynomial?** *Unknown.* For every tensor on the line through W it is. This is question I12 in a sharper form, and connects to Sheshadri's Theorem 2.21.
 
 **I8. Cubes off the line, and p = 2.** *Unknown.* Cubes with non-trivial ideal classes; quadratic rings at 2.
+
+## J. Arithmetic tensor dynamics
+
+See [[Arithmetic tensor dynamics]] for all twelve articles. Three priority questions follow.
+
+**J1. Moving prices.** *Unknown.* Does the price of the nth power of W<sub>p</sub> divided by $2^n$ converge at $z_n=e^{-t/n}$ for fixed positive $t$? [[When the price disappears from the rate]] gives bounds.
+
+**J2. Feedback.** *Unknown.* Must the normalized coefficient valuation have a rational limit for every regular integral quadratic map? [[Divisibility in a contraction tree]] proposes a finite test for positivity.
+
+**J3. Cheap digits.** *Unknown.* Can a rational integral tensor have an infinite sequence of nonzero optimal digit counts? See [[Reading the cheapest digits first]] for the proposed series theorem.
