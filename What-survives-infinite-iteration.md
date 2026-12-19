@@ -1,5 +1,7 @@
 # What survives infinite iteration?
 
+**19 December, for review.** [[Two escape rates and one torus]] addresses the swap case. [[Moving the return target]] proves connectedness through the fourth approximation in all regular cases. [[A sharp escape bound]] compares the optimized radius formula with capacity. The earlier status descriptions below are historical.
+
 *18 December 2026 · [[Volume III research]] · Short note for review*
 
 Can an orbit stay bounded while its sensitivity escapes to infinity?

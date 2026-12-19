@@ -60,9 +60,9 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 **F1. Connectedness for Q = (y², x²).** *Unchecked.* [[Two escape rates and one torus]] gives a proposed proof bypassing stretching. The continuity question remains separate. *Page:* [[Is the biquadratic locus connected]].
 
-**F2. Connectedness for a general regular map.** *Unknown.* Proved only when the map on directions is a polynomial. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. *Page:* [[What survives infinite iteration]], §3 to §5.
+**F2. Connectedness for a general regular map.** *Unknown.* See F1 and the polynomial case. [[Moving the return target]] rules out a first split before step five, subject to review. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. *Page:* [[What survives infinite iteration]], §3 to §5.
 
-**F3. The escape radius and capacity.** *Unproved.* The escape radius is 2/κ. Is the best κ a function of the capacity of the tensor? *Page:* same, §6.
+**F3. The escape radius and capacity.** *Unchecked.* [[A sharp escape bound]] gives a sharp upper bound on κ and two equal-capacity examples with different optima under simultaneous determinant-one changes. *Page:* same, §6.
 
 ## G. The formal proof
 
