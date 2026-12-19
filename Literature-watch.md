@@ -35,7 +35,7 @@ Ten searches; eleven pages read through a fetching tool (abstracts in summary, v
 
 **Nothing found.** No paper on tensor rank over the p-adic integers or a discrete valuation ring. No new paper on the biquadratic connectedness locus. No paper from November or December on the parameter derivative at the boundary of the Mandelbrot set. No refereed publication of any of the manuscripts, and no third-party check of the adelic comparison theorem itself.
 
-**Follow-up this check suggests.** Read Yang's Lemmas 3 and 4 (rank of x^h times an identity; block-diagonal matrices) against Lemma 1 of [[Tensors of order three: first steps]], and run the search algorithm's idea on W_p ⊗ W_p over F[x]/(x^H) to see whether 7, 6, 4 appears there too.
+**Follow-up this check suggests.** Read Yang's Lemmas 3 and 4 (rank of x^h times an identity; block-diagonal matrices) against Lemma 1 of [[Tensors of order three first steps]], and run the search algorithm's idea on W_p ⊗ W_p over F[x]/(x^H) to see whether 7, 6, 4 appears there too.
 
 ---
 
