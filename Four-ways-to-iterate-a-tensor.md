@@ -71,3 +71,5 @@ In rough order of how well the tools already here fit.
 4. **Way 4 for 2 × 2 × 2 tensors.** The simplest contraction of copies of a cube back to a cube is a polynomial map of an 8-dimensional space, equivariant under the changes of basis of Volume II. Its fixed points and their basins have not been computed here.
 
 **See also, 19 December.** Astra's [[Five ways to iterate a tensor]] adds two operations missing here, raising precision and contracting a network, and proves a convergence theorem for the first. A merged table is proposed in the review at the foot of [[Arithmetic tensor dynamics]].
+
+**Update to case 4.** [[Arithmetic Renormalization]] gives two exact block transformations. See [[What survives Gaussian elimination]] and [[A tree model with transcendental arithmetic growth]].

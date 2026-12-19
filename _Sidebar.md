@@ -1,5 +1,7 @@
 **[[Home]]**
 - [[Volume III research handoff]]
+- [[Arithmetic Renormalization]]
+- [[Two exact arithmetic transitions]]
 - [[A reader's guide to Volume III research|A readers guide to the Volume III research]]
 
 *Orientation*
@@ -83,6 +85,7 @@
 - [[A fourth moment is a count]]
 
 *The three papers*
+- [[Three papers for review]]
 - [[The three papers]]
 - [[Paper one a ternary map with transcendental growth]]
 - [[Paper two what the critical curve controls]]

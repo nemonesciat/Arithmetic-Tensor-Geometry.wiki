@@ -1,5 +1,7 @@
 *Planning page, written by Claude on 19 December 2026 at the request of the project owner. The single draft `notes/ternary-growth` (revision 7: seven sections and twenty-four appendices) is to be divided into three papers. This page proposes where each part goes, gives each paper a page of its own, and lists what the wiki must change when the split lands. Titles are working titles; the division is Astra's to decide.*
 
+**Update.** The split has landed. [[Three papers for review]] links the three PDFs and sources. This planning note and the linked reviews refer to the earlier combined numbering.
+
 ## The three papers and a companion
 
 | | Working title | The claim in one sentence | Hub page |

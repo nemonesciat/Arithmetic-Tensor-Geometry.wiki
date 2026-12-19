@@ -24,3 +24,5 @@ For example take the three-slot tensor $e_{111}+p^m e_{222}+p^{m+1}e_{133}$. Fla
 If $a_0=0$, first factor out the common power of $p$ and record its cost separately. If there is no positive exponent there is no such transition.
 
 **Open in this programme.** Can incompatible optimal lists at different powers produce a critical exponent other than the reciprocal of an integer? Specify a common normalization first. In particular one cannot replace the residue rank of a power by the power of the residue rank without proof. See [[Reading the cheapest digits first]].
+
+[[Two exact arithmetic transitions]] computes a moving-precision limit for two Gaussian graph hierarchies. Its observable is the truncated Smith profile. The optimized tensor price of Paper III remains a distinct question.

@@ -247,3 +247,7 @@ for p in rows: print("two-prime example, p=%d, coordinate minima for n=1..5:"%p,
 ## Three research papers
 
 [[Three papers for review]] links the standalone manuscripts, their main claims and open questions.
+
+## Exact changes of scale
+
+[[Arithmetic Renormalization]] asks which tensor data an exterior experiment can recover. It includes Gaussian elimination, modular solution counts, [[Two exact arithmetic transitions]] and an exact tree interpretation of Paper I.

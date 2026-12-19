@@ -1,0 +1,40 @@
+*Research programme · proposed results for review · [[Arithmetic tensor dynamics]] · [[What I would pursue]]*
+
+> **Can the geometry of a tensor determine which of its properties survive repeated changes of scale, and which corrections must be introduced to preserve its invariants?**
+
+Start by specifying what someone outside a block can measure. In a Gaussian field the boundary experiment fixes the values on the outside and integrates the inside. In an arithmetic experiment the outside may ask how many internal solutions exist modulo a prime power. The same local quadratic form admits both experiments. They require different information.
+
+## First results
+
+| Question | Answer in the models below |
+|---|---|
+| What survives real Gaussian elimination? | A boundary quadratic form together with a scalar normalization reproduces every subsequent Gaussian gluing. |
+| Does that pair preserve divisibility data? | No. At depth five two networks with identical real boundary kernels have grounded ranks 1,296 and 0 modulo 2. The proof holds at every depth from two onward. |
+| What extra information is sufficient and necessary? | At fixed modulus, a table of boundary values, currents and multiplicities is a complete invariant for all two-terminal modular gluing tests. |
+| How much of the table changes with scale? | For a linear field the support is a subgroup and all nonempty fibres have the same size. For repeated substitution of one fixed motif the support eventually cycles. The normalized logarithm of the multiplicity has a rational limit. |
+| Can a tensor network have a transcendental arithmetic growth rate? | Yes for the common divisibility of counts resolved by root spin and leaf occupation in a three-state tree model. This is a consequence of Paper I. |
+
+## Read in order
+
+1. [[What survives Gaussian elimination]] derives the exact transformation and the correction required to preserve an unnormalized partition function.
+2. [[Two Gaussian hierarchies with different arithmetic]] proves separation from depth two onward.
+3. [[Which boundary data survive every gluing]] proves completeness of a modular boundary table and derives its compressed form.
+4. [[Rational growth at fixed precision]] proves a finite-state result and asks what happens as precision grows.
+5. [[Two exact arithmetic transitions]] determines the complete moving-precision profiles and their fluctuation scales.
+6. [[A tree model with transcendental arithmetic growth]] identifies a concrete spin model underlying the ternary example.
+
+## What is the correspondence with physics?
+
+The first example is exact integration of a finite Euclidean lattice field with quadratic action. The second model sums internal spin indices exactly. Both are real-space coarse-graining operations. At a fixed prime power the arithmetic version uses the same graph and local integer operator, replacing Gaussian integration by counting solutions to the field equations. Elimination and gluing are common to both constructions.
+
+A finite real Gaussian partition function does not acquire extra observable quantum numbers from our choice of integral lattice. We choose that lattice as additional structure. No continuum limit, ultraviolet cancellation theorem, gauge anomaly or prediction about elementary particles follows from these results. We use the word correction for data needed to preserve a specified measurement. Calling every such correction a physical counterterm would be misleading.
+
+## Next investigation
+
+**Which geometric changes preserve even the moving-precision profile?** [[Two exact arithmetic transitions]] gives the first pair with different profiles. A complementary geometric question asks when an integral change of variables splits off the eliminated modes without denominators. Both connect to [[Finite records and rational remaining growth]].
+
+## Sources and status
+
+For graph elimination see [Dörfler and Bullo](https://arxiv.org/abs/1102.2950), for coarse lattice operators [Best](https://arxiv.org/abs/hep-lat/0011092), for generalized Laplacians over rings [Jekel et al.](https://arxiv.org/abs/1604.07075), and for hierarchical spin models [De Simoi and Marmi](https://arxiv.org/abs/0708.0616). These establish substantial prior machinery. The specific examples, completeness argument and growth claims here are working proofs. No priority claim is made.
+
+[Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization) · [Lean identities](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Renormalization.lean) · [[Review queue]]

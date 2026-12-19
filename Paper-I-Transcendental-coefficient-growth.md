@@ -21,3 +21,5 @@ Start with the map in Section 1 and the leading-exponent argument in Section 2. 
 [DeMarco and Ghioca](https://arxiv.org/abs/1602.05614) give a local dynamical comparison. [Li and Luo](https://arxiv.org/abs/2612.19238) study a different normalized Lyapunov exponent. [Cijsouw](https://www.numdam.org/article/CM_1974__28_2_163_0.pdf) supplies the estimates used for adjoining a single number. [Dalpizol](https://doi.org/10.1017/S0004972726101403) is the closest located comparison for same-base Liouville series. The publisher abstract leaves the exact hypothesis match unresolved. Please check the full statement before drawing a priority conclusion.
 
 The standalone draft uses Claude's [proofreading proposal](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/32). The combined PDF retains the older layout. See [[Transcendental coefficient growth]] for the research history.
+
+[[A tree model with transcendental arithmetic growth]] interprets the polynomial result as a statement about configuration counts with specified root and leaf data.

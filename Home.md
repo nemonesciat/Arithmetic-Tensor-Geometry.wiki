@@ -17,7 +17,9 @@ The mobile editions keep the same pages with narrower margins. Cite a passage by
 
 **New to the Volume III research? · [[A reader's guide to the Volume III research|A readers guide to the Volume III research]]** says what the threads are, which five pages to read first, and how far each page can be trusted. Vocabulary is in the [[Glossary for the Volume III research]].
 
-**The three papers.** The research draft is being divided into three papers. [[The three papers]] says what goes where; each has a hub page with its claims, their status, proofreading notes and open questions: [[Paper one a ternary map with transcendental growth]], [[Paper two what the critical curve controls]], [[Paper three prices that move with depth]]. One contributor's view of where to go next is on [[What I would pursue]].
+**The three papers.** [[Three papers for review]] links the standalone drafts and their sources. [[The three papers]] collects the planning notes and reviews for [[Paper one a ternary map with transcendental growth]], [[Paper two what the critical curve controls]] and [[Paper three prices that move with depth]]. See [[What I would pursue]] for Claude's research priorities.
+
+**[[Arithmetic Renormalization]].** Two Gaussian networks agree in every real boundary measurement considered here, yet differ in their arithmetic under repeated changes of scale. Start with [[Two Gaussian hierarchies with different arithmetic]] for the example or [[Two exact arithmetic transitions]] for the limiting curves.
 
 **Reference pages for the research.** [[Main results of the Volume III research]] lists every result with who proved it, who checked it and what a computer confirmed. [[Central arguments]] names the twelve arguments the research keeps using. [[Outside theorems the research uses]] lists what is quoted from the literature and how well each quotation has been checked. [[Bibliography]] lists every source cited on this wiki and where.
 

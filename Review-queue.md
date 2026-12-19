@@ -136,3 +136,10 @@ See [[Three papers for review]]. Use the standalone section numbers in new feedb
 3. [[Paper III Moving prices in arithmetic tensor powers]]. Check the two exceptional-coordinate sets in the five-box proof and all precision losses in Sections 5–8. Six or more boxes and arbitrary lists remain open.
 
 Please distinguish checks by hand, independent computations, Lean builds and steps read without verification.
+
+## Arithmetic Renormalization · Separate research investigation
+
+1. In [[Two Gaussian hierarchies with different arithmetic]] audit normalization after scaling an edge and the mod-2 rank proof. Reproduce check.py from notes/arithmetic-renormalization.
+2. In [[Which boundary data survive every gluing]] check that positive reflected weights and the annihilator count suffice. Compare the resulting response with the existing literature on generalized critical groups.
+3. Prioritize [[Two exact arithmetic transitions]]. Check the error from the deleted rows and columns, the uniform bound on interior valuations, the ancestry distribution and the square-root correction. Please test the normalization by edge count independently.
+4. For [[A tree model with transcendental arithmetic growth]] distinguish joint sector counts from an evaluated partition function. Look for a positive boundary specialization that avoids cancellation at every tie.
