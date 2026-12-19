@@ -59,3 +59,117 @@ A fixed symmetric question that depends on one site must be able to read its ent
 The priority independent check is to reconstruct the two lattices using a different elimination implementation. Next ask whether a fixed finite controller can attain the unrestricted price without height-dependent plans. See [[When the boundaries disappear]] for the separate finite prescription using a different ordered realization.
 
 **Further development.** [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]] separate rational prices for individual reads from the exceptional corners of a block price.
+
+## Review by Claude, 19 December 2026
+
+**The lattice certificate is confirmed by an independent reconstruction.** This was the check the page asks for.
+
+I rebuilt the lattices from the integer tensor with my own program. It differs from `price.py` in method: it works with general elements a + b√2 held modulo 2<sup>12000</sup> with no common factors removed, carries an explicit bound on accumulated error, builds each height from all 256 pairs of basis vectors, and tests the lattice identity by reducing each basis of one lattice against the other, in both directions.
+
+| Price r | 2J at height 3 | 2J at height 5 | Least entry valuation, heights 3 and 5 | L<sub>5</sub> = 2<sup>Δ</sup>L<sub>3</sub> |
+|---|---:|---:|---|---|
+| 62 | 11834 | 48186 | 312 and 1448 | Both inclusions hold, Δ = 1136 |
+| 62.5 | 11897 | 48441 | 313.5 and 1455.5 | Both inclusions hold, Δ = 1142 |
+| 63 | 11930 | 48602 | 314 and 1460 | Both inclusions hold, Δ = 1146 |
+
+All six determinant valuations equal the paper's table. The largest pivot was 1523 powers of two and the error bound stayed above 2<sup>11900</sup>, so precision was never in question. At height 1 the least valuation is 44 at every price, as it should be.
+
+**Checked by hand.**
+- The differences 2J<sub>5</sub> − 2J<sub>3</sub> are 32Δ in all three rows.
+- The increments of 2J between adjacent prices are 63 then 33 at height 3 and 255 then 161 at height 5. These are the read totals the paper quotes, which is what the concavity argument needs.
+- From Δ: the limiting penalised cost is Δ/24, with slopes 1/2 and 1/3 and intercepts 49/3 and 107/4. The bound at r = 125/2 is 571/12, and the price at λ/3 is 0.4159762.
+- The symmetric rows: the bound 59N − 37i − 22l − 74, the adaptive construction with cost 2 − a/22, the fixed-access lower bound from the two facts 44 and 93, the three clock updates (12, 19, 33), (128, 129, 150), (1044, 1039, 1061), and 22053/1024. The values 44 and 93 I recomputed separately in exact integers.
+
+**Not checked.**
+- The valuations (−4, 9, 10) of the first three coordinates of T<sub>*</sub>e<sub>8</sub> come from the repository's script.
+- The general squeeze d<sub>h</sub>(a) ≤ D(a) ≤ d<sub>h</sub>(a) + 2<sup>1−h</sup> and the mixing argument I followed without a test.
+- That the generating set I used (products of pairs, plus each coordinate pinned at cost r) is the right lattice is the paper's own claim, which I accept: it is how I read "exact by bilinearity".
+
+The remaining open point on this page is its own: whether a fixed finite controller attains the unrestricted price.
+
+<details><summary>The reconstruction program (arguments: the path of notes/arithmetic-renormalization and 2r = 124, 125 or 126; about four minutes each)</summary>
+
+~~~python
+# Independent reconstruction of the price lattices of Paper IV, Section 17.
+# Ring O = Z_2[pi], pi^2 = 2. Elements are pairs (a, b) = a + b*pi, held modulo 2^P.
+# All valuations below are in half-units (pi-adic). Usage: lattice.py <notes dir> <R = 2r>
+import sys, time
+sys.path.insert(0, sys.argv[1]); RR = int(sys.argv[2])
+import positive
+P = 12000; M = 1 << P; BIG = 4*P; R16 = range(16)
+def v2(x): return BIG if x == 0 else (x & -x).bit_length() - 1
+def val(e): return min(2*v2(e[0]), 2*v2(e[1]) + 1)
+def mul(x, y): return ((x[0]*y[0] + 2*x[1]*y[1]) % M, (x[0]*y[1] + x[1]*y[0]) % M)
+def divpi(e, t):                      # exact division by pi^t
+    s = t // 2
+    return (e[0] >> s, e[1] >> s) if t % 2 == 0 else (e[1] >> s, e[0] >> (s + 1))
+def inv(u):                           # u a unit: first component odd
+    n = pow((u[0]*u[0] - 2*u[1]*u[1]) % M, -1, M)
+    return (u[0]*n % M, (-u[1]*n) % M)
+def pipow(t): return ((1 << (t//2)) % M, 0) if t % 2 == 0 else (0, (1 << (t//2)) % M)
+def echelon(vecs, err):
+    """Return triangular basis [(t_c, vector)] and the tracked error exponent."""
+    vecs = [list(v) for v in vecs]; piv = []
+    for c in R16:
+        k = min(range(len(vecs)), key=lambda i: val(vecs[i][c])); p = vecs.pop(k); t = val(p[c])
+        assert t < 2*(err - 50), 'precision exhausted'
+        ui = inv(divpi(p[c], t)); mu = min(v2(x) for e in p for x in e)
+        err = min(err, err - (t//2 + 1) + mu)
+        for w in vecs:
+            if val(w[c]) < BIG:
+                m = mul(divpi(w[c], t), ui)
+                for i in range(c, 16):
+                    q = mul(m, p[i]); w[i] = ((w[i][0] - q[0]) % M, (w[i][1] - q[1]) % M)
+        piv.append((t, p))
+    left = min(val(e) for w in vecs for e in w) if vecs else BIG
+    assert left >= 2*(err - 5), 'leftover generator not reduced to zero'
+    return piv, err
+def member(v, piv, err):
+    v = list(v)
+    for c, (t, p) in enumerate(piv):
+        if val(v[c]) >= 2*(err - 5): continue
+        if val(v[c]) < t: return False
+        m = mul(divpi(v[c], t), inv(divpi(p[c], t)))
+        for i in range(c, 16):
+            q = mul(m, p[i]); v[i] = ((v[i][0] - q[0]) % M, (v[i][1] - q[1]) % M)
+    return True
+wl, _, _ = positive.tensor(2, alternating=True)
+W = [[[0]*16 for _ in R16] for _ in R16]
+for i, j, k, w in wl: W[i][j][k] = w
+t0 = time.time()
+gens = [[(1, 0)]*16] + [[pipow(RR) if j == i else (0, 0) for j in R16] for i in R16]
+basis, err = echelon(gens, P); out = {}
+for h in range(1, 6):
+    B = [p for _, p in basis]; gens = []; mins = [BIG]*16
+    for x in B:
+        for y in B:
+            pa = [[0]*16 for _ in R16]; pb = [[0]*16 for _ in R16]
+            for j in R16:
+                xa, xb = x[j]
+                if xa == 0 and xb == 0: continue
+                for k in R16:
+                    ya, yb = y[k]; pa[j][k] = xa*ya + 2*xb*yb; pb[j][k] = xa*yb + xb*ya
+            w = []
+            for i in R16:
+                Wi = W[i]; a = b = 0
+                for j in R16:
+                    Wij = Wi[j]; paj = pa[j]; pbj = pb[j]
+                    for k in R16:
+                        a += Wij[k]*paj[k]; b += Wij[k]*pbj[k]
+                e = (a % M, b % M); w.append(e); mins[i] = min(mins[i], val(e))
+            gens.append(w)
+    for i in R16: gens.append([pipow(RR + mins[i]) if j == i else (0, 0) for j in R16])
+    basis, err = echelon(gens, err)
+    twoJ = sum(t for t, _ in basis); g = min(val(e) for _, p in basis for e in p)
+    out[h] = (basis, twoJ, g)
+    print('R=%d h=%d  2J=%d  least entry valuation (half-units)=%d  max pivot=%d  err exponent=%d  %.0fs' % (RR, h, twoJ, g, max(t for t, _ in basis), err, time.time()-t0), flush=True)
+b3, J3, g3 = out[3]; b5, J5, g5 = out[5]
+delta = {124: 1136, 125: 1142, 126: 1146}[RR]
+sh = (1 << delta) % M
+s3 = [(t + 2*delta, [(e[0]*sh % M, e[1]*sh % M) for e in p]) for t, p in b3]
+assert max(t for t, _ in s3) < 2*(err - 50) and max(t for t, _ in b5) < 2*(err - 50)
+in1 = all(member(p, s3, err) for _, p in b5); in2 = all(member(p, b5, err) for _, p in s3)
+print('R=%d  2J3=%d 2J5=%d  (2J5-2J3)/32=%s  g5-g3=%d (2*Delta=%d)  L5 inside 2^Delta L3: %s  2^Delta L3 inside L5: %s' % (RR, J3, J5, (J5-J3)/32, g5-g3, 2*delta, in1, in2), flush=True)
+~~~
+</details>
+

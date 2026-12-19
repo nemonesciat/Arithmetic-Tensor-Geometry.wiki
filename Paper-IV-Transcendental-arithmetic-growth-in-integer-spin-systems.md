@@ -59,7 +59,7 @@ The abstract and opening guide now include the three-spin construction and the l
 
 **Followed, not tested.** Theorems B, C, D, F, G, H and Propositions 1 to 4.
 
-**Not verified.** The three-spin, eight-child tensor of Section 4 has no computed instance. The lifting analysis of Sections 16 and 18 and the lattice certificate behind the unrestricted price in Theorem I were reproduced with the repository's scripts only. Primes 3 and 5 likewise.
+**Not verified.** The three-spin, eight-child tensor of Section 4 has no computed instance. The lifting analysis of Sections 16 and 18 were reproduced with the repository's scripts only. The lattice certificate behind the unrestricted price in Theorem I was at first in the same position; it has since been confirmed by an independent reconstruction, reported on [[The price of one bit]]. Primes 3 and 5 likewise.
 
 **Lean.** `Visibility`, `Observation`, `Questions`, `Pooling` and `QueryCost` build on the standard axioms.
 
