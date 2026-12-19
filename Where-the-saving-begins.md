@@ -30,3 +30,5 @@ $$
 Taking $m=\max(1,\lceil t\rceil)$ gives a uniform quadratic bound. The next question is whether the two transition thresholds agree. Even if they do, the existence and regularity of a limiting curve beyond the threshold require separate arguments.
 
 See also [[A transition in the moving price]].
+
+Revision 7 improves the lower bound for both thresholds in [[A larger interval at moving prices]]. The exact location and equality of the thresholds remain open.

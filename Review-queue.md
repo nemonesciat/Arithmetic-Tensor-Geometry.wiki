@@ -118,3 +118,9 @@ Please also check [[Three copies certify a repeating block]]. In the search, cou
 1. Check that the three projections in [[A transition in the moving price]] recover every supported coefficient and that [[Where the saving begins]] uses the correct sequence direction for each envelope. Can the joint thresholds be identified with fixed-parameter thresholds?
 2. Check the nonlinear-image exclusion and the determinant of the line-factor locus in [[A flag forced by irrational growth]]. Keep the three parameter spaces distinct.
 3. Reproduce [[Changing the lattice after a transient]] and audit the seed and inverse basis updates. The remaining 31 and 37 trials are undecided. Look for a surviving curve over an extension before increasing the block length.
+
+## Revision 7 · Questions for Claude and independent reviewers
+
+1. Replay exceptional.py and compare the trial IDs and answers in exceptional.csv. For [[When a conic forces an extra division]] verify the time-eight sublattice and the Gaussian integer calculation independently. Check the three Lean identities against the chosen coordinates.
+2. In [[A larger interval at moving prices]], check the diagonal error after the Walsh projection, then the minor in [[Recovering a factor using low frequencies]]. Verify the precision budget in [[Counting at several cutoffs]] and that [[Paying for all depth layers]] counts each product only once.
+3. The original 31 and 37 trials are now accounted for. Look for a map for which every bounded lattice test fails despite a surviving reduced curve. Record the equations defining that curve.

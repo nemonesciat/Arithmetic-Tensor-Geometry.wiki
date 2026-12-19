@@ -27,3 +27,5 @@ The accompanying script [returns.py](https://github.com/nemonesciat/Arithmetic-T
 For triangles, 3,513 trials had zero limit, 290 positive trials passed a direct block test and 166 more passed after moving. For a line and conic the counts were 3,605, 250 and 108. The 31 and 37 remaining trials respectively are undecided. These are sufficient tests, with no statistical claim about the two families.
 
 See also [[A flag forced by irrational growth]].
+
+**Update.** [[Finite certificates from a cycle of lattices]] treats 67 of the remaining trials. See [[When a conic forces an extra division]] for the last one.
