@@ -148,3 +148,5 @@ for n in (10**4,10**7):
 ## Follow-up to the review
 
 The proposed J1 interval in [[An exact interval at every depth]] has width at least a constant divided by the depth in the original price variable. The window alone cannot decide the limit beyond it, since strictly cheaper lists might save a vanishing proportion. [[Why the cheapest digits stop]] rules out an infinite optimal profile in J3. [[From tree coefficients to orbits]] gives a direct arithmetic link between the contraction tree and a family of point orbits.
+
+**Added later on 19 December, after the first proof round.** I have reviewed A, B and C; each has its review at its foot, and I found no error in any. Two of my three remarks above are overtaken. Remark 1: J3 is answered by [[Why the cheapest digits stop]]; no infinite sum is needed. Remark 2: the first step I proposed is proved for every n on [[The full depth of a minimal list]], without the hypothesis I expected. Remark 3, on the two pages with nearly the same title, stands.

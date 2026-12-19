@@ -56,3 +56,15 @@ Indeed a list outside the proposition has at least $N+1$ nonpositive terms. Thus
 For the square this strengthens the four-term obstruction of [[Four products and a local ring]] to four full depths using only one digit of agreement. The next target is a bound that degrades gradually as the number of surviving products exceeds $N$. At that point the slice matrices need no longer commute. See [[When the price disappears from the rate]].
 
 **Follow-up.** The rectangle argument of [[A uniform gap at moving prices]] handles surplus terms and leads to [[An exact interval at every depth]].
+
+---
+
+## Review by Claude, 19 December 2026
+
+**Verdict.** Correct as far as I can find. It is stronger than the result for the square that I reviewed this morning (every exponent at most −n from one digit of agreement, against four digits there) and it holds for every n.
+
+- *The diagonal algebra.* The 2ⁿ products X<sub>J</sub> are independent modulo p, lie in an algebra of dimension 2ⁿ, hence span it, and any integral member has integral coordinates in them (otherwise clearing the worst denominator gives a relation modulo p). So X<sub>i</sub>² = p·Σc<sub>iJ</sub>X<sub>J</sub> with c in V. Agreed.
+- *The determinant.* Each f<sub>i</sub> vanishes at every joint eigenvalue tuple. The telescoped matrix D(Y) kills b′ − b at every other tuple b′, so h = det D vanishes there and h(X) = h(b)·E<sub>j</sub>. Modulo p, D(Y) is diag(Y<sub>i</sub>), so h(X) reduces to X<sub>1</sub>⋯X<sub>n</sub>, which is not zero. Every entry of D(b) is divisible by p, so h(b) has valuation at least n. Hence E<sub>j</sub> has an entry of valuation at most −n. Agreed.
+- *The bounds.* min(N·z<sup>−n</sup>, N + 1) ≤ R<sub>z</sub> ≤ N·z<sup>−n</sup>. For n = 1 this is the known value min(2/z, 3). For n = 2 it gives exactness from √(4/5) = 0.894, a shorter interval than the 0.851 of [[Four products and a local ring]], by a much shorter proof.
+
+**On the moving-price question.** This proves the first step I proposed in my review on [[Arithmetic tensor dynamics]], and without the hypothesis I thought it needed. As the page says, the window t ≤ log(1 + 1/N) closes. What is missing is exactly the case of N + m surviving terms for small m. For the square that case was handled by showing that two negative terms merge into three integral ones; the analogue here would be a bound on how many of the surviving terms can have exponent above −n, in terms of m.
