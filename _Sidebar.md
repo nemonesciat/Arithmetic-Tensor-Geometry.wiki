@@ -44,6 +44,7 @@
 - [[Open problems in the Volume III research]]
 - [[Sources wanted]]
 - [[Is the biquadratic locus connected]]
+- [[Searching for a disconnected approximation]]
 - [[Literature watch]]
 
 *Working notes*

@@ -60,7 +60,7 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 **F1. Connectedness for Q = (y², x²).** *Unproved.* Reduced to continuity of stretching on the escape locus; proved where the filled Julia set has zero area; four cases remain. *Page:* [[Is the biquadratic locus connected]].
 
-**F2. Connectedness for a general regular map.** *Unknown.* Proved only when the map on directions is a polynomial. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. *Page:* [[What survives infinite iteration]], §3 to §5.
+**F2. Connectedness for a general regular map.** *Unknown.* Proved only when the map on directions is a polynomial. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. None found for n ≤ 6 on two open maps; the method and what to try next are on [[Searching for a disconnected approximation]]. *Page:* [[What survives infinite iteration]], §3 to §5.
 
 **F3. The escape radius and capacity.** *Unproved.* The escape radius is 2/κ. Is the best κ a function of the capacity of the tensor? *Page:* same, §6.
 

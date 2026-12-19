@@ -22,7 +22,7 @@ which the literature calls the connectedness locus of the biquadratic family.
 
 **Question.** Is 𝒞 connected?
 
-Equivalent forms, from the parent page: 𝒞 is connected exactly when every finite approximation K<sub>n</sub> is connected (Proposition 3 there). A single disconnected K<sub>n</sub> would be a counterexample.
+Equivalent forms, from the parent page: 𝒞 is connected exactly when every finite approximation K<sub>n</sub> is connected (Proposition 3 there). A single disconnected K<sub>n</sub> would be a counterexample. [[Searching for a disconnected approximation]] looks for one and finds K<sub>n</sub> connected for n ≤ 6, numerically.
 
 ## 2. What the sources say
 
