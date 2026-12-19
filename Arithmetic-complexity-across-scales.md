@@ -1,12 +1,12 @@
-# Arithmetic complexity across scales
-
 *Lead 1 of 12 · [[Arithmetic tensor dynamics]] · Research note, 19 December 2026*
 
 Start with the eight occupied squares of [[One carpet two prices]]. Give them all weight 1, then reverse the sign of one corner.
+
 $$
 A=\begin{pmatrix}1&1&1\\1&0&1\\1&1&1\end{pmatrix},
 \qquad B=\begin{pmatrix}-1&1&1\\1&0&1\\1&1&1\end{pmatrix}.
 $$
+
 Their absolute values agree at every depth. At depth $n$ both have $8^n$ occupied cells in a grid of side $3^n$. Yet $A$ has equal first and last rows and a unit minor of order two. The same minor survives in $B$, whose determinant is 2. Their Smith forms are $(1,1,0)$ and $(1,1,2)$.
 
 ## One sign, three observations

@@ -1,5 +1,3 @@
-# Divisibility in a contraction tree
-
 *Lead 10 of 12 · [[Arithmetic tensor dynamics]] · Research note, 19 December 2026*
 
 Let $B$ be an integral bilinear map on $V^m$, $V=\mathbb Z_{(p)}$, and $Q(x)=B(x,x)$. Use composition without translation. The fully expanded binary tree for $Q^{\circ n}$ uses $2^n-1$ vertices, since each new root joins two copies of the preceding tree. At equal leaf inputs many monomials can coincide. Measure coefficients **after** collecting them.
@@ -15,9 +13,11 @@ Indeed $a_{n+1}\ge 2a_n+a_1$ by substitution, so the normalized values increase 
 ## A regular example with a singular reduction
 
 Take $Q(x,y)=(p y^2,x^2)$. Over the rationals it has no nonzero common zero. Its reduction is nonzero but its second iterate vanishes modulo $p$. Over $V$,
+
 $$
 Q^{\circ2}(x,y)=(p x^4,p^2 y^4).
 $$
+
 Consequently $a_{2k}=(4^k-1)/3$ and $L_p=1/3$. For $(x^2,p y^2)$ the limit is zero. The two coefficient arrays differ by an input swap. They have the same independent-slot invariants, yet feeding the output back into the input distinguishes them. Integral simultaneous conjugation with integral inverse preserves every $a_n$ by substitution in both directions.
 
 **Boundary of the claim.** At $p=2$ an off-diagonal symmetric pair can contribute twice the same monomial. Raw tensor entries and collected coefficients give different tests. A translation also destroys the doubling argument. No conclusion about the connectedness of a complex parameter locus follows here.

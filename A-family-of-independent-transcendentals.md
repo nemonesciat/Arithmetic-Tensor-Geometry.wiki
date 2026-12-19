@@ -1,5 +1,3 @@
-# A family of independent transcendentals
-
 *Investigation B · Proposed theorem for review · [[An irrational divisibility limit]]*
 
 How many different numbers does the ternary example produce? Replace 30 by any integer $B\ge30$. There is an exact test for algebraic relations within this family.
@@ -9,21 +7,27 @@ How many different numbers does the ternary example produce? Replace 30 by any i
 ## 1. From coefficients to digits
 
 Fix a prime $p$, put $s=(1,3,B)$ and take the cyclic integral map
+
 $$
 Q_i=X_i(p^{s_i}X_i+p^{s_{i-1}-1}X_{i-1}).
 $$
+
 Let $a_n$ be the least valuation among coefficients of its $n$th iterate. Write $L_B=\lim a_n/2^n$. The regularity and independence arguments of [[An irrational divisibility limit]] work unchanged. The shifted coordinate valuations start at $w=s$ and update by
+
 $$
 w'_i=w_i+\min(w_i,w_{i-1}-1).
 $$
+
 The differences from the minimum start at $(0,2,B-1)$, then $(0,1,B)$, $(0,0,B)$ and $(1,0,B)$. Rotate this last state to $(0,B,1)$. The minimum doubles at every step except the last of these three, when it falls one short of doubling.
 
 Define $C(B)$ by starting at $c=1$ and performing $c\gets c+\min(c,j)$ for $j=B-1,B-2,\ldots,0$. The next phase starts after $B+1$ steps at $(0,C(B),1)$ up to rotation, with one shortfall at the last step. Hence
+
 $$
 B_0=B,\quad B_{k+1}=C(B_k),\qquad
 n_0=3,\quad n_{k+1}=n_k+B_k+1,\qquad
 L_B=1-\sum_{k\ge0}2^{-n_k}.
 $$
+
 The bounded shift between $a_n$ and the minimum of $w$ disappears after normalization. This is a digit formula for the complement $1-L_B$.
 
 | Start | Next two phase lengths before the extra switch step | First four positions of ones in the complement |
@@ -37,10 +41,13 @@ The second position recovers $B$ by subtracting four. The constants are distinct
 ## 2. Separation of neighbouring sequences
 
 Put $r=\min\{j\ge0:2^j\ge B-j-1\}$. The first $r$ updates double $c$. Afterwards the descending argument of the minimum is always chosen. Therefore
+
 $$
 C(B)=2^r+\frac{(B-r)(B-r-1)}2.
 $$
+
 We need the quantitative bound
+
 $$
 \frac{C(D)}{C(B)}-1\ \ge\ \frac32\left(\frac{D}{B}-1\right)
 \qquad(D>B\ge30).
@@ -53,9 +60,11 @@ It follows that $C$ is strictly increasing and the ratio $C^k(D)/C^k(B)$ tends t
 ## 3. When two constants are related
 
 If $D=C(B)$, dropping the first digit and shifting the tail gives
+
 $$
 L_B=\frac78-2^{-(B+1)}(1-L_D).
 $$
+
 Thus a shared forward iterate gives an affine relation with a nonzero rational slope. Injectivity of $C$ shows that two orbits meet precisely when the smaller start reaches the larger. Iterate until reaching or passing the larger integer to decide this in finitely many steps. In particular 30 and 332 give dependent numbers despite both being transcendental.
 
 There are infinitely many integers outside the image of $C$ on this range, since its successive differences grow without bound. No two such integers belong to the same orbit.
@@ -63,9 +72,11 @@ There are infinitely many integers outside the image of $C$ on this range, since
 ## 4. Interleaving any finite set of distinct orbits
 
 Choose a finite collection from distinct orbits. Advance each start until it first reaches a common integer threshold $H$ larger than all the original starts. The new starts, in increasing order, satisfy
+
 $$
 H\le D_1<\cdots<D_m<C(H)\le C(D_1).
 $$
+
 Advancing replaces each constant by an invertible rational affine transform, preserving the question of algebraic independence.
 
 At level $k$ the phase parameters $C^k(D_i)$ occur in the indicated order followed by $C^{k+1}(D_1)$. The ratio across each adjacent pair tends to infinity by §2, including the last pair by comparing $D_m$ with $C(D_1)$. The digit position $n_{k+1}(D_i)$ is asymptotic to $C^k(D_i)$ since consecutive phase parameters have ratios tending to infinity and all earlier terms have negligible sum. Consequently the union of the digit positions, after a finite initial part, has no coincidences and in increasing order satisfies $N_{j+1}/N_j\to\infty$. Every coordinate contributes infinitely many times.

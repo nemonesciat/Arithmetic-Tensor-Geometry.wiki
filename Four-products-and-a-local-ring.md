@@ -1,21 +1,23 @@
-# Four products and a local ring
-
 *19 December 2026. Proposed result for [[The tilted rank of the square]]. Independent checking requested.*
 
 Let $T$ be the coefficient of $xy$ in $uvw$ on $A=V[x,y]/(x^2-p^2,y^2-p^2)$, where $V=\mathbb Z_{(p)}$, $p\ge5$. Use the infimum convention of [[When the price has no minimum]]. Then
+
 $$
 R_z(T)=4/z^2\qquad ((\sqrt{41}-3)/4\le z\le1).
 $$
+
 The left endpoint is about 0.850781. This is a sufficient interval. The actual transition may be earlier.
 
 ## What four terms can do modulo p
 
 Let $S$ be an integral tensor congruent to $T$ modulo $p$, written as four rational products. Write $M_u$ for its slice in the first argument, with rows and columns indexed by $1,x,y,xy$. Then $M_1$ is invertible over $V$ since its reduction is the reverse identity. Put $L_u=M_uM_1^{-1}$. Modulo $p$ these matrices represent multiplication on the regular module (or its dual, identified by the perfect pairing).
 
-Writing the slices as $B\operatorname{diag}(a_i(u))C^t$ shows that $B,C$ are invertible and every $a_i(1)$ is nonzero. Hence
+Writing the slices as $B\mathrm{diag}(a_i(u))C^t$ shows that $B,C$ are invertible and every $a_i(1)$ is nonzero. Hence
+
 $$
 L_u=\sum_i \lambda_i(u) E_i,\qquad \lambda_i(u)=a_i(u)/a_i(1),
 $$
+
 where the $E_i$ are simultaneous rank-one projectors obtained by conjugating the coordinate projectors by $B$. The eigenvalues belong to $V$ by integrality. The slices of term $i$ are $\lambda_i(u) E_i M_1$. Since $\lambda_i(1)=1$, its exponent is exactly the minimum entry valuation of $E_i$.
 
 **Every exponent is negative.** An integral projector would reduce to an idempotent of trace one commuting with multiplication. Every such endomorphism is multiplication by its value at 1. The reduced ring is local, with only idempotents zero and one, of traces 0 and 4. This excludes both proposed patterns $(-2,-2,-1,0)$ and $(-2,-2,-2,0)$, even with an arbitrary positive-exponent remainder.

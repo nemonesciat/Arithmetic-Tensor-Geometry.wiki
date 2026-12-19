@@ -1,5 +1,3 @@
-# Reading the cheapest digits first
-
 *Lead 11 of 12 · [[Arithmetic tensor dynamics]] · Research note, 19 December 2026*
 
 The research agenda has one immediate obstacle. Before asking how a price changes with scale we need to know how much of it can be read from finite data. Here is a proposed answer for cheap digits at any fixed scale.
@@ -11,6 +9,7 @@ Fix a nonzero integral tensor $T$ over $V=\mathbb Z_{(p)}$ with $D$ coordinate e
 Among exact lists with no negative exponents minimize the number $b_0$ at exponent zero. Keeping this count fixed, minimize $b_1$ at exponent one, then $b_2$, and continue. Each finite prefix is attainable by construction. No single finite list is presumed to realize the infinite sequence.
 
 **Proposed proposition.** For $0<z<1/(D+1)$,
+
 $$
 R_z(T)=\sum_{j\ge0} b_jz^j,\qquad 0\le b_j\le D.
 $$

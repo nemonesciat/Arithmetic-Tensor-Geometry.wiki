@@ -1,5 +1,3 @@
-# Compression and integer recovery
-
 *17 December 2026. Working note for Part IX. The argument below is available for review. Its novelty has not been established and it has not been independently checked.*
 
 ## The fifth visitor again
@@ -116,7 +114,7 @@ $$
 
 The first inverse column already has squared length $b$. The overhead above this column estimate costs zero exponential rate.
 
-**Many blocks.** Keep the words with positive share whose mean self-information differs from $H$ by at most $n^{-1/4}$. Chebyshev bounds the discarded mass by $\operatorname{Var}(-\log_2 p_I)/\sqrt n$ for $I$ drawn from $p$. The retained set has size at most $2^{n(H+n^{-1/4})}$. Split it by letter counts. Words in one class have identical signed products. With $d$ positive shares there are at most $(n+1)^d$ classes.
+**Many blocks.** Keep the words with positive share whose mean self-information differs from $H$ by at most $n^{-1/4}$. Chebyshev bounds the discarded mass by $\mathrm{Var}(-\log_2 p_I)/\sqrt n$ for $I$ drawn from $p$. The retained set has size at most $2^{n(H+n^{-1/4})}$. Split it by letter counts. Words in one class have identical signed products. With $d$ positive shares there are at most $(n+1)^d$ classes.
 
 Within each class form blocks of size $m=\lfloor2^{2\alpha n}\rfloor$ with at most one shorter block. Apply the tree separately on each block and the identity outside. The operator norm of a direct sum is the largest block norm, so $\kappa_2^2\le6m(1+\lfloor\log_2 m\rfloor)$. Keep the roots alone. Inversion recovers precisely the retained words, with
 

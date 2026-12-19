@@ -1,5 +1,3 @@
-# Several primes in one tensor
-
 *Investigation B · Proposed construction · [[A family of independent transcendentals]]*
 
 Can one fixed integer tensor produce more than one transcendental number? The prime can select which number is read.
@@ -7,17 +5,21 @@ Can one fixed integer tensor produce more than one transcendental number? The pr
 ## An explicit pair
 
 Take $M=6$, $A_1=6$, $A_2=6^3$, $A_3=2^{30}3^{31}$ and set
+
 $$
 Q_i=X_i(A_iX_i+(A_{i-1}/M)X_{i-1})
 $$
+
 with indices cyclic. All six coefficients are integers. The least coefficient valuations of the iterates, normalized by $2^n$, have limits $L_{30}$ at 2 and $L_{31}$ at 3. They are algebraically independent by the proposed classification, since $30<31<C(30)$. At every other prime the limit is zero.
 
 ## Prescribing any finite selection
 
 Choose a finite nonempty set $S$ of primes and one integer $B_p\ge30$ at each. Take
+
 $$
 M=\prod_{p\in S}p,\qquad A_1=M,\quad A_2=M^3,\quad A_3=\prod_{p\in S}p^{B_p}
 $$
+
 in the same formula. A nonzero common zero cannot have a zero coordinate, by propagation. Multiplying the three equations after division by $X_i$ would require $M^3=-1$. Thus the map is regular in characteristic zero.
 
 At $p\in S$ the diagonal coefficient valuations are $s=(1,3,B_p)$ and the other coefficient in row $i$ has valuation $s_{i-1}-1$. The unit parts may change. In the initial-form proof of [[An irrational divisibility limit]] they only multiply the nonzero leading monomials by nonzero scalars. The exponent matrix still has nonzero integer determinant, so there is no loss to cancellation, even at a tie. The recurrence and limit are unchanged.
@@ -26,10 +28,12 @@ At $p\notin S$ each coordinate axis maps to itself with unit coefficient. Its it
 
 ## What the tensor remembers about coordinates
 
-Put $D=\operatorname{diag}(A_i/M)$ and $F_i(Y)=Y_i(MY_i+Y_{i-1})$. Direct substitution gives
+Put $D=\mathrm{diag}(A_i/M)$ and $F_i(Y)=Y_i(MY_i+Y_{i-1})$. Direct substitution gives
+
 $$
 Q=D^{-1}F(DX).
 $$
+
 Thus for fixed $S$ every choice of the integers $B_p$ gives a map rationally conjugate to the same $F$. The arithmetic changes because $D$ generally has no integral inverse at the chosen primes. Unimodular conjugation preserves every coefficient minimum by applying integral substitution in both directions.
 
 For a single prime this also gives a generator with a fixed map $F_i=Y_i(pY_i+Y_{i-1})$. Vary only the initial substitution $Y=(X_1,p^2X_2,p^{B-1}X_3)$, then iterate $F$. The final multiplication by $D^{-1}$ changes the minimum by a bounded amount independent of depth, so omitting it preserves the limit. These are different starting lattices for a single rule.

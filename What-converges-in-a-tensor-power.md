@@ -1,8 +1,6 @@
-# What converges in a tensor power
-
 *Lead 2 of 12 · [[Arithmetic tensor dynamics]] · Research note, 19 December 2026*
 
-Tensor powers live in changing spaces. Before taking a limit, specify a common space for the measurement. For $T=\operatorname{diag}(1,p)$ the $n$th power has $2^n$ entries on its diagonal. Choosing one uniformly gives a valuation $S_n$ distributed as a binomial with parameters $n,1/2$.
+Tensor powers live in changing spaces. Before taking a limit, specify a common space for the measurement. For $T=\mathrm{diag}(1,p)$ the $n$th power has $2^n$ entries on its diagonal. Choosing one uniformly gives a valuation $S_n$ distributed as a binomial with parameters $n,1/2$.
 
 ## Three limits of the same list
 

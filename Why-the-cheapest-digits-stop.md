@@ -1,21 +1,23 @@
-# Why the cheapest digits stop
-
 *19 December 2026 · Proposed answer to J3 in [[Open problems in the Volume III research]] · Independent review requested.*
 
 Let $T\ne0$ have $D$ coordinates over $V=\mathbb Z_{(p)}$. As in [[Reading the cheapest digits first]], $b_j$ is the minimum number of products at exponent $j$ among exact integral lists attaining all earlier minima. A product's exponent is its minimum entry valuation. Units may be absorbed in any factor.
 
 **Theorem.** Only finitely many $b_j$ can be nonzero. In fact
+
 $$
 \sum_{j\ge0} b_j\le D.
 $$
-The exponents need not be small. Already $\operatorname{diag}(1,p^M)$ has a gap of length $M-1$ at fixed format.
+
+The exponents need not be small. Already $\mathrm{diag}(1,p^M)$ has a gap of length $M-1$ at fixed format.
 
 ## Eliminate a dependence without spending a digit
 
 Suppose $T=\sum_i U_i$ is a finite rational list of nonzero products. If the tensors $U_i$ are linearly dependent over $\mathbb Q$, take a nontrivial relation $\sum_i c_iU_i=0$. Pick $k$ minimizing $v_p(c_k)$ among its nonzero coefficients. Replace the list by
+
 $$
 T=\sum_i(1-c_i/c_k)U_i.
 $$
+
 Delete zero terms. The term at $k$ is gone. All the multipliers are integral at $p$, so each surviving exponent stays the same or increases. Scalar multiplication preserves the product form.
 
 Consequently, at every $0<z\le1$ this step strictly reduces the price of the particular list, even if some original exponents were negative. Iteration leaves at most $D$ terms. The same argument works over $\mathbb Q_p$.

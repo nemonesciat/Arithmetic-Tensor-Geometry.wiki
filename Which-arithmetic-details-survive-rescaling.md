@@ -1,5 +1,3 @@
-# Which arithmetic details survive rescaling
-
 *Lead 9 of 12 · [[Arithmetic tensor dynamics]] · Research note, 19 December 2026*
 
 Two Smith polynomials $A=1+2z^2+z^5$ and $B=1+2z^2+7z^{13}+4z^{21}$ have very different values at 1. At $z=c/\sqrt n$ both $n$th powers approach $e^{2c^2}$. Which observation will distinguish them?
@@ -7,9 +5,11 @@ Two Smith polynomials $A=1+2z^2+z^5$ and $B=1+2z^2+7z^{13}+4z^{21}$ have very di
 ## Comparing two prices cancels everything they share
 
 Normalize each polynomial by its positive constant term to get $U,V$. Suppose their first difference is $U-V=\delta z^k+O(z^{k+1})$ with $\delta\ne0$. Then
+
 $$
 \log(U/V)=\delta z^k+O(z^{k+1}).
 $$
+
 This follows by writing $U/V=1+(U-V)/V$ and expanding the logarithm. At $z=cn^{-1/k}$ the ratio of the two normalized powers tends to $\exp(\delta c^k)$. For the example $k=5$ and the ratio tends to $e^{c^5}$ even though each individual power diverges. At the original scale the ratio tended to one.
 
 ## A distribution at the critical scale

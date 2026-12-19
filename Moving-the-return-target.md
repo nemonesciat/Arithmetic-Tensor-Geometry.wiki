@@ -1,11 +1,11 @@
-# Moving the return target
-
 *19 December 2026. Proposed partial result for F2. See [[What survives infinite iteration]].*
 
 Let $Q$ be a homogeneous polynomial map of degree $d\ge2$ on $\mathbb C^m$ with $Q^{-1}(0)=\{0\}$. Put $P_1(c)=c$, $P_{j+1}=Q(P_j)+c$, and $\kappa=\min_{\|z\|=1}\|Q(z)\|$. Use a Euclidean ball with $\kappa R^{d-1}>2$. Then
+
 $$
 K_n=\{\|P_n\|\le R\}
 $$
+
 are compact and nested. Indeed if the first iterate reaching radius $R$ or more has norm $r$, then $\|c\|\le r$, and the next norm is at least $\kappa r^d-r>r$, with growth at least geometric thereafter.
 
 **Claim.** For $n\ge3$ every component of $K_n$ contains a zero of $P_{n-2}$. In particular $K_1,K_2,K_3,K_4$ are connected in every dimension. The same conclusions hold at the limiting radius by decreasing compact intersections for connectedness, or by the argument below with a slightly larger radius followed by passage to a subsequence for centres.
@@ -17,15 +17,19 @@ Components of these compact semialgebraic sets are relatively open and closed, b
 First $C$ contains a zero of $P_n$. The map is proper since its leading term is an iterate of $Q$, nonzero off zero. Fibres are finite since compact affine analytic sets are finite. A finite holomorphic map is open, so even a boundary point of $C$ is approached within $C$ by points with $\|P_n\|<R$. Move such an interior target linearly to zero and apply the rule.
 
 For $n\ge2$ move the target again, solving
+
 $$
 P_n(c)=t c,\qquad 0\le t\le1.
 $$
+
 All solutions have $\|c\|<R$ by escape, and $\|P_n\|<R$. The leading term is unchanged, so all fibres are finite. At $t=1$ we have $P_{n-1}=0$ by regularity.
 
 For $n\ge3$ now solve $P_{n-1}(c)=t c$. Again $\|c\|<R$. For $n\ge3$ also $\|P_2\|<R$ by escape, since $2\le n-1$. This time the last iterate is
+
 $$
 P_n=(1-t^d)c+t^d P_2.
 $$
+
 Convexity keeps it strictly inside the ball. At $t=1$ we obtain $P_{n-2}=0$ as claimed.
 
 For $K_2,K_3$ every component therefore contains zero. For $K_4$ every component contains some $c$ with $Q(c)=-c$. The segment $s c$, $0\le s\le1$, belongs to the infinite bounded locus. Indeed the orbit coefficients along $c$ start at zero and iterate $u\mapsto s-u^d$, preserving $[0,s]$. Thus every component contains zero again. $K_1$ is a ball.
@@ -35,9 +39,11 @@ For $K_2,K_3$ every component therefore contains zero. For $K_4$ every component
 A first split requires $n\ge5$ and a centre of period dividing $n-2$ outside the component of zero. At $n=5$ it must have exact period three. For quadratic maps in two variables the equations $P_3=0$ have total multiplicity 16 by Bézout (two quartics with no common point at infinity). Zero is simple. At most 15 nonzero candidates remain.
 
 Trying $P_{n-2}=t c$ leaves one more iterate to control. For a quadratic $Q(z)=B(z,z)$, put $u=t^2$. Then
+
 $$
 P_n=(1-u)P_2+uP_3-u(1-u)Q(P_2-c).
 $$
+
 The last term is the exact obstruction to the preceding convexity proof. Its sign has no ordering in complex space. A bound on this term along the solution curves, or a different route connecting the period-three centres inside $K_5$, is the next test. Connectedness of $K_{n-1}$ by itself gives no path inside the smaller $K_n$.
 
 ---
