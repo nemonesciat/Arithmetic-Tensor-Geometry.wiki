@@ -30,7 +30,9 @@ For a list of exponents e = (e₁, …, e<sub>m</sub>) let D<sub>e</sub> be the 
 
 **Proposition 2 (threshold criterion for diagonal tensors).** D<sub>e</sub> ≤ D<sub>f</sub> ⊕ ⋯ ⊕ D<sub>f</sub> (c copies) if and only if, for every k ≥ 0,
 
-$$\# \lbrace i : e_i \le k \rbrace \le c \cdot \# \lbrace j : f_j \le k \rbrace .$$
+$$N_e(k) \le c \cdot N_f(k),$$
+
+where N<sub>e</sub>(k) is the number of exponents in the list e that are at most k.
 
 The same holds for diagonal tensors with any number of indices.
 
@@ -72,7 +74,7 @@ So W<sub>p</sub> is the smallest example of the gap this project studies, now fo
 
 **Theorem 4.** For every prime p and every n ≥ 1, let d be the least integer with p<sup>d</sup> ≥ 2n + 1. Then
 
-$$2^n \le \operatorname{rank}_V \bigl( W_p^{\otimes n} \bigr) \le d^3 \bigl( 2n \cdot 2^n + 1 \bigr) .$$
+$$2^n \le \mathrm{rank}_V \bigl( W_p^{\otimes n} \bigr) \le d^3 \bigl( 2n \cdot 2^n + 1 \bigr) .$$
 
 In particular the n-th root of the rank tends to 2, for every p, although the rank of W<sub>p</sub> itself is 3.
 
@@ -100,7 +102,7 @@ Over V itself there are only p − 1 residues available for the nodes, so the le
 
 **Lemma 6 (descent).** Let V′ = V[x]/(g) with g monic of degree d and irreducible modulo p. Then p is a prime element of V′, the residue field has p<sup>d</sup> elements, and for every tensor T over V,
 
-$$\operatorname{rank}_V(T) \le d^3 \cdot \operatorname{rank}_{V'}(T).$$
+$$\mathrm{rank}_V(T) \le d^3 \cdot \mathrm{rank}_{V'}(T).$$
 
 *Proof.* V′ is free over V with basis 1, x, …, x<sup>d−1</sup>, and V′/pV′ is the field with p<sup>d</sup> elements, so p generates a maximal ideal. Let π be the V-linear map from V′ to V that reads off the coefficient of 1; it is the identity on V. Given T = Σ λ<sub>r</sub> a<sub>r</sub> ⊗ b<sub>r</sub> ⊗ c<sub>r</sub> over V′, expand each vector in the basis: a<sub>r</sub> = Σ a<sub>r,i</sub> x<sup>i</sup> with a<sub>r,i</sub> over V, and likewise b and c. Then T = Σ<sub>r</sub> Σ<sub>i,j,k</sub> (λ<sub>r</sub> x<sup>i+j+k</sup>) a<sub>r,i</sub> ⊗ b<sub>r,j</sub> ⊗ c<sub>r,k</sub>. Apply π to every entry: the left side is unchanged because T has entries in V, and each term becomes π(λ<sub>r</sub> x<sup>i+j+k</sup>) times a product of vectors over V. That is d³ terms for each r. ∎
 
