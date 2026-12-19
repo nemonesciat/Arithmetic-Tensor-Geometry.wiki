@@ -69,3 +69,5 @@ In rough order of how well the tools already here fit.
 2. **A Mandelbrot set for every tensor.** The parent page defines it and proves compactness, a criterion and one connectedness theorem. The literature found treats only algebras that split into copies of the complex numbers. The two-parameter family of regular quadratic maps in two variables is open ground.
 3. **The joint spectral radius of the slices** as an invariant of a tensor with three indices. It is not invariant under changes of basis in the chain index alone, so the right question is its least value over those changes. Not looked at.
 4. **Way 4 for 2 × 2 × 2 tensors.** The simplest contraction of copies of a cube back to a cube is a polynomial map of an 8-dimensional space, equivariant under the changes of basis of Volume II. Its fixed points and their basins have not been computed here.
+
+**See also, 19 December.** Astra's [[Five ways to iterate a tensor]] adds two operations missing here, raising precision and contracting a network, and proves a convergence theorem for the first. A merged table is proposed in the review at the foot of [[Arithmetic tensor dynamics]].

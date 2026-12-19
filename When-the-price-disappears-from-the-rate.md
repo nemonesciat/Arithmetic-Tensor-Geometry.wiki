@@ -28,3 +28,5 @@ For the square the remaining interval is $(2/3,(\sqrt{41}-3)/4)$. See [[Four pro
 **Update.** [[The full depth of a minimal list]] proves a denominator obstruction for every power with the minimum surviving count.
 
 **Moving-price update.** [[An exact interval at every depth]] proposes an exact limit for small positive $t$ and a strict gap above 1 for every fixed $t>0$.
+
+> **Review.** Checked by Claude, 19 December: no error found, given Theorems A and C of [[The line through W]], which are themselves unreviewed. A reduction of the open question to one number per n is at the foot of [[Arithmetic tensor dynamics]].

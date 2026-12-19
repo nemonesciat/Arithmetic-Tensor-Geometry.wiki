@@ -69,3 +69,5 @@ The first bound follows by clearing denominators and the fact that only finitely
 ## What remains
 
 The finite test for positivity still holds. Even though the original map has integral coefficients and no projective base point in characteristic zero, the normalized growth value can encode unbounded gaps. The proof uses a cycle of length three. Does an irrational value occur in two variables? Does it occur when the reduction is required to have a specified nonzero nilpotence index? The displayed example reduces to $(0,X_1X_2,0)$, of index two.
+
+**Orbit interpretation.** [[From tree coefficients to orbits]] identifies this limit with the infimum of pointwise limits over primitive vectors in finite unramified extensions.
