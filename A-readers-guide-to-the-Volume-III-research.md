@@ -82,6 +82,7 @@ A test of whether the ideas of thread B save bytes in practice, on a transformer
 | [[What a digit of room is worth]] | Claude | An essay: integrality as a budget of digits, two currencies (precision and room), and a question proposed as the subject of Volume III |
 | [[Fisher information of a tensor]] | Claude | The Fisher information form of a tensor: one block for positions and sizes, one for signs |
 | [[The tilted rank and the p-adic Fisher form]] | Claude | A count of products with a price z per digit; it extends thread A's polynomial to all tensors, and its mixing directions cost at first order |
+| [[The tilted rank of the square]] | Claude | The tilted rank of the square of the first non-diagonal tensor: exact at both ends, bounded in the middle, three new decompositions |
 
 ### E. Iterating a tensor
 

@@ -54,7 +54,7 @@ So R<sub>z</sub> interpolates between the two fields the local ring lies between
 
 The two lists are two *branches*. They cross at z = 2/3: **W<sub>p</sub> uses its digit of room exactly when a digit costs less than a factor 3/2.**
 
-For the square, with p ≥ 5: R<sub>z</sub> ≤ min(7, 6/z, 4/z²). The middle list is never the cheapest: 6/z is above 7 for z < 6/7 and above 4/z² for z > 2/3. So the known branches cross once, at z = √(4/7) ≈ 0.756, and the count 6 of the price list is invisible to R<sub>z</sub>: it lies above the line joining its neighbours. Proved: R<sub>z</sub> = 7 for z ≤ 2/7 (a negative exponent costs at least 2/z ≥ 7), and R₁ = 4. In between the bound may not be sharp, since lists mixing several exponents have not been classified.
+For the square, with p ≥ 5: R<sub>z</sub> ≤ min(7, 6/z, 4/z²). The middle list is never the cheapest: 6/z is above 7 for z < 6/7 and above 4/z² for z > 2/3. So the known branches cross once, at z = √(4/7) ≈ 0.756, and the count 6 of the price list is invisible to R<sub>z</sub>: it lies above the line joining its neighbours. Proved: R<sub>z</sub> = 7 for z ≤ 2/7 (a negative exponent costs at least 2/z ≥ 7), and R₁ = 4. In between the bound may not be sharp, since lists mixing several exponents have not been classified. *Continued on [[The tilted rank of the square]]: exactly 7 up to z = 4/7, bounded between 4/z and min(7, 4/z²) above that, with three new decompositions and the exact value still open.*
 
 In general log R<sub>z</sub>, as a function of t = log(1/z), is the lower envelope of the lines "log(number of products) + t·(digits of room)" when room is used evenly. It is the convex-conjugate of the price list. A digit of room is worth using when its price is below the slope of that envelope.
 
@@ -140,7 +140,7 @@ For a matrix, a mixing on the left can be undone by a change of basis on the rig
 
 **Not answered.**
 
-1. **Other branches.** The displayed formula is one branch. R<sub>z</sub> is the minimum over all lists, and only for W<sub>p</sub> is that minimum known for every z.
+1. **Other branches.** *Partly done for the square on [[The tilted rank of the square]].* The displayed formula is one branch. R<sub>z</sub> is the minimum over all lists, and only for W<sub>p</sub> is that minimum known for every z.
 2. **Mixing in several slots.** Whether the two-term list is the cheapest for z near 1 when D is mixed in more than one slot.
 3. **Beyond two-term cubes.** The inert kind has no two-term list over the rationals. Larger tensors with a unique shortest decomposition should have the same structure, with one depth for each pair of terms in each slot; not worked out.
 4. **The regularised version.** Let R̃<sub>z</sub>(T) be the limit of the n-th root of R<sub>z</sub> of the n-th power. For every tensor on the line through W, R̃<sub>z</sub> = 2 for all z: the branches merge and the tariff disappears. The guess that room never changes a rate is the statement that R̃<sub>z</sub> always equals the largest flattening polynomial. Sheshadri's Theorem 2.21 constructs, for diagonal tensors, one "measurement" for each z; whether those are R̃<sub>z</sub> I have not checked.

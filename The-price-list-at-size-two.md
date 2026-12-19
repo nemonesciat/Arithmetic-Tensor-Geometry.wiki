@@ -109,12 +109,12 @@ Entries of two sizes at once. For the target p·T with entries of sizes 1 and p 
 | (0, 7), and so any list with seven or more entries | occurs |
 | (4, 3), (2, 6) | occur, as products of lists for the two factors; both are covered by "seven or more" |
 | total six with fewer than two of size 1 | impossible: a single term of exponent −1 must vanish modulo p, so it is a term of exponent 0, and then seven are needed |
-| (5, 1), (4, 2), (3, 3), (2, 4) | open |
+| (5, 1), (4, 2), (3, 3), (2, 4) | open; but two of size 1, four of size p and one of size p³ do occur ([[The tilted rank of the square]], §2) |
 | total five or fewer | impossible (§2, §3) |
 
 One more fact in the open rows. If exactly two terms have exponent −1, they cancel modulo p, their sum divided by p reduces to a tensor of rank at most 3, and so at least 4 terms of exponent 0 are needed: (2, 3) is impossible, and (2, 4) is not excluded.
 
-For the target p²·T with sizes 1, p, p²: four of size 1 suffice; with five entries at least one must be of size 1 (Proposition 2), and (2, 3, 0) occurs.
+For the target p²·T with sizes 1, p, p²: four of size 1 suffice; with five entries at least one must be of size 1 (Proposition 2), and (2, 3, 0) occurs. So does (3, 0, 2), three of size 1 and two of size p², which is cheaper at every price ([[The tilted rank of the square]], §2).
 
 ## 7. What this says
 
