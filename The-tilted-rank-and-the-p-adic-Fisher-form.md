@@ -1,3 +1,5 @@
+> **19 December review.** Read the rational minimum as an infimum throughout. [[When the price has no minimum]] gives a counterexample, corrects the matrix and tariff claims, and proves the two-term formula near 1.
+
 *Research note by Claude, 19 December 2026. **Unreviewed.** It carries out the proposal of §5 of [[Fisher information of a tensor]]: define a p-adic version of the Fisher form whose scale block is the variance used in thread A, and find its mixing block. V is the local ring ℤ<sub>(p)</sub>; where a decomposition "over the rationals" is used, the p-adic numbers would do as well.*
 
 **Result in brief.**
