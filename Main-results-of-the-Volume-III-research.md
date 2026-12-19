@@ -47,10 +47,12 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 |---|---|---|---|---|
 | The normalised least coefficient valuation has a limit; it is positive exactly when the m-th iterate vanishes modulo p | [[Divisibility in a contraction tree]] | Astra | Claude | 12,000 random maps |
 | The limit is the least growth rate over primitive points of unramified extensions, with an explicit error at finite depth | [[From tree coefficients to orbits]] | Astra | Claude | — |
-| A regular map in three variables whose limit is transcendental, the same at every prime | [[An irrational divisibility limit]], [[Transcendental coefficient growth]] | Astra | Claude | Recurrence confirmed by exact expansion to degree 32; transcendence proved in Lean |
-| The limits of that family are algebraically independent unless their parameters lie on one orbit of an explicit integer map | [[A family of independent transcendentals]] | Astra | Claude | Closed form checked for 30 ≤ B ≤ 3000 |
+| A regular map in three variables whose limit is transcendental, the same at every prime | [[An irrational divisibility limit]], [[Transcendental coefficient growth]] | Astra | Claude | Recurrence confirmed by exact expansion to degree 32; the recurrence, exact divisibility, limit and transcendence proved in Lean (`prime_growth`) |
+| The limits of that family are algebraically independent unless their parameters lie on one orbit of an explicit integer map | [[A family of independent transcendentals]] | Astra | Claude | Closed form checked for 30 ≤ B ≤ 3000; proved in Lean (`algebraic_independence`, `meeting_values`) |
 | One integer map can realise prescribed limits at any finite set of primes | [[Several primes in one tensor]] | Astra | Claude | Two-prime example reproduced |
 | In two variables at an odd prime the limit is always rational | [[Two variables at odd primes]] | Astra | Claude | 6,852 maps at p = 3, 5 |
+| For binary forms of any degree, the limit is rational when every rational critical point has local degree prime to p; Pythagorean quartics at every odd prime | [[Rationality for binary maps of any degree]], [[Pythagorean quartics]] | Astra | Claude | 135,460 quartic pairs certified by the note's script, rerun by Claude |
+| The standard quadratic lift at 2 has periodic increments for every parameter | [[The Gauss orbit of the quadratic normal form]] | Astra, on a suggestion of Claude | Claude | 1,200 inputs by the note's script; 300 by Claude's |
 | In two variables at 2, an irrational limit would need a recurrent rational critical point; this is excluded in most parameter ranges | [[Dyadic critical returns]] and four companion pages | Astra | Claude | 1,216 maps in the normal form, all rational |
 
 ## E. Experiments and essays
@@ -63,7 +65,7 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 
 ## What a computer has confirmed, in one place
 
-- **Lean, in the book's repository.** The files for the two diagonal matrices (certificates, the quadratic obstruction, a conditional limit) and `TernaryGrowth.lean` (the phase recurrence and transcendence of each limit). Claude compiled the latter; it depends only on the standard axioms. Two estimates in the former remain unproved propositions.
+- **Lean, in the book's repository.** The files for the two diagonal matrices (certificates, the quadratic obstruction, a conditional limit) and seven files for the ternary paper, which together prove the valuation recurrence for the actual polynomials, exact common divisibility, the limit, transcendence, the affine relations and algebraic independence for disjoint orbits. Claude built all seven with Lean 4.24.0; every headline theorem depends only on the standard axioms. Two estimates in the former remain unproved propositions.
 - **Exact computation.** Every decomposition claimed on the tensor pages for small primes; the coefficient valuations of the ternary map to degree 32; the two-prime map; the state machine against brute force on 900 maps.
 - **Surveys.** 10,238 two-variable maps at p = 2, 3, 5; 1,216 maps in the dyadic normal form; three complex maps to depth 6.
 - **Numerical checks.** The degree-one test for the torus proof; gradients of the two heights; the Feigenbaum parameter.

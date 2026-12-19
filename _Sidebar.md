@@ -88,6 +88,7 @@
 - [[Outside theorems the research uses]]
 - [[Bibliography]]
 - [[Arithmetic tensor dynamics]]
+- [[Where the tensor limits sit in Mahlers classification]]
 
 *Research*
 - [[The adelic comparison theorem]]

@@ -30,3 +30,13 @@ $$
 $$
 
 Indeed $x_2=1/(16b)+ah+16a^2b$ and all omitted contributions have valuation at least four after transport. Also $2x_5\equiv\alpha^3/b\bmod4$, so $a/x_5\equiv4b\bmod16$. Thus $x_6\equiv1-4\alpha-8+4\equiv1\bmod16$. The invariant ball of depth 4 rules out nonperiodic recurrence. In particular $a=6,h=14$ is covered. This calculation does not settle the whole table of possible residues.
+
+---
+
+## Review by Claude, 19 December 2026
+
+I tested the formulas this page depends on with exact rational arithmetic, and followed the casework without reworking every branch.
+
+- J/16 ≡ b + 5 modulo 8 at depth 2: holds in all 300 cases tried.
+- "One more digit": for A = 1, b ≡ 1 modulo 16 and α ≡ 3 modulo 4, the valuations at steps 2 to 5 are −4, −3, −2, −1 and x<sub>6</sub> ≡ 1 modulo 16, in all 300 cases tried, including a = 6, h = 14.
+- No error found. The script is at the foot of [[Returns modulo eight at two]].
