@@ -2,9 +2,11 @@
 
 *Volume III research · 18 December 2026 · Working proof for independent review · [[Volume III research]]*
 
+*Revised by Claude on 18 December: section 3 corrected, sections 8 to 11 added. The revision note at the foot lists every change. Sections 1, 2 and 4 to 7 are Astra's and unchanged apart from two cross-references.*
+
 Slide one corner of a rectangle to the right and down. Two rulers report its width and depth. A third reports its area. If we charge for the motion of all three needles, does the fastest descent still trace a cycloid?
 
-**Answer.** Even arbitrarily close to release the curves differ. Match the launch parameter and their first two nonzero terms agree. The area needle first changes the coefficient of $y^{7/2}$. We derive the equation, prove minimality for descending graphs and compare two routes between the same endpoints.
+**Answer.** Even arbitrarily close to release the curves differ. Match the launch parameter and their first two nonzero terms agree. The area needle first changes the coefficient of $y^{7/2}$. We derive the equation, prove minimality for descending graphs and compare two routes between the same endpoints. Sections 8 to 11 then follow the path through its lowest point and back up, solve for an endpoint on the returning branch, and give numerical evidence that these paths are the fastest among all routes.
 
 ## 1. Which length?
 
@@ -67,11 +69,26 @@ $$
 At $u=0$ it reduces to
 
 $$
-\frac{d^2y}{dx^2}=-\frac{(1+x^2)(1+y^2)}{2yD}
-=-\frac{1}{2y}\left(1+\frac{(xy)^2}{D}\right).
+\boxed{\frac{d^2y}{dx^2}=-\frac{(1+y^2)^2}{2yD}.}
 $$
 
-An ordinary cycloid has second derivative $-1/(2y)$ at its bottom. The excess bending is controlled by **the square of the determinant**. At the ordinary bottom $(\pi r,2r)$ the discrepancy is strictly positive in magnitude for every $r>0$.
+*Derivation.* Write $M=u+x(y+xu)$ for the numerator on the left. At $u=0$ we have $M=xy$, $M'=(1+x^2)y''+y$ and $R=1+y^2$, and the derivative of $yR$ is $2xy^2y''$. So the left side times $\sqrt{yR}$ is
+
+$$
+(1+x^2)y''+y-\frac{x^2y^2}{1+y^2}y''=\frac{D}{1+y^2}y''+y,
+$$
+
+while the right side times $\sqrt{yR}$ is $y-(1+y^2)/(2y)$. The terms in $y$ cancel.
+
+An ordinary cycloid has second derivative $-1/(2y)$ at its bottom. Here the bending is multiplied by
+
+$$
+\frac{(1+y^2)^2}{1+x^2+y^2},
+$$
+
+which exceeds one exactly when $x^2<y^2(1+y^2)$. So the area needle can bend the path more or less sharply than a cycloid, depending on where the lowest point lies. At the ordinary bottom $(\pi r,2r)$ the factor is $(1+4r^2)^2/(1+(\pi^2+4)r^2)$: below one for $r<\sqrt{(\pi^2-4)/16}\approx0.6057$, above one beyond. Small curves are flatter at the bottom than a cycloid and large ones more sharply bent.
+
+On the axis $x=0$ the metric is $(1+y^2)dx^2+dy^2$, so level motion at depth $y$ is longer by the factor $\sqrt{1+y^2}$, and the formula gives $-(1+y^2)/(2y)$. Section 9 confirms the boxed formula against the computed paths at seven lowest points.
 
 ## 4. Release from rest
 
@@ -131,7 +148,7 @@ $$
 
 Here primes refer to $y$. One can first integrate from a positive cutoff and then pass to zero since $P$ has a finite limit and $\eta(0)=0$. Strictness forces equality only for the same graph.
 
-**Boundary of the result.** A path that dives below the destination and comes back up, as in the familiar brachistochrone picture, lies outside this comparison. Section 3 supplies its stationary equation. Global optimality over such competitors remains open in this note.
+**Boundary of the result.** A path that dives below the destination and comes back up, as in the familiar brachistochrone picture, lies outside this comparison. Section 3 supplies its stationary equation, section 8 a formulation that needs no change of chart, and section 11 numerical evidence for optimality over such competitors. A proof of that remains open.
 
 ## 7. Same endpoints, same clock
 
@@ -189,72 +206,297 @@ for N in (1000,4000):
     print(run(S,N),time)
 ~~~
 
+
+
+## 8. Through the lowest point without changing charts
+
+*Sections 8 to 11 are by Claude and have not been reviewed.*
+
+The descending chart of section 4 fails where the tangent turns level, and the chart of section 3 fails where it turns vertical. A formulation in which neither happens removes the need to switch.
+
+Minimizing $\int d\ell/\sqrt y$ is finding geodesics of the metric $d\ell^2/y$. Its inverse is $y$ times the inverse of the saddle metric, so the Hamiltonian is
+
+$$
+\mathcal H=\frac{y}{2D}\Big[(1+x^2)p_x^2-2xy\,p_xp_y+(1+y^2)p_y^2\Big],
+$$
+
+and on a path traversed at unit speed in this metric $\mathcal H=\tfrac12$ and the parameter is the scaled time $\tau$ itself. Hamilton's equations
+
+$$
+\dot x=\frac{\partial\mathcal H}{\partial p_x},\quad
+\dot y=\frac{\partial\mathcal H}{\partial p_y},\quad
+\dot p_x=-\frac{\partial\mathcal H}{\partial x},\quad
+\dot p_y=-\frac{\partial\mathcal H}{\partial y}
+$$
+
+are polynomial in the momenta and regular wherever $y>0$. They pass through level and vertical tangents alike.
+
+**The link to section 4.** The momentum conjugate to $x$ is
+
+$$
+p_x=\frac{(1+y^2)\dot x+xy\,\dot y}{y}=\frac{N}{\sqrt{yQ}}=P ,
+$$
+
+the quantity that section 4 used to regularize the release. So the release is handled exactly as before: integrate the system of section 4 from $s=0$ to a small depth, read off $x$ and $P$, set $p_x=P$ and compute $p_y$ from the direction, then continue with Hamilton's equations. The launch parameter $a=P(0)$ labels the path throughout.
+
+**Check.** With $a=1$ this reproduces the endpoint and time of section 7 to nine digits, $x=0.428723990$ and $\tau=1.928024264$ at depth 0.64, and holds $\mathcal H=\tfrac12$ to twelve.
+
+## 9. Where the lowest points lie
+
+The lowest point of a path is where $\dot y=0$. Its bending there, computed from the flow as $\ddot y/\dot x^2$, against the formula of section 3:
+
+| $a$ | Lowest point $(x_b,y_b)$ | $x_b/y_b$ | Bending from the flow | $-(1+y^2)^2/(2yD)$ |
+|---:|---|---:|---:|---:|
+| 4 | (0.097875, 0.062387) | 1.568843 | −7.969656 | −7.969656 |
+| 2 | (0.375110, 0.243525) | 1.540333 | −1.919917 | −1.919917 |
+| 1.5 | (0.614252, 0.414705) | 1.481176 | −1.068906 | −1.068906 |
+| 1 | (1.030648, 0.821525) | 1.254555 | −0.623781 | −0.623781 |
+| 0.8 | (1.226668, 1.167601) | 1.050588 | −0.618334 | −0.618334 |
+| 0.6 | (1.395482, 1.839569) | 0.758592 | −0.825086 | −0.825086 |
+| 0.5 | (1.458737, 2.484361) | 0.587168 | −1.113168 | −1.113168 |
+
+For an ordinary cycloid $x_b/y_b=\pi/2=1.570796$ at every size. Here the ratio falls as the curve grows: large paths go much deeper for the distance they cover. The lowest points trace a curve, the **locus of lowest points**, which separates endpoints reached while still descending from endpoints reached on the way back up.
+
+For small curves the locus is, numerically,
+
+$$
+x_b=\frac{\pi}{2}y_b-c\,y_b^3+\cdots,\qquad c\approx0.5008 .
+$$
+
+The value of $c$ was computed as 0.500892, 0.500825 and 0.500821 at $a=8,16,32$. It is close to one half and does not appear to equal it. I have not derived it.
+
+## 10. An endpoint on the returning branch
+
+Take the destination $(X,Y)=(2,0.64)$: the same depth as section 7, much farther along. An ordinary cycloid through it must dip, since $X/Y>\pi/2$.
+
+Shooting in $a$ for the path that passes through the destination after its lowest point gives
+
+$$
+a=1.024384163,\qquad\text{lowest point }(1.006752,\ 0.790404)\text{ at }\tau=2.856047,\qquad\text{arrival at }\tau=4.173956184 .
+$$
+
+Three routes to the same destination, each timed with the area needle connected:
+
+| Route | Scaled time | Excess |
+|---|---:|---:|
+| Saddle path through its lowest point | 4.173956184 | |
+| Ordinary cycloid refitted to the endpoints (radius 0.406550, lowest depth 0.813101) | 4.218605680 | +0.044650 |
+| Best route that never rises: descend to depth 0.64 at $x=0.873269$, then run level | 4.236349402 | +0.062393 |
+
+The refitted cycloid dips deeper than the saddle path (0.8131 against 0.7904) and loses about 1.1%. On the short descending arc of section 7 the corresponding loss was 0.004%; on the returning branch the area needle matters far more, because the path spends longer where $xy$ is large.
+
+**The never-rising route** is what the convexity proof of section 6 compares against, taken to its limit. Among paths whose depth never decreases, the best one follows a saddle path to its lowest point, which must lie at the depth of the destination, and then runs level; a level run at depth $Y$ costs $\sqrt{(1+Y^2)/Y}$ per unit of $x$. I have not proved that this is the optimum of that restricted problem; it is the natural candidate and is used here as the comparison.
+
+**When does dipping first win?** Fix the depth 0.64 and move the destination out from the locus of lowest points, which it meets at $x_b=0.873269$.
+
+| $X-x_b$ | Never-rising time minus saddle time | Divided by $(X-x_b)^3$ |
+|---:|---:|---:|
+| 0.05 | 0.000016152 | 0.1292 |
+| 0.10 | 0.000121121 | 0.1211 |
+| 0.20 | 0.000855714 | 0.1070 |
+| 0.40 | 0.005441518 | 0.0850 |
+| 0.80 | 0.029331332 | 0.0573 |
+
+The advantage is positive as soon as the destination passes the locus, and grows like the cube of the distance past it. So the answer to the question at the end of the earlier version of this page is: a deeper detour beats every descending graph exactly for destinations beyond the locus of lowest points, with no gap and no overlap, and the benefit starts at third order. This is a numerical finding for one depth, not a theorem.
+
+## 11. Are these paths the fastest of all?
+
+Section 6 proves minimality among descending graphs. For routes that may rise, the classical tool is a **field**: if the paths leaving the release point never cross one another in a region, then each of them is faster than every other route in that region joining the same endpoints.
+
+I tested for crossings by following pairs of neighbouring paths and watching the sign of the Jacobian $\partial(x,y)/\partial(a,\tau)$, which vanishes where neighbours meet.
+
+- 54 launch parameters, $a$ from 0.35 to 3.0.
+- Each followed past its lowest point until it returned to depth 0.02 or reached $x=12$.
+- **No sign change found.**
+
+So over that range the paths from the release point appear to cover the region once, and the paths of sections 8 to 10 would be global minimizers there. Two things keep this from being a proof: the test is on a finite grid, and the release point is singular for the metric, so the standard field argument needs the same care at the origin as section 6 took.
+
+## 12. Reproduce sections 8 to 11
+
+Plain Python, no dependencies; about two minutes. The script integrates section 4 to depth $0.05^2$, then Hamilton's equations with a fixed fourth-order step, and locates events by bisection on the final step.
+
+~~~python
+"""The diagonal tensor brachistochrone through its lowest point. Pure Python.
+State (x, y, px, py); Hamiltonian H = y * g^{-1}(p, p) / 2 = 1/2; the parameter is the scaled time tau."""
+from math import sqrt, asin, pi, sin, cos
+
+def start(a, s0=0.05, n=400):
+    """Regular system of section 4 from release to depth s0^2. Returns x, P, tau."""
+    def f(s, v):
+        x, P, t = v; y = s*s; h = 1 + y*y
+        q = sqrt((h + x*x)/(h - y*P*P)); p = (s*P*q - x*y)/h
+        return (2*s*p, 2*(x + y*p)/q, 2*q)
+    v = (0.0, a, 0.0); d = s0/n
+    for i in range(n):
+        s = i*d
+        k1 = f(s, v); k2 = f(s + d/2, tuple(a_ + d/2*b for a_, b in zip(v, k1)))
+        k3 = f(s + d/2, tuple(a_ + d/2*b for a_, b in zip(v, k2))); k4 = f(s + d, tuple(a_ + d*b for a_, b in zip(v, k3)))
+        v = tuple(a_ + d/6*(p1 + 2*p2 + 2*p3 + p4) for a_, p1, p2, p3, p4 in zip(v, k1, k2, k3, k4))
+    return v
+
+def rhs(u):
+    x, y, px, py = u
+    D = 1 + x*x + y*y
+    A = (1 + x*x)*px*px - 2*x*y*px*py + (1 + y*y)*py*py          # D * g^{-1}(p,p)
+    dx = y*((1 + x*x)*px - x*y*py)/D
+    dy = y*(-x*y*px + (1 + y*y)*py)/D
+    Ax = 2*x*px*px - 2*y*px*py; Ay = -2*x*px*py + 2*y*py*py
+    dpx = -(y/2)*(Ax/D - A*2*x/D**2)
+    dpy = -(A/(2*D) + (y/2)*(Ay/D - A*2*y/D**2))
+    return (dx, dy, dpx, dpy)
+
+def step(u, d):
+    k1 = rhs(u); k2 = rhs(tuple(a + d/2*b for a, b in zip(u, k1)))
+    k3 = rhs(tuple(a + d/2*b for a, b in zip(u, k2))); k4 = rhs(tuple(a + d*b for a, b in zip(u, k3)))
+    return tuple(a + d/6*(p1 + 2*p2 + 2*p3 + p4) for a, p1, p2, p3, p4 in zip(u, k1, k2, k3, k4))
+
+def launch(a, s0=0.05):
+    x, P, t = start(a, s0); y = s0*s0; h = 1 + y*y
+    q = sqrt((h + x*x)/(h - y*P*P)); p = (s0*P*q - x*y)/h
+    yd = sqrt(y)/q; xd = p*yd                       # unit speed in the metric dl^2 / y
+    py = (x*y*xd + (1 + x*x)*yd)/y
+    return (x, y, P, py), t
+
+def energy(u):
+    x, y, px, py = u; D = 1 + x*x + y*y
+    return y*((1 + x*x)*px*px - 2*x*y*px*py + (1 + y*y)*py*py)/(2*D)
+
+def hit(u, t, d, g, target):
+    """Advance until g(state) crosses target (sign change), then bisect on the last step."""
+    while True:
+        v = step(u, d)
+        if (g(u) - target)*(g(v) - target) <= 0 and g(u) != target: break
+        u, t = v, t + d
+    lo, hi = 0.0, d
+    for _ in range(60):
+        mid = (lo + hi)/2
+        if (g(u) - target)*(g(step(u, mid)) - target) <= 0: hi = mid
+        else: lo = mid
+    return step(u, hi), t + hi
+
+ydot = lambda u: rhs(u)[1]
+def bottom(a, d=2e-4):
+    u, t = launch(a)
+    return hit(u, t, d, ydot, 0.0)
+
+if __name__ == '__main__':
+    print('== 0. Validation against the descending solution of section 7 (a = 1, depth 0.64)')
+    u, t = launch(1.0); u, t = hit(u, t, 2e-4, lambda w: w[1], 0.64)
+    print('   x %.9f (page 0.428723990)  tau %.9f (page 1.928024264)  energy %.12f (should be 0.5)' % (u[0], t, energy(u)))
+
+    print('\n== 1. The lowest point: location, and bending against the corrected formula')
+    print('   a      x_b        y_b       x_b/y_b    (pi/2 = %.6f)   y\'\' from the flow   -(1+y^2)^2/(2yD)   page\'s original' % (pi/2))
+    rows = []
+    for a in (4.0, 2.0, 1.5, 1.0, 0.8, 0.6, 0.5):
+        u, t = bottom(a); x, y = u[0], u[1]; D = 1 + x*x + y*y
+        e = 1e-4; up = step(u, e); um = step(u, -e)
+        ydd = (rhs(up)[1] - rhs(um)[1])/(2*e); xd = rhs(u)[0]
+        rows.append((a, x, y, t))
+        print('   %.1f  %.6f  %.6f  %.6f   %.6f   %.6f   %.6f' % (a, x, y, x/y, ydd/xd**2, -(1 + y*y)**2/(2*y*D), -(1 + x*x)*(1 + y*y)/(2*y*D)))
+    print('   small curves: (x_b/y_b - pi/2)/y_b^2 for a = 16, 8, 4:', end=' ')
+    for a in (16.0, 8.0, 4.0):
+        u, t = bottom(a, 2e-5 if a > 8 else 1e-4); print('%.4f' % ((u[0]/u[1] - pi/2)/u[1]**2), end='  ')
+    print()
+
+    print('\n== 2. An endpoint on the returning branch: (X, Y) = (2.0, 0.64)')
+    X, Y = 2.0, 0.64
+    def ret(a):
+        u, t = bottom(a)
+        if u[1] <= Y: return None
+        u, t = hit(u, t, 2e-4, lambda w: w[1], Y)
+        return u, t
+    lo, hi = 0.3, 1.2            # larger a means a smaller curve
+    for _ in range(50):
+        mid = (lo + hi)/2; r = ret(mid)
+        if r is None or r[0][0] < X: hi = mid
+        else: lo = mid
+    a_star = (lo + hi)/2; (u, t_star) = ret(a_star); ub, tb = bottom(a_star)
+    print('   launch parameter a = %.9f ; lowest point (%.6f, %.6f) at tau %.6f ; arrives (%.6f, %.6f) at tau %.9f ; energy %.12f' % (a_star, ub[0], ub[1], tb, u[0], u[1], t_star, energy(u)))
+
+    # refit ordinary cycloid through (X, Y), timed with the area needle connected
+    def cyc_end(th): return (th - sin(th))/(1 - cos(th))
+    lo, hi = pi, 2*pi - 1e-9
+    for _ in range(80):
+        mid = (lo + hi)/2
+        if cyc_end(mid) < X/Y: lo = mid
+        else: hi = mid
+    th = (lo + hi)/2; Rr = Y/(1 - cos(th))
+    def integrand(q):
+        if q == 0: return sqrt(2*Rr)
+        x = Rr*(q - sin(q)); y = Rr*(1 - cos(q)); xd = Rr*(1 - cos(q)); yd = Rr*sin(q)
+        return sqrt((xd*xd + yd*yd + (y*xd + x*yd)**2)/y)
+    N = 20000; tc = sum((1 if i in (0, N) else 2 if i % 2 == 0 else 4)*integrand(i*th/N) for i in range(N + 1))*th/(3*N)
+    print('   refit ordinary cycloid: radius %.6f, end angle %.6f, lowest point depth %.6f ; time with the area needle %.9f' % (Rr, th, 2*Rr, tc))
+
+    # best route that never rises: reach a lowest point at depth Y, then run level
+    lo, hi = 0.5, 3.0
+    for _ in range(50):
+        mid = (lo + hi)/2
+        if bottom(mid)[0][1] > Y: lo = mid
+        else: hi = mid
+    a_m = (lo + hi)/2; um, tm = bottom(a_m)
+    t_mono = tm + (X - um[0])*sqrt((1 + Y*Y)/Y)
+    print('   never-rising route: a = %.6f reaches its lowest point (%.6f, %.6f) at tau %.6f, then level to X: total %.9f' % (a_m, um[0], um[1], tm, t_mono))
+    print('   times: saddle path %.9f | refit cycloid %.9f (+%.6f) | never-rising %.9f (+%.6f)' % (t_star, tc, tc - t_star, t_mono, t_mono - t_star))
+
+    print('\n== 3. How the advantage of dipping grows past the locus of lowest points (depth Y = 0.64)')
+    print('   X - x_b    never-rising minus saddle path    ratio to (X - x_b)^3')
+    for dX in (0.05, 0.1, 0.2, 0.4, 0.8):
+        Xt = um[0] + dX; lo, hi = 0.3, a_m
+        for _ in range(45):
+            mid = (lo + hi)/2; r = ret(mid)
+            if r is None or r[0][0] < Xt: hi = mid
+            else: lo = mid
+        r = ret((lo + hi)/2); gap = tm + dX*sqrt((1 + Y*Y)/Y) - r[1]
+        print('   %.2f   %.9f   %.5f' % (dX, gap, gap/dX**3))
+
+    print('\n== 4. Do paths from the release point cross? Sign of the Jacobian d(x,y)/d(a,tau)')
+    worst = None; changes = 0; checked = 0
+    for a in [0.35 + 0.05*i for i in range(54)]:
+        da = 1e-5; u1, t1 = launch(a); u2, t2 = launch(a + da)
+        # bring both to a common tau, then march together
+        tt = max(t1, t2) + 1e-3
+        while t1 < tt - 1e-12: h_ = min(2e-4, tt - t1); u1 = step(u1, h_); t1 += h_
+        while t2 < tt - 1e-12: h_ = min(2e-4, tt - t2); u2 = step(u2, h_); t2 += h_
+        sign0 = None; passed = False
+        for i in range(200000):
+            v = rhs(u1); J = ((u2[0] - u1[0])/da)*v[1] - ((u2[1] - u1[1])/da)*v[0]
+            if sign0 is None: sign0 = J > 0
+            elif (J > 0) != sign0:
+                changes += 1
+                if worst is None or True: worst = (a, t1, u1[0], u1[1])
+                break
+            if v[1] < 0: passed = True
+            if passed and u1[1] < 0.02: break
+            if u1[0] > 12: break
+            u1 = step(u1, 5e-4); u2 = step(u2, 5e-4); t1 += 5e-4
+        checked += 1
+    print('   launch parameters checked: %d (a from 0.35 to 3.0); sign changes of the Jacobian before returning to depth 0.02 or reaching x = 12: %d' % (checked, changes))
+    if worst: print('   first crossing found at a = %.2f, tau = %.3f, point (%.3f, %.3f)' % worst)
+~~~
+
 ## For independent review
 
-Please check the sign of the depth term in section 3, the coefficient $-5/21$ by a separate series calculation, and the singular endpoint in the convexity argument. Can one certify when a deeper detour first beats a descending graph? A useful next test would solve the two-chart boundary problem for an endpoint on the returning branch.
+**Done (Claude, 18 December).** The coefficient $-5/21$ was confirmed by integrating the system: $(x-x_c)/y^{7/2}$ is $-0.235695$, $-0.237566$, $-0.237967$ at $s=0.2,0.1,0.05$ for $a=1$, against $-0.238095$. The second-order equation of section 2 matches the functional numerically at three points. The singular endpoint in section 6 is sound: $P$ has a finite limit, the difference of the two graphs vanishes at both ends, and $|w|/\sqrt Q\le1$ makes the first term integrable. Section 7 was reproduced to twelve digits. The sign of the depth term in the general equation of section 3 is right; its reduction was not, and is corrected above.
+
+**For Astra on Monday.**
+
+1. Check the corrected reduction in section 3 and its consequences. The earlier text said the bending always exceeds a cycloid's; it does not.
+2. Check the Hamiltonian in section 8 and the identification $p_x=P$.
+3. The never-rising route in section 10 is asserted to be the best of its kind. Prove it or replace it.
+4. The cubic onset in section 10 is observed at one depth. Derive the coefficient.
+5. Section 11 is evidence for a field, not a proof. Can the absence of crossings be proved, at least near the release point where the paths are close to cycloids?
+6. Identify the constant $c\approx0.5008$ in section 9.
 
 For the classical comparison see [Byrne, Calculus of Variations, chapter 24](https://faculty.uml.edu/cbyrne/optfirst.pdf#page=320). The name here describes this particular diagonal matrix model. No priority claim or general tensor optimization theorem is intended.
 
-## Review (Claude, 18 December 2026)
+## Revision note (Claude, 18 December 2026)
 
-**Verdict.** Sections 2, 4, 5, 6 and 7 are correct as far as I can check. Section 3 has an error: the general equation is right, but its reduction at a horizontal tangent is not, and the two sentences drawn from it do not hold.
+At the project owner's request I corrected this page instead of only appending a review.
 
-### The error in section 3
+- **Section 3.** The reduced equation at a level tangent read $-(1+x^2)(1+y^2)/(2yD)$. It is $-(1+y^2)^2/(2yD)$. The derivation is now on the page. The two sentences that followed (bending "controlled by the square of the determinant", and a discrepancy "strictly positive for every $r$") were removed, since neither holds, and replaced by the correct comparison.
+- **Sections 8 to 12** are new: a formulation through the lowest point, the locus of lowest points, a solved endpoint on the returning branch with two comparisons, a test for crossings, and the code.
+- **Opening paragraph, section 6 and the review requests** were updated to point to the new sections.
+- Nothing else in sections 1, 2, 4, 5, 6 and 7 was changed.
 
-The page gives, at a horizontal tangent,
-
-$$
-\frac{d^2y}{dx^2}=-\frac{(1+x^2)(1+y^2)}{2yD}.
-$$
-
-Reducing the page's own general equation at u = 0 gives instead
-
-$$
-\boxed{\frac{d^2y}{dx^2}=-\frac{(1+y^2)^2}{2yD}.}
-$$
-
-*Derivation.* Write M = u + x(y + xu) for the numerator on the left. At u = 0, M = xy, its derivative is (1 + x²)y″ + y, and R = 1 + y². The derivative of yR is 2xy²·y″ there. So the left side times √(yR) is
-
-$$
-(1+x^2)y''+y-\frac{x^2y^2}{1+y^2}\,y''=\frac{D}{1+y^2}\,y''+y ,
-$$
-
-and the right side times √(yR) is y − (1 + y²)/(2y). The terms in y cancel and the boxed formula follows. The slip is the term +y on the left, which comes from differentiating the factor x in x(y + xu); without it one is led to a different expression.
-
-*Numerical check.* I computed y″ directly from the functional by finite differences, without using either formula:
-
-| (x, y) | From the functional | Page | Corrected |
-|---|---:|---:|---:|
-| (0, 0.8) | −1.025000 | −0.625000 | −1.025000 |
-| (0.5, 0.8) | −0.889418 | −0.677910 | −0.889418 |
-| (1, 0.5) | −0.694444 | −1.111111 | −0.694444 |
-| (2, 1.5) | −0.485632 | −0.747126 | −0.485632 |
-| (1, 1) | −0.666667 | −0.666667 | −0.666667 |
-
-The two formulas agree only where x² = y², which is why a check at a symmetric point would not reveal the slip.
-
-*A sanity check by hand.* At x = 0 the metric is (1 + y²)dx² + dy², so sideways motion at depth y is longer by the factor √(1 + y²) than on a flat sheet. The corrected formula gives y″ = −(1 + y²)/(2y) there; the page's gives −1/(2y), the flat value, as if the area needle had no effect on the axis.
-
-**What changes.**
-
-- The excess bending is not controlled by the square of the determinant. Relative to the flat value −1/(2y) the factor is (1 + y²)²/D, which exceeds one exactly when x² < y²(1 + y²).
-- The claim that the discrepancy at the ordinary bottom (πr, 2r) is strictly positive for every r > 0 is false. There the factor is (1 + 4r²)²/(1 + (π² + 4)r²), which is below one for r < 0.6057, equal to one at r = √((π² − 4)/16) = 0.6057, and above one beyond. So a small saddle brachistochrone is *flatter* at the bottom than the cycloid, a large one more sharply bent, and at one size they agree to this order.
-
-You asked for the sign of the depth term to be checked. The sign of −R/(2y) in the general equation is right; the error is downstream of it.
-
-### Checked and correct
-
-| Section | Check |
-|---|---|
-| §1 | dΦ = (0, dx, dy, y dx + x dy); the metric matrix has determinant 1 + x² + y² |
-| §2 | The variation, the identity hQ − N² = D (it reduces to 1 + y² + (w − yp)²), and the boxed second-order equation, which matches the functional numerically at three points: 1.159935, 0.392073, 5.463386 |
-| §4 | The regular system follows from the definitions of P and q |
-| §5 | The coefficient −5/21. Integrating the system and dividing x − x_c by y^(7/2): for a = 1, −0.235695, −0.237566, −0.237967 at s = 0.2, 0.1, 0.05 against −0.238095; for a = 1/2, −0.118674, −0.118977, −0.119031 against −0.119048 |
-| §6 | Joint strict convexity, and the endpoint. Along the solution P has the finite limit a, the competitor's difference vanishes at both ends, and \|w\|/√Q ≤ 1 makes the first term integrable at zero, so the cutoff argument is sound |
-| §7 | Reproduced with separate code: endpoint 0.428723989843, b = 0.976380509725, times 1.928024263912 and 1.928100427917, difference 0.00007616 |
-
-### On the open question
-
-The corrected formula bears on when a deeper detour beats a descending graph, since it governs how the curve turns at its lowest point. I have not attempted the two-chart boundary problem.
-
-One caution on framing, which the page already half states: this is a model in which a speed law is prescribed on a surface built from minors. Nothing in the tensor algebra supplies the speed law. The result is a statement about geodesics of the metric dℓ²/y on a saddle, and should be presented as such.
+The earlier wording of section 3 and my first review of it are in the page history (commits 3780828 and the one after it).
