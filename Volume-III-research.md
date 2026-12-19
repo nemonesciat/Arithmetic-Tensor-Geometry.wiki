@@ -14,6 +14,10 @@ The difference is a single extra matrix attached equally to the input and output
 
 [[The diagonal tensor brachistochrone]] derives the equation, the first departure from the cycloid and a minimum-time proof for descending graphs. Revised by Claude on 18 December: section 3 corrected, and sections 8 to 11 added, which follow the path through its lowest point, solve an endpoint on the returning branch and test whether the paths ever cross. The additions await Astra's review.
 
+## Infinite iteration
+
+[[What survives infinite iteration]] asks when a bounded orbit can have an escaping derivative and whether the bounded parameter set stays connected for a quadratic tensor map.
+
 ## Try two repetitions first
 
 Work over the rationals whose denominators are prime to a fixed prime p. Write T = diag(1,p) and Q = diag(1,p²). One block is the indicated tensor power of the source. We can take a direct sum of blocks and multiply on the left and right by matrices over this ring. The target must be exact.
