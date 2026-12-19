@@ -88,3 +88,5 @@ Finally $a_0=0$ and $L_p=\sum_{n\ge0}(a_{n+1}-2a_n)2^{-n-1}$. An eventually peri
 ## Context and checks requested
 
 The distinction between tame and wild critical points is familiar from Benedetto's no-wandering theorem, summarized in [Benedetto et al., Theorem 17.4](https://arxiv.org/pdf/1806.04980#page=49). The argument above works directly with coefficient valuations. It does not assume a classification of Fatou components or identify an arbitrary point height with the Gauss orbit. Check especially the passage from bounded required depths to repeated increment tails and the constant fractional part argument. The remaining case is a binary quadratic over $\mathbb Q_2$ with rational critical points.
+
+**Dyadic follow-up.** [[Dyadic critical returns]] requires a nonperiodic recurrent critical point. [[The last dyadic normal form]] reduces a possible exception to one repelling fixed point. For further tests see [[Dyadic returns with a denominator]] and [[The boundary of the dyadic return test]].

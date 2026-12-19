@@ -160,3 +160,7 @@ The proposed J1 interval in [[An exact interval at every depth]] has width at le
 ## Can a tensor generate and classify transcendental numbers?
 
 [[A family of independent transcendentals]] · [[Several primes in one tensor]]. Proposed proofs for review. The critical steps are the growth of the relative gap between adjacent phase parameters, interleaving finitely many shifted sequences and the minimal-degree argument using consecutive truncations. The construction also distinguishes rational conjugacy from a change of integral basis.
+
+## Binary iteration at 2
+
+[[The last dyadic normal form]] · [[Dyadic critical returns]] · [[Dyadic returns with a denominator]] · [[The boundary of the dyadic return test]]. The necessary recurrence and explicit return tests narrow J2. General dyadic rationality remains open here.
