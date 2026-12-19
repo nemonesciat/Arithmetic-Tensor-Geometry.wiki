@@ -53,3 +53,5 @@ $$
 Every kept product costs at least $e^{-5t}$. Raise the baseline on all nonpositive terms to 1 and on deep terms to $e^t$. This gives total price at least $N+k e^{-5t}+x(e^t-1)$, proving the claim by the count above and the character upper bound.
 
 This is a sufficient interval. The estimate still leaves convergence at larger fixed $t$ open.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].

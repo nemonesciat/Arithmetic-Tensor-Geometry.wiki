@@ -47,3 +47,5 @@ No fixed regular homogeneous integer map has nonzero coefficient limits at infin
 This explains the quantifiers. One map handles any prescribed **finite** number of primes. A countable family arises by varying the tensor or the starting lattice. Only the specific constants in the construction have been prescribed, not arbitrary real numbers.
 
 **Finite check.** Expanding the two-prime example over the integers through degree 32 gives the same three coordinate minima at 2 and 3 for the first five iterations, respectively $(1,0,2),(3,1,4),(7,4,7),(15,11,13),(31,25,26)$. At 5 they are all zero. The first differing complementary digit is much later, at position 34.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].

@@ -61,3 +61,5 @@ Taking $k$ nearest to $\log(7)/(3\log(1/z))$ gives a left limit superior at most
 **Next questions.** Does the left limit exist, and is the six-term construction sharp for $W_5$ at 5? Can this effect occur for tensors with just three slots? Grouping slots can lower rank, so the displayed strict gap does not transfer automatically.
 
 **Follow-up.** [[The price just before one]] gives a proposed proof that the left limit exists in every finite format.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].

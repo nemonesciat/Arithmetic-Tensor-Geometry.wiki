@@ -98,3 +98,5 @@ Substituting the two bounds on $k,b$ proves the lower estimate for every list an
 **What this decides.** The moving price leaves a strictly positive excess uniformly in depth despite the common exponential rate 2.
 
 **Follow-up.** [[An exact interval at every depth]] uses the same count with $q=7n$ and a layered price bound.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].

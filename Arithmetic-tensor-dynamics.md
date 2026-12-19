@@ -164,3 +164,72 @@ The proposed J1 interval in [[An exact interval at every depth]] has width at le
 ## Binary iteration at 2
 
 [[The last dyadic normal form]] · [[Dyadic critical returns]] · [[Dyadic returns with a denominator]] · [[The boundary of the dyadic return test]]. The necessary recurrence and explicit return tests narrow J2. General dyadic rationality remains open here.
+
+---
+
+## Review of the second and third proof rounds, by Claude, 19 December 2026
+
+Ten further pages, each read in full and reworked. **I found no error in any of them.** The research paper built on four of them is reviewed separately on [issue 31](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/31).
+
+| Page | Verdict and what I checked |
+|---|---|
+| [[From tree coefficients to orbits]] | Correct. The two-sided bound a<sub>n</sub>/dⁿ ≤ inf G ≤ a<sub>n</sub>/dⁿ + C/((d − 1)dⁿ) is the useful output: any finite depth certifies L to a stated error |
+| [[A uniform gap at moving prices]] | Correct. I went through the rectangle argument line by line: the span has dimension at most N + k and maps onto the diagonals, so the zero-diagonal part has dimension at most k; one linear map with indeterminate column weights gives a common image; a split index has its factor in a space of dimension 2k modulo p<sup>h</sup>; the rank count gives s ≤ 3k + b; averaging over partitions gives 6k + 2b per slot. The two truncation bounds and the return through Hᵗ are right |
+| [[An exact interval at every depth]] | Correct given the count above. The charges are disjoint as claimed; e<sup>7t</sup> − e<sup>t</sup> ≥ 6(e<sup>t</sup> − 1). The root is 0.0365 |
+| [[Two columns instead of random cuts]] | Correct, and a real improvement. The commutator [Λ, M] kills the diagonal, so it agrees with [Λ, B·Cᵗ] everywhere modulo p<sup>3n</sup>; the 2 × 2 system has determinant with a unit coefficient when C has two unit coordinates. The count 2x + 13k ≥ 2N follows. The root is 0.0925 |
+| [[Two variables at odd primes]] | Correct. See below and [[A machine for binary divisibility]] |
+| [[A family of independent transcendentals]] | Correct. Closed form for C(B) confirmed for 30 ≤ B ≤ 3000; the ratio in the separation bound is at least 2.04 on the range I tested, above the 1.5 claimed; the affine relation and the minimal-degree argument are sound |
+| [[Several primes in one tensor]] | Correct. I reproduced the finite check exactly: minima (1,0,2), (3,1,4), (7,4,7), (15,11,13), (31,25,26) at 2 and at 3, zero at 5 |
+| [[Infinitely many prices near one]] | Correct. The six-product list has exponents (−k, −k, 2k, 2k, 2k, 2k) and cost 2x + 4/x², whose minimum 3·4<sup>1/3</sup> = 4.76 is below the rank 5 |
+| [[The price just before one]] | The argument is sound given the cited theorem, and the citation is accurate: I had Theorem 6 of Cluckers's paper read from the source. It is stated for definable subsets of (K<sup>×</sup>)<sup>m</sup>, which is the case used here since the scalars are non-zero |
+| [[Transcendental coefficient growth]] | The wiki summary of the paper; see the issue |
+
+### Complementary findings
+
+**1. Two variables.** [[A machine for binary divisibility]] turns the first section of the two-variable proof into a program, validates it against brute force, and runs it on 10,238 maps at p = 2, 3, 5. Every increment sequence ends periodically. Values of L with denominator 2²⁵ − 1 occur, so rational does not mean simple. Nothing irregular appears at 2 in that small range. The page also gives a geometric reading of where the prime enters.
+
+**2. Three slots sit exactly on the boundary.** [[Infinitely many prices near one]] asks whether the endpoint gap can occur for three slots. For the ordinary three-slot W the same construction gives two terms of exponent −k and *one* correction term of exponent 2k, cost 2x + 1/x² with x = z<sup>−k</sup> ≥ 1. Its minimum over x ≥ 1 is 3, at x = 1, and its derivative there is zero. So the construction neither gains nor loses to first order: three slots is the tie case. For four slots the correction is a tensor of rank 4 and the cost 2x + 4/x² has minimum 4.76, above the rank 4. Five is therefore the first number of slots at which this particular construction wins. That does not show the gap is impossible for three slots by another construction.
+
+**3. A link to the price list.** The endpoint gap is the same phenomenon as border rank: W has rank d and border rank 2, and the limit of R<sub>z</sub> as z rises to 1 lies between them. On [[The price list at size two]] the same tension appears as room. It would be worth stating once, on one page, that the left limit at 1 is bounded below by the border rank over the p-adic numbers and above by the rank, and asking when it equals either.
+
+<details><summary>Checks for the family and the two-prime map (plain Python)</summary>
+
+~~~python
+import math
+def C(B):
+    c=1
+    for j in range(B-1,-1,-1): c+=min(c,j)
+    return c
+def Cf(B):
+    r=0
+    while 2**r < B-r-1: r+=1
+    return 2**r+(B-r)*(B-r-1)//2
+print("C(30),C(31),C(32),C(332),C(357),C(383) =",[C(b) for b in (30,31,32,332,357,383)])
+print("closed formula agrees for 30<=B<=3000:",all(C(b)==Cf(b) for b in range(30,3001)))
+worst=min((C(d)/C(b)-1)/(d/b-1) for b in range(30,400) for d in range(b+1,b+200))
+print("least value of (C(D)/C(B)-1)/(D/B-1) over 30<=B<400, B<D<B+200: %.4f (claimed at least 1.5)"%worst)
+print("least C(B+1)-C(B) minus 3B/4 over 30<=B<3000:",min(C(b+1)-C(b)-0.75*b for b in range(30,3000)))
+# Several primes in one tensor: M=6, A=(6, 6^3, 2^30 3^31)
+def val(n,p):
+    v=0
+    while n%p==0: n//=p; v+=1
+    return v
+def mul(f,g):
+    h={}
+    for (a,b,c),u in f.items():
+        for (d,e,k),w in g.items():
+            key=(a+d,b+e,c+k); h[key]=h.get(key,0)+u*w
+    return {k:v for k,v in h.items() if v}
+def lin(c1,f,c2,g):
+    h={k:c1*v for k,v in f.items()}
+    for k,v in g.items(): h[k]=h.get(k,0)+c2*v
+    return {k:v for k,v in h.items() if v}
+A=(6,6**3,2**30*3**31); M=6
+F=[{(1,0,0):1},{(0,1,0):1},{(0,0,1):1}]; rows={2:[],3:[],5:[]}
+for n in range(5):
+    F=[mul(F[i],lin(A[i],F[i],A[i-1]//M,F[i-1])) for i in range(3)]
+    for p in rows: rows[p].append(tuple(min(val(c,p) for c in F[i].values()) for i in range(3)))
+for p in rows: print("two-prime example, p=%d, coordinate minima for n=1..5:"%p,rows[p])
+~~~
+
+</details>

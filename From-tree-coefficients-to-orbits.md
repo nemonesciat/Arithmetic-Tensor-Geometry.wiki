@@ -44,3 +44,5 @@ This proves the formula and certifies the error from any finite depth. The point
 Give $\mathbb Q_p(U_1,\ldots,U_m)$ the Gauss valuation, taking minimum coefficient valuation on polynomials and subtracting valuations on division. Multiplicativity follows by reduction to a polynomial domain. The primitive tuple $U$ realizes every coefficient minimum simultaneously. In particular [[An irrational divisibility limit]] gives a single orbit with transcendental normalized valuation over this valued field. The argument does not put that orbit in a finite extension.
 
 **Next question.** For the ternary example, is there a primitive point over a finite unramified extension attaining the infimum? To settle it one must address recurring ties in the valuation recurrence for actual elements of a finite residue field.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].
