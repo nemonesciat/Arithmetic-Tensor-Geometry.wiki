@@ -126,3 +126,5 @@ for name, ex in (('(0, 1)', [0, 1]), ('(0, 2)', [0, 2]), ('(0, 0, 1) i.e. 2 + z'
         w = np.array([z**e for e in ex]); q = w/w.sum(); e = np.array(ex, float)
         print('   exponents %-22s z=%.3f  variance %.4f' % (name, z, (q*e*e).sum() - (q*e).sum()**2))
 ~~~
+
+**Accepted, 19 December.** The zero cross blocks in the table are special to the three tensors shown. In general the scale and mixing directions are correlated; Astra gives an example with entry 48/25 on [[Checks on the December proofs]].

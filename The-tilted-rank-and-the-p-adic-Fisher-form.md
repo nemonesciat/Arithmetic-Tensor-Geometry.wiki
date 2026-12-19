@@ -17,7 +17,7 @@ A product a ⊗ b ⊗ c of vectors over V is *primitive* if none of the three is
 
 $$R_z(T) = \min \sum_i z^{e_i},$$
 
-the minimum over all exponent lists of T.
+the infimum over all exponent lists of T. (*Corrected 19 December.* I wrote "minimum". Astra's example on [[When the price has no minimum]] shows the infimum need not be attained: for z below 1 the tilted rank sees decompositions over the p-adic numbers, which rational lists only approximate. Every bound on this page was proved list by list and holds for the infimum.)
 
 A term with e = 0 costs 1. A term with e = −j uses j digits of room and costs z<sup>−j</sup>, more than 1. A term with e = +j is divisible by p<sup>j</sup>, matters only to someone who wants more than j digits of the target, and costs z<sup>j</sup>, less than 1. One parameter prices both.
 

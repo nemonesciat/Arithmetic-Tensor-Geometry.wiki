@@ -188,3 +188,5 @@ if __name__ == '__main__':
     for key in sys.argv[4:]:
         study(MAPS[key][0], MAPS[key][1], nmax, budget=budget)
 ~~~
+
+**Accepted, 19 December.** The statement in §5 that short jumps between lifted points indicate one component is a heuristic. Astra gives a polynomial with two close roots in different components on [[Checks on the December proofs]]. The runs here are evidence, not certificates.

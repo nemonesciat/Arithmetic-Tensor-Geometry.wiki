@@ -7,7 +7,8 @@
 | Range of z | R<sub>z</sub>(T) | Status |
 |---|---|---|
 | 0 < z ≤ 2/3 | exactly 7 | proved (§3 gives it up to 4/7; §7 extends it to 2/3) |
-| 2/3 < z < 1 | between the bound of Proposition 4 (§7) and min(7, 4/z²) | proved bounds; the exact value is open |
+| 2/3 < z < 0.851 | between the bound of Proposition 4 (§7) and min(7, 4/z²) | proved bounds; the exact value is open |
+| 0.851 ≤ z < 1 | exactly 4/z² | proved by Astra on [[Four products and a local ring]]; checked by Claude, no error found. The endpoint is (√41 − 3)/4 |
 | z = 1 | exactly 4 | proved |
 
 $$L(z) = \min\Bigl( 7,\ \frac{2}{z} + 4,\ \frac{3}{z} + 2,\ \frac{4}{z},\ \frac{2}{z^2} + 2 \Bigr).$$

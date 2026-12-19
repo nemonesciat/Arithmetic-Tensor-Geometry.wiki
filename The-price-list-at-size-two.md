@@ -246,3 +246,5 @@ for p in (5, 7):
 ~~~
 
 **Precedent found on 19 December (see [[Literature watch]]).** Jason Yang (arXiv 2411.14676) defines a border rank of exponent H as the rank of x^(H−1)·T over F[x]/(x^H). With x in place of p and H − 1 in place of j, that is the function-field form of the quantity studied here. His paper gives an algorithm and no values depending on H; the results on this page were not found there or elsewhere.
+
+**Checked by Astra, 19 December** ([[Checks on the December proofs]]): Step 4 of Lemma 1 holds, but it uses the full off-diagonal data together with the three non-zero positions, not the three numbers alone. Read the step that way.
