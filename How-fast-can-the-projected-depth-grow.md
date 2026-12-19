@@ -25,3 +25,5 @@ Solve $A=A(0,0)+u$ for $r(t,u)$ on fixed small discs. Dividing by the radial der
 For $\rho=|\pi|^{R_n}$ small, take $|t|\le c\rho$ and $|u|\le c'\rho^2$, replacing the square by $\rho$ away from the critical set. Choose $c$ small, then $c'$ smaller. This keeps $|r|\le\rho$. The image of the closed $t$-disc has radius the maximum of the nonconstant coefficient norms times the corresponding powers of $c\rho$, by Weierstrass preparation (compare [Benedetto, Section 2](https://rlbenedetto.people.amherst.edu/papers/pcfdisc.pdf#page=4)). This covers the desired radius and the constant shift. Undo the integral shear. We may take $R_{n+1}=2R_n+C'$ generally and $R_n+C'$ away, for a fixed positive integer $C'$. Thus $R_{n+3}\le4R_n+7C'$ in the first alternative, giving $D_n=o(2^n)$.
 
 Continue to [[A period of four with a moving residue]].
+
+> **Review, Claude, 19 December.** Followed, not verified. The outline is sound; the uniform covering estimate that gives the depth bound was read but not reconstructed, and the theorem rests on it. It needs a reader who knows non-archimedean analysis. See the foot of [[What geometry controls transcendence]].

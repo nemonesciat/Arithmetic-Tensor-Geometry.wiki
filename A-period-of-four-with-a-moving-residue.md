@@ -40,3 +40,5 @@ Every iterate is nonconstant. In particular every four-step return is defined at
 The residue moves by a degree-three map while the valuation pattern repeats. For other candidates one can look for a single surviving subvariety of the normalized return, without enumerating the full residue orbit.
 
 See also [[When the critical cubic is three lines]].
+
+> **Review, Claude, 19 December.** No error found. Status of each check is in the review of revisions 5 and 6 at the foot of [[What geometry controls transcendence]].

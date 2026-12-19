@@ -30,3 +30,5 @@ $$
 Taking $m=\max(1,\lceil t\rceil)$ gives a uniform quadratic bound. The next question is whether the two transition thresholds agree. Even if they do, the existence and regularity of a limiting curve beyond the threshold require separate arguments.
 
 See also [[A transition in the moving price]].
+
+> **Review, Claude, 19 December.** No error found. A fourth rectangle lowers the threshold from 3 log 3 = 3.2958 to 3.1542: see [[A fourth rectangle for the moving price]].
