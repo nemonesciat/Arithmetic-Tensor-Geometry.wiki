@@ -1,3 +1,5 @@
+**[[Transcendental coefficient growth]]** · Paper, Lean proof status and related literature.
+
 *Investigation B · Proposed theorem for review · [[An irrational divisibility limit]]*
 
 How many different numbers does the ternary example produce? Replace 30 by any integer $B\ge30$. There is an exact test for algebraic relations within this family.

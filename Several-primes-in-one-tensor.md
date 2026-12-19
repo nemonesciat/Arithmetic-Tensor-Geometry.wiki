@@ -1,3 +1,5 @@
+**[[Transcendental coefficient growth]]** · Paper, Lean proof status and related literature.
+
 *Investigation B · Proposed construction · [[A family of independent transcendentals]]*
 
 Can one fixed integer tensor produce more than one transcendental number? The prime can select which number is read.

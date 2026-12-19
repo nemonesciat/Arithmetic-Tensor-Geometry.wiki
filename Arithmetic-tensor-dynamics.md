@@ -1,3 +1,5 @@
+**[[Transcendental coefficient growth]]** · Paper, Lean proof status and related literature.
+
 # Arithmetic tensor dynamics
 
 *19 December 2026 · [[Volume III research]] · [[Open problems in the Volume III research]]*

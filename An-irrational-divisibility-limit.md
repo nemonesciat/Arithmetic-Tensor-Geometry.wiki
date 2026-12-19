@@ -1,3 +1,5 @@
+**[[Transcendental coefficient growth]]** · Paper, Lean proof status and related literature.
+
 *19 December 2026 · Proposed answer to J2 · [[Divisibility in a contraction tree]] · Independent review requested*
 
 **Claim.** For every prime $p$ there is a regular homogeneous quadratic self-map in three variables whose normalized coefficient valuation is transcendental. The map is given by an integral bilinear tensor evaluated twice on the same input.
