@@ -235,3 +235,7 @@ for p in rows: print("two-prime example, p=%d, coordinate minima for n=1..5:"%p,
 </details>
 
 **Geometric investigation of lead 12.** [[What geometry controls transcendence]] compares the critical curve and its inverse images with the marked starting lattice. See [[Critical geometry review brief]] for research and curation tasks.
+
+## Return to moving prices
+
+[[A transition in the moving price]] uses three rectangular projections to beat the character list at every depth for large fixed $t$. [[Where the saving begins]] gives a quadratic bound and two monotone envelopes. Does the region between the two thresholds have positive length?

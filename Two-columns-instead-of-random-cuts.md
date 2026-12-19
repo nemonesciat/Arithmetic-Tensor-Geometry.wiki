@@ -55,3 +55,7 @@ Every kept product costs at least $e^{-5t}$. Raise the baseline on all nonpositi
 This is a sufficient interval. The estimate still leaves convergence at larger fixed $t$ open.
 
 > **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].
+
+## A complementary upper bound
+
+[[A transition in the moving price]] proves a uniform strict saving for every $t>3\log 3$. [[Where the saving begins]] separates two possible transition thresholds.

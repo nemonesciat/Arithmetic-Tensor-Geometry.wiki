@@ -27,3 +27,5 @@ Now assume the stronger block hypothesis. The last inequality is equality for $m
 The equality at block endpoints alone suffices to certify the limit. It can also be checked by testing whether the normalized return survives $r$ compositions in the residue field. Appendix L avoids a full degree-4096 expansion by displaying an invariant line with nonconstant return.
 
 A pattern seen only after deleting the first few increments requires another argument. The normalized initial tuple at the start of that tail may reduce into a proper subvariety whose successive images need not be nested. In particular a table of apparent periods after a transient cannot be promoted wholesale to proofs.
+
+See [[Changing the lattice after a transient]] for an alternative when the first few increments do not repeat.

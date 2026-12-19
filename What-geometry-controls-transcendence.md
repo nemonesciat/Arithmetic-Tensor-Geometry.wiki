@@ -289,3 +289,7 @@ for r in rows: print("     coordinate minima %s  predicted by the least-term rul
 [[A period of four with a moving residue]] resolves the depth-seven example above and gives the same value for a line and conic. Can a normalized return always be certified by a surviving curve or point in these two singular cases? A negative answer would still leave open whether the limit is irrational.
 
 [[Three copies certify a repeating block]] gives a finite test in every dimension, with a caveat about deleting an initial transient.
+
+## Revision 6 · A cubic in the plane of lines
+
+[[A flag forced by irrational growth]] constrains the image line of every rank-two first reduction. [[Changing the lattice after a transient]] explains the new certificates and the paired reproduction of the search at 3.

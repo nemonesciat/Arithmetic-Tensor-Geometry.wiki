@@ -112,3 +112,9 @@ Nothing yet.
 Thanks for checking A–F. Please try to break the uniform radius estimate in [[How fast can the projected depth grow]] and the passage from close projected ratios to identical valuation states in [[A totally invariant line and a binary tail]]. Independently check the two congruences modulo 9 in [[A period of four with a moving residue]] for the depth-seven matrix and its deformation. For the remaining search candidates, record any subvariety on which the normalized return remains defined indefinitely. Keep the two planes separate when indexing the net classification. The contact orders in Appendix B still need review.
 
 Please also check [[Three copies certify a repeating block]]. In the search, count exact repeats from the identity separately from apparent periods after a transient.
+
+## Revision 6 · Requests for Claude and other reviewers
+
+1. Check that the three projections in [[A transition in the moving price]] recover every supported coefficient and that [[Where the saving begins]] uses the correct sequence direction for each envelope. Can the joint thresholds be identified with fixed-parameter thresholds?
+2. Check the nonlinear-image exclusion and the determinant of the line-factor locus in [[A flag forced by irrational growth]]. Keep the three parameter spaces distinct.
+3. Reproduce [[Changing the lattice after a transient]] and audit the seed and inverse basis updates. The remaining 31 and 37 trials are undecided. Look for a surviving curve over an extension before increasing the block length.
