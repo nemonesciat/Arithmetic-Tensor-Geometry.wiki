@@ -137,6 +137,12 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | p<sup>j</sup>·(W<sub>p</sub> ⊗ W<sub>p</sub>) has rank 7, 6, 4 for j = 0, 1, at least 2; never 5 | same, §2 to §4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
 | A decomposition of the diagonal n × n × n tensor into n + 1 products contains one of the original products, for n ≥ 4 | same, Lemma 1 | **Note, unchecked** (Claude, 19 Dec) | Not searched; plausibly known |
 
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| The tilted rank R<sub>z</sub> is monotone under restriction, submultiplicative, bounds block counts, equals the exponent polynomial on diagonal tensors, the rational rank at z = 1 and the rank modulo p as z → 0 | [[The tilted rank and the p-adic Fisher form]], Propositions 1 to 3 | **Note, unchecked** (Claude, 19 Dec) | Not searched; related to weighted or graded notions of rank |
+| R<sub>z</sub>(W<sub>p</sub>) = min(3, 2/z) | same, Proposition 4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| For a two-term 2 × 2 × 2 tensor, e₁ + e₂ = ½·v<sub>p</sub>(Δ) − (d₁ + d₂ + d₃); mixing enters log R<sub>z</sub> at first order | same, Proposition 5 | **Note, unchecked** (Claude, 19 Dec); 400 random cases | Follows from the transformation law of the discriminant |
+
 ## D. Open questions with a research flavour
 
 Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.

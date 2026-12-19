@@ -80,6 +80,8 @@ These are meant to orient, and none has been checked against its literature.
 
 **A possible handle on it.** [[Fisher information of a tensor]] computes a Fisher information form for a tensor and finds it splits into a block that sees positions and sizes and a block that sees signs and mixing. It proposes, as speculation, that these are the two currencies of §2.
 
+**An exchange rate.** [[The tilted rank and the p-adic Fisher form]] defines a count of products in which a digit of room is charged a factor 1/z and a digit of lost precision a factor z. It is the exponent polynomial of thread A for diagonal tensors, the rational rank at z = 1 and the rank modulo p as z tends to 0. In it the worth of a digit to a given tensor is a critical value of z: 2/3 for W<sub>p</sub>.
+
 ## 7. What I would do next
 
 1. **Size three, by hand and by machine.** The cube of W<sub>p</sub>, with room 0, 1, 2, 3. The ends are 8 with room three and at least 15 with none. This is the first place a curve could be seen.

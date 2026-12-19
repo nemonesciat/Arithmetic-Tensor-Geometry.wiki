@@ -30,6 +30,7 @@
 - [[The price list at size two]]
 - [[What a digit of room is worth]]
 - [[Fisher information of a tensor]]
+- [[The tilted rank and the p-adic Fisher form]]
 - [[Bytes against computation]]
 - [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]

@@ -100,6 +100,8 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I12. Does room ever change a rate?** *Unknown.* Guessed not. Equivalent to asking whether the local ring has the same rates as the rationals.
 
-**I13. A p-adic Fisher form.** *Unknown.* A form whose scale block is the variance used in thread A and whose mixing block measures room. [[Fisher information of a tensor]], §5.
+**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 2/7 and 1; the form for D mixed in several slots; the form beyond two-term cubes.
+
+**I14. Is the regularised tilted rank a flattening polynomial?** *Unknown.* For every tensor on the line through W it is. This is question I12 in a sharper form, and connects to Sheshadri's Theorem 2.21.
 
 **I8. Cubes off the line, and p = 2.** *Unknown.* Cubes with non-trivial ideal classes; quadratic rings at 2.

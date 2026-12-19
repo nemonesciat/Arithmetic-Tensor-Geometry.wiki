@@ -59,13 +59,15 @@ So the Fisher information of thread A is the scale block of a diagonal tensor, w
 
 ## 5. A proposal, marked as speculation
 
+*Carried out on [[The tilted rank and the p-adic Fisher form]] (later the same day). The division is as guessed here, with one correction: the p-adic mixing block is of first order, a tariff per digit, not a second variance.*
+
 [[What a digit of room is worth]] separates two currencies: *precision*, in which diagonal tensors keep their cost, and *room*, in which the first tensors that are not diagonal keep theirs. The Fisher form separates two blocks: scale and mixing.
 
 I suspect these are the same division. The tensor W<sub>p</sub> is D written in the basis e₁, e₁ + pe₂, a mixing whose inverse has p in the denominator; room is the permission to use that inverse. If that is right, the worth of a digit of room should be computable from the mixing block of a suitable p-adic version of this form, as the worth of a digit of precision is from the scale block. I have not defined that version, and the real form above is only an analogy for it. For W₃ written out in integer coordinates the real form is nearly degenerate, with three eigenvalues below 0.05: the tensor sits far out along its orbit, close to flat in the directions that lead back to D.
 
 ## 6. Open
 
-1. Define the p-adic form whose scale block is thread A's variance, and say what its mixing block is.
+1. ~~Define the p-adic form whose scale block is thread A's variance, and say what its mixing block is.~~ Done on [[The tilted rank and the p-adic Fisher form]] for two-term 2 × 2 × 2 tensors.
 2. For tensors larger than 2 × 2 × 2, the generators no longer square to the identity and Fact 1 needs restating; the statement that balance maximises the trace should survive with the right normalisation. Not checked.
 3. The number of flat directions is the dimension of the symmetric part of the stabiliser. Is the whole spectrum of the form, at the balanced point, a known invariant? It separates D, W and P₋.
 

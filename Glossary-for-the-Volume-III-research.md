@@ -52,6 +52,8 @@ Entries are grouped by thread and alphabetical within a group. A term in *italic
 
 **Restriction, T ≤ S.** T is obtained from S by a matrix over the *local ring* in each slot.
 
+**Tilted rank, R<sub>z</sub>.** The least value of the sum of z<sup>e</sup> over the exponents e of a way of writing the tensor as a sum of p<sup>e</sup> times primitive products, 0 < z ≤ 1. A digit of room costs a factor 1/z and a digit of lost precision earns a factor z. [[The tilted rank and the p-adic Fisher form]].
+
 **Type D, type W.** The two kinds of 2 × 2 × 2 tensor with full flattening ranks, told apart by whether the discriminant (hyperdeterminant) is nonzero (D) or zero (W). Volume II.
 
 **W.** The 2 × 2 × 2 tensor with its three nonzero entries at the positions with a single 2. Volume II.
