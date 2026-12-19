@@ -95,6 +95,10 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 
 Each script is on the page that reports it, inside a collapsed block, so that anyone can rerun it.
 
+## Proposed results on permissible observations
+
+Paper IV, draft 2, Sections 8–11. [[Arbitrary visible vertices]] gives a sublinear threshold for one ordered tensor. [[Same visibility different arithmetic]] gives equal layer counts with different arithmetic types. [[Three binary spins at two]] rules out 158,342 of 262,144 residue maps for positive irrational growth. These additions await review. See [[Permissible observations]].
+
 ## What has no second reader yet
 
 Section B, rows 1 to 4 apart from the two lemmas noted; the degeneration page in section C; and [[A machine for binary divisibility]]. These are the best places for a new reader to start checking.

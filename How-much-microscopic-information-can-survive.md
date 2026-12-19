@@ -45,4 +45,4 @@ Each block contributes its point with weight $s_i/N$. Conversely allocate equal 
 
 At any fixed density the lower and upper rates are the two endpoints of the vertical section of this hull. Each needs only two limiting heights by the supporting-line argument. Every rate between them is attainable. Thus placement matters even with an identical asymptotic budget of labels.
 
-**Scope.** This is a threshold for a particular cut observation on a particular family. It does not yet cover arbitrary subsets of hidden vertices, noisy measurements or general tensor networks. The next question is which other geometries admit an exact additive formula across the cut.
+**Scope.** This is a threshold for a particular cut observation on a particular family. [[Arbitrary visible vertices]] now gives a separate full-value criterion for arbitrary vertex sets in a modified ordered realization. The convex hull here is still specific to cuts. For noisy measurements and more general networks see [[Permissible observations]]. The next question is which other geometries admit an exact additive formula across the cut.

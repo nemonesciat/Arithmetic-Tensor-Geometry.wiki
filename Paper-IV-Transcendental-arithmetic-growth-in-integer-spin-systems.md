@@ -13,11 +13,17 @@ The prime is chosen before constructing the model. The statement concerns arithm
 | A three-spin model with eight children per vertex and strictly positive weights, unit boundary and a Liouville rate | Sections 2–4 |
 | A sixteen-spin binary model with all 4,096 ordered entries positive and prime to $p$ | Sections 5–6 and [[Removing forbidden configurations]] |
 | An exact criterion for recovering the full rate after partial summation | Section 7 and [[How much microscopic information can survive]] |
-| All possible limiting rates at each visible density | Theorem C in Section 7 |
+| All attainable rates for subtree cuts | Theorem C in Section 7 |
+| How observation rules constrain the question | Section 8 and [[Permissible observations]] |
+| Full recovery for arbitrary visible sets in the modified model | Section 9 and [[Arbitrary visible vertices]] |
+| Same visible counts by level, rational versus Liouville | Section 10 and [[Same visibility different arithmetic]] |
+| Exclusions for three-spin dyadic lifts | Section 11 and [[Three binary spins at two]] |
 
 The clock comes from [[Paper I Transcendental coefficient growth]]. The new proof uses a different discount and a defect of fixed sign. [[Transcendental divisibility of a partition sum]] explains the auxiliary calculation. The positive binary rule replaces the sparse rule on [[A binary tree with free boundary]].
 
 ## Scope of verification
+
+Draft 2 adds [observation checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) and [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean). The two ordered rules have the same diagonal update. The necessity proof in Theorem D uses the added alternating term.
 
 [Executable construction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/positive.py) · [Lean arithmetic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Partition.lean) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Visibility.lean).
 

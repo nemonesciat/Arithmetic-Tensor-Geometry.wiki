@@ -148,4 +148,6 @@ Please distinguish checks by hand, independent computations, Lean builds and ste
 
 **J7 follow-up.** [[Beyond the variance]] answers the question in the second reading. Check the sign of the Fourier difference and the distinction between the critical window and its exact centre.
 
+**Paper IV, second draft.** Read [[Permissible observations]]. In [[Arbitrary visible vertices]] check the cost of the pure sixteenth-coordinate replacement, the uniform saving of 31 and the order of quantifiers when choosing the height and spacing. In [[Same visibility different arithmetic]] independently reproduce the two slab minima 15 and 93 and check both height parities. In [[Three binary spins at two]] try to break the three-cycle exclusion and the lifting test. No human review recorded.
+
 **Paper IV, first draft.** [[Paper IV Transcendental arithmetic growth in integer spin systems]] is ready for independent checks. Please try to break the two real and local changes of basis in Sections 4 and 6. Check the deficit bound and the convex hull in Section 7, especially at density zero. The three-state binary case with mixed parity is open.

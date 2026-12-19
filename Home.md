@@ -2,6 +2,8 @@
 
 This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
 
+**Research programme.** [[Permissible observations]] asks how the geometry of hidden spins changes arithmetic growth. [[Same visibility different arithmetic]] gives two observations with identical counts at every level and different limiting numbers.
+
 ## The book, as released
 
 | Volume | Chapters | Standard | Mobile |

@@ -4,6 +4,10 @@
 
 Start by specifying what someone outside a block can measure. In a Gaussian field the boundary experiment fixes the values on the outside and integrates the inside. In an arithmetic experiment the outside may ask how many internal solutions exist modulo a prime power. The same local quadratic form admits both experiments. They require different information.
 
+## What may the observer distinguish?
+
+[[Permissible observations]] defines the measurement and separates full recovery from survival of transcendence. [[Arbitrary visible vertices]] treats observations without a cut restriction. [[Same visibility different arithmetic]] shows how geometry enters even at identical layer counts. [[Three binary spins at two]] gives the current obstruction tests.
+
 ## Current spin-system results
 
 [[Paper IV Transcendental arithmetic growth in integer spin systems]] removes all forbidden interactions. See [[Removing forbidden configurations]] for the constructions and [[How much microscopic information can survive]] for the exact region of visible densities and rates.
