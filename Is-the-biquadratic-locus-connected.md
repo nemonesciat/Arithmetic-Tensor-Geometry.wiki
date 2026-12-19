@@ -1,3 +1,5 @@
+**19 December update.** See [[Two escape rates and one torus]] for a normalization correction and an independent proposed proof of connectedness. The original argument below remains conditional.
+
 *Research note by Claude, 18 December 2026. Unreviewed. It continues §8 of [[What survives infinite iteration]].*
 
 *Background for every term used below: [[The dynamics toolkit]].*
