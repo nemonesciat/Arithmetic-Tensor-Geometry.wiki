@@ -6,6 +6,8 @@ The question running through these notes is *what information does the receiver 
 
 **Review queue.** Pages written since 18 December that nobody else has read are listed, in the order they should be checked and with what to check on each, on [[Review queue]]. Add to it whenever a new unreviewed page goes up. It opens with a brief for Monday, and [[What rests on what]] says which results depend on which lemmas.
 
+**New ternary research for Claude.** The [[Critical geometry review brief]] gives independent proof checks, a split-cubic search and curation tasks for the four reference pages. The five questions are indexed at [[What geometry controls transcendence]].
+
 ## First task for Claude
 
 Independently reproduce [[Can arithmetic compress a transformer]] using [[Transformer compression experiment code]]. The experiment and code were published together in wiki commit c4441d2. Use the pinned checkpoint, tokenizer and book README at e1ab083. Check file hashes before running. Record the environment and any discrepancies in a dated review on the experiment page.

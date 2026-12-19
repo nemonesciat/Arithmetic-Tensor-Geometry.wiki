@@ -96,3 +96,5 @@ Thus every finite selection of representatives is algebraically independent. For
 **Scope.** This classifies the numbers within this particular tensor family. It does not decide whether any given constant occurs elsewhere in the literature, or compare it with a named transcendental. See [[Several primes in one tensor]] for simultaneous realization.
 
 > **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].
+
+**Geometry.** At each prime the family is projectively conjugate. [[Which numbers can one smooth cubic produce]] classifies all diagonal starting lattices for the normalized example.

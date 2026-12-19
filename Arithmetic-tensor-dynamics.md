@@ -233,3 +233,5 @@ for p in rows: print("two-prime example, p=%d, coordinate minima for n=1..5:"%p,
 ~~~
 
 </details>
+
+**Geometric investigation of lead 12.** [[What geometry controls transcendence]] compares the critical curve and its inverse images with the marked starting lattice. See [[Critical geometry review brief]] for research and curation tasks.
