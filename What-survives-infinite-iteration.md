@@ -51,7 +51,7 @@ Write Q(v) = B(v, v), a pair of quadratic forms (q<sub>1</sub>, q<sub>2</sub>) i
 
 For the product Q = (x², y²), κ = 1/√2 and the radius 2√2 is attained at (−2, −2).
 
-**Proposition 2.** B is regular if and only if its 2 × 2 × 2 tensor has nonzero hyperdeterminant, that is, rank exactly two. A B that is not regular and not of rank one is of the type of the tensor W.
+**Proposition 2.** B is regular if and only if its 2 × 2 × 2 tensor has nonzero hyperdeterminant, that is, if and only if it is equivalent to the diagonal tensor D. In particular every regular B has rank two. A B that is not regular has hyperdeterminant zero: it is of the type of W when the two forms are ℓ·m<sub>1</sub> and ℓ·m<sub>2</sub> with m<sub>1</sub>, m<sub>2</sub> independent, and of lower type otherwise, as for Q = (xy, 0), which has rank two and is not regular.
 
 *Proof.* The slices of the tensor are the symmetric matrices A<sub>1</sub>, A<sub>2</sub> of q<sub>1</sub>, q<sub>2</sub>, and the hyperdeterminant is the discriminant of det(sA<sub>1</sub> + tA<sub>2</sub>) as a binary quadratic in (s, t). That determinant vanishes exactly when sq<sub>1</sub> + tq<sub>2</sub> is a perfect square. If B is regular, [q<sub>1</sub> : q<sub>2</sub>] is a map of degree two from the projective line to itself, which has exactly two critical values, and the squares in the pencil are the fibres over them: two distinct squares, nonzero discriminant. If B is not regular the forms share a root, the pencil is {ℓ·m}, and it contains at most one square up to scale. ∎
 
@@ -124,7 +124,7 @@ The proof in §4 does not extend as it stands: it needs a coordinate whose orbit
 
 ### 6. The five questions
 
-**Does tensor rank constrain connectedness?** Only at the coarsest level. Rank one gives Q(v) = ℓ(v)²w, and M<sub>B</sub> is a cylinder over the Mandelbrot set or the whole plane: connected, unbounded. Type W gives sets that are not closed. Every regular B has rank two (Proposition 2), and within rank two lies the whole two-parameter family, including the open cases. Rank is blind there because it allows separate changes of basis in the three slots, and the dynamics allows only a simultaneous one.
+**Does tensor rank constrain connectedness?** Only at the coarsest level. Rank one gives Q(v) = ℓ(v)²w, and M<sub>B</sub> is a cylinder over the Mandelbrot set or the whole plane: connected, unbounded. Type W gives sets that are not closed. Every regular B has rank two (Proposition 2), and within rank two lies the whole two-parameter family, including the open cases, together with some B that are not regular. Rank is blind there because it allows separate changes of basis in the three slots, and the dynamics allows only a simultaneous one.
 
 **Can the discriminant detect changes in topology?** The hyperdeterminant vanishes exactly where M<sub>B</sub> stops being compact (Propositions 1 and 2), so it detects that change and no other. The family Q<sub>s</sub> = (x², 2xy + sy²) shows it: for s ≠ 0 the set is compact and connected by §4; at s = 0 the discriminant vanishes and the set becomes the Jordan-block set. Among regular B the discriminant is a nonzero number and carries no further information about topology.
 
