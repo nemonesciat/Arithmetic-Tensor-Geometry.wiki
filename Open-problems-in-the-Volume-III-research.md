@@ -64,7 +64,7 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 **F3. The escape radius and capacity.** *Unproved.* The escape radius is 2/κ. Is the best κ a function of the capacity of the tensor? *Page:* same, §6.
 
-**F4. A boundary point that keeps its page.** *Unknown.* Is there a parameter on the boundary of the Mandelbrot set at which the derivative of the critical orbit with respect to the parameter stays bounded? Possibly a known theorem. *Page:* [[From D to W how the parameter set degenerates]], which lists four further questions.
+**F4. A boundary point that keeps its page.** *Unknown.* Is there a parameter on the boundary of the Mandelbrot set at which the derivative of the critical orbit with respect to the parameter stays bounded? A search (19 December) found theorems that answer no at every summable boundary parameter, and nothing for Siegel, Cremer or infinitely renormalizable ones; the two such cases computed also lose it. *Page:* [[From D to W how the parameter set degenerates]], §9, which lists four further questions.
 
 ## G. The formal proof
 

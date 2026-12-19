@@ -93,9 +93,9 @@ For β = 2 the number S<sub>n</sub>(a) is the derivative of x<sub>n</sub> with r
 | −2 (tip) | 1.8 × 10⁵ | 2.7 × 10⁵⁹ | overflow | | |
 | i (branch tip) | 1.8 × 10³ | 1.4 × 10³⁷ | overflow | | |
 | golden-mean Siegel parameter | 4.5 | 37.9 | 367 | 3,730 | 58,600 |
-| −1.401155189 (Feigenbaum point, to nine digits) | 1.19 | 7.16 | 81.9 | 24.4 | 49.8 |
+| −1.401155189 (near the Feigenbaum point; see §9) | 1.19 | 7.16 | 81.9 | 24.4 | 49.8 |
 
-At every boundary point tried except the last the derivative grows without bound: like √n at −0.75, like n at the cusp and at the Siegel parameter, exponentially at the tips. The last row is inconclusive: the parameter is known here only to nine digits, which is not enough to stay on the boundary for 100,000 steps.
+At every boundary point tried except the last the derivative grows without bound: like √n at −0.75, like n at the cusp and at the Siegel parameter, exponentially at the tips. The last row is not at a boundary point: nine digits put it just inside a small component. §9 redoes it at the true parameter, where the derivative grows like n to the power 0.90.
 
 So at s = 0 the pages over these boundary points are gone, while by Proposition 3 the limit of the sets still contains them. **The limit of the sets is M × ℂ; the set of the limit is M × ℂ with the pages over such boundary points removed, leaving only their points on the spine.**
 
@@ -160,13 +160,46 @@ Volume II's own invariants behave differently: they can only fall under degenera
 
 ## 8. Open
 
-1. **Is there a boundary point that keeps its page at β = 2?** That is, a parameter on the boundary of M at which the derivative of the critical orbit with respect to the parameter stays bounded. None was found. I do not know whether this is a known theorem.
+1. **Is there a boundary point that keeps its page at β = 2?** That is, a parameter on the boundary of M at which the derivative of the critical orbit with respect to the parameter stays bounded. None was found. §9 records a literature search: known theorems settle it at all summable boundary parameters, and it is open at the rest.
 2. **Prove the other half of Proposition 7:** if the product exceeds 1, the fibre is a point.
 3. **The limit for β ≠ 2.** For |β| > 2, parameters inside a component but outside the surviving region have no nearby pages, so the limit of the sets is smaller than M × ℂ. What is it? The answer depends on the shape, near b = 0, of the fibre of M₁, a set I have not studied.
 4. **Maps that are not polynomial on directions.** Everything here uses the fact that x moves independently. The swap (y², x²) degenerates differently, if it degenerates at all in this sense; untouched.
-5. **Is the Feigenbaum parameter an exception?** The run was inconclusive for lack of digits.
+5. **Is the Feigenbaum parameter an exception?** *No* (§9): the derivative grows like n to the power 0.90 there. Why the growth factor per doubling equals the ratio of the two Feigenbaum constants is a question in its own right.
 
-## 9. Code
+## 9. What the literature says about question 1 (searched 19 December)
+
+**Result of the search.** Five searches found no theorem saying that *every* boundary point loses its page, and no example of one that keeps it. They found theorems that settle the question for a large class of boundary points, and nothing for the rest.
+
+**An identity that connects the question to the literature.** Let D<sub>k</sub> be the derivative of the k-th iterate of x ↦ x² + a at the critical value a, so D₀ = 1 and D<sub>k</sub> is the product of 2x<sub>j</sub> for j from 1 to k. Unrolling the recursion of §4 for β = 2 gives, when no x<sub>j</sub> is zero,
+
+$$S_n = D_{n-1} \sum_{k=0}^{n-1} \frac{1}{D_k} .$$
+
+So the derivative with respect to the parameter is the derivative with respect to the point, times a partial sum. The literature calls the ratio S<sub>n</sub>/D<sub>n−1</sub> the ratio of the parameter derivative to the dynamical derivative.
+
+**What is known.**
+
+| Kind of boundary parameter | What the literature gives | Consequence for the page | Source and how far it was read |
+|---|---|---|---|
+| *Summable*: the series of 1/D<sub>k</sub> converges absolutely. Includes branch tips and other parameters where the critical orbit lands on a repelling cycle, and all parameters with exponentially growing D<sub>k</sub> | The ratio above tends to a number that is not zero | **Lost.** Summability forces D<sub>n</sub> → ∞, so S<sub>n</sub> → ∞ | Levin, *Perturbations of weakly expanding critical orbits*, [arXiv:1111.6270](https://arxiv.org/abs/1111.6270), abstract read. A search summary credits the quadratic case to Levin (2002) and independently Avila ([arXiv:math/0109172](https://arxiv.org/abs/math/0109172)), and the exponential case to Tsujii; none of those three was read |
+| *Parabolic*: a cycle of multiplier a root of unity | Transversality statements: bifurcations at parabolic points are generic | Not a statement about S<sub>n</sub>. Numerically lost: growth like √n at −0.75 and like n at 0.25 | Levin, Shen and van Strien, [arXiv:1901.09941](https://arxiv.org/abs/1901.09941), abstract read |
+| *Siegel, Cremer, infinitely renormalizable, and other parameters where the series does not converge* | Nothing found | Open. Numerically lost in the two cases tried (below) | |
+
+So the question is answered, by known theorems, at every summable boundary parameter, and is open as far as I found at the others. The consequence drawn in the third column is mine, a one-line deduction from the identity.
+
+**Two cases outside the theorems, numerically.**
+
+- *The golden-mean Siegel parameter.* S<sub>n</sub> grows roughly like n (table in §4).
+- *The Feigenbaum parameter.* The inconclusive row of §4 is now settled. The nine-digit value used there lies on the side of the true point where there is an attracting cycle of period about 2¹⁵, so the derivative there really is bounded, and the table was reporting that. I recomputed the parameter independently, as the limit of the centres of periods 2 to 2¹⁴ found by Newton's method in 60-digit arithmetic and extrapolated: −1.4011551890920506031…. At that value:
+
+| n | 2⁸ | 2¹⁰ | 2¹² | 2¹⁴ | 2¹⁶ |
+|---|---:|---:|---:|---:|---:|
+| \|S<sub>n</sub>\| | 135.2 | 470.5 | 1,637 | 5,698 | 19,830 |
+
+Each doubling of n multiplies the derivative by 1.8655 at the end of the table, a growth like n to the power 0.90. The factor agrees to four digits with the ratio of the two Feigenbaum constants, 4.6692/2.5029 = 1.8655, which is what one would expect if parameter space scales by the first and the dynamical plane by the second. I have not proved that. So the Feigenbaum parameter loses its page as well.
+
+**Standing of question 1.** Still open in general. Every boundary parameter examined, by theorem or by computation, loses its page. A proof for all boundary parameters would have to handle the non-summable ones, and I found nothing that does.
+
+## 10. Code
 
 Needs NumPy. The first script prints the four checks (about four minutes); the second draws the figures.
 
@@ -293,4 +326,40 @@ for r, (name, a) in enumerate((('a = −0.75, where two discs touch', -0.75), ('
     s.append('<text x="20" y="%d" fill="#555" font-size="12">%s</text>' % (62 + r*225 + 98, name.split(', ')[1]))
     s.append('<text x="20" y="%d" fill="#555" font-size="12">at s = 0: only b = 0</text>' % (62 + r*225 + 116))
 s.append('</svg>'); open(out + '/degeneration-microscope.svg', 'w', encoding='utf-8').write('\n'.join(s))
+~~~
+
+The Feigenbaum computation of §9 (pure Python, about two minutes):
+
+~~~python
+"""The Feigenbaum parameter: is the parameter-derivative of the critical orbit bounded there?
+Step 1: find it independently as the limit of the centres of period 2^k (Newton), with exact decimal arithmetic.
+Step 2: follow the derivative at that parameter."""
+from decimal import Decimal as Dc, getcontext
+getcontext().prec = 60
+def P_and_dP(c, n):
+    x, d = Dc(0), Dc(0)
+    for _ in range(n): x, d = x*x + c, 2*x*d + 1
+    return x, d
+cs = [Dc(0), Dc(-1)]                      # centres of period 1 and 2
+delta = Dc('4.669201609')
+for k in range(2, 15):
+    c = cs[-1] + (cs[-1] - cs[-2])/delta  # predicted next centre
+    for _ in range(60):
+        x, d = P_and_dP(c, 2**k)
+        step = x/d; c -= step
+        if abs(step) < Dc(10)**-50: break
+    cs.append(c)
+for k in (10, 11, 12, 13, 14): print('centre of period 2^%d: %s' % (k, str(cs[k])[:32]))
+# Aitken extrapolation of the centres
+a, b, c3 = cs[-3], cs[-2], cs[-1]
+cinf = c3 - (c3 - b)**2/((c3 - b) - (b - a))
+print('extrapolated limit (Aitken): %s' % str(cinf)[:30])
+print('ratio of last gaps: %s' % str((cs[-2] - cs[-3])/(cs[-1] - cs[-2]))[:14])
+print('distance from last centre to the limit: %.2e' % float(abs(cs[-1] - cinf)))
+x, d = Dc(0), Dc(0); c = cinf; mx = Dc(0); marks = {2**k for k in range(3, 18)}
+print('at the extrapolated parameter: |P_n\'| at n = 2^k, and the largest value so far')
+for n in range(1, 2**16 + 1):
+    x, d = x*x + c, 2*x*d + 1
+    if abs(d) > mx: mx = abs(d)
+    if n in marks: print('   n=2^%-2d  |P_n\'| = %10.3f   max so far %10.3f' % (n.bit_length() - 1, float(abs(d)), float(mx)))
 ~~~
