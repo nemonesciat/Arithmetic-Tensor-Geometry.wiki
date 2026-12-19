@@ -95,3 +95,5 @@ These are meant to orient, and none has been checked against its literature.
 - The exact results are for p ≥ 5 in places, and p = 2 is excluded throughout.
 - "Room" and "precision" as defined here are my framing. The definitions are simple enough that they are likely to exist elsewhere under other names; I have not searched.
 - The essay's central guess, that room never changes a rate, is a guess.
+
+**Precedent found on 19 December (see [[Literature watch]]).** Jason Yang (arXiv 2411.14676) defines a border rank of exponent H as the rank of x^(H−1)·T over F[x]/(x^H). With x in place of p and H − 1 in place of j, that is the function-field form of the quantity studied here. His paper gives an algorithm and no values depending on H; the results on this page were not found there or elsewhere.

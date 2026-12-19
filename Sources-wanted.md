@@ -34,3 +34,5 @@ Bibliographic details marked † are from memory or from another paper's referen
 ## How to report
 
 Quote sparingly and give page or theorem numbers. Say plainly if the document does not address the question: a recorded "not there" saves the next reader the trip.
+
+**Added 19 December.** Is the dependence of rank on the exponent H in F[x]/(x^H) (Yang, arXiv 2411.14676, section 4.1) tabulated anywhere for small tensors? That would be the function-field twin of [[The price list at size two]].

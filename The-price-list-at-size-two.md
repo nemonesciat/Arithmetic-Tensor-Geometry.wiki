@@ -244,3 +244,5 @@ for p in (5, 7):
     a5 = tot == {k: 4*p*p*v for k, v in T.items()}
     print('   p=%d   4 terms for 4p^2*T: %s    6 terms for 2p*T: %s    5 terms for 4p^2*T, two of size 1 and three of size p: %s' % (p, a4, a6, a5))
 ~~~
+
+**Precedent found on 19 December (see [[Literature watch]]).** Jason Yang (arXiv 2411.14676) defines a border rank of exponent H as the rank of x^(H−1)·T over F[x]/(x^H). With x in place of p and H − 1 in place of j, that is the function-field form of the quantity studied here. His paper gives an algorithm and no values depending on H; the results on this page were not found there or elsewhere.
