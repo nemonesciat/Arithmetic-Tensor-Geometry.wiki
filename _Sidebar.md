@@ -84,7 +84,9 @@
 - [[What the integers permit in compression]]
 - [[A fourth moment is a count]]
 
-*The three papers*
+*Research manuscripts*
+
+- [[Paper IV Transcendental arithmetic growth in integer spin systems]]
 - [[Three papers for review]]
 - [[The three papers]]
 - [[Paper one a ternary map with transcendental growth]]

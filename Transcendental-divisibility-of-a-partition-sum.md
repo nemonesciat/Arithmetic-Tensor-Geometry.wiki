@@ -8,6 +8,8 @@ $$
 
 a Liouville number. [[A binary tree with free boundary]] gives a binary version with unit boundary weights. In both cases we sum all configurations before taking the valuation. All local multiplicities are nonnegative integers. Zero forbids a configuration. This is a statement about divisibility per leaf. It leaves the real pressure and the original three-spin binary specialization open.
 
+**Update.** [[Paper IV Transcendental arithmetic growth in integer spin systems]] uses this argument to build strictly positive tensors and prove a threshold for partial sums.
+
 ## Two forms that prevent cancellation
 
 Choose binary forms $N_2,N_3$ of degrees 2 and 3 by homogenizing monic irreducibles over the prime field and lifting coefficients to nonnegative representatives. Such polynomials exist in each degree, for example by taking a generator of the corresponding finite field extension. Neither form vanishes on a nonzero residue pair, including at infinity. Dividing out the common power of $p$ proves

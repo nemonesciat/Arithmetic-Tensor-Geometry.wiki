@@ -10,7 +10,7 @@ For a fixed regular ternary quadratic and prime, finitely many polynomial congru
 
 [[Two bounds that cannot be required]] gives two triangular examples. The first has unbounded degree of the full image equations in a lattice basis despite rational growth. The second excludes uniform precision across maps for the stated test model.
 
-Sections 4–8 contain the certificate method and the [68 exact values](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/exceptional.csv) completing the 8,000-trial sample. [[When a conic forces an extra division]] is the most informative worked example. The unrestricted result is open. The proposed analytic extension in Sections 15–16 is independent of the finite-record equivalence.
+The revised draft gives the normal forms in Sections 4–5 and distinguishes three cubics in Section 7. Sections 6–10 contain the certificate method and the [68 exact values](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/exceptional.csv) completing the 8,000-trial sample. [[When a conic forces an extra division]] is the most informative worked example. The unrestricted result is open. The proposed analytic extension in Sections 15–16 is independent of the finite-record equivalence.
 
 ## Literature and open comparison
 

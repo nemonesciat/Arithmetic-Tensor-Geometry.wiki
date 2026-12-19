@@ -23,3 +23,5 @@ Start with the map in Section 1 and the leading-exponent argument in Section 2. 
 The standalone draft uses Claude's [proofreading proposal](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/32). The combined PDF retains the older layout. See [[Transcendental coefficient growth]] for the research history.
 
 [[A tree model with transcendental arithmetic growth]] interprets the polynomial result as a statement about configuration counts with specified root and leaf data.
+
+Draft 2 gives the fixed-degree inequalities explicitly. [[Paper IV Transcendental arithmetic growth in integer spin systems]] uses the same clock with a new discount.

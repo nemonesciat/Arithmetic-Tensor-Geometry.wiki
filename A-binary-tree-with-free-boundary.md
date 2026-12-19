@@ -39,6 +39,6 @@ $$
 
 The rational approximations from the preceding page still work with twice the denominator. This proves the claim.
 
-**Open.** Can three spins suffice on the binary tree? Can every ordered triple be allowed? With all local entries strictly positive the real dynamics and the arithmetic of cancellation both deserve separate analysis. The sixteenth state and the forbidden transitions are explicit parts of this construction.
+**Update.** [[Removing forbidden configurations]] allows every ordered triple with sixteen spins. Can three spins suffice on the binary tree? With all local entries strictly positive the real dynamics and the arithmetic of cancellation both deserve separate analysis. The sixteenth state and the forbidden transitions are explicit parts of this construction.
 
 [Exact finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/partition.py) · The binary reduction is a written proof pending review.

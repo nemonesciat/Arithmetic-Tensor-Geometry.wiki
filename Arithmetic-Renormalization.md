@@ -4,6 +4,10 @@
 
 Start by specifying what someone outside a block can measure. In a Gaussian field the boundary experiment fixes the values on the outside and integrates the inside. In an arithmetic experiment the outside may ask how many internal solutions exist modulo a prime power. The same local quadratic form admits both experiments. They require different information.
 
+## Current spin-system results
+
+[[Paper IV Transcendental arithmetic growth in integer spin systems]] removes all forbidden interactions. See [[Removing forbidden configurations]] for the constructions and [[How much microscopic information can survive]] for the exact region of visible densities and rates.
+
 ## First results
 
 | Question | Answer in the models below |

@@ -1,0 +1,26 @@
+[Read Paper IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.tex) · [[Arithmetic Renormalization]]
+
+## What happens when the microscopic labels disappear?
+
+Fix a prime $p$. On the binary tree in this paper, every spin assignment is allowed. Its weight is a product of positive integers, none divisible by $p$. At full resolution there is no common factor of $p$ at all. Sum the weights, however, and the valuation of that single integer per leaf has a Liouville limit.
+
+The prime is chosen before constructing the model. The statement concerns arithmetic divisibility. It gives no conclusion about the transcendence of the real pressure.
+
+## Results for review
+
+| Result | Where |
+|---|---|
+| A three-spin model with eight children per vertex and strictly positive weights, unit boundary and a Liouville rate | Sections 2–4 |
+| A sixteen-spin binary model with all 4,096 ordered entries positive and prime to $p$ | Sections 5–6 and [[Removing forbidden configurations]] |
+| An exact criterion for recovering the full rate after partial summation | Section 7 and [[How much microscopic information can survive]] |
+| All possible limiting rates at each visible density | Theorem C in Section 7 |
+
+The clock comes from [[Paper I Transcendental coefficient growth]]. The new proof uses a different discount and a defect of fixed sign. [[Transcendental divisibility of a partition sum]] explains the auxiliary calculation. The positive binary rule replaces the sparse rule on [[A binary tree with free boundary]].
+
+## Scope of verification
+
+[Executable construction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/positive.py) · [Lean arithmetic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Partition.lean) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Visibility.lean).
+
+The construction and infinite arguments await independent review. In particular, check the last-column constraint, the unique least valuation for every ordered input pair, and the passage from a uniform cut to an arbitrary collection of subtrees. For context see [De Simoi and Marmi](https://arxiv.org/abs/0708.0616) on renormalization maps for hierarchical spin systems. No priority claim is made.
+
+**Next target.** Can three spins work with two children? At 2, all odd entries force all nine summands in each update to be odd starting from ones. Every conditional sum and the total then stay odd. Thus strict positivity alone is a different target from requiring every entry to be a unit.

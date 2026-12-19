@@ -19,3 +19,5 @@ The two thresholds allow vanishing changes in the parameter. Existence of a uniq
 [Ballico, Bernardi, Christandl and Gesmundo](https://arxiv.org/abs/1803.01623) and [Vrana and Christandl](https://arxiv.org/abs/1310.3244) give W-state rank and degeneration context. [Boyer](https://arxiv.org/abs/2605.04111) studies congruent homothetic triangles. The exponential charge on unequal copies and the valuation-dependent rational lists are separate optimization questions. No matching unrestricted threshold was found.
 
 Review Sections 3–4 for the covering calculation and Sections 5–8 for the Walsh argument. Start with [[A larger interval at moving prices]] for the latter.
+
+Draft 2 includes the two-column argument for exactness at every depth in Section 1 and a figure comparing the triangle covers.
