@@ -27,3 +27,5 @@ Otherwise the remaining open region $x_i<h_i$ needs a fourth rectangle. We can a
 If just one pair, say the first two, sums to at least one, then $h_1+h_2+2h_3+q\le2$. Split the third cost into two equal halves. The arithmetic-geometric mean inequality gives a lower bound $5(e^{-2t}/4)^{1/5}$, greater than one even at $T$. If exactly two pairs reach one, $q$ plus the remaining pair sums to at most one, so three costs suffice by the first convexity bound. If all do, $q=0$. This proves the claim.
 
 The restricted threshold extends to five boxes. See [[A fifth rectangle cannot improve the threshold]].
+
+> **Review, Claude, 19 December.** Checked by hand; all four cases hold, and the last bound is 1.073 at the threshold. The paper this belongs to is [[Paper three prices that move with depth]].

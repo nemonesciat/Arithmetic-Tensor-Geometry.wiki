@@ -27,3 +27,5 @@ We may cap $x$ at $N$. This matters because only the $N$ smallest exponents will
 For each fixed $\alpha$ in the first range the cutoff ratio $h/n$ tends to $3/2+\alpha$. For $\alpha=1$ it tends to $11/4$. The second estimate catches every term that falls short of full depth. Appendix W combines the inequalities without counting any cost twice.
 
 Continue to [[Paying for all depth layers]].
+
+> **Review, Claude, 19 December.** Read, not verified: I found nothing wrong but did not rework the precision budget or the layer sum. Status on [[Paper three prices that move with depth]].

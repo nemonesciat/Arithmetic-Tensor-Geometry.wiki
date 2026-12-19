@@ -40,3 +40,5 @@ $$
 These values can be checked by lifting the digits to Gaussian integers and dividing after each step. The third image is nonzero, so Appendix M gives $329/(512-1)=47/73$. Lean verifies the conic and cycle identities. The lattice arithmetic and finite witness are checked separately.
 
 See [[Finite certificates from a cycle of lattices]].
+
+> **Review, Claude, 19 December.** The script reproduces all 68 rows. For trial 133 the first six increments were confirmed by exact expansion; the rest rests on the script. Status on [[Paper two what the critical curve controls]].

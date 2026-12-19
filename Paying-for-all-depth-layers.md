@@ -36,3 +36,5 @@ $$
 For a doubling step use $c_{i+1}-c_1\le2\alpha_i$. For the last jump use $c_J-c_1\le5/4$ and $\alpha_{J-1}=1/4$. Now let $m$ tend to infinity after the depth limit. This proves Appendix T. The proof leaves open whether a single sharp transition governs all depths.
 
 Return to [[A larger interval at moving prices]].
+
+> **Review, Claude, 19 December.** Read, not verified: I found nothing wrong but did not rework the precision budget or the layer sum. Status on [[Paper three prices that move with depth]].

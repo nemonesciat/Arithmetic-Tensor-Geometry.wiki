@@ -82,6 +82,13 @@
 - [[What the integers permit in compression]]
 - [[A fourth moment is a count]]
 
+*The three papers*
+- [[The three papers]]
+- [[Paper one a ternary map with transcendental growth]]
+- [[Paper two what the critical curve controls]]
+- [[Paper three prices that move with depth]]
+- [[What I would pursue]]
+
 *Reference for the research*
 - [[Main results of the Volume III research]]
 - [[Central arguments]]

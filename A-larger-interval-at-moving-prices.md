@@ -26,3 +26,5 @@ Use frequencies $K$ of weights from $n-R$ through $R$, numbering $N-f$ with $f=o
 Suppose $N+k$ products were kept. At least $N$ have $e\le0$ by the original flattening. Their full kept matrix span in slots two and three contains the slices above. From each $BC^t$ subtract an integral combination of those slices matching its projected diagonal. The residuals $M$ lie in a common space of dimension at most $k+f$ by rank-nullity. Appendix U uses only commutators, so every diagonal contribution disappears, including the part outside the band.
 
 Continue to [[Recovering a factor using low frequencies]].
+
+> **Review, Claude, 19 December.** Read, not verified: I found nothing wrong but did not rework the precision budget or the layer sum. Status on [[Paper three prices that move with depth]].

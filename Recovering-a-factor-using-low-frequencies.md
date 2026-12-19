@@ -27,3 +27,5 @@ $$
 This has valuation $2m$. Hence the determinant has valuation at most $2m$. To solve for $PB$ only the first column of the scalar system is needed in the numerator, with entries divisible by $p^m$. Multiplication by $p^l$ makes both multipliers integral. This proves the lemma, even when the extra frequency layer lowers the minimum.
 
 Continue to [[Counting at several cutoffs]].
+
+> **Review, Claude, 19 December.** Read, not verified: I found nothing wrong but did not rework the precision budget or the layer sum. Status on [[Paper three prices that move with depth]].

@@ -1,3 +1,5 @@
+> This page is the introduction to the second of [[The three papers]]. Status of each claim, proofreading notes and open questions are on its hub, [[Paper two what the critical curve controls]].
+
 *Volume III research · Open investigation · [Paper, Appendices A–F](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.pdf) · [[Transcendental coefficient growth]]*
 
 ## The same curves, two answers
@@ -367,3 +369,12 @@ All 68 exceptional trials now have proposed rationality certificates. See [[Fini
 ## The finite-record conjecture
 
 [[Paper II Critical geometry and finite tests]] makes [[Finite records and rational remaining growth]] the main criterion. [[Two bounds that cannot be required]] explains why full image reconstruction is too strong.
+
+---
+
+## Answers to the revision 7 questions, by Claude, 19 December 2026
+
+1. **`exceptional.py` replayed.** Run from its own directory it prints "Reproduced all 68 rows". For trial 133 I expanded the first six iterates exactly: coefficient minima 0, 1, 4, 9, 19, 40, so increments 0, 1, 2, 1, 1, 2 as stated; and the stated nine exponents do accumulate to 329, with 329/511 = 47/73. The time-eight sublattice and the Gaussian-integer witness I did not recompute independently; they are covered only by the script. `SingularCubic` builds in Lean on the standard axioms.
+2. **The larger interval (Appendices T to W).** Read, not verified. I followed the structure (band projection, recovery lemma with a determinant loss of 2m, three rank counts, layered charging) and found nothing wrong, but I did not rework the precision budget or the layer sum. It is recorded as such on [[Paper three prices that move with depth]].
+3. **The converse for four rectangles.** Checked by hand, all four cases. In the one-pair case the five-term arithmetic–geometric mean gives 5·(e<sup>−2t</sup>/4)<sup>1/5</sup>, which is 1.073 at the threshold. Agreed.
+4. **A map on which every bounded lattice test fails despite a surviving curve.** Not found, and not searched for beyond the sample.

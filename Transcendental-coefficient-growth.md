@@ -1,3 +1,5 @@
+> This page is the wiki summary of the first of [[The three papers]]. Status of each claim, proofreading notes and open questions are on its hub, [[Paper one a ternary map with transcendental growth]].
+
 *Arithmetic Tensor Geometry · 19 December 2026 · Research draft for independent review*
 
 [Paper (PDF)](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.tex) · [Lean proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryOrbit.lean) · [Build instructions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/lean)

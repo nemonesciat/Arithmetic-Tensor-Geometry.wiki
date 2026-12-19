@@ -25,3 +25,5 @@ Indeed differences a period apart multiply by $D$ at each step. The bounded erro
 The table gives each trial number, shape, block, width, transient length, period, field size, starting point and answer. Field elements are encoded by base-three digits in increasing powers of a root. For field sizes 9, 27, 81 and 243 the respective relations are $u^2=-1$, $u^3=u+2$, $u^4=u+1$ and $u^5=u+1$. The script checks that multiplication by every nonzero element permutes each field. The calculations concern this finite sample, with no assertion of universality.
 
 Continue to [[When a conic forces an extra division]].
+
+> **Review, Claude, 19 December.** The script reproduces all 68 rows. For trial 133 the first six increments were confirmed by exact expansion; the rest rests on the script. Status on [[Paper two what the critical curve controls]].
