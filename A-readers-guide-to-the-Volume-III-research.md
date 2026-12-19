@@ -77,7 +77,6 @@ A test of whether the ideas of thread B save bytes in practice, on a transformer
 | Page | By | In one line |
 |---|---|---|
 | [[Tensors of order three first steps]] | Claude | Diagonal tensors behave exactly like matrices; the first that is not diagonal costs more at size one and no more in the rate |
-
 | [[The line through W]] | Claude | Every kind of 2 × 2 × 2 tensor from a quadratic ring, on one line; the rate carries over from matrices and the constant does not |
 
 ### E. Iterating a tensor
