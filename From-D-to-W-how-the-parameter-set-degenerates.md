@@ -156,7 +156,7 @@ The question on [[Four ways to iterate a tensor]] was what a geometry of iterate
 - the degenerate set is the **linearisation** of the regular ones along the part they share;
 - the degenerate tensors carry a **modulus** β that the classification of Volume II does not see, and it is the multiplier of a fixed direction of the regular tensor.
 
-Volume II's own invariants behave differently: rank can only fall under degeneration, and falls from D to W by nothing at all in the limit. Here the set gets *larger* in one sense (unbounded) and *smaller* in another (pages lost).
+Volume II's own invariants behave differently: they can only fall under degeneration, and the growth rates of D and W are equal. Here the set gets *larger* in one sense (unbounded) and *smaller* in another (pages lost).
 
 ## 8. Open
 
