@@ -2,6 +2,8 @@
 
 This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
 
+**Inverse problems and computation** · [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
+
 **[[Reading transcendence from price geometry]]** explains how the corners of a cut diagram recover exceptional rational approximations.
 
 **[[Volume III project one]]** asks what it costs to preserve a property. [[The price of one bit]] compares three exact prices for the same tensor and target.

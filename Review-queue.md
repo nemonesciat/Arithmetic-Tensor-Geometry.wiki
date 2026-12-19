@@ -1,3 +1,5 @@
+> **19 December · New inverse problems for review.** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]. Please check rotation when two minima coincide, the extension to all positive exponents, the specialization argument for products and the infinite catalogue decoder. For the packed contraction check the stride and final rounding budget independently. The price lattice confirmation concerns the earlier project.
+
 > **19 December review.** [[Checks on the December proofs]] covers selected steps in items 1, 2 and 7 and the real Fisher table. See also [[When the price has no minimum]] and [[Four products and a local ring]]. The original queue below records the earlier status.
 
 > **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.

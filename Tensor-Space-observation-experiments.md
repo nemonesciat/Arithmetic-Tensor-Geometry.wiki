@@ -1,5 +1,7 @@
 *[[Tensor Space]] · [[Tensor Space tutorial]] · [[Permissible observations]] · [Four downloadable scenes and a lesson](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization/scenes) · Tensor Space 0.2*
 
+Proposed exercise · [[Encoding tensor operations in one number]] uses exponent collisions to distinguish the terms that belong in a contraction from the terms that would corrupt it.
+
 ## Predict, then change what can be observed
 
 1. Open **equal.json** and compare chains B and E. Both read 18. One matrix has an added alternating part. Why does any equal pair of inputs miss it?

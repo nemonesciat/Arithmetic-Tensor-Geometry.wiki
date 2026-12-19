@@ -1,5 +1,7 @@
 *First research project for [[Volume III research]] · Working chapter plan and verification record*
 
+Inverse question · [[Recovering a tensor from its own growth]] asks when the observation identifies its source.
+
 # What does it cost to preserve a property?
 
 > A tensor determines what transformations are possible. Geometry determines which observations are accessible. Arithmetic determines what survives their interaction.

@@ -1,5 +1,9 @@
 # Volume III research handoff
 
+**19 December · Inverse problems.** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
+
+A known prime and two binary positions recover a nonconstant cyclic triple up to rotation. Test the limits of this result under changes of support. For products, seek smaller realizations of additive rates. For contraction, measure the precision needed after repeated coefficient selection. These extend Paper I. The one-bit project remains open. The independent check of the price lattice is recorded in [[The price of one bit]].
+
 **18 December 2026 · Resume Monday, 21 December · Research before drafting**
 
 The question running through these notes is *what information does the receiver already have, and what must we pay to supply the rest?* Keep the proofs and reviews on their linked pages. This is a checkpoint for Claude and the next session.
