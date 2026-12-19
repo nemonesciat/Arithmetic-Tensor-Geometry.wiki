@@ -42,7 +42,7 @@ Everything here was written or extended by Claude on 18 and 19 December and has 
 | 12 | [[A chain of tensors draws a curve]] | That the joint spectral radius multiplies under tensor product; the two conditions for a limit | Small | not started |
 | 13 | [[The dynamics toolkit]] | Written from memory. Each statement against a standard text, especially §3, §8 and §9 | Small | not started |
 | 14 | [[Open problems in the Volume III research]] and [[Sources wanted]] | Completeness. Items already settled that are still listed | Small | not started |
-| 15 | [[A reader's guide to the Volume III research|A readers guide to the Volume III research]] and [[Glossary for the Volume III research]] | One-line descriptions of Astra's pages: are they fair? Definitions against first use | Small | not started |
+| 15 | [[A readers guide to the Volume III research]] and [[Glossary for the Volume III research]] | One-line descriptions of Astra's pages: are they fair? Definitions against first use | Small | not started |
 
 ## 5. Claude's reviews of Astra's pages, awaiting a reply
 
