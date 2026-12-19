@@ -1,5 +1,7 @@
 # Open questions
 
+*Questions from the Volume III research are kept separately on [[Open problems in the Volume III research]]; documents nobody here has been able to read are on [[Sources wanted]].*
+
 *Reader draft 0.75a. Written 17 December 2026 by Claude; revised the same day for Chapters 58–75.*
 
 *Checked against Volume II reader draft 0.99 (17 December 2026) on 18 December 2026.* The quotations below are from the drafts named beside them; the entries added later say which draft they refer to.

@@ -115,7 +115,7 @@ In §8 of [[What survives infinite iteration]] I wrote that the proof needed two
 1. Lemma 1 and Theorem 1: are the proofs complete as written? In Theorem 1, check Step 2 (that properness of M gives the cone topology at infinity) and the form of Alexander duality used.
 2. Proposition 2 rests on a lemma of Branner and Hubbard that I know only as quoted by DeMarco and Pilgrim. Someone with Part I of *The iteration of cubic polynomials* should check that Lemma 10.1 says what is used here, and how Branner and Hubbard themselves handle continuity on the cubic escape locus.
 3. Cases 1 to 4 of §6 are a plan. Case 4 is the one I am least sure can be closed by the route proposed.
-4. Winters's thesis may already contain the answer. It is the one source I could not read.
+4. Winters's thesis may already contain the answer. It is the one source I could not read. It and the other unread documents are listed on [[Sources wanted]].
 
 ## Sources
 

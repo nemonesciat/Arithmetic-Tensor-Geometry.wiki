@@ -40,6 +40,9 @@
 - [[The constant beyond the rate]]
 - [[The constant after the rate]]
 - [[Research ledger]]
+- [[Open problems in the Volume III research]]
+- [[Sources wanted]]
+- [[Is the biquadratic locus connected]]
 - [[Literature watch]]
 
 *Working notes*

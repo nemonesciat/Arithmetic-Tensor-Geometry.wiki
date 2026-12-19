@@ -104,7 +104,7 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 
 ## D. Open questions with a research flavour
 
-Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]].
+Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research are on [[Open problems in the Volume III research]].
 
 **D1. The rule for N at ramified primes.** Result 75.1 leaves an integer N. It is now known at split and inert primes. At ramified primes the book's examples show a contribution can occur at 2. *What is needed:* normal forms for cubes over a ramified quadratic extension, as on the inert-prime page. *Why it is tractable:* the same method should work; the norm group has index 2 again but no longer coincides with even valuation.
 
