@@ -40,6 +40,10 @@ Entries are grouped by thread and alphabetical within a group. A term in *italic
 
 **Flattening.** The matrix obtained from a tensor by grouping two of its three indices into one.
 
+**Depth.** For a tensor on the *line through W* with s divisible by p: half the exponent of p in s, rounded down. In the split kind it is the number of factors of p that bring the rank from 3 to 2. [[The line through W]].
+
+**Line through W, C<sub>s</sub>.** The tensors W + s·e₂ ⊗ e₂ ⊗ e₂. C<sub>s</sub> is the multiplication table of the ring with x² = s; the kind of the tensor (split, inert, ramified, and its *depth*) is read off from s. [[The line through W]].
+
 **Price list.** For a tensor that is not diagonal: the different combinations of source entries from which it can be made, such as "two entries equal to 1, or three equal to p". The *threshold counts* see only the cheapest.
 
 **Rank over the local ring.** The least number of products a ⊗ b ⊗ c of vectors over the *local ring* that sum to the tensor. At least the rank over the rationals and at least the rank modulo p.

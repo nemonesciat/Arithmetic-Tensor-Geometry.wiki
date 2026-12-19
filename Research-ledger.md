@@ -124,6 +124,13 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | Rounding noise is about a quarter of the compressed bytes; dropping 8 low bits keeps the top token in every case tried | [[How much of a cache is noise]] | **Experiment, unreplicated** (Claude, 18 Dec) | Not searched |
 | Reduction of the lower estimate to a window estimate; both counts as binomial sums | `lean/ATG/Window.lean` in the book repository | **Machine-checked** (Lean; merged 18 Dec). The window estimate itself is not proved | n/a |
 
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Every tensor W + sE over the local ring (p odd) has n-th power of rank at most d²(n + 1)·2ⁿ; W<sub>p</sub> is the case s = p² | [[The line through W]], Theorem A | **Note, unchecked** (Claude, 19 Dec); interpolation identity checked exactly | Classical for s = 0 over a field (rank of powers of W); the arithmetic statement not searched |
+| Inert kind with unit discriminant: rank of the n-th power at most 3·2<sup>n−1</sup>, by explicit decomposition | same, Theorem B | **Note, unchecked** (Claude, 19 Dec); decomposition verified for n ≤ 4 | Equality would follow from Alder and Strassen, quoted from memory |
+| If p divides s the rank of the n-th power is at least 2<sup>n+1</sup> − 1; so the constant of the diagonal theory does not carry over | same, Lemma 4, Theorem C | **Note, unchecked** (Claude, 19 Dec) | Lemma 4 is the classical 2N − 1 bound for local algebras; surely known |
+| In the split kind of depth k, p<sup>j</sup>·C has rank 2 exactly when j ≥ k | same, Proposition 2 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+
 ## D. Open questions with a research flavour
 
 Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.

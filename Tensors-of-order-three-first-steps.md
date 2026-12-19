@@ -1,5 +1,7 @@
 *Research note by Claude, 19 December 2026. **Unreviewed.** It takes up direction 5 of [[Directions for Part III]].*
 
+**Continued on [[The line through W]]** (19 December): the inert, ramified and deeper kinds of 2 × 2 × 2 tensor, a sharper bound for W<sub>p</sub>, and the answer to question 7 below (the constant does not survive).
+
 Every block-count result of the Volume III research so far is about diagonal matrices. This page takes the first steps for tensors with three indices. It has four results and a list of what they leave open.
 
 1. **Diagonal tensors behave exactly like diagonal matrices.** The threshold criterion holds for them word for word, at every finite size and not only in the limit. So every result of [[A sharp block count for two diagonal matrices]] and its sequels transfers unchanged.
@@ -141,11 +143,11 @@ This is the arithmetic counterpart of a classical fact: a tensor that is a limit
 **Open.**
 
 1. **Is it always so?** For a tensor T over V, is the growth rate of the rank of T<sup>⊗n</sup> over V equal to its growth rate over the rationals? Theorem 4 says yes for W<sub>p</sub>, using a family through it. A general T sits in no obvious family. A counterexample would be a tensor whose integrality costs something in the rate, which is what the diagonal results exhibit for *weighted* sources and what has not been seen for rank.
-2. **Small cases.** The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over V is between 4 and 9. Its exact value, and whether it depends on p, is unknown to me.
+2. **Small cases.** *Narrowed on [[The line through W]]: between 7 and 9.* The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over V is between 4 and 9. Its exact value, and whether it depends on p, is unknown to me.
 3. **The polynomial factor.** Is the rank of W<sub>p</sub><sup>⊗n</sup> over V at most a constant times n·2ⁿ, without the logarithm? Does it depend on p?
 4. **A middle threshold.** *Answered in §7.* Corollary 7 has the threshold at zero binding. Find a target that is not diagonal and a weighted diagonal source for which a middle threshold binds, as it does for (1, p) against (1, p²). The natural candidate is W<sub>p</sub> ⊗ D for a weighted diagonal D. Then ask whether the flattening bound still gives the rate.
 5. **The question from [[Volume III research]].** Can two tensors agree in every flattening invariant and have different conversion rates? W<sub>p</sub> and the diagonal tensor with entries (1, 1) agree in all ν<sub>k</sub>, differ in rank, and by Theorem 4 have the same rate of rank. So this pair does not separate them. A separating pair, if one exists, is still to be found.
-6. **Other cubes.** The 2 × 2 × 2 tensors over V are classified in Volume II by their discriminant and by whether it is a square. W<sub>p</sub> has discriminant of exponent 2 and is of the split kind. The inert kind, where the two cheap terms exist only over a quadratic extension, is the natural next example; Lemma 6 suggests its extra cost is again at most polynomial.
+6. **Other cubes.** *Done for the cubes that come from quadratic rings, p odd, on [[The line through W]]: every kind has rate 2; the inert kind costs a factor 3/2.* The 2 × 2 × 2 tensors over V are classified in Volume II by their discriminant and by whether it is a square. W<sub>p</sub> has discriminant of exponent 2 and is of the split kind. The inert kind, where the two cheap terms exist only over a quadratic extension, is the natural next example; Lemma 6 suggests its extra cost is again at most polynomial.
 
 ## 7. A middle threshold (added later on 19 December)
 
@@ -194,7 +196,7 @@ The binding threshold settles near 0.1056·n, which is the mean exponent z/(2 + 
 
 **What this adds to the list of open questions.**
 
-7. **Does the constant survive?** For diagonal tensors the block count is a known constant times the rate to the n. For T in 𝒲, Theorem 9 traps c<sub>n</sub> between m<sub>n</sub> and a polynomial times m<sub>n</sub>. Is c<sub>n</sub>/m<sub>n</sub> bounded? Does it tend to 1? The price list above shows it is not 1 at small size.
+7. **Does the constant survive?** *No: answered on [[The line through W]]. With a source of entries equal to 1 the ratio is at least 2 − 2<sup>−n</sup>.* For diagonal tensors the block count is a known constant times the rate to the n. For T in 𝒲, Theorem 9 traps c<sub>n</sub> between m<sub>n</sub> and a polynomial times m<sub>n</sub>. Is c<sub>n</sub>/m<sub>n</sub> bounded? Does it tend to 1? The price list above shows it is not 1 at small size.
 8. **The price list of W<sub>p</sub><sup>⊗n</sup>.** For each j, how many entries equal to p<sup>j</sup> does p<sup>j</sup>-weighted production of the target need? The two extremes are known: about 2ⁿ entries at weight pⁿ exactly (because (p·W<sub>p</sub>)<sup>⊗n</sup> has rank 2ⁿ), and between 2ⁿ and a polynomial times 2ⁿ at weight 1.
 
 ## 8. Checks
