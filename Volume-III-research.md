@@ -10,6 +10,10 @@
 
 The difference is a single extra matrix attached equally to the input and output at each repetition. Can we see where the seven blocks went?
 
+## Fastest descent and the tensor hypotenuse
+
+[[The diagonal tensor brachistochrone]] derives the equation, the first departure from the cycloid and a minimum-time proof for descending graphs. Independent review pending.
+
 ## Try two repetitions first
 
 Work over the rationals whose denominators are prime to a fixed prime p. Write T = diag(1,p) and Q = diag(1,p²). One block is the indicated tensor power of the source. We can take a direct sum of blocks and multiply on the left and right by matrices over this ring. The target must be exact.
