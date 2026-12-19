@@ -6,7 +6,10 @@ Suppose two observers both return one bit. The first reports whether the root sp
 
 The difference is what it takes to answer each question. The second question reads the entire tree. A restriction on the number of possible answers alone cannot express locality.
 
-## Three ways in
+## Ways in
+
+- [[Properties of tensors and questions]] gives the survey and priorities. [[A language for observations]] defines the operations. [[The economy of observations]] studies prices and interactions.
+- [[When the boundaries disappear]] shows how one bit can preserve any rational fraction with a suitable tensor.
 
 - [[Which questions preserve transcendence]] gives a decision rule for repeated questions with visible interfaces. A random path supplies the coefficient of the surviving Liouville number.
 - [[Which questions detect input order]] tests whether two tensors agreeing on identical inputs can give different answer weights.

@@ -25,7 +25,9 @@ The clock comes from [[Paper I Transcendental coefficient growth]]. The new proo
 
 ## Scope of verification
 
-Draft 3 adds [the phase calculator](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/classify.py), [the histogram test](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/detect.py), [selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Questions.lean) and [[Tensor Space observation experiments]]. The new theorems await independent review.
+Draft 4 adds [[When the boundaries disappear]] (Section 15) and a second-digit obstruction in [[Three binary spins at two]] (Section 16). [One-bit checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/pool.py) · [Lift counts](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/lifts.py) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Pooling.lean). See [[Properties of tensors and questions]] for the related programme.
+
+Draft 3 added [the phase calculator](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/classify.py), [the histogram test](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/detect.py), [selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Questions.lean) and [[Tensor Space observation experiments]]. The new theorems await independent review.
 
 Draft 2 added [observation checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) and [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean). The two ordered rules have the same diagonal update. The necessity proof in Theorem D uses the added alternating term.
 

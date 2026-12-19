@@ -1,6 +1,9 @@
 **[[Home]]**
 - [[Volume III research handoff]]
 - [[Arithmetic Renormalization]]
+- [[Properties of tensors and questions]]
+- [[The economy of observations]]
+- [[When the boundaries disappear]]
 - [[Permissible observations]]
 - [[Which questions preserve transcendence]]
 - [[Tensor Space observation experiments]]

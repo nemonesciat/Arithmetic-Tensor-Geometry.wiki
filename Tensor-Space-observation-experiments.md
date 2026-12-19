@@ -14,3 +14,7 @@ The Network inspector includes endpoint vectors and covectors. Spaces displays t
 Pair each conjecture with a small prediction the reader can test, a saved scene, and an exact calculation. These scenes use native three-dimensional chains. They illustrate slices, transition counts and derivatives. They do not simulate the full sixteen-spin tree. Keep large coefficients and prime-power valuations in exact arithmetic.
 
 A useful extension would let two panels share a tensor while using different questions. For tree models the display would show the visible vertices, the answer sectors, their exact common exponent and the per-leaf rate side by side. Preserve both input order and the observation rule in saved files. The diagram in [[Same visibility different arithmetic]] is a first test case for such a view.
+
+## A fifth experiment on paper
+
+Use the two tables in [[The economy of observations]]. Predict the price of a column before and after seeing a row. Change the entries while keeping their parity and total fixed. [Check the exact ranges and path budgets](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/economy.py). A future interface could highlight the cells that merge and show their common exponent after each step. See [[A language for observations]].

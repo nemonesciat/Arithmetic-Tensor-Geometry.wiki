@@ -36,3 +36,14 @@ On the two-dimensional tangent quotient, nilpotence is tested by applying the re
 [Enumeration and independent regeneration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) · [Lean scalar recurrence](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Observation.lean)
 
 **Next test.** Study the 5,736 fixed-point and 2,418 two-cycle patterns with nilpotent return. Test whether nilpotence lifts to characteristic zero. In the zero row, tracking the primitive orbit after division is essential. No fixed number of observed dyadic digits is assumed to decide a lift.
+
+## Section 16. Which second digits survive?
+
+Each of the 8,154 primitive nilpotent residue patterns has 262,144 possible second digits across its eighteen quadratic coefficients. Two returns erase the initial second digit of a projective point because its update is affine with square-zero linear part. Evaluate the sums along this unique lifted cycle and the trace and determinant of its projective return. A positive irrational limit requires all these quantities to vanish modulo four by the field argument in Section 12.
+
+| Period | 16,384 passing lifts | 32,768 passing lifts | 65,536 passing lifts |
+|---|---:|---:|---:|
+| One | 0 | 4,488 | 1,248 |
+| Two | 552 | 1,818 | 48 |
+
+Entries count residue maps. [Exact affine enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/lifts.py) leaves **300,613,632 of 2,137,522,176** lifts. All 8,154 patterns retain candidates. For 5,040 patterns the equations have full row rank and lift to all precisions over the dyadic integers. This only solves necessary equations. An integer realization with the required orbit speed remains open. The 83,984 patterns hitting zero are outside this test.

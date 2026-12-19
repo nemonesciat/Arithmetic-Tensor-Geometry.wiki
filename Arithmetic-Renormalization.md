@@ -2,6 +2,8 @@
 
 > **Can the geometry of a tensor determine which of its properties survive repeated changes of scale, and which corrections must be introduced to preserve its invariants?**
 
+[[Properties of tensors and questions]] organizes the experiments by invariance, detectability, repair and cost. [[When the boundaries disappear]] treats a hidden interface explicitly.
+
 Start by specifying what someone outside a block can measure. In a Gaussian field the boundary experiment fixes the values on the outside and integrates the inside. In an arithmetic experiment the outside may ask how many internal solutions exist modulo a prime power. The same local quadratic form admits both experiments. They require different information.
 
 ## What may the observer distinguish?

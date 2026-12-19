@@ -31,3 +31,9 @@ For every answer use the difference $f$ of its two readouts. Generate an ideal f
 An exact answer difference can disappear on taking a valuation, minimizing over answers or dividing by the number of leaves. [[Same visibility different arithmetic]] demonstrates a difference that survives all three operations.
 
 **Experiment.** [[Tensor Space observation experiments]] provides two small ordered matrices to compare before studying the full tensor.
+
+## Forgetting internal spins
+
+On a binary tree of height two, take $W_{i;jk}=8+[i=j](2-j)$ on spins 0 and 1. Ask whether the left pair of leaves are both 0. The successful weight is 22120. Reversing every local pair of inputs gives 22068. The weights agree modulo four and differ modulo eight. Now ask whether either pair of sibling leaves are both 0. That event is preserved by every subtree swap. Its weight is insensitive to orientation by Theorem G. Both questions have the same output size and neither reads any internal spin.
+
+See [[A language for observations]] for the kernel test after recoding and [[When the boundaries disappear]] for the rate problem.

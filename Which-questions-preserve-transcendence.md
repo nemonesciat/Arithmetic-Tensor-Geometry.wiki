@@ -50,3 +50,5 @@ The calculator accepts finite local cost tables and the bottom costs for one hei
 A decision tree that adaptively reads $o(2^n)$ sites in the worst case still preserves the full rate. For example, follow one of the two children according to each spin encountered and report the leaf spin. Any leaf can matter. Only $n+1$ actual spins are read. Each terminal transcript fixes a small set of spins, and the untouched-subtree bound applies uniformly before adding transcripts.
 
 If a question merges answers across many boundaries, the local products need not remain separate. A single bit asking whether every spin is one has rate zero. Theorem F concerns the specified instructions with visible interfaces. A classification of general merged answers remains open.
+
+Section 15 now gives a family outside the visible-interface theorem. [[When the boundaries disappear]] computes the exact asymptotic cost of one pooled histogram or, for a particular ordered realization, one bit.
