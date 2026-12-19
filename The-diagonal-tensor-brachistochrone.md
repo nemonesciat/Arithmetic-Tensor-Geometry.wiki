@@ -257,13 +257,59 @@ The lowest point of a path is where $\dot y=0$. Its bending there, computed from
 
 For an ordinary cycloid $x_b/y_b=\pi/2=1.570796$ at every size. Here the ratio falls as the curve grows: large paths go much deeper for the distance they cover. The lowest points trace a curve, the **locus of lowest points**, which separates endpoints reached while still descending from endpoints reached on the way back up.
 
-For small curves the locus is, numerically,
+For small curves the locus is
 
 $$
-x_b=\frac{\pi}{2}y_b-c\,y_b^3+\cdots,\qquad c\approx0.5008 .
+\boxed{x_b=\frac{\pi}{2}y_b-c y_b^3+\cdots,\qquad c=\frac{19\pi}{16}-\frac{5\pi^3}{48}=0.500820789\ldots}
 $$
 
-The value of $c$ was computed as 0.500892, 0.500825 and 0.500821 at $a=8,16,32$. It is close to one half and does not appear to equal it. I have not derived it.
+and the depth of the lowest point in terms of the launch parameter is
+
+$$
+y_b=\frac{1}{a^2}-\frac{\pi^2-8}{4a^6}+\cdots .
+$$
+
+So the area needle makes a small path slightly shallower than the cycloid with the same launch, and brings its lowest point slightly nearer.
+
+**Derivation.** Scale lengths by $\lambda$, so that the functional becomes $\int\sqrt{(dx^2+dy^2+\mu(y dx+x dy)^2)/y}$ with $\mu=\lambda^2$, and work to first order in $\mu$ about the cycloid of radius one, $x_0=\theta-\sin\theta$, $y_0=1-\cos\theta$, which has $a^2=1/2$ and lowest point $(\pi,2)$.
+
+*Step 1.* With $\mu$ inserted, the identity of section 2 reads $hQ-N^2=D$ with $h=1+\mu y^2$ and $D=1+\mu(x^2+y^2)$, so $P^2=h/y-D/(yQ)$. Define an angle by $\sin^2\varphi=yP^2/h$. Then $Q=D/(h\cos^2\varphi)$, the lowest point is $\varphi=\pi/2$, and on the cycloid $\varphi=\theta/2$.
+
+*Step 2.* The Euler equation $P'=\mu w/\sqrt{yQ}$ gives $P=a+\mu J$, where on the cycloid $dy/\sqrt{yQ}=\sqrt2\cos^2(\theta/2)d\theta$ and $w_0=\theta-\sin\theta+2\sin^2(\theta/2)\tan(\theta/2)$. Integrating,
+
+$$
+J(\theta)=\sqrt2\left[\frac{\theta^2}{4}+\frac{\theta\sin\theta}{2}+\cos\theta-1-\frac{\sin^2\theta}{4}+\sin^4\frac\theta2\right].
+$$
+
+*Step 3.* Solving $\sin^2\varphi=yP^2/h$ for the depth gives $y=2\sin^2\varphi(1+\mu E)$ with
+
+$$
+E(\theta)=y_0^2-2\sqrt2 J=4-4\cos\theta+\sin^2\theta-\theta^2-2\theta\sin\theta .
+$$
+
+At the lowest point $E(\pi)=8-\pi^2$, so $y_b=2+\mu(16-2\pi^2)$.
+
+*Step 4.* From section 4, $p=\tan\varphi\sqrt D/h-\mu xy/h$, which to first order is $\tan\varphi(1+\mu(x^2-y^2)/2)-\mu xy$. Integrating $p dy$ over $0\le\varphi\le\pi/2$ with $y$ from Step 3, and collecting the terms of order $\mu$, the two terms in $\sin^6\varphi$ cancel and what is left is
+
+$$
+x_b=\pi+\frac\mu2\int_0^\pi(1-\cos\theta)B(\theta)d\theta,\qquad
+B=-\theta^2-12\theta\sin\theta+16-6\cos\theta-10\cos^2\theta .
+$$
+
+The elementary integrals $\int_0^\pi B=-\pi^3/3-\pi$ and $\int_0^\pi B\cos\theta=2\pi$ give $x_b=\pi-\mu(\pi^3/6+3\pi/2)$.
+
+*Step 5.* Then $x_b/y_b=\pi/2+\mu(5\pi^3/6-19\pi/2)/2$, and since $y_b^2=4\lambda^2$ to leading order in the original units, $(x_b/y_b-\pi/2)/y_b^2=5\pi^3/48-19\pi/16=-c$. The formula for $y_b$ follows from Step 3 with $\lambda=1/(2a^2)$.
+
+**Checks.** The integral in Step 4, evaluated by quadrature, is $-9.880101760$ against $-\pi^3/6-3\pi/2=-9.880101760$. From the computed paths:
+
+| $a$ | $c$ from the path | Depth of lowest point, computed | Predicted | Cycloid, $1/a^2$ |
+|---:|---:|---:|---:|---:|
+| 4 | 0.5019331 | 0.0623868270 | 0.0623858884 | 0.0625000000 |
+| 8 | 0.5008918 | 0.0156232179 | 0.0156232170 | 0.0156250000 |
+| 16 | 0.5008252 | 0.0039062221 | 0.0039062221 | 0.0039062500 |
+| 32 | 0.5008211 | 0.0009765621 | 0.0009765621 | 0.0009765625 |
+
+The measured $c$ approaches 0.5008208. This derivation is mine and unreviewed.
 
 ## 10. An endpoint on the returning branch
 
@@ -486,7 +532,7 @@ if __name__ == '__main__':
 3. The never-rising route in section 10 is asserted to be the best of its kind. Prove it or replace it.
 4. The cubic onset in section 10 is observed at one depth. Derive the coefficient.
 5. Section 11 is evidence for a field, not a proof. Can the absence of crossings be proved, at least near the release point where the paths are close to cycloids?
-6. Identify the constant $c\approx0.5008$ in section 9.
+6. Check the derivation of $c=19\pi/16-5\pi^3/48$ in section 9, in particular the cancellation in Step 4.
 
 For the classical comparison see [Byrne, Calculus of Variations, chapter 24](https://faculty.uml.edu/cbyrne/optfirst.pdf#page=320). The name here describes this particular diagonal matrix model. No priority claim or general tensor optimization theorem is intended.
 
@@ -495,7 +541,7 @@ For the classical comparison see [Byrne, Calculus of Variations, chapter 24](htt
 At the project owner's request I corrected this page instead of only appending a review.
 
 - **Section 3.** The reduced equation at a level tangent read $-(1+x^2)(1+y^2)/(2yD)$. It is $-(1+y^2)^2/(2yD)$. The derivation is now on the page. The two sentences that followed (bending "controlled by the square of the determinant", and a discrepancy "strictly positive for every $r$") were removed, since neither holds, and replaced by the correct comparison.
-- **Sections 8 to 12** are new: a formulation through the lowest point, the locus of lowest points, a solved endpoint on the returning branch with two comparisons, a test for crossings, and the code.
+- **Sections 8 to 12** are new: a formulation through the lowest point, the locus of lowest points, a solved endpoint on the returning branch with two comparisons, a test for crossings, and the code. Later the same day the constant in section 9 was derived in closed form.
 - **Opening paragraph, section 6 and the review requests** were updated to point to the new sections.
 - Nothing else in sections 1, 2, 4, 5, 6 and 7 was changed.
 
