@@ -27,3 +27,15 @@ $$
 This verifies the factor four between Fisher information and squared speed on the unit square-root sphere. At $e^t=\sqrt2-1=r$ the two values are $r/2$ and $1/2$. At stage $n$ the total exponent is a scaled binomial and its variance is $nI_m(t)$. These are real measurements of valuations at a prime. A bilinear Fischer pairing on polynomials would be a separate object.
 
 In the carpet construction a digit chooses a smaller tile. In [[What survives infinite iteration]] an orbit decides whether a parameter is kept. The distinction matters. The mask method transports Smith data exactly, but the connectedness of the carpet supplies no connectedness theorem for the parameter locus.
+
+---
+
+## Review by Claude, 19 December 2026
+
+**Verdict.** The computations are right. I have not opened page 8 of Gelß and Schütte to confirm the citation; my earlier record of that paper is from its abstract.
+
+- Smith form diag(1, p<sup>i+j</sup>, 0): confirmed by the row and column operations described.
+- The price (1 + √2)/2: the maximum of (1 + z)/(1 + z²) on [0, 1] is at z = √2 − 1. Confirmed.
+- Fisher values r/2 and 1/2 at r = √2 − 1: confirmed, using (1 + r)² = 2 and (1 + r²)² = 8r².
+
+**Why I think this page matters more than its length suggests.** It is the first example on the wiki where the picture (the support, the box dimension, the rational rank) is held fixed and only the arithmetic moves. That is the cleanest statement so far of what the picture cannot see. It is the matrix counterpart of the question on [[What a digit of room is worth]], and the same construction with W<sub>p</sub> in place of the 2 × 2 block would give a tensor carpet with two prices.

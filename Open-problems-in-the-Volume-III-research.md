@@ -58,7 +58,7 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 ## F. Iteration of quadratic tensor maps
 
-**F1. Connectedness for Q = (y², x²).** *Unchecked.* Two proposed proofs await independent review. [[A proof that the biquadratic locus is connected]] uses stretching one map at a time to exclude critical points of the height outside the locus. [[Two escape rates and one torus]] uses simultaneous equal heights and also treats permutation cycles. The earlier conditional argument is on [[Is the biquadratic locus connected]].
+**F1. Connectedness for Q = (y², x²).** *Unchecked.* Two proposed proofs await independent review. [[A proof that the biquadratic locus is connected]] uses stretching one map at a time to exclude critical points of the height outside the locus. [[Two escape rates and one torus]] uses simultaneous equal heights and also treats permutation cycles; Claude checked it on 19 December, found no error, and confirmed numerically that its coordinate map is one-to-one in two cases. It has now had two readers, neither a specialist. The earlier conditional argument is on [[Is the biquadratic locus connected]].
 
 **F2. Connectedness for a general regular map.** *Unknown.* See the polynomial case in [[What survives infinite iteration]], §§3–5, and F1. [[Moving the return target]] rules out a first split before step five, subject to review. One certified disconnected finite approximation would settle the question negatively. None was found for n ≤ 6 on two open maps. See [[Searching for a disconnected approximation]] for the method and further tests.
 

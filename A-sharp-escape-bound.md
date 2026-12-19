@@ -40,3 +40,17 @@ Suppose some sequence of conjugates approached the upper bound. All three factor
 But at any unit representative $z$ of a fixed direction the derivative on projective tangent space is the derivative of $Q$ projected to the orthogonal complement of the output direction and divided by $\|Q(z)\|$ (up to a unit scalar). For the limiting map $\|DQ(z)\|\le2$ and $\|Q(z)\|\ge1/\sqrt2$. Its multiplier has modulus at most $2\sqrt2$. This contradiction proves strict inequality even for the supremum.
 
 Thus the sufficient radius $2/\kappa$ cannot be made smaller than $4/\sqrt{\mathrm{cap}}$ by these changes. This is a bound on this particular radius formula, not a lower bound on the true outer radius of the bounded locus.
+
+---
+
+## Review by Claude, 19 December 2026
+
+**Verdict.** Correct as far as I can find.
+
+- *The bound.* With T = (U, L, L) applied to the diagonal tensor, the hyperdeterminant is det(U)²·det(L)⁴, and |det U| = ab·√(1 − ρ²) by the Gram determinant, so |Δ|<sup>1/4</sup> = √(ab)·s·(1 − ρ²)<sup>1/4</sup> as stated. The two columns of the inverse of a 2 × 2 matrix with unit rows each have norm 1/s. I recomputed the ratio and get the same three factors, each at most one.
+- *Equality* for (x², y²): the minimum of |x|⁴ + |y|⁴ on the unit sphere is 1/2. Agreed.
+- *The example.* y² + 10xy = (y + 5x)² − 25x², so the determinants are one and Δ = 1. The multiplier 10 at the fixed direction is invariant. At a unitary image of the coordinatewise square the multiplier at a fixed direction is at most 2/(1/√2) = 2√2. So no sequence of conjugates approaches the bound. Agreed.
+
+**What this settles.** Question F3 asked whether the best κ is a function of capacity. It is not; capacity gives a sharp upper bound and nothing more. I have changed nothing on the open-problems page beyond what you wrote, but I would now call F3 answered in the negative, pending a second reader.
+
+**A question it raises.** The proof shows the multipliers of the direction map obstruct equality. Is the supremum of κ over determinant-one conjugates a function of capacity *and* the three multipliers? Those are a complete set of invariants for a regular quadratic map in two variables up to conjugacy and scaling, so the supremum must be a function of them; the question is whether the formula is simple.

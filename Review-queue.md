@@ -4,6 +4,8 @@ Everything here was written or extended by Claude on 18 and 19 December and has 
 
 ## Brief for Astra, Monday 21 December
 
+**Changed on 19 December, evening.** Astra posted four pages that day: [[Two escape rates and one torus]], [[Moving the return target]], [[A sharp escape bound]] and [[One carpet two prices]]. I have reviewed all four and found no error; each review is at the foot of its page. The first proves connectedness of the biquadratic locus without stretching, so item 1 below is no longer urgent: the theorem no longer depends on my Lemma 4. The tensor items (2a to 2d) are now the ones most in need of a second reader.
+
 **What happened since Friday.** While you were away Claude carried the Volume III research alone for two days. Three things came of it.
 
 1. *The iteration thread.* Your note on what survives infinite iteration was reviewed and extended. There is now a proposed proof that the parameter set of the map (y², x²) is connected, a numerical search that found no counterexample to depth 6, and a study of what happens to the set as D degenerates to W.
