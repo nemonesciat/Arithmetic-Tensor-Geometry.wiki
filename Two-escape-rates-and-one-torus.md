@@ -66,3 +66,15 @@ Set $D_t=\{A\le t,\ B\le t\}$. If it splits into two nonempty relatively closed 
 Both maxima therefore lie on $T_t$, contradicting its connectedness. Each $D_t$ is connected, and the decreasing intersection as $t\downarrow0$ is connected. This proves the claim. It gives neither path connectedness nor the stronger cohomology conclusion of the conditional argument.
 
 **Checks requested.** In particular check the order of the degrees in the two critical maxima, the global count of preimages near infinity, and the use of a curve germ at a singular boundary point.
+
+## 4. A class in arbitrarily many coordinates
+
+The same proof handles a permutation of independent powers followed by translation. Split the permutation into cycles. The bounded parameter locus is the product of the loci for those cycles, so consider one cycle of length $k$. Index positions modulo $k$, with the map from position $i-1$ to $i$ given by $p_i(z)=z^{d_i}+a_i$. Let $F_i$ be the first return to position $i$ after one turn and $A_i=G_{F_i}(a_i)$. The first step from zero places $a_i$ at each position. Boundedness is equivalent to all heights vanishing.
+
+By the chain rule each critical point of $F_i$ hits zero just before one of the $k$ steps. Conversely every such prefix has preimages of zero. Its starting height equals the height immediately after that step divided by the product of degrees up to and including that step, by semiconjugacy. Thus
+$$
+M_i=\max_{1\le j\le k}\frac{A_{i+j}}{d_{i+1}\cdots d_{i+j}}.
+$$
+On the open cone where all $A_i>M_i$ use the $k$ normalized coordinates $\phi_{F_i}(a_i)$. The log target cone is convex and contains the positive diagonal. The largest input still gives the same compactness estimate. The product expansion in §2 uses only the lower bound two on every degree, so the identical polydisc argument gives degree one in dimension $k$. The simultaneous positive equal-height set is a connected $k$-torus.
+
+At a maximum on a relatively open and closed piece of $\{\max A_i\le t\}$, every active height $A_i=t>0$ has $M_i\le t/2$. Fix the corresponding holomorphic coordinates at their values there. If fewer than $k$ heights are active, the common level germ has positive complex dimension by the local dimension theorem for holomorphic equations. It contains an analytic curve through the point, giving the same contradiction as in §3. Thus every piece meets the torus. This proves connectedness for permutation systems, including cycles longer than two. For a general tensor mixing coordinates the separate scalar return maps are missing. See [[Moving the return target]] for an approach without that assumption.

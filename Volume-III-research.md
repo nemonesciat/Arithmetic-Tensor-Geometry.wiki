@@ -1,5 +1,7 @@
 # Volume III research
 
+**19 December review queue.** [[Two escape rates and one torus]] · [[Moving the return target]] · [[A sharp escape bound]] · [[One carpet two prices]]
+
 **[[Volume III research handoff]]** · 18 December · Results, review queue and transformer experiment
 
 *Working page · 18 December 2026 · Research before drafting*
