@@ -30,6 +30,10 @@ Take eight leaves. Set every spin above the four parents of leaves to 0. In each
 
 There are seven internal reads and four leaf reads. Either half can carry the flag, so a fixed set implementing this same event must include all eight leaves. The two accepted placements have equal weight, giving one extra power of two. This example motivates the asymptotic problem. The optimal fixed question at large heights is allowed to be a different event.
 
+## From price to arithmetic type
+
+Work through [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]]. Compare the two budgets before plotting them. Reproduce the switch from 8 to 39 and explain why a finite picture cannot certify infinitely many approximations. The proof of the infinite statement is in Section 20.
+
 ## Completion and review
 
 - **Written argument available.** Paper IV Sections 6, 9 and 10 specify the tensor and local computations. Sections 13–15 explain the observation classes. Section 17 proves the three prices. [Read the draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf).

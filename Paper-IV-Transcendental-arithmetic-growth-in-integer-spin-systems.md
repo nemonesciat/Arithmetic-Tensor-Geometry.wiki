@@ -25,6 +25,8 @@ The clock comes from [[Paper I Transcendental coefficient growth]]. The new proo
 
 ## Scope of verification
 
+Draft 6 adds [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]]. Theorem J treats all rational site prices under the unit hypothesis. Theorem K extracts Liouville approximations from a restricted block price. [Finite replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/companions/price-geometry).
+
 Draft 5 gives [[The price of one bit]] in Section 17 and the exact dyadic lifting test for the necessary equations of [[Three binary spins at two]] in Section 18. Start with [[Volume III project one]] for the learning sequence and verification checklist.
 
 Draft 4 added [[When the boundaries disappear]] (Section 15) and a second-digit obstruction in [[Three binary spins at two]] (Section 16). [One-bit checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/pool.py) · [Lift counts](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/lifts.py) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Pooling.lean). See [[Properties of tensors and questions]] for the related programme.

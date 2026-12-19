@@ -3,6 +3,8 @@
 - [[Arithmetic Renormalization]]
 - [[Volume III project one]]
 - [[The price of one bit]]
+- [[How a lattice evolves with price]]
+- [[Reading transcendence from price geometry]]
 - [[Properties of tensors and questions]]
 - [[The economy of observations]]
 - [[When the boundaries disappear]]

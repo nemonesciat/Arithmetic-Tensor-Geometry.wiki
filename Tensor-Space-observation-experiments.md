@@ -18,3 +18,7 @@ A useful extension would let two panels share a tensor while using different que
 ## A fifth experiment on paper
 
 Use the two tables in [[The economy of observations]]. Predict the price of a column before and after seeing a row. Change the entries while keeping their parity and total fixed. [Check the exact ranges and path budgets](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/economy.py). A future interface could highlight the cells that merge and show their common exponent after each step. See [[A language for observations]].
+
+## Exact price experiment
+
+[Proof viewer notes, data and independent checker](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/companions/price-geometry) accompany [[Reading transcendence from price geometry]]. Start with the switch from 8 to 39. Keep the finite truncation visible and distinguish exact replay from the infinite theorem.

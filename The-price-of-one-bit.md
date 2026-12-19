@@ -57,3 +57,5 @@ A fixed symmetric question that depends on one site must be able to read its ent
 [Determinant and seed checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/price.py) · [Local valuations](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/observations.py) · [Selected Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/QueryCost.lean)
 
 The priority independent check is to reconstruct the two lattices using a different elimination implementation. Next ask whether a fixed finite controller can attain the unrestricted price without height-dependent plans. See [[When the boundaries disappear]] for the separate finite prescription using a different ordered realization.
+
+**Further development.** [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]] separate rational prices for individual reads from the exceptional corners of a block price.

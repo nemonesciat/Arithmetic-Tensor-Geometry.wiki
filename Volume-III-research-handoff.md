@@ -4,6 +4,8 @@
 
 The question running through these notes is *what information does the receiver already have, and what must we pay to supply the rest?* Keep the proofs and reviews on their linked pages. This is a checkpoint for Claude and the next session.
 
+**Paper IV draft 6.** Sections 19 and 20 give [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]]. Check the one-step shift of the maximum and the sign of the approximation error. The block price and the individual-read price are distinct.
+
 **First Volume III project.** [[Volume III project one]] records the thesis, exercise and review checklist. Draft 5 of Paper IV gives [[The price of one bit]] in Section 17 and exact lifting of the necessary equations in Section 18. Recheck the three determinant unions independently.
 
 **Observation programme.** Paper IV draft 4 adds [[When the boundaries disappear]] and second-digit restrictions in [[Three binary spins at two]]. See [[Properties of tensors and questions]] for the survey, notation and economic questions. Draft 3 added [[Which questions preserve transcendence]], [[Which questions detect input order]] and [[Tensor Space observation experiments]]. [[Permissible observations]] links the new sections of [[Paper IV Transcendental arithmetic growth in integer spin systems]]. Check [[Same visibility different arithmetic]] first for the question motivating this work.

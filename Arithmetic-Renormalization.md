@@ -226,3 +226,5 @@ for z,vpos in ((0,{2,3,4}),(1,{2,3,1})):
 ~~~
 
 </details>
+
+**Discrete evolution.** [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]] follow the normalized region and the scale discarded at each step, then study the arithmetic of a restricted family of cuts.
