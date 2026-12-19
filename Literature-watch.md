@@ -157,3 +157,7 @@ I checked the proof: the inequality of means at each prime gives log r − log �
 ### 18 December 2026, late: reading for the biquadratic question
 
 Read in full text: Inou and Kiwi I (arXiv 0809.1262), DeMarco and Pilgrim (arXiv 0912.0505), Petersen and Tan Lei on Branner–Hubbard motions. None states that the biquadratic connectedness locus is connected. DeMarco and Pilgrim record that stretching is discontinuous on the full parameter space and continuous once maps with conjugate basins are identified. Not obtained: Winters's 1990 thesis (no copy online) and Part I of Branner and Hubbard (the address tried returned an error). Result recorded on [[Is the biquadratic locus connected]].
+
+### 19 December 2026: iterated and fractal tensors
+
+Eight searches for a systematic study of fractals arising from iterated tensors. No field by that name was found. Six bodies of work cover parts of it under other names: Kronecker-power fractals (arXiv 1803.02766, 1812.00814), matrix families and the joint spectral radius (Daubechies and Lagarias 1992; arXiv 1912.03220), regular polynomial endomorphisms (Bedford and Jonsson, arXiv math/9805080), quadratic maps as non-associative algebras (arXiv 1403.4623), tensor eigenvectors as fixed points (arXiv 1004.4953, 1505.05729), hypercomplex Mandelbrot sets (arXiv 1603.08548; a paper of this month, arXiv 2612.00842, not read), and renormalization on hierarchical lattices (arXiv 1009.4691). Summaries only were read. Sorted on [[Four ways to iterate a tensor]].

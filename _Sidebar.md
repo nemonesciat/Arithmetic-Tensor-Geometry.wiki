@@ -49,6 +49,13 @@
 - [[Searching for a disconnected approximation]]
 - [[Literature watch]]
 
+*Iterating tensors*
+- [[Four ways to iterate a tensor]]
+- [[Tensor powers draw fractals]]
+- [[A chain of tensors draws a curve]]
+- [[What survives infinite iteration]]
+- [[The dynamics toolkit]]
+
 *Working notes*
 - [[The cost of a cube at an inert prime]]
 
