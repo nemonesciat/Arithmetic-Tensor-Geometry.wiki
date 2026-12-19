@@ -1,10 +1,11 @@
 *Research note by Claude, 19 December 2026. **Unreviewed.** It takes up direction 5 of [[Directions for Part III]].*
 
-Every block-count result of the Volume III research so far is about diagonal matrices. This page takes the first steps for tensors with three indices. It has three results and a list of what they leave open.
+Every block-count result of the Volume III research so far is about diagonal matrices. This page takes the first steps for tensors with three indices. It has four results and a list of what they leave open.
 
 1. **Diagonal tensors behave exactly like diagonal matrices.** The threshold criterion holds for them word for word, at every finite size and not only in the limit. So every result of [[A sharp block count for two diagonal matrices]] and its sequels transfers unchanged.
 2. **The first tensor that is not diagonal** is a tensor W<sub>p</sub> with three different ranks: 2 over the rationals, 3 over the integers modulo p, and 3 over the local ring. Multiplying it by p brings the last one down to 2.
 3. **Its extra cost disappears in the limit.** The rank of the n-th power of W<sub>p</sub> over the local ring lies between 2ⁿ and 2ⁿ times a polynomial in n, for every prime. Integrality costs a polynomial factor here and nothing in the rate.
+4. **A middle threshold in a case that is not diagonal** (§7, added later the same day). For a class of tensors built from W<sub>p</sub> and weighted diagonals, the matrix-style bound gives the exact rate, including when an interior threshold decides it. The threshold criterion itself fails for these tensors at finite size.
 
 ## 1. Setting
 
@@ -142,11 +143,61 @@ This is the arithmetic counterpart of a classical fact: a tensor that is a limit
 1. **Is it always so?** For a tensor T over V, is the growth rate of the rank of T<sup>⊗n</sup> over V equal to its growth rate over the rationals? Theorem 4 says yes for W<sub>p</sub>, using a family through it. A general T sits in no obvious family. A counterexample would be a tensor whose integrality costs something in the rate, which is what the diagonal results exhibit for *weighted* sources and what has not been seen for rank.
 2. **Small cases.** The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over V is between 4 and 9. Its exact value, and whether it depends on p, is unknown to me.
 3. **The polynomial factor.** Is the rank of W<sub>p</sub><sup>⊗n</sup> over V at most a constant times n·2ⁿ, without the logarithm? Does it depend on p?
-4. **A middle threshold.** Corollary 7 has the threshold at zero binding. Find a target that is not diagonal and a weighted diagonal source for which a middle threshold binds, as it does for (1, p) against (1, p²). The natural candidate is W<sub>p</sub> ⊗ D for a weighted diagonal D. Then ask whether the flattening bound still gives the rate.
+4. **A middle threshold.** *Answered in §7.* Corollary 7 has the threshold at zero binding. Find a target that is not diagonal and a weighted diagonal source for which a middle threshold binds, as it does for (1, p) against (1, p²). The natural candidate is W<sub>p</sub> ⊗ D for a weighted diagonal D. Then ask whether the flattening bound still gives the rate.
 5. **The question from [[Volume III research]].** Can two tensors agree in every flattening invariant and have different conversion rates? W<sub>p</sub> and the diagonal tensor with entries (1, 1) agree in all ν<sub>k</sub>, differ in rank, and by Theorem 4 have the same rate of rank. So this pair does not separate them. A separating pair, if one exists, is still to be found.
 6. **Other cubes.** The 2 × 2 × 2 tensors over V are classified in Volume II by their discriminant and by whether it is a square. W<sub>p</sub> has discriminant of exponent 2 and is of the split kind. The inert kind, where the two cheap terms exist only over a quadratic extension, is the natural next example; Lemma 6 suggests its extra cost is again at most polynomial.
 
-## 7. Checks
+## 7. A middle threshold (added later on 19 December)
+
+Question 4 above asked for a target that is not diagonal in which a threshold in the middle of the range decides the rate, and whether the flattening bound still gives the rate there. Answer: yes to both, for a whole class of tensors; and the threshold criterion itself fails for them at finite size.
+
+**The class.** Let 𝒲 be the tensors of the form
+
+$$T = \bigoplus_i p^{a_i} \cdot W_p^{\otimes w_i}, \qquad a_i \ge 0, \quad w_i \ge 0,$$
+
+where the zeroth power means the 1 × 1 × 1 tensor with entry 1. Weighted diagonal tensors are the case where every w<sub>i</sub> is 0. The class is closed under direct sum and tensor product. Attach to T the polynomial
+
+$$A_T(z) = \sum_i 2^{w_i} z^{a_i} .$$
+
+It is additive for direct sums and multiplicative for tensor products, so the polynomial of T<sup>⊗n</sup> is A<sub>T</sub>ⁿ.
+
+**Lemma 8.** For T in 𝒲, every flattening has ν<sub>k</sub>(T) equal to the sum of the coefficients of A<sub>T</sub> in degrees at most k.
+
+*Proof.* Each flattening of W<sub>p</sub><sup>⊗w</sup> contains an invertible matrix of size 2<sup>w</sup> and has no more rows than that, so the flattening of p<sup>a</sup>·W<sub>p</sub><sup>⊗w</sup> contributes 2<sup>w</sup> generators once k ≥ a and none before. Direct sums add. ∎
+
+**Theorem 9.** Let T be in 𝒲 and let D be a weighted diagonal tensor with exponent polynomial B. Let m<sub>n</sub> be the block count for the *diagonal matrices* with exponent polynomials A<sub>T</sub>ⁿ and Bⁿ, that is, the least integer at least the largest ratio of threshold counts. Let c<sub>n</sub> be the block count of T<sup>⊗n</sup> from D<sup>⊗n</sup>. Then
+
+$$m_n \le c_n \le P_n \cdot m_n , \qquad P_n = d^3 (2N + 1),$$
+
+where N = n·max w<sub>i</sub> and d is least with p<sup>d</sup> ≥ 2N + 1. In particular c<sub>n</sub> and m<sub>n</sub> grow at the same rate, which is the largest value of A<sub>T</sub>(z)/B(z) for z between 0 and 1.
+
+*Proof.* The lower bound is Lemma 1 with Lemma 8. For the upper bound, T<sup>⊗n</sup> is a direct sum of terms p<sup>a</sup>·W<sub>p</sub><sup>⊗w</sup> with w ≤ N. By Theorem 4 each W<sub>p</sub><sup>⊗w</sup> is obtained from a diagonal tensor with at most P<sub>n</sub>·2<sup>w</sup> entries equal to 1. So T<sup>⊗n</sup> is obtained from a weighted diagonal tensor whose exponent polynomial is, coefficient by coefficient, at most P<sub>n</sub>·A<sub>T</sub>ⁿ; that is, from P<sub>n</sub> copies of the diagonal tensor with polynomial A<sub>T</sub>ⁿ. By Proposition 2 that diagonal tensor is obtained from m<sub>n</sub> copies of D<sup>⊗n</sup>. The rate of m<sub>n</sub> is the rate formula for diagonal tensors. ∎
+
+**An example with an interior threshold.** Take T = W<sub>p</sub> ⊕ p·(1), a 3 × 3 × 3 tensor that is not a tensor product of anything with a diagonal, and D with exponents (0, 2). Then A<sub>T</sub>(z) = 2 + z and B(z) = 1 + z². The ratio (2 + z)/(1 + z²) is 2 at z = 0 and 1.5 at z = 1, and its maximum is inside the interval:
+
+$$z = \sqrt5 - 2 \approx 0.236, \qquad \text{rate} = 1 + \tfrac{\sqrt5}{2} \approx 2.118 .$$
+
+Exact lower bounds m<sub>n</sub> and the threshold that attains them:
+
+| n | m<sub>n</sub> | binding threshold k | k/n | n-th root of m<sub>n</sub> |
+|---:|---:|---:|---:|---:|
+| 1 | 3 | 1 | 1.000 | 3.000 |
+| 5 | 112 | 1 | 0.200 | 2.569 |
+| 20 | 11,534,336 | 1 | 0.050 | 2.255 |
+| 100 | about 10<sup>33.2</sup> | 11 | 0.110 | 2.146 |
+| 400 | about 10<sup>131.0</sup> | 41 | 0.102 | 2.125 |
+| 1,000 | about 10<sup>326.5</sup> | 105 | 0.105 | 2.121 |
+
+The binding threshold settles near 0.1056·n, which is the mean exponent z/(2 + z) at the maximizing z. It is neither at zero nor at the top: a middle threshold, as for the pair (1, p) against (1, p²). By Theorem 9 the true block count is between m<sub>n</sub> and a polynomial times m<sub>n</sub>, so the rate 1 + √5/2 is exact for this tensor.
+
+**The criterion itself fails at finite size.** For diagonal targets the threshold inequalities are necessary and sufficient (Proposition 2). For targets in 𝒲 they are necessary only. The smallest failure: the target p·W<sub>p</sub> and the diagonal source with entries (p, p) have the same threshold counts (0, 2, 2, …), yet p·W<sub>p</sub> is not obtained from one copy. If it were, dividing by p would write W<sub>p</sub> as a sum of two products over V, and its rank is 3. What p·W<sub>p</sub> needs is two entries equal to 1, or three entries equal to p. So a tensor that is not diagonal has a *price list*, not a single count, and the matrix invariants see only the cheapest line of it.
+
+**What this adds to the list of open questions.**
+
+7. **Does the constant survive?** For diagonal tensors the block count is a known constant times the rate to the n. For T in 𝒲, Theorem 9 traps c<sub>n</sub> between m<sub>n</sub> and a polynomial times m<sub>n</sub>. Is c<sub>n</sub>/m<sub>n</sub> bounded? Does it tend to 1? The price list above shows it is not 1 at small size.
+8. **The price list of W<sub>p</sub><sup>⊗n</sup>.** For each j, how many entries equal to p<sup>j</sup> does p<sup>j</sup>-weighted production of the target need? The two extremes are known: about 2ⁿ entries at weight pⁿ exactly (because (p·W<sub>p</sub>)<sup>⊗n</sup> has rank 2ⁿ), and between 2ⁿ and a polynomial times 2ⁿ at weight 1.
+
+## 8. Checks
 
 All in exact rational arithmetic.
 
@@ -157,9 +208,9 @@ All in exact rational arithmetic.
 | The identity of Lemma 5 over V, with all coefficients in V | (p, n) = (5, 2), (7, 3), (11, 3) |
 | The identity of Lemma 5 over an extension, with all coefficients integral at p | p = 2 with degree 2 (n = 1) and degree 3 (n = 2, 3); p = 3 with degree 2 (n = 2, 3) |
 
-Not checked by computation: Lemma 6, which is a formal argument, and Proposition 2, whose proof is short. No rank over V of a tensor power was computed directly; the theorem bounds it.
+The table of §7 is exact integer arithmetic (third script below). Not checked by computation: Lemma 6, which is a formal argument, and Proposition 2, whose proof is short. No rank over V of a tensor power was computed directly; the theorem bounds it.
 
-## 8. Code
+## 9. Code
 
 No dependencies beyond Python. The first script takes a few seconds, the second about a minute.
 
@@ -305,4 +356,37 @@ for p in (2, 3):
         import math
         lg = (3*math.log(d) + math.log(2*n) + n*math.log(2))/n
         print('  p=%d n=%5d d=%2d  n-th root of the bound %.5f' % (p, n, d, math.exp(lg)))
+~~~
+
+~~~python
+"""A middle threshold for a tensor that is not diagonal.
+Target T = W_p (+) p<1>  (direct sum): its flattening counts are those of the polynomial A(z) = 2 + z.
+Source: the diagonal tensor with exponents (0, 2), polynomial B(z) = 1 + z^2.
+The matrix-style lower bound is max_k S_A(n,k)/S_B(n,k); the upper bound is that times a polynomial."""
+from fractions import Fraction as Fr
+from math import comb, sqrt, log, exp
+def coeffs_pow(poly, n):
+    c = [1]
+    for _ in range(n):
+        new = [0]*(len(c) + len(poly) - 1)
+        for i, x in enumerate(c):
+            for j, y in enumerate(poly): new[i + j] += x*y
+        c = new
+    return c
+def bound(n):
+    a = [comb(n, j)*2**(n - j) for j in range(n + 1)]            # (2 + z)^n
+    b = [0]*(2*n + 1)
+    for j in range(n + 1): b[2*j] = comb(n, j)                   # (1 + z^2)^n
+    best = (Fr(0), 0); sa = sb = 0
+    for k in range(2*n + 1):
+        sa += a[k] if k <= n else 0; sb += b[k]
+        if Fr(sa, sb) > best[0]: best = (Fr(sa, sb), k)
+    return best
+r = sqrt(5) - 2; R = (2 + r)/(1 + r*r)
+print('maximum of (2+z)/(1+z^2) on [0,1] is at z = sqrt5 - 2 = %.6f, value R = %.6f   (values at the ends: %.3f and %.3f)' % (r, R, 2.0, 1.5))
+for n in (1, 2, 5, 20, 100, 400, 1000):
+    v, k = bound(n)
+    lg = log(v.numerator) - log(v.denominator)
+    shown = str(-(-v.numerator//v.denominator)) if n <= 20 else 'about 10^%.1f' % (lg/log(10))
+    print('  n=%5d  lower bound %s  binding threshold k=%d (k/n = %.3f)  n-th root %.6f' % (n, shown, k, k/n, exp(lg/n)))
 ~~~

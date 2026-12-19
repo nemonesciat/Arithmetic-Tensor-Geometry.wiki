@@ -80,7 +80,7 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 **I2. The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over the local ring.** ★ *Unknown.* Between 4 and 9. A finite computation.
 
-**I3. A middle threshold for a tensor that is not diagonal.** *Unknown.* Does the flattening bound still give the rate when the binding threshold is not at zero?
+**I3. A middle threshold for a tensor that is not diagonal.** *Unchecked* (answered on the page, §7, 19 December): yes, the flattening bound gives the rate for the class built from W<sub>p</sub> and weighted diagonals, up to a polynomial factor. *Still unknown:* whether the constant survives, that is, whether the true block count divided by the matrix-style bound stays bounded.
 
 **I4. Same flattening data, different rates.** *Unknown.* The question posed on [[Volume III research]]; the first candidate pair does not separate.
 
