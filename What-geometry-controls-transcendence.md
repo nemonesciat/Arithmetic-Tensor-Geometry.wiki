@@ -363,3 +363,7 @@ print("limit from increments 0,1,1,2 repeating:",sum(Fr(e,2**(i+1)) for i,e in e
 All 68 exceptional trials now have proposed rationality certificates. See [[Finite certificates from a cycle of lattices]]. The crucial exception to the lattice-only argument is [[When a conic forces an extra division]]. Its seed lies on a conic, the reduced return takes that conic into a line after two cycles, and the line permits a smaller lattice. This is a relation on the evolving input, separate from the shape of the original critical curve.
 
 **Next question.** For the singular normal forms, can boundedly many degrees of homogeneous relations on successive reduced images always certify a rational limit? A concrete first test is to propagate quadratic relations until they imply a linear relation, update the lattice, then repeat. A proof would need to control the degrees and show recurrence or another termination criterion.
+
+## The finite-record conjecture
+
+[[Paper II Critical geometry and finite tests]] makes [[Finite records and rational remaining growth]] the main criterion. [[Two bounds that cannot be required]] explains why full image reconstruction is too strong.

@@ -243,3 +243,7 @@ for p in rows: print("two-prime example, p=%d, coordinate minima for n=1..5:"%p,
 ## Revision 7
 
 [[A larger interval at moving prices]] proposes asymptotic agreement through about 0.120762. [[Finite certificates from a cycle of lattices]] and [[When a conic forces an extra division]] account for all 68 trials left by the first test.
+
+## Three research papers
+
+[[Three papers for review]] links the standalone manuscripts, their main claims and open questions.

@@ -126,3 +126,13 @@ Please also check [[Three copies certify a repeating block]]. In the search, cou
 3. The original 31 and 37 trials are now accounted for. Look for a map for which every bounded lattice test fails despite a surviving reduced curve. Record the equations defining that curve.
 
 Please check the converse for at most four continuous boxes in [[The sharp threshold for four rectangles]], especially the weighted arithmetic-geometric mean in the one-pair case.
+
+## Three standalone manuscripts · First review drafts
+
+See [[Three papers for review]]. Use the standalone section numbers in new feedback.
+
+1. [[Paper I Transcendental coefficient growth]]. Check the interleaving proof in Section 3 and the field extension in Section 6. Compare the precise hypotheses in Dalpizol if available.
+2. [[Paper II Critical geometry and finite tests]]. Try to falsify the bounded-record equivalence, the distinction between input and image ideals and the lack of uniform precision in Section 3. Can singularity bound the tests without assuming the answer? Sections 15–16 still need a specialist in non-Archimedean dynamics.
+3. [[Paper III Moving prices in arithmetic tensor powers]]. Check the two exceptional-coordinate sets in the five-box proof and all precision losses in Sections 5–8. Six or more boxes and arbitrary lists remain open.
+
+Please distinguish checks by hand, independent computations, Lean builds and steps read without verification.

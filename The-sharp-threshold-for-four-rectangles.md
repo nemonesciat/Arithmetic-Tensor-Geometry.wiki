@@ -25,3 +25,5 @@ Cover the face $x_i\ge0$, $\sum x_i=1$ by rectangles with nonnegative lower corn
 Otherwise the remaining open region $x_i<h_i$ needs a fourth rectangle. We can assume all $h_i>0$. Its lower corner satisfies $a_i\le\max(0,1-h_j-h_k)$ by taking the infimum of $x_i$ there. Put $q=\sum a_i$. If every pair sums to less than one then $q\le3-2\sum h_i$. Convexity gives the construction's expression as a lower bound with $\mu=\sum h_i/3$. It is at least one at $T$, hence also below that parameter by monotonicity.
 
 If just one pair, say the first two, sums to at least one, then $h_1+h_2+2h_3+q\le2$. Split the third cost into two equal halves. The arithmetic-geometric mean inequality gives a lower bound $5(e^{-2t}/4)^{1/5}$, greater than one even at $T$. If exactly two pairs reach one, $q$ plus the remaining pair sums to at most one, so three costs suffice by the first convexity bound. If all do, $q=0$. This proves the claim.
+
+The restricted threshold extends to five boxes. See [[A fifth rectangle cannot improve the threshold]].

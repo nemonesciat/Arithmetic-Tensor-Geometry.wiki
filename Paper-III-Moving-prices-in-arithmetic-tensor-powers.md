@@ -1,0 +1,21 @@
+[Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.tex) · [[Three papers for review]]
+
+## Thesis
+
+For odd $p$, the normalized cost $F_n(t)=2^{-n}R_{\exp(-t/n)}(W_p^{\otimes n})$ agrees asymptotically with $e^t$ near zero and admits a uniform proportional saving at large fixed $t$. The proposed bounds are
+
+$$
+ 0.12076198\ldots\le\tau_-\le\tau_+\le3.15416265\ldots .
+$$
+
+The two thresholds allow vanishing changes in the parameter. Existence of a unique critical value and a singularity of a limiting price curve remain open.
+
+## New result
+
+[[A fifth rectangle cannot improve the threshold]] extends [[The sharp threshold for four rectangles]]. This concerns continuous covers of the support face charged by degree. Only disjoint rectangular projections or a separate exact reconstruction argument yield a decomposition of the tensor. The full optimization may improve earlier.
+
+## Literature and open comparison
+
+[Ballico, Bernardi, Christandl and Gesmundo](https://arxiv.org/abs/1803.01623) and [Vrana and Christandl](https://arxiv.org/abs/1310.3244) give W-state rank and degeneration context. [Boyer](https://arxiv.org/abs/2605.04111) studies congruent homothetic triangles. The exponential charge on unequal copies and the valuation-dependent rational lists are separate optimization questions. No matching unrestricted threshold was found.
+
+Review Sections 3–4 for the covering calculation and Sections 5–8 for the Walsh argument. Start with [[A larger interval at moving prices]] for the latter.

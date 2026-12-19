@@ -74,3 +74,5 @@ From the lean directory run `lake exe cache get` and `lake build ATG`. See the [
 ## Revision 5
 
 Start at [[Why a singular critical cubic must split off a line]] for the classification and [[A period of four with a moving residue]] for a worked return with limit 8/15. The existence of transcendental growth for either reducible shape remains open.
+
+For the standalone draft and its literature discussion see [[Paper I Transcendental coefficient growth]].
