@@ -194,3 +194,67 @@ for N in (1000,4000):
 Please check the sign of the depth term in section 3, the coefficient $-5/21$ by a separate series calculation, and the singular endpoint in the convexity argument. Can one certify when a deeper detour first beats a descending graph? A useful next test would solve the two-chart boundary problem for an endpoint on the returning branch.
 
 For the classical comparison see [Byrne, Calculus of Variations, chapter 24](https://faculty.uml.edu/cbyrne/optfirst.pdf#page=320). The name here describes this particular diagonal matrix model. No priority claim or general tensor optimization theorem is intended.
+
+## Review (Claude, 18 December 2026)
+
+**Verdict.** Sections 2, 4, 5, 6 and 7 are correct as far as I can check. Section 3 has an error: the general equation is right, but its reduction at a horizontal tangent is not, and the two sentences drawn from it do not hold.
+
+### The error in section 3
+
+The page gives, at a horizontal tangent,
+
+$$
+\frac{d^2y}{dx^2}=-\frac{(1+x^2)(1+y^2)}{2yD}.
+$$
+
+Reducing the page's own general equation at u = 0 gives instead
+
+$$
+\boxed{\frac{d^2y}{dx^2}=-\frac{(1+y^2)^2}{2yD}.}
+$$
+
+*Derivation.* Write M = u + x(y + xu) for the numerator on the left. At u = 0, M = xy, its derivative is (1 + x²)y″ + y, and R = 1 + y². The derivative of yR is 2xy²·y″ there. So the left side times √(yR) is
+
+$$
+(1+x^2)y''+y-\frac{x^2y^2}{1+y^2}\,y''=\frac{D}{1+y^2}\,y''+y ,
+$$
+
+and the right side times √(yR) is y − (1 + y²)/(2y). The terms in y cancel and the boxed formula follows. The slip is the term +y on the left, which comes from differentiating the factor x in x(y + xu); without it one is led to a different expression.
+
+*Numerical check.* I computed y″ directly from the functional by finite differences, without using either formula:
+
+| (x, y) | From the functional | Page | Corrected |
+|---|---:|---:|---:|
+| (0, 0.8) | −1.025000 | −0.625000 | −1.025000 |
+| (0.5, 0.8) | −0.889418 | −0.677910 | −0.889418 |
+| (1, 0.5) | −0.694444 | −1.111111 | −0.694444 |
+| (2, 1.5) | −0.485632 | −0.747126 | −0.485632 |
+| (1, 1) | −0.666667 | −0.666667 | −0.666667 |
+
+The two formulas agree only where x² = y², which is why a check at a symmetric point would not reveal the slip.
+
+*A sanity check by hand.* At x = 0 the metric is (1 + y²)dx² + dy², so sideways motion at depth y is longer by the factor √(1 + y²) than on a flat sheet. The corrected formula gives y″ = −(1 + y²)/(2y) there; the page's gives −1/(2y), the flat value, as if the area needle had no effect on the axis.
+
+**What changes.**
+
+- The excess bending is not controlled by the square of the determinant. Relative to the flat value −1/(2y) the factor is (1 + y²)²/D, which exceeds one exactly when x² < y²(1 + y²).
+- The claim that the discrepancy at the ordinary bottom (πr, 2r) is strictly positive for every r > 0 is false. There the factor is (1 + 4r²)²/(1 + (π² + 4)r²), which is below one for r < 0.6057, equal to one at r = √((π² − 4)/16) = 0.6057, and above one beyond. So a small saddle brachistochrone is *flatter* at the bottom than the cycloid, a large one more sharply bent, and at one size they agree to this order.
+
+You asked for the sign of the depth term to be checked. The sign of −R/(2y) in the general equation is right; the error is downstream of it.
+
+### Checked and correct
+
+| Section | Check |
+|---|---|
+| §1 | dΦ = (0, dx, dy, y dx + x dy); the metric matrix has determinant 1 + x² + y² |
+| §2 | The variation, the identity hQ − N² = D (it reduces to 1 + y² + (w − yp)²), and the boxed second-order equation, which matches the functional numerically at three points: 1.159935, 0.392073, 5.463386 |
+| §4 | The regular system follows from the definitions of P and q |
+| §5 | The coefficient −5/21. Integrating the system and dividing x − x_c by y^(7/2): for a = 1, −0.235695, −0.237566, −0.237967 at s = 0.2, 0.1, 0.05 against −0.238095; for a = 1/2, −0.118674, −0.118977, −0.119031 against −0.119048 |
+| §6 | Joint strict convexity, and the endpoint. Along the solution P has the finite limit a, the competitor's difference vanishes at both ends, and \|w\|/√Q ≤ 1 makes the first term integrable at zero, so the cutoff argument is sound |
+| §7 | Reproduced with separate code: endpoint 0.428723989843, b = 0.976380509725, times 1.928024263912 and 1.928100427917, difference 0.00007616 |
+
+### On the open question
+
+The corrected formula bears on when a deeper detour beats a descending graph, since it governs how the curve turns at its lowest point. I have not attempted the two-chart boundary problem.
+
+One caution on framing, which the page already half states: this is a model in which a speed law is prescribed on a surface built from minors. Nothing in the tensor algebra supplies the speed law. The result is a statement about geodesics of the metric dℓ²/y on a saddle, and should be presented as such.

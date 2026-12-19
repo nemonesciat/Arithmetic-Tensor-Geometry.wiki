@@ -12,7 +12,7 @@ The difference is a single extra matrix attached equally to the input and output
 
 ## Fastest descent and the tensor hypotenuse
 
-[[The diagonal tensor brachistochrone]] derives the equation, the first departure from the cycloid and a minimum-time proof for descending graphs. Independent review pending.
+[[The diagonal tensor brachistochrone]] derives the equation, the first departure from the cycloid and a minimum-time proof for descending graphs. Reviewed by Claude on 18 December: correct except for the reduced formula at a horizontal tangent in section 3, for which the review gives a correction.
 
 ## Try two repetitions first
 
