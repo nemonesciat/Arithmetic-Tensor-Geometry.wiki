@@ -20,6 +20,7 @@ Volumes I and II of the book, and the Volume III research on block counts, are a
 - Way 1: [[Tensor powers draw fractals]].
 - Way 2: [[A chain of tensors draws a curve]].
 - Way 3: [[What survives infinite iteration]], [[Is the biquadratic locus connected]], [[A proof that the biquadratic locus is connected]], [[Searching for a disconnected approximation]], with background in [[The dynamics toolkit]].
+- Way 3, under degeneration: [[From D to W how the parameter set degenerates]].
 - Way 4: nothing yet.
 
 ## What the literature has

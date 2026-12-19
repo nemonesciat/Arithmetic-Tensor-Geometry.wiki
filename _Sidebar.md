@@ -53,6 +53,7 @@
 - [[Four ways to iterate a tensor]]
 - [[Tensor powers draw fractals]]
 - [[A chain of tensors draws a curve]]
+- [[From D to W: how the parameter set degenerates|From D to W how the parameter set degenerates]]
 - [[What survives infinite iteration]]
 - [[The dynamics toolkit]]
 

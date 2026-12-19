@@ -64,6 +64,8 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 **F3. The escape radius and capacity.** *Unproved.* The escape radius is 2/κ. Is the best κ a function of the capacity of the tensor? *Page:* same, §6.
 
+**F4. A boundary point that keeps its page.** *Unknown.* Is there a parameter on the boundary of the Mandelbrot set at which the derivative of the critical orbit with respect to the parameter stays bounded? Possibly a known theorem. *Page:* [[From D to W how the parameter set degenerates]], which lists four further questions.
+
 ## G. The formal proof
 
 **G1. The window estimate.** *Unproved in Lean.* The lower bound for the block count is reduced to an estimate for binomial coefficients in a window around the peak. The library has Stirling's formula and no local limit theorem for binomials. *Settles it:* that estimate, built from Stirling. *Where:* [pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30); [[A sharp block count for two diagonal matrices]].
