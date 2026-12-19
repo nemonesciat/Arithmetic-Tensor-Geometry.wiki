@@ -61,3 +61,5 @@ On the first step, the difference between the two arguments of $G$ for inputs $Y
 **Boundary.** This calculation leaves $A=2u$ and $A=2u+1$ with $\ell>u$. At $A=2u$ the denominator of $G$ need not be a unit. At $\ell>u$ the comparison orbit skips the desired shell.
 
 **Boundary update.** At equality see [[The boundary of the dyadic return test]] for a finite sufficient test on a projective permutation.
+
+For $u\ge2$ and $\ell\ge u+2$ see [[When the dyadic return skips a shell]].

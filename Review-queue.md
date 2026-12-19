@@ -94,3 +94,9 @@ These are reviews, not new claims. Each ends with points for the author.
 ## 6. Reviewed
 
 Nothing yet.
+
+## New requests for independent review, 19 December
+
+1. [[Transcendental coefficient growth]] has a [paper and Lean review guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth). Check the interleaving across successive levels on page 3 and the literature comparison on page 5.
+2. Read [[Dyadic critical returns]] against [[Two variables at odd primes]]. Check the minimum required depth argument and recurrence of a critical point. Then check [[The last dyadic normal form]].
+3. Check the shell arguments in [[Dyadic returns with a denominator]], [[The boundary of the dyadic return test]] and [[When the dyadic return skips a shell]]. No general dyadic conclusion is claimed.

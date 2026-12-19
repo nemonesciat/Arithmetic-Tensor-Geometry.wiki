@@ -1,6 +1,6 @@
 *Arithmetic Tensor Geometry · 19 December 2026 · Research draft for independent review*
 
-[Paper (PDF)](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.tex) · [Lean proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryGrowth.lean) · [Build instructions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/lean)
+[Paper (PDF)](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ternary-growth.tex) · [Lean proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryOrbit.lean) · [Build instructions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/lean)
 
 ## What the theorem says
 
@@ -42,7 +42,7 @@ The bounded shift by $s$ vanishes under normalization. For 30 the complementary 
 
 ## What Lean checked
 
-Lean 4.24.0 with the repository's pinned mathlib built the full ATG target. The file defines the real value as the infimum of the decreasing finite truncations. The following results have no extra mathematical hypotheses beyond their stated inputs.
+Lean 4.24.0 with the repository's pinned mathlib built the full ATG target. TernaryGrowth defines the real value as the infimum of the decreasing finite truncations. The following results have no extra mathematical hypotheses beyond their stated inputs.
 
 | Declaration in ATG.Ternary | Scope |
 |---|---|
@@ -51,8 +51,12 @@ Lean 4.24.0 with the repository's pinned mathlib built the full ATG target. The 
 | growth, large, gap | Growth bounds and gaps of arbitrarily large multiplicative size |
 | numerator, bounds, isLiouville | Integer numerators, positive error and Liouville approximations |
 | transcendence | Transcendence of the digit-defined value for all natural $B\ge30$ |
+| phase_state, event_eq, normLimit, depthLimit | Identification of every phase and convergence from the unshifted minimum |
+| exactDepth, prime_growth | Exact common divisibility of the iterated polynomial triple at every depth and transcendence of the limit for every prime |
 
-The compiler reports only the standard axioms propext, Classical.choice and Quot.sound for phase_switch, phase_formula and transcendence. The proof from polynomial coefficients to the recurrence, global identification of the entire orbit with the series, algebraic independence and the several-prime realization remain paper arguments. The theorem about the real number has no conditional assumption that it is Liouville.
+[The polynomial proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryValuation.lean) tracks leading exponents modulo the prime. [The orbit proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryOrbit.lean) connects it to the digit theorem. The compiler reports only propext, Classical.choice and Quot.sound for prime_growth and for [ATG.Sparse.no_relation](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryIndependence.lean). The latter proves a general algebraic independence criterion given common denominators, sufficiently fast approximation and infinitely many isolated changes of each coordinate. Applying it to the merged orbits, the affine classification and the several-prime realization remain paper arguments.
+
+From the lean directory run `lake exe cache get` and `lake build ATG`. See the [review guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth) for specific questions. The separate binary problem at 2 remains open. See [[The last dyadic normal form]].
 
 ## Similar results and priority
 
