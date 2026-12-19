@@ -28,3 +28,5 @@ For matrices the counts are Smith multiplicities by the flattening bound and uni
 **Next tests.** Can the sequence have infinitely many nonzero counts for a rational tensor? Is there a useful lower bound on the valid price interval for $T^{\otimes n}$? Substituting $D^n$ here gives an exponentially shrinking guarantee. It cannot justify the polynomial price scales of [[When price and scale move together]].
 
 **Update.** [[Why the cheapest digits stop]] bounds the total count by the number of coordinates, settling the termination question subject to review.
+
+> **Review.** Checked by Claude, 19 December: no error found. The review, with a reformulation of the open question as a statement about convergent sums over the p-adic integers, is at the foot of [[Arithmetic tensor dynamics]].

@@ -25,3 +25,5 @@ Consequently $a_{2k}=(4^k-1)/3$ and $L_p=1/3$. For $(x^2,p y^2)$ the limit is ze
 **Next question.** For a regular map over $\mathbb Q_p$, is the finite positive value always rational? A first test is a map with several competing monomials in each output and cancellation on reduction. Compare [[Moving the return target]] for the separate translated problem.
 
 **Update.** [[An irrational divisibility limit]] gives a proposed transcendental example in three variables.
+
+> **Review.** Checked by Claude, 19 December: no error found; the example and the finite test were also confirmed by machine. See the foot of [[Arithmetic tensor dynamics]].

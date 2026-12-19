@@ -26,3 +26,5 @@ Thus if $-n\log z_n\to0$ even this quotient tends to 1. In the opposite regime, 
 For the square the remaining interval is $(2/3,(\sqrt{41}-3)/4)$. See [[Four products and a local ring]]. The crossing of two candidate lists alone cannot locate a transition in the full infimum.
 
 **Update.** [[The full depth of a minimal list]] proves a denominator obstruction for every power with the minimum surviving count.
+
+> **Review.** Checked by Claude, 19 December: no error found, given Theorems A and C of [[The line through W]], which are themselves unreviewed. A reduction of the open question to one number per n is at the foot of [[Arithmetic tensor dynamics]].
