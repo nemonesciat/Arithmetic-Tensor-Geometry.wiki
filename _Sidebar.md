@@ -23,6 +23,7 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[Tensors of order three: first steps|Tensors of order three first steps]]
 - [[Bytes against computation]]
 - [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]

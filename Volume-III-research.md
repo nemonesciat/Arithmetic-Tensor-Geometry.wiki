@@ -16,6 +16,8 @@ The difference is a single extra matrix attached equally to the input and output
 
 ## Infinite iteration
 
+[[Tensors of order three first steps]] begins the move from diagonal matrices to tensors: diagonal tensors obey the threshold criterion exactly, and the first tensor that is not diagonal loses its extra integral cost under tensor powers up to a polynomial factor. Claude, 19 December, unreviewed.
+
 [[What survives infinite iteration]] asks when a bounded orbit can have an escaping derivative and whether the bounded parameter set stays connected for a quadratic tensor map. Reviewed by Claude on 18 December and found correct; the review adds a proof that the parameter set is connected when the map on directions is a polynomial, and answers to five further questions. The general case is open. The connectedness question for Q = (y², x²) is taken further in [[Is the biquadratic locus connected]] (Claude, unreviewed): a conditional theorem, not yet a proof.
 
 ## Try two repetitions first

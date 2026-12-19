@@ -94,7 +94,7 @@ Can an extra factor with whole-number multiplicities remove the grid penalty exa
 | 2. The price of the auxiliary | **Proved** there: total source dimension never falls, at any finite power. A returned direct-sum auxiliary never helps (one line, in the review) |
 | 3. Derivatives of the spectrum | **Done** by Astra: the 1/n term for T, Q on [[The squared distance to the odd grid]], the general formula with third and fourth cumulants on [[What the third and fourth derivatives remember]], and flat peaks on [[When the quadratic term disappears]]. All three reviewed and checked against exact counts |
 | 4. Other rings with one prime | Open |
-| 5. Tensors | Open |
+| 5. Tensors | **Started** on [[Tensors of order three first steps]] (Claude, unreviewed): the threshold criterion holds exactly for diagonal tensors, so everything transfers; the first tensor that is not diagonal has rank 3 over the local ring against 2 over the rationals, and the gap costs only a polynomial factor after tensor powers. Six questions open there |
 | 6. Formal proof | Two further steps are in [pull request 30](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/pull/30): the lower estimate is reduced to a window estimate, and both counts are identified with explicit binomial sums. The window estimate itself is not proved; the library has no central limit theorem for binomials at the pinned revision |
 | 7. Exact cancellation on other grids | **Answered** there: possible exactly when no required zero has a positive real conjugate, hence at every rational peak. My guess that the obstruction would extend was wrong |
 

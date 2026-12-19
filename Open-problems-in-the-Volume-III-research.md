@@ -70,4 +70,18 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 ## H. Directions not yet started
 
-From [[Directions for Part III]]: the same block counts over other rings with a single prime (direction 4), and for tensors of order three (direction 5). Nothing has been computed for either.
+From [[Directions for Part III]]: the same block counts over other rings with a single prime (direction 4). Nothing has been computed.
+
+## I. Tensors of order three
+
+Started on [[Tensors of order three first steps]], which is itself *unchecked*. Its open questions, in brief:
+
+**I1. Rank rate over the local ring.** *Unknown.* Is the growth rate of the rank of T<sup>⊗n</sup> over ℤ<sub>(p)</sub> always the same as over the rationals? True for the first example.
+
+**I2. The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over the local ring.** ★ *Unknown.* Between 4 and 9. A finite computation.
+
+**I3. A middle threshold for a tensor that is not diagonal.** *Unknown.* Does the flattening bound still give the rate when the binding threshold is not at zero?
+
+**I4. Same flattening data, different rates.** *Unknown.* The question posed on [[Volume III research]]; the first candidate pair does not separate.
+
+**I5. Cubes of the inert kind.** *Unknown.* Expected to cost at most a polynomial factor as well.
