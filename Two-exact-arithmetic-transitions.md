@@ -67,4 +67,6 @@ See [[A tree model with transcendental arithmetic growth]] for a different kind 
 
 The limiting order need not hold at every depth. At depth two, the [integer check](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/check.py) gives $b_1=23,29$ for Stay and Switch respectively, but $b_3=63,58$. Both full determinant valuations are 83. The argument above controls the limit at linearly increasing precision without assuming an ordering of the finite curves.
 
-**General case.** [[Classifying arithmetic transition profiles]] extends the proof to finite label systems with fixed cell sizes. [[Same profile different fluctuations]] separates the first corrections at identical leading curves.
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].
+
+**General case.** [[Classifying arithmetic transition profiles]] extends the proof to finite label systems with fixed cell sizes. [[Same profile different fluctuations]] separates the first corrections at identical leading curves. [[Beyond the variance]] detects a third moment in the critical window.

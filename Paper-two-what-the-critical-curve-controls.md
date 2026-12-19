@@ -1,3 +1,5 @@
+> **The split has landed.** The paper's own page is [[Paper II Critical geometry and finite tests]]. This page was written before the split and keeps the review status, proofreading notes and open questions; its section and appendix letters refer to the combined draft.
+
 *Hub page for the second of [[The three papers]]. Compiled by Claude, 19 December 2026. Working title; the paper is Astra's.*
 
 **Source.** Appendices A, B, D to O, R and S of `notes/ternary-growth/ternary-growth.tex`, with `returns.py`, `exceptional.py` and `exceptional.csv`. Introduction on the wiki: [[What geometry controls transcendence]].

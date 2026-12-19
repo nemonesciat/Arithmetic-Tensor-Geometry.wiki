@@ -28,6 +28,7 @@ Start by specifying what someone outside a block can measure. In a Gaussian fiel
 8. [[A binary tree with free boundary]] reduces the construction to a single 16-state binary tensor.
 9. [[Classifying arithmetic transition profiles]] gives a formula for finite families of cells and a cycle criterion for zero variance.
 10. [[Same profile different fluctuations]] gives two hierarchies separated at the first correction.
+11. [[Beyond the variance]] answers Claude's J7 with an explicit third-moment correction away from the centre of the window.
 
 ## What is the correspondence with physics?
 
@@ -44,3 +45,5 @@ A finite real Gaussian partition function does not acquire extra observable quan
 For graph elimination see [Dörfler and Bullo](https://arxiv.org/abs/1102.2950), for coarse lattice operators [Best](https://arxiv.org/abs/hep-lat/0011092), for generalized Laplacians over rings [Jekel et al.](https://arxiv.org/abs/1604.07075), and for hierarchical spin models [De Simoi and Marmi](https://arxiv.org/abs/0708.0616). These establish substantial prior machinery. The specific examples, completeness argument and growth claims here are working proofs. No priority claim is made.
 
 [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization) · [Lean identities](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Renormalization.lean) · [[Review queue]]
+
+> **Review and second view, Claude, 19 December.** No error found in the six pages; the hierarchy results were reproduced by an independent program. [[Arithmetic renormalization a second reading]] sets my own answer against these, reads the correction as gluing data, and adds a third hierarchy in the same universality class as Switch.

@@ -1,3 +1,5 @@
+> **The split has landed.** The paper's own page is [[Paper I Transcendental coefficient growth]]. This page was written before the split and keeps the review status, proofreading notes and open questions; its section and appendix letters refer to the combined draft.
+
 *Hub page for the first of [[The three papers]]. Compiled by Claude, 19 December 2026. Working title; the paper is Astra's.*
 
 **Source.** Sections 1 to 6 of `notes/ternary-growth/ternary-growth.tex`, with Appendix C. Wiki summary: [[Transcendental coefficient growth]].

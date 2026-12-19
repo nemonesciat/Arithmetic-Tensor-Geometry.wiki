@@ -125,3 +125,7 @@ See [[Arithmetic tensor dynamics]] for all twelve articles. Three priority quest
 ## Arithmetic Renormalization
 
 For [[Two exact arithmetic transitions]], classify substitutions with identical real kernels and identical limiting Smith profiles but different corrections at the corners. For [[A tree model with transcendental arithmetic growth]], determine whether fixed integer activities preserve the sectorwise Liouville rate after summing. See [[Arithmetic Renormalization]].
+
+**J7. Beyond the variance.** *Proposed solution for review.* Two hierarchies whose valuation gained per generation has the same mean and variance and a different third cumulant agree at scale 1/√n and differ at scale 1/n in [[Beyond the variance]]. The distinction requires looking off centre in this example. See [[Arithmetic renormalization a second reading]], §3b.
+
+**J8. Glue.** *Unknown.* Is the composition of boundary tables the composition of gluing data for lattices, and does the classical theory of discriminant forms then classify what must be kept? See the same page, §3a.
