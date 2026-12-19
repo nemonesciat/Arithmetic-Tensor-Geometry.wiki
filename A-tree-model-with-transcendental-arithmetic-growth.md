@@ -45,6 +45,6 @@ Both calculations use the same contraction, a normalized state and a scalar corr
 
 The Liouville conclusion concerns the common factor of all sector counts. Evaluating the polynomial at one activity and summing the sectors can raise the valuation. The proof does not give transcendence for the real pressure or for the valuation of the total integer partition function. At $p=2$ two odd counts already illustrate the danger.
 
-**Next experiment.** Can a fixed positive integer boundary condition and a fixed way of summing the sectors preserve the transcendental rate? Determine which leading terms cancel under evaluation. This is a concrete version of the lifting question in [[What I would pursue]].
+**Update.** [[Transcendental divisibility of a partition sum]] proves a Liouville rate for the total count using a different local rule. [[A binary tree with free boundary]] removes the boundary weights. Whether this original three-state binary model works remains open. This is a concrete version of the lifting question in [[What I would pursue]].
 
 For prior hierarchical spin renormalization see [De Simoi and Marmi](https://arxiv.org/abs/0708.0616). For the formal coefficient result see [TernaryOrbit](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryOrbit.lean). The tree interpretation is a paper argument.

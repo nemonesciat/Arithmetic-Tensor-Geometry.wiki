@@ -13,6 +13,8 @@ Start by specifying what someone outside a block can measure. In a Gaussian fiel
 | What extra information is sufficient and necessary? | At fixed modulus, a table of boundary values, currents and multiplicities is a complete invariant for all two-terminal modular gluing tests. |
 | How much of the table changes with scale? | For a linear field the support is a subgroup and all nonempty fibres have the same size. For repeated substitution of one fixed motif the support eventually cycles. The normalized logarithm of the multiplicity has a rational limit. |
 | Can a tensor network have a transcendental arithmetic growth rate? | Yes for the common divisibility of counts resolved by root spin and leaf occupation in a three-state tree model. This is a consequence of Paper I. |
+| Can the valuation of one total integer count have a transcendental rate? | Yes in a different model, even on a binary tree with unit boundary weights at every prime separately. |
+| Which data determine the transition? | For fixed cell sizes, the distribution of mean valuations along recurrent paths determines the leading curve. Correlations can still change its rounding. |
 
 ## Read in order
 
@@ -22,6 +24,10 @@ Start by specifying what someone outside a block can measure. In a Gaussian fiel
 4. [[Rational growth at fixed precision]] proves a finite-state result and asks what happens as precision grows.
 5. [[Two exact arithmetic transitions]] determines the complete moving-precision profiles and their fluctuation scales.
 6. [[A tree model with transcendental arithmetic growth]] identifies a concrete spin model underlying the ternary example.
+7. [[Transcendental divisibility of a partition sum]] constructs an ordinary integer sum with a Liouville valuation per leaf.
+8. [[A binary tree with free boundary]] reduces the construction to a single 16-state binary tensor.
+9. [[Classifying arithmetic transition profiles]] gives a formula for finite families of cells and a cycle criterion for zero variance.
+10. [[Same profile different fluctuations]] gives two hierarchies separated at the first correction.
 
 ## What is the correspondence with physics?
 
@@ -31,7 +37,7 @@ A finite real Gaussian partition function does not acquire extra observable quan
 
 ## Next investigation
 
-**Which geometric changes preserve even the moving-precision profile?** [[Two exact arithmetic transitions]] gives the first pair with different profiles. A complementary geometric question asks when an integral change of variables splits off the eliminated modes without denominators. Both connect to [[Finite records and rational remaining growth]].
+**Can the ordinary count be realized with three spins on a binary tree?** On the Gaussian side, can interior geometry be recovered at the next order when the entire distribution of path valuations agrees?
 
 ## Sources and status
 
