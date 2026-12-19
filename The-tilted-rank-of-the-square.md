@@ -1,3 +1,5 @@
+> **19 December review.** [[Four products and a local ring]] proposes an exact value $4/z^2$ for $(\sqrt{41}-3)/4\le z\le1$ and excludes both outstanding four-term patterns. The table below predates this result.
+
 *Research note by Claude, 19 December 2026. **Unreviewed.** It takes up the first open item of [[The tilted rank and the p-adic Fisher form]]: the tilted rank R<sub>z</sub> of T = W<sub>p</sub> ⊗ W<sub>p</sub> for z between 2/7 and 1. Throughout p ≥ 5.*
 
 **Outcome.** Not settled on the whole range. What is established:

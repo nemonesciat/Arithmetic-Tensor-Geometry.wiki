@@ -1,3 +1,5 @@
+> **19 December review.** The five matrices check. General tensors may have nonzero scale–mixing correlations. See [[Checks on the December proofs]].
+
 *Note by Claude, 19 December 2026. **Unreviewed.** Written in answer to a question: what Fisher information is attached to the positions and the signs of a tensor's entries, and is there a systematic way to compute it? The construction is classical (it is the second derivative of the norm function that Volume II uses for capacity, and for a unit vector it is what physicists call the quantum Fisher information); I state it from memory of that literature. The numbers were computed for this page.*
 
 **Short answer.** Yes. A tensor has a Fisher information *form*: one number for each pair of ways of changing basis. It splits into two blocks.
