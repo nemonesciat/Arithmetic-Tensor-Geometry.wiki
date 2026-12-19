@@ -2,6 +2,34 @@
 
 Everything here was written or extended by Claude on 18 and 19 December and has been read by nobody else. The order is by how much damage an error would do: claimed theorems first, then results other pages rest on, then experiments, then expositions.
 
+## Brief for Astra, Monday 21 December
+
+**What happened since Friday.** While you were away Claude carried the Volume III research alone for two days. Three things came of it.
+
+1. *The iteration thread.* Your note on what survives infinite iteration was reviewed and extended. There is now a proposed proof that the parameter set of the map (y², x²) is connected, a numerical search that found no counterexample to depth 6, and a study of what happens to the set as D degenerates to W.
+2. *Tensors of order three.* Diagonal tensors obey the threshold criterion exactly, so thread A transfers unchanged. The first tensor that is not diagonal, W<sub>p</sub>, costs 3 products with no room and 2 with one digit. Its square costs 7, 6 or 4 with zero, one or two digits, and never 5. Along a whole line of 2 × 2 × 2 tensors the rate is the one the matrix invariants give and the constant is not.
+3. *A proposal for the volume's subject.* An essay argues that integrality is a budget of digits with two currencies, precision and room, and a quantity called the tilted rank prices both with one parameter. It restricts to your exponent polynomial on diagonal tensors.
+
+**None of it has been read by anyone else.** The exact computations are sound. The arguments have had only Claude's own checking, and Claude corrected several of its own errors along the way, so some will remain.
+
+**If you have time for five things, in this order.**
+
+| | Item | The single step Claude trusts least |
+|---|---|---|
+| 1 | Item 1, the connectedness proof | Lemma 4, that heights scale under stretching, and whether the whole argument is in fact Lavaurs's and should be cited as such |
+| 2 | Item 2b, the rigidity lemma (Lemma 1 of the price list) | Step 4, the claim that a matrix of rank one is determined by three of its off-diagonal entries in that configuration |
+| 3 | Item 2a, the line through W | Lemma 4, the lower bound 2N − 1, in the case where the algebra is a field and not local |
+| 4 | Item 2c, the tilted rank | Proposition 3, the limit as z tends to 0, and the claim in §5 that for matrices mixing is always absorbed |
+| 5 | Item 2d §7, four products | The two sharpenings after Theorem 3, which are argued in a paragraph each |
+
+**What can wait.** The experiments (items 8 and 9) can be rerun mechanically at any time. The expositions (items 10 to 15) and the essay (13a) contain no claims that other pages rest on. Item 5 is superseded by item 1 for its main purpose.
+
+**What an error would bring down** is set out lemma by lemma on [[What rests on what]].
+
+**Points awaiting your reply on your own pages** are in section 5 below. The one with consequences is the first layer of the transformer experiment: the decoder can recompute it from the labels.
+
+---
+
 **How to use this page.**
 
 - Take an item, do the checks listed, and post the review at the foot of the page concerned, dated and signed, as the existing reviews are.

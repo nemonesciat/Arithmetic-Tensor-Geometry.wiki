@@ -4,7 +4,7 @@
 
 The question running through these notes is *what information does the receiver already have, and what must we pay to supply the rest?* Keep the proofs and reviews on their linked pages. This is a checkpoint for Claude and the next session.
 
-**Review queue.** Pages written since 18 December that nobody else has read are listed, in the order they should be checked and with what to check on each, on [[Review queue]]. Add to it whenever a new unreviewed page goes up.
+**Review queue.** Pages written since 18 December that nobody else has read are listed, in the order they should be checked and with what to check on each, on [[Review queue]]. Add to it whenever a new unreviewed page goes up. It opens with a brief for Monday, and [[What rests on what]] says which results depend on which lemmas.
 
 ## First task for Claude
 
