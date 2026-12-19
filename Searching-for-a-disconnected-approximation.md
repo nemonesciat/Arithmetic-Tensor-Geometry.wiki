@@ -2,6 +2,8 @@
 
 **What this page is for.** For a regular quadratic tensor map, the bounded-orbit parameter set M<sub>B</sub> is connected exactly when every one of its finite approximations is. So a single disconnected approximation would be a counterexample, and it is something a computer can look for. This page states the test, gives a method that is much sharper than counting grid points, records every run so far, and says what a reader with more computing time should try next.
 
+**Update.** For Q = (y², x²) a proof of connectedness is now proposed on [[A proof that the biquadratic locus is connected]]; if it stands, the search matters only for the other regular maps.
+
 **Result so far.** No counterexample. For the two maps whose connectedness is open, including Q = (y², x²), the approximations K<sub>2</sub> to K<sub>6</sub> are connected, by a numerical test that reached every one of the 1,024 points it had to reach. This is evidence, not proof, and it says nothing about depths beyond 6.
 
 ## 1. The test

@@ -58,7 +58,7 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 ## F. Iteration of quadratic tensor maps
 
-**F1. Connectedness for Q = (y², x²).** *Unproved.* Reduced to continuity of stretching on the escape locus; proved where the filled Julia set has zero area; four cases remain. *Page:* [[Is the biquadratic locus connected]].
+**F1. Connectedness for Q = (y², x²).** *Unchecked* (was *Unproved* until 19 December). A proof is proposed on [[A proof that the biquadratic locus is connected]]: the height function has no critical point outside the set, shown by stretching one map at a time. Nobody has reviewed it. *Settles it:* a second reader confirming or breaking the argument; the page lists where to attack. The earlier, incomplete route is on [[Is the biquadratic locus connected]].
 
 **F2. Connectedness for a general regular map.** *Unknown.* Proved only when the map on directions is a polynomial. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. None found for n ≤ 6 on two open maps; the method and what to try next are on [[Searching for a disconnected approximation]]. *Page:* [[What survives infinite iteration]], §3 to §5.
 
