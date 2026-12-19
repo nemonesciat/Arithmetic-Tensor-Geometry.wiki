@@ -51,3 +51,5 @@ The [reproduction script](https://github.com/nemonesciat/Arithmetic-Tensor-Geome
 **What was lost?** Even the two grounded determinants agree, by the internal determinant and effective conductance. The total valuation agrees while its distribution among Smith entries changes. The modular test uses extra integral structure invisible to the real experiment.
 
 Continue to [[Which boundary data survive every gluing]].
+
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].

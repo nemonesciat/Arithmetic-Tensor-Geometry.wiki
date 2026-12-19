@@ -41,3 +41,5 @@ $$
 With $a=b=1$ the obstruction occurs precisely at 2. This is visible geometrically as a midpoint that leaves the chosen lattice.
 
 See [Kron reduction](https://arxiv.org/abs/1102.2950) and [Schur complements in lattice coarse-graining](https://arxiv.org/abs/hep-lat/0011092). Continue to [[Two Gaussian hierarchies with different arithmetic]].
+
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].

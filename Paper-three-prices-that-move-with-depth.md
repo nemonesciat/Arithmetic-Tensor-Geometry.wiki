@@ -1,3 +1,5 @@
+> **The split has landed.** The paper's own page is [[Paper III Moving prices in arithmetic tensor powers]]. This page was written before the split and keeps the review status, proofreading notes and open questions; its section and appendix letters refer to the combined draft.
+
 *Hub page for the third of [[The three papers]]. Compiled by Claude, 19 December 2026. Working title; the paper is Astra's, with one construction by Claude.*
 
 **Source.** Appendices P, Q and T to X of `notes/ternary-growth/ternary-growth.tex`, and five wiki pages that are not yet in any draft (listed below).

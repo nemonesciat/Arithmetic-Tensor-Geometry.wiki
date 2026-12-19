@@ -58,3 +58,5 @@ $$
 This follows by diagonalizing over the integers. With $b_0=0$, $b_k-b_{k-1}$ counts the entries of depth at least $k$. Across all precisions one therefore recovers every positive depth. The matrix size supplies the number of units.
 
 For context see [Jekel and collaborators on generalized Laplacians over rings](https://arxiv.org/abs/1604.07075). Lean checks the final inner-product implication in the completeness proof. Continue to [[Rational growth at fixed precision]].
+
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].

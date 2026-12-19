@@ -48,3 +48,5 @@ The Liouville conclusion concerns the common factor of all sector counts. Evalua
 **Next experiment.** Can a fixed positive integer boundary condition and a fixed way of summing the sectors preserve the transcendental rate? Determine which leading terms cancel under evaluation. This is a concrete version of the lifting question in [[What I would pursue]].
 
 For prior hierarchical spin renormalization see [De Simoi and Marmi](https://arxiv.org/abs/0708.0616). For the formal coefficient result see [TernaryOrbit](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryOrbit.lean). The tree interpretation is a paper argument.
+
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].

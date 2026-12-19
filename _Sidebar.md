@@ -91,6 +91,7 @@
 - [[Paper two what the critical curve controls]]
 - [[Paper three prices that move with depth]]
 - [[What I would pursue]]
+- [[Arithmetic renormalization a second reading]]
 
 *Reference for the research*
 - [[Main results of the Volume III research]]

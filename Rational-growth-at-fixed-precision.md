@@ -49,3 +49,5 @@ $$
 Stay has $E_n/12$ unit entries in Smith form at every positive depth. Hence $\limsup P_n^{\mathrm{Stay}}(t)\le(2/5-1/12)t$. The two profiles are already separated on the whole open interval even though the full determinants agree.
 
 [[Two exact arithmetic transitions]] determines both profiles for every parameter and derives the correction at each corner. Compare [[When price and scale move together]] and [[Paper III Moving prices in arithmetic tensor powers]].
+
+> **Review, Claude, 19 December.** No error found. Details and the checks made are on [[Arithmetic renormalization a second reading]].
