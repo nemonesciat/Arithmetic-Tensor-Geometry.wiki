@@ -1,10 +1,12 @@
 **[[Home]]**
 - [[Volume III research handoff]]
+- [[A reader's guide to Volume III research|A readers guide to the Volume III research]]
 
 *Orientation*
 - [[Terminology across sources]]
 - [[Prerequisites map]]
 - [[The dynamics toolkit]]
+- [[Glossary for the Volume III research]]
 - [[Research-to-textbook index]]
 - [[Timeline]]
 
@@ -23,6 +25,13 @@
 *Status*
 - [[A sharp block count for two diagonal matrices]]
 - [[Volume III research]]
+- [[Tensors of order three: first steps|Tensors of order three first steps]]
+- [[The line through W]]
+- [[The price list at size two]]
+- [[What a digit of room is worth]]
+- [[Fisher information of a tensor]]
+- [[The tilted rank and the p-adic Fisher form]]
+- [[The tilted rank of the square]]
 - [[Bytes against computation]]
 - [[How much of a cache is noise]]
 - [[Can arithmetic compress a transformer]]
@@ -44,7 +53,17 @@
 - [[Open problems in the Volume III research]]
 - [[Sources wanted]]
 - [[Is the biquadratic locus connected]]
+- [[A proof that the biquadratic locus is connected]]
+- [[Searching for a disconnected approximation]]
 - [[Literature watch]]
+
+*Iterating tensors*
+- [[Four ways to iterate a tensor]]
+- [[Tensor powers draw fractals]]
+- [[A chain of tensors draws a curve]]
+- [[From D to W: how the parameter set degenerates|From D to W how the parameter set degenerates]]
+- [[What survives infinite iteration]]
+- [[The dynamics toolkit]]
 
 *Working notes*
 - [[The cost of a cube at an inert prime]]

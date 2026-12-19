@@ -15,6 +15,8 @@ The mobile editions keep the same pages with narrower margins. Cite a passage by
 
 **[[Volume III research]]** · Can two tasks have identical exponential prices but different costs at every large power? Start with [[What the rate forgets]].
 
+**New to the Volume III research? · [[A reader's guide to the Volume III research|A readers guide to the Volume III research]]** says what the threads are, which five pages to read first, and how far each page can be trusted. Vocabulary is in the [[Glossary for the Volume III research]].
+
 Both volumes are published in the repository under CC BY 4.0. Earlier Volume II notes refer to reader draft 0.99. That draft has been reviewed chapter by chapter by a second model ([[Editions and corrections]] says exactly what was and was not checked) and by nobody outside the project. Its notes mark each result as classical, derived, quoted, or an unrefereed project argument.
 
 ## Pages
@@ -30,6 +32,10 @@ Both volumes are published in the repository under CC BY 4.0. Earlier Volume II 
 - **[[Notes toward the next draft]]** — a colleague's view of where the book should go, written at draft 0.57, with what has since been done.
 - **[[Compression and integer recovery]]** - a working bound for Part IX, its assumptions and questions for review.
 - **[[The cost of a cube at an inert prime]]** — a proof that the excess N of Result 75.1 is decided at inert primes by the signs of the cube's three pencils; with a counterexample to an earlier guess. Since extended to every prime by the author's note; see [[Cost at a single prime]].
+- **[[A reader's guide to the Volume III research|A readers guide to the Volume III research]]** — the threads of the December 2026 research, a reading order, and who has checked what.
+- **[[Glossary for the Volume III research]]** — the vocabulary of the research pages, each term with the page that defines it.
+- **[[Open problems in the Volume III research]]** — everything unsettled, with what would settle it; and **[[Sources wanted]]**, documents nobody here has been able to read.
+- **[[Four ways to iterate a tensor]]** — a map of what repeating a tensor for ever can mean, with pages on each.
 - **[[Research ledger]]** — every statement from the book, issues and wiki, by proof status and by whether it is known in the literature; with the open questions that look like research.
 - **[[Literature watch]]** — a dated log of checks for new papers, releases and reports of verification.
 - **[[Timeline]]** — dated events, each with its source.

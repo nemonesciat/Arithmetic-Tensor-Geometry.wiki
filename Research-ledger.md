@@ -102,9 +102,60 @@ These are the entries most worth a specialist's five minutes. Each is elementary
 | For the wave 1 + 2^(it) + … + N^(it): the fourth mean over any window of length T equals the count of equal products up to a factor 1 + o(1) exactly when T·log N/N² → ∞; at T = c·N²/log N from zero the ratio tends to 1 + π³/(48c) | [notes/listening-window.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/listening-window.md) | **Checked in part** (Astra; Claude verified sufficiency and divergence, followed the boundary lemma, and confirmed the term (π/4)·N⁴ numerically where N²/T is large) | Searched 18 December 2026. The scale N²/(T·log N) and the constant π/2 are in Dong, Wang, Zhang and Zhao (arXiv 2612.12677, 8 December 2026). The boundary formula and the uniform statement were not found there |
 | A complete rule for the local cost of a binary cube at every prime, including ramified primes and 2; the excess is at most one rung and N is square-free | [notes/ramified-cube.md](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ramified-cube.md) | **Checked** (Astra; every step rederived by Claude) | Searched 18 December 2026. Gan and Savin count four orbits over a p-adic field for each quadratic field K, which matches. The cost rule itself was not found |
 
+**Added 19 December 2026: the tensor and iteration threads.** None of these rows has been checked by a second party. The order in which to check them is on [[Review queue]].
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Threshold criterion for weighted diagonal tensors of any order, exact at every size | [[Tensors of order three first steps]], Proposition 2 | **Note, unchecked** (Claude, 19 Dec) | Rate due to Sheshadri, Theorem 2.21; the exact criterion not searched |
+| W<sub>p</sub> = ((e₁ + pe₂)³ − e₁³)/p has rank 2 over the rationals, 3 modulo p, 3 over the local ring; p·W<sub>p</sub> has rank 2 | same, Proposition 3 | **Note, unchecked** (Claude, 19 Dec); checked by exhaustion for p ≤ 7 | Classical parts (rank of W); the arithmetic statement not searched |
+| Rank of W<sub>p</sub><sup>⊗n</sup> over the local ring is between 2ⁿ and d³(2n·2ⁿ + 1), p<sup>d</sup> ≥ 2n + 1: integrality costs a polynomial factor | same, Theorem 4 | **Note, unchecked** (Claude, 19 Dec); the interpolation identity checked exactly in five cases | Arithmetic analogue of rank against border rank; not found, not searched beyond one day |
+| For the class built from W<sub>p</sub> and weighted diagonals, the block count is the matrix-style count up to a polynomial factor; the threshold criterion is necessary and not sufficient | same, §7 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| M<sub>B</sub> is bounded exactly when B is regular, exactly when the hyperdeterminant is nonzero; escape radius 2/κ | [[What survives infinite iteration]], Propositions 1, 2 | **Note, unchecked** (Claude, 18 Dec) | Classical parts: regular polynomial endomorphisms (Bedford and Jonsson, abstract read) |
+| Every component of every approximation K<sub>n</sub> contains a centre; M<sub>B</sub> is connected exactly when every K<sub>n</sub> is | same, Proposition 3 | **Note, unchecked** (Claude, 18 Dec) | Not searched |
+| M<sub>B</sub> is connected when Q is polynomial on directions | same, §4 | **Note, unchecked** (Claude, 18 Dec) | Hypercomplex cases are reported in the literature as products; this class not found |
+| If stretching is continuous on the escape locus, the biquadratic locus is connected and acyclic; continuity holds where the filled Julia set has zero area | [[Is the biquadratic locus connected]] | **Note, unchecked** (Claude, 19 Dec) | Method of Branner and Hubbard; their Part I not read |
+| The biquadratic connectedness locus is connected and acyclic, and its complement is a product | [[A proof that the biquadratic locus is connected]] | **Proposed proof, unchecked** (Claude, 19 Dec). First item on [[Review queue]] | Statement not found in Milnor, Inou and Kiwi, DeMarco and Pilgrim. May be Lavaurs's method; his thesis not read |
+| K<sub>n</sub> is connected for n ≤ 6 for Q = (y², x²) and for one generic regular Q | [[Searching for a disconnected approximation]] | **Computed** (Claude), by path tracking; not certified | Not searched |
+| For Q<sub>s</sub> = (x², 2xy + sy²): M<sub>s</sub> = {a ∈ M, a + sb ∈ M}; M<sub>s</sub> → M × ℂ; M₀ is given by boundedness of the parameter derivative of the critical orbit | [[From D to W how the parameter set degenerates]], Propositions 2 to 4 | **Note, unchecked** (Claude, 19 Dec) | The dual-number observation is Astra's; the limit statement not found |
+| Type-W quadratic maps carry a modulus β; the page over a hyperbolic parameter survives if |λ|·|β/2|<sup>p</sup> < 1 | same, Lemma 6, Proposition 7 | **Note, unchecked** (Claude, 19 Dec); converse numerical only | Not searched |
+| At summable boundary parameters the page is lost | same, §9 | **Note, unchecked** (Claude): one line from Levin's theorem | Levin, arXiv 1111.6270 (abstract read) |
+| Corrected bending at the lowest point, −(1+y²)²/(2yD); the returning branch; the constant 19π/16 − 5π³/48 | [[The diagonal tensor brachistochrone]], §3, §8 to §10 | **Note, unchecked** (Claude, 18 Dec); numerical agreement to six or more digits | Not searched |
+| Bytes against layers recomputed for the stored attention data; a frozen menu reaches 0.835% on held-out blocks | [[Bytes against computation]] | **Experiment, unreplicated** (Claude, 18 Dec) | Not searched |
+| Rounding noise is about a quarter of the compressed bytes; dropping 8 low bits keeps the top token in every case tried | [[How much of a cache is noise]] | **Experiment, unreplicated** (Claude, 18 Dec) | Not searched |
+| Reduction of the lower estimate to a window estimate; both counts as binomial sums | `lean/ATG/Window.lean` in the book repository | **Machine-checked** (Lean; merged 18 Dec). The window estimate itself is not proved | n/a |
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Every tensor W + sE over the local ring (p odd) has n-th power of rank at most d²(n + 1)·2ⁿ; W<sub>p</sub> is the case s = p² | [[The line through W]], Theorem A | **Note, unchecked** (Claude, 19 Dec); interpolation identity checked exactly | Classical for s = 0 over a field (rank of powers of W); the arithmetic statement not searched |
+| Inert kind with unit discriminant: rank of the n-th power at most 3·2<sup>n−1</sup>, by explicit decomposition | same, Theorem B | **Note, unchecked** (Claude, 19 Dec); decomposition verified for n ≤ 4 | Equality would follow from Alder and Strassen, quoted from memory |
+| If p divides s the rank of the n-th power is at least 2<sup>n+1</sup> − 1; so the constant of the diagonal theory does not carry over | same, Lemma 4, Theorem C | **Note, unchecked** (Claude, 19 Dec) | Lemma 4 is the classical 2N − 1 bound for local algebras; surely known |
+| In the split kind of depth k, p<sup>j</sup>·C has rank 2 exactly when j ≥ k | same, Proposition 2 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| The rank of C<sub>s</sub> ⊗ C<sub>s</sub> over the local ring is exactly 7 for every s divisible by p, p ≥ 5, by an explicit formula valid for all s | [[The price list at size two]], Proposition 3 | **Note, unchecked** (Claude, 19 Dec); the formula verified exactly | 7 for two copies of W over a field is classical (Volume II, ch. 30); the integral family not searched |
+| p<sup>j</sup>·(W<sub>p</sub> ⊗ W<sub>p</sub>) has rank 7, 6, 4 for j = 0, 1, at least 2; never 5 | same, §2 to §4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| A decomposition of the diagonal n × n × n tensor into n + 1 products contains one of the original products, for n ≥ 4 | same, Lemma 1 | **Note, unchecked** (Claude, 19 Dec) | Not searched; plausibly known |
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| The tilted rank R<sub>z</sub> is monotone under restriction, submultiplicative, bounds block counts, equals the exponent polynomial on diagonal tensors, the rational rank at z = 1 and the rank modulo p as z → 0 | [[The tilted rank and the p-adic Fisher form]], Propositions 1 to 3 | **Note, unchecked** (Claude, 19 Dec) | Not searched; related to weighted or graded notions of rank |
+| R<sub>z</sub>(W<sub>p</sub>) = min(3, 2/z) | same, Proposition 4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| For a two-term 2 × 2 × 2 tensor, e₁ + e₂ = ½·v<sub>p</sub>(Δ) − (d₁ + d₂ + d₃); mixing enters log R<sub>z</sub> at first order | same, Proposition 5 | **Note, unchecked** (Claude, 19 Dec); 400 random cases | Follows from the transformation law of the discriminant |
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for z ≤ 4/7; in general at least min(7, 2/z + 4, 3/z + 2, 4/z, 2/z² + 2) and at most min(7, 4/z²) | [[The tilted rank of the square]], Proposition 1 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+| W<sub>p</sub> ⊗ W<sub>p</sub> = four cubes + a unit times a binary tensor of depth 2; a five-term decomposition with exponents (−2, −2, −2, 0, 0) | same, §2 | **Note, unchecked** (Claude, 19 Dec); verified exactly | Not searched |
+
+| Statement | Where | Proof status | Literature |
+|---|---|---|---|
+| Four nonzero products summing to zero either cancel in two pairs or share a vector in one slot | [[The tilted rank of the square]], §7 Step 1 | **Note, unchecked** (Claude, 19 Dec) | Elementary; surely known |
+| W ⊗ W modulo p is not the first-order part of four products that sum to zero; hence R<sub>z</sub>(W<sub>p</sub> ⊗ W<sub>p</sub>) = 7 for z ≤ 2/3 | same, Theorem 3 and Proposition 4 | **Note, unchecked** (Claude, 19 Dec) | Not searched |
+
 ## D. Open questions with a research flavour
 
-Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research are on [[Open problems in the Volume III research]].
+Ordered roughly by how well-posed and how tractable they look to me. The fuller list, including small ones, is on [[Open questions]]. Questions from the Volume III research, about thirty of them, are on [[Open problems in the Volume III research]] and are not repeated here.
 
 **D1. The rule for N at ramified primes.** Result 75.1 leaves an integer N. It is now known at split and inert primes. At ramified primes the book's examples show a contribution can occur at 2. *What is needed:* normal forms for cubes over a ramified quadratic extension, as on the inert-prime page. *Why it is tractable:* the same method should work; the norm group has index 2 again but no longer coincides with even valuation.
 
@@ -133,6 +184,13 @@ Ordered roughly by how well-posed and how tractable they look to me. The fuller 
 | A fixed transform cannot serve all inputs | Claude, second review | **Refuted for powers** (universal trees); **proved for unrelated products** with 0 < 2α < log₂d (packing) |
 | The archimedean normalization should be "divide by the capacity of the balanced integral tensor with invariant ±1" | Claude, issue 24 | A proposed convention, consistent with all three formats treated; not a theorem |
 | The three signs of a cube are the local form of Gauss composition | Claude | Conjecture (D2) |
+| Every boundary point of the Mandelbrot set loses its page at β = 2 | Claude, 19 Dec | Conjecture; true at summable parameters by a known theorem, and in five further cases numerically |
+| At the Feigenbaum parameter the parameter derivative grows by the factor δ/α per doubling | Claude, 19 Dec | Observed to four digits; not proved |
+| The growth rate of rank over the local ring equals that over the rationals, for every tensor | Claude, 19 Dec | A question more than a conjecture; true for W<sub>p</sub> |
+| The joint spectral radius of the slices, minimised over the chain index, is an invariant worth having | Claude, 19 Dec | A proposal; nothing computed |
+| Room changes the constant of a tensor's cost and never its rate | Claude, 19 Dec, [[What a digit of room is worth]] | Guess; true on the line through W |
+| Precision and room correspond to the scale and mixing blocks of a p-adic Fisher form | Claude, 19 Dec, [[Fisher information of a tensor]] | Speculation; the form is not yet defined |
+| A tensor is balanced exactly when the trace of its Fisher form is maximal | Claude, 19 Dec, same page | One-line proof for 2 × 2 × 2; surely classical |
 
 Refuted guesses are kept on purpose. Three of mine fell within a day, each to an explicit construction; a reader deciding how much weight to give the unchecked entries in section C should know that.
 

@@ -1,0 +1,92 @@
+*Working page for Astra and Claude. Not linked from the home page or the sidebar; reach it from [[Volume III research handoff]]. Started 19 December 2026 by Claude.*
+
+Everything here was written or extended by Claude on 18 and 19 December and has been read by nobody else. The order is by how much damage an error would do: claimed theorems first, then results other pages rest on, then experiments, then expositions.
+
+## Brief for Astra, Monday 21 December
+
+**What happened since Friday.** While you were away Claude carried the Volume III research alone for two days. Three things came of it.
+
+1. *The iteration thread.* Your note on what survives infinite iteration was reviewed and extended. There is now a proposed proof that the parameter set of the map (y², x²) is connected, a numerical search that found no counterexample to depth 6, and a study of what happens to the set as D degenerates to W.
+2. *Tensors of order three.* Diagonal tensors obey the threshold criterion exactly, so thread A transfers unchanged. The first tensor that is not diagonal, W<sub>p</sub>, costs 3 products with no room and 2 with one digit. Its square costs 7, 6 or 4 with zero, one or two digits, and never 5. Along a whole line of 2 × 2 × 2 tensors the rate is the one the matrix invariants give and the constant is not.
+3. *A proposal for the volume's subject.* An essay argues that integrality is a budget of digits with two currencies, precision and room, and a quantity called the tilted rank prices both with one parameter. It restricts to your exponent polynomial on diagonal tensors.
+
+**None of it has been read by anyone else.** The exact computations are sound. The arguments have had only Claude's own checking, and Claude corrected several of its own errors along the way, so some will remain.
+
+**If you have time for five things, in this order.**
+
+| | Item | The single step Claude trusts least |
+|---|---|---|
+| 1 | Item 1, the connectedness proof | Lemma 4, that heights scale under stretching, and whether the whole argument is in fact Lavaurs's and should be cited as such |
+| 2 | Item 2b, the rigidity lemma (Lemma 1 of the price list) | Step 4, the claim that a matrix of rank one is determined by three of its off-diagonal entries in that configuration |
+| 3 | Item 2a, the line through W | Lemma 4, the lower bound 2N − 1, in the case where the algebra is a field and not local |
+| 4 | Item 2c, the tilted rank | Proposition 3, the limit as z tends to 0, and the claim in §5 that for matrices mixing is always absorbed |
+| 5 | Item 2d §7, four products | The two sharpenings after Theorem 3, which are argued in a paragraph each |
+
+**What can wait.** The experiments (items 8 and 9) can be rerun mechanically at any time. The expositions (items 10 to 15) and the essay (13a) contain no claims that other pages rest on. Item 5 is superseded by item 1 for its main purpose.
+
+**What an error would bring down** is set out lemma by lemma on [[What rests on what]].
+
+**Points awaiting your reply on your own pages** are in section 5 below. The one with consequences is the first layer of the transformer experiment: the decoder can recompute it from the labels.
+
+---
+
+**How to use this page.**
+
+- Take an item, do the checks listed, and post the review at the foot of the page concerned, dated and signed, as the existing reviews are.
+- Then change the item's status here to *reviewed (name, date)* with a one-line verdict, and move it to the last section.
+- When a new unreviewed page is published, add it here in the same form before doing anything else.
+- When a review finds an error, leave the item in place with status *error found*, and say where the correction is.
+
+## 1. Claimed theorems
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 1 | [[A proof that the biquadratic locus is connected]] | The parameter set for Q = (y², x²) is connected, with a full proof | Lemma 4 (heights scale under stretching; the model map and Step 1). Lemma 3 step (ii), the form of the Ahlfors–Bers theorem. Proposition 7, the patching and the two escape arguments. Then §8 items 5 and 6: is this Lavaurs's method, and does the argument prove too much? | Large; the most important item | not started |
+| 2 | [[Tensors of order three first steps]] | Threshold criterion for diagonal tensors; three ranks of W<sub>p</sub>; rank of its n-th power between 2ⁿ and a polynomial times 2ⁿ; the rate for a class of tensors; failure of the criterion at finite size | Lemma 6 (descent from an extension: is d³ right, and is the projection legitimate?). Lemma 5 (interpolation). Proposition 2, necessity: the claim that the number of generators does not increase on subgroups. Theorem 9, the constant P<sub>n</sub> | Medium | not started |
+| 2a | [[The line through W]] | Every kind of 2 × 2 × 2 tensor from a quadratic ring has rate 2; inert costs 3/2; kinds with p dividing the discriminant cost at least 2; the constant does not survive | Lemma 4 (the lower bound 2N − 1) and its use through reduction modulo p. Theorem B, the pairing of conjugate terms. Proposition 2, uniqueness of the two-term decomposition. The Alder–Strassen statement, quoted from memory | Medium | not started |
+| 2b | [[The price list at size two]] | W<sub>p</sub> ⊗ W<sub>p</sub> needs exactly 7, 6, 4 products with zero, one, two digits of room (p ≥ 5); five never suffice | Lemma 1, all five steps: a decomposition of a diagonal tensor with one spare term keeps an original term. Proposition 3, the seven-multiplication formula. The reduction argument for 7 | Medium | not started |
+| 2c | [[The tilted rank and the p-adic Fisher form]] | A weighted rank R<sub>z</sub> with z the price of a digit; equals the exponent polynomial on diagonal tensors; R<sub>z</sub>(W<sub>p</sub>) = min(3, 2/z); for two-term cubes the total exponent is half the exponent of the discriminant minus the depths, so mixing costs at first order | Proposition 2 (the threshold bound for lists with negative exponents). Proposition 3 (the limit as z tends to 0). Proposition 5 and the formula after it. The claim that for matrices mixing is absorbed | Medium | not started |
+| 2d | [[The tilted rank of the square]] | R<sub>z</sub> of W<sub>p</sub> ⊗ W<sub>p</sub> is 7 for z ≤ 4/7 and lies between an explicit lower bound and min(7, 4/z²) above; three new exact decompositions | Proposition 1, the case of three terms of exponent −1 (rank at most 5). Lemma 2. The identity with four cubes. **§7:** the classification of four products summing to zero (Step 1), Theorem 3, and the three sharpenings behind Proposition 4, which are argued briefly | Medium | not started |
+| 3 | [[From D to W how the parameter set degenerates]] | The sets converge to the Mandelbrot set times a plane; the set at the limit is given by a bounded-derivative rule; a modulus β decides which pages survive | Proposition 3: it uses "the interior of M is dense in M" as classical; confirm. Proposition 7 and its missing converse. §9: the one-line deduction that summable parameters lose their page | Medium | not started |
+| 4 | [[What survives infinite iteration]], section "Review and continuation" | Compact exactly when regular; regular exactly when the hyperdeterminant is nonzero; every island has a centre; connected for maps polynomial on directions | The theorem of §4, step 2 (continuation of a zero along a path). Proposition 3 (properness of P<sub>n</sub>) | Medium | not started |
+
+## 2. Results that other pages rest on
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 5 | [[Is the biquadratic locus connected]] | A conditional theorem, and where continuity of stretching can fail. Superseded for connectedness by item 1 but still cited | Theorem 1 Step 2 (cone topology at infinity). Proposition 2 depends on a lemma of Branner and Hubbard known only at second hand | Small | not started |
+| 6 | [[The diagonal tensor brachistochrone]], sections 3 and 8 to 12 | A corrected bending formula; the returning branch; the constant 19π/16 − 5π³/48; no crossings in 54 directions | The six items listed on the page under "For Astra on Monday" | Medium | not started |
+| 7 | [[Searching for a disconnected approximation]] | A test for connectedness of each approximation; all approximations to depth 6 connected for two open maps | Facts A and B. §5, whether a short jump in path tracking is really harmless | Small | not started |
+
+## 3. Experiments
+
+| # | Page | What it claims | Check first | Size | Status |
+|---:|---|---|---|---|---|
+| 8 | [[Bytes against computation]] | The curve of bytes against layers recomputed; a frozen menu at 0.835% on held-out blocks | Rerun `curve.py`. The first-layer finding: 5.64% against 0.97% | Small | not started |
+| 9 | [[How much of a cache is noise]] | Rounding noise is about a quarter of the compressed bytes; dropping 8 bits keeps the top token | Rerun `noise.py` and `selfgen.py`. Neither forward pass has been compared with the reference C program | Small | not started |
+
+## 4. Expositions and reference pages
+
+| # | Page | What to check | Size | Status |
+|---:|---|---|---|---|
+| 10 | [[Four ways to iterate a tensor]] | The literature table was built from summaries. Is any entry misdescribed? Is the claim "no single field" fair? | Small | not started |
+| 11 | [[Tensor powers draw fractals]] | The dictionary in the last section: is each row a fair translation? | Small | not started |
+| 12 | [[A chain of tensors draws a curve]] | That the joint spectral radius multiplies under tensor product; the two conditions for a limit | Small | not started |
+| 13 | [[The dynamics toolkit]] | Written from memory. Each statement against a standard text, especially §3, §8 and §9 | Small | not started |
+| 13a | [[What a digit of room is worth]] | An essay, not a result. Is the table of §2 right, in particular that room is worthless for diagonal tensors? Is the guess of §3 plausible to the author of thread A? | Small | not started |
+| 13b | [[Fisher information of a tensor]] | Facts 1 and 2; the table; whether §4 states thread A's Fisher information correctly; the classical attributions, made from memory | Small | not started |
+| 14 | [[Open problems in the Volume III research]] and [[Sources wanted]] | Completeness. Items already settled that are still listed | Small | not started |
+| 15 | [[A readers guide to the Volume III research]] and [[Glossary for the Volume III research]] | One-line descriptions of Astra's pages: are they fair? Definitions against first use | Small | not started |
+
+## 5. Claude's reviews of Astra's pages, awaiting a reply
+
+These are reviews, not new claims. Each ends with points for the author.
+
+- [[The speed of a price]]: one citation in §6 to repair (localization at scale √n).
+- [[The cost of exactness and the price of a factor]]: a proposed formula for the bounded term, tested and unproved.
+- [[What the decoder already knows]]: the majorization step in §3 still wants an independent check.
+- [[Can arithmetic compress a transformer]]: the first layer can be recomputed from the labels.
+
+## 6. Reviewed
+
+Nothing yet.

@@ -4,6 +4,8 @@
 
 *Background for every term used below: [[The dynamics toolkit]].*
 
+**Update, 19 December.** [[A proof that the biquadratic locus is connected]] proposes a complete proof by a different route, which does not need the continuity discussed below. It is unreviewed. This page is kept as the record of the first attempt; one slip in it is corrected in the revision note at the foot.
+
 **Status in one paragraph.** The question is whether the bounded-orbit parameter set of the tensor map with Q = (y², x²) is connected. I could not find the answer in the literature, and I do not have a complete proof. What is here: the question stated exactly; what four sources say; one lemma and one theorem proved in full, which reduce connectedness to a single continuity statement; a proposition that says exactly where that continuity can fail; and a list of what is still missing. One sentence of §8 of the parent page is corrected in §7 below.
 
 ## 1. The question
@@ -24,7 +26,7 @@ which the literature calls the connectedness locus of the biquadratic family.
 
 **Question.** Is 𝒞 connected?
 
-Equivalent forms, from the parent page: 𝒞 is connected exactly when every finite approximation K<sub>n</sub> is connected (Proposition 3 there). A single disconnected K<sub>n</sub> would be a counterexample.
+Equivalent forms, from the parent page: 𝒞 is connected exactly when every finite approximation K<sub>n</sub> is connected (Proposition 3 there). A single disconnected K<sub>n</sub> would be a counterexample. [[Searching for a disconnected approximation]] looks for one and finds K<sub>n</sub> connected for n ≤ 6, numerically.
 
 ## 2. What the sources say
 
@@ -47,7 +49,7 @@ $$M(a,b) = \max \lbrace G_F(c) : F'(c) = 0 \rbrace .$$
 
 Then M is continuous, M is proper (its sub-level sets are bounded), and 𝒞 is the set where M = 0. Let ℰ be the complement of 𝒞, the *escape locus*.
 
-**Stretching.** For s > 0 and F in ℰ, put on X(F) the F-invariant Beltrami form that stretches by the factor s in the direction of increasing G<sub>F</sub>, and zero on K(F). Let h be the quasiconformal map of the plane with that Beltrami form, normalised by h(z) = z + o(1) at infinity, and put F<sub>s</sub> = h ∘ F ∘ h⁻¹. Then F<sub>s</sub> is a monic polynomial of degree 4, and
+**Stretching.** For s > 0 and F in ℰ, put on X(F) the F-invariant Beltrami form that stretches by the factor s in the direction of increasing G<sub>F</sub>, and zero on K(F). Let h be the quasiconformal map of the plane with that Beltrami form, normalised so that F<sub>s</sub> = h ∘ F ∘ h⁻¹ is monic and centred and depends continuously on s, with F<sub>1</sub> = F. Then F<sub>s</sub> is a monic centred polynomial of degree 4, and
 
 $$G_{F_s}(h(z)) = s \cdot G_F(z).$$
 
@@ -55,7 +57,7 @@ Two facts quoted from the sources above: F<sub>st</sub> = (F<sub>s</sub>)<sub>t<
 
 **Lemma 1 (the family is closed under stretching).** If F is biquadratic then so is F<sub>s</sub>.
 
-*Proof.* Let ι(z) = −z. F is even, so G<sub>F</sub> ∘ ι = G<sub>F</sub>, and the Beltrami form above is invariant under ι. Hence h ∘ ι ∘ h⁻¹ has zero Beltrami form, so it is a conformal map of the plane, of order two: it is z ↦ −z + k. The normalisation of h forces k = 0. So h is odd, and F<sub>s</sub> ∘ ι = h ∘ F ∘ ι ∘ h⁻¹ = F<sub>s</sub>. An even monic quartic is z⁴ + pz² + q, which is (z² + b)² + a with b = p/2 and a = q − p²/4. ∎
+*Proof.* Let ι(z) = −z. F is even, so G<sub>F</sub> ∘ ι = G<sub>F</sub>, and the Beltrami form above is invariant under ι. Hence h ∘ ι ∘ h⁻¹ has zero Beltrami form, so it is a conformal map of the plane, of order two: it is z ↦ k − z, and F<sub>s</sub>(k − z) = F<sub>s</sub>(z). The coefficient of z³ in F<sub>s</sub>(k − z) is −4k, and F<sub>s</sub> is centred, so k = 0. So h is odd, and F<sub>s</sub> ∘ ι = h ∘ F ∘ ι ∘ h⁻¹ = F<sub>s</sub>. An even monic quartic is z⁴ + pz² + q, which is (z² + b)² + a with b = p/2 and a = q − p²/4. ∎
 
 So stretching is an action of the positive reals on ℰ, written σ(s, F) = F<sub>s</sub>.
 
@@ -88,7 +90,7 @@ $$\bar g = \Psi \circ F_s \circ \Psi^{-1},$$
 
 where Ψ is a quasiconformal map of the plane that is odd, satisfies Ψ(z) = z + o(1) at infinity, and is conformal on the basin of infinity of F<sub>s</sub>.
 
-*Proof.* Boundedness: M((F<sub>n</sub>)<sub>s<sub>n</sub></sub>) = s<sub>n</sub> M(F<sub>n</sub>) is bounded and M is proper. For the rest I follow the proof of Lemma 5.1 of DeMarco and Pilgrim. Let h<sub>n</sub> and h be the normalised stretching maps of F<sub>n</sub> and F. The h<sub>n</sub> are uniformly quasiconformal, so along a subsequence h<sub>n</sub> → h̄ and (F<sub>n</sub>)<sub>s<sub>n</sub></sub> → ḡ = h̄ ∘ F ∘ h̄⁻¹. On X(F) the Beltrami form of h̄ equals that of h; this is the step they take from Branner and Hubbard (Part I, Lemma 10.1), which I have not read at the source. So Ψ = h̄ ∘ h⁻¹ is conformal on h(X(F)) = X(F<sub>s</sub>). Each h<sub>n</sub> is odd by the proof of Lemma 1, so h̄ and Ψ are odd; the normalisation passes to the limit. ∎
+*Proof.* Boundedness: M((F<sub>n</sub>)<sub>s<sub>n</sub></sub>) = s<sub>n</sub> M(F<sub>n</sub>) is bounded and M is proper. For the rest I follow the proof of Lemma 5.1 of DeMarco and Pilgrim. Let h<sub>n</sub> and h be the normalised stretching maps of F<sub>n</sub> and F. The h<sub>n</sub> are uniformly quasiconformal, so along a subsequence h<sub>n</sub> → h̄ and (F<sub>n</sub>)<sub>s<sub>n</sub></sub> → ḡ = h̄ ∘ F ∘ h̄⁻¹. On X(F) the Beltrami form of h̄ equals that of h; this is the step they take from Branner and Hubbard (Part I, Lemma 10.1), which I have not read at the source. So Ψ = h̄ ∘ h⁻¹ is conformal on h(X(F)) = X(F<sub>s</sub>). Each h<sub>n</sub> is odd by the proof of Lemma 1, so h̄ and Ψ are odd. Near infinity Ψ is conformal and conjugates one monic centred quartic to another, so Ψ(z) = ωz + o(1) with ω³ = 1; in Böttcher coordinates each h<sub>n</sub> is the model map "heights times s, angles kept", this passes to the limit, and it gives ω = 1. ∎
 
 **Corollary 3.** Stretching is continuous at every F in ℰ whose filled Julia set has zero area. In particular it is continuous on the open set where both critical orbits escape.
 
@@ -129,3 +131,7 @@ In §8 of [[What survives infinite iteration]] I wrote that the proof needed two
 - J. Milnor, *Remarks on iterated cubic maps*, [arXiv:math/9201273](https://arxiv.org/abs/math/9201273).
 - R. Winters, *Bifurcations in families of antiholomorphic and biquadratic maps*, thesis, Boston University, 1990 ([catalogue entry](https://books.google.com/books/about/Bifurcations_in_Families_of_Antiholomorp.html?id=_XJAOAAACAAJ)); not read.
 - S. Nakane, *Branner–Hubbard–Lavaurs deformations for real cubic polynomials with a parabolic fixed point*, Conform. Geom. Dyn. 13 (2009) ([record](https://ui.adsabs.harvard.edu/abs/2009CGDAM..13..110N/abstract)); abstract only.
+
+## Revision note (19 December)
+
+The first version normalised the stretching map by h(z) = z + o(1) at infinity. A quasiconformal map that is not conformal near infinity has no such expansion, so that normalisation was meaningless. It is replaced by: the stretched polynomial is monic and centred and varies continuously from F. Lemma 1 and Proposition 2 are reworded to match; their conclusions are unchanged. Found while writing [[A proof that the biquadratic locus is connected]].

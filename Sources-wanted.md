@@ -20,6 +20,7 @@ Bibliographic details marked † are from memory or from another paper's referen
 | Tan Lei, *Stretching rays and their accumulations, following Pia Willumsen*, in the Bodil Branner Festschrift, European Mathematical Society, 2006, pages 183 to 208 | States where stretching is discontinuous | The exact set of parameters at which continuity fails | [[Is the biquadratic locus connected]] |
 | S. Nakane, *Branner–Hubbard–Lavaurs deformations for real cubic polynomials with a parabolic fixed point*, Conformal Geometry and Dynamics 13 (2009) | Same question; only the abstract was read | Corollary 3.1 | same |
 | *The connectedness locus of a family of real biquadratic polynomials*, International Journal of Bifurcation and Chaos, 2007 | The real slice of the same set | Whether connectedness of the real slice is proved, and how | [[What survives infinite iteration]], §8 |
+| A. Alder and V. Strassen, *On the algorithmic complexity of associative algebras*, Theoretical Computer Science 15 (1981)† | Quoted from memory for the lower bound that makes the inert constant 3/2 exact | The statement: at least twice the dimension minus the number of maximal ideals. Is it for every field, including finite ones? | [[The line through W]] |
 | D. Blackwell and J. L. Hodges, *The probability in the extreme tail of a convolution*, Annals of Mathematical Statistics 30 (1959); R. R. Bahadur and R. Ranga Rao, *On deviations of the sample mean*, same journal, 31 (1960) | The classical estimate behind the constant after the rate. Attributions confirmed by search; neither paper read | Whether the lattice correction factor appears there in the form used on the wiki | [[The constant after the rate]] |
 | C.-G. Esseen, 1945†; R. N. Bhattacharya and R. Ranga Rao, *Normal Approximation and Asymptotic Expansions*† | The lattice Edgeworth expansion used for the 1/n term. Cited from memory | The expansion for lattice variables with its first two correction terms | [[What the third and fourth derivatives remember]] |
 
@@ -33,3 +34,5 @@ Bibliographic details marked † are from memory or from another paper's referen
 ## How to report
 
 Quote sparingly and give page or theorem numbers. Say plainly if the document does not address the question: a recorded "not there" saves the next reader the trip.
+
+**Added 19 December.** Is the dependence of rank on the exponent H in F[x]/(x^H) (Yang, arXiv 2411.14676, section 4.1) tabulated anywhere for small tensors? That would be the function-field twin of [[The price list at size two]].

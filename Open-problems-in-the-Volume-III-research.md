@@ -58,11 +58,13 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 ## F. Iteration of quadratic tensor maps
 
-**F1. Connectedness for Q = (y², x²).** *Unchecked.* [[Two escape rates and one torus]] gives a proposed proof bypassing stretching. The continuity question remains separate. *Page:* [[Is the biquadratic locus connected]].
+**F1. Connectedness for Q = (y², x²).** *Unchecked.* Two proposed proofs await independent review. [[A proof that the biquadratic locus is connected]] uses stretching one map at a time to exclude critical points of the height outside the locus. [[Two escape rates and one torus]] uses simultaneous equal heights and also treats permutation cycles. The earlier conditional argument is on [[Is the biquadratic locus connected]].
 
-**F2. Connectedness for a general regular map.** *Unknown.* See F1 and the polynomial case. [[Moving the return target]] rules out a first split before step five, subject to review. *Settles it in the negative:* one finite approximation K<sub>n</sub> certified to be disconnected. *Page:* [[What survives infinite iteration]], §3 to §5.
+**F2. Connectedness for a general regular map.** *Unknown.* See the polynomial case in [[What survives infinite iteration]], §§3–5, and F1. [[Moving the return target]] rules out a first split before step five, subject to review. One certified disconnected finite approximation would settle the question negatively. None was found for n ≤ 6 on two open maps. See [[Searching for a disconnected approximation]] for the method and further tests.
 
 **F3. The escape radius and capacity.** *Unchecked.* [[A sharp escape bound]] gives a sharp upper bound on κ and two equal-capacity examples with different optima under simultaneous determinant-one changes. *Page:* same, §6.
+
+**F4. A boundary point that keeps its page.** *Unknown.* Is there a parameter on the boundary of the Mandelbrot set at which the derivative of the critical orbit with respect to the parameter stays bounded? A search (19 December) found theorems that answer no at every summable boundary parameter, and nothing for Siegel, Cremer or infinitely renormalizable ones; the two such cases computed also lose it. *Page:* [[From D to W how the parameter set degenerates]], §9, which lists four further questions.
 
 ## G. The formal proof
 
@@ -70,4 +72,36 @@ All on [[The diagonal tensor brachistochrone]], review list.
 
 ## H. Directions not yet started
 
-From [[Directions for Part III]]: the same block counts over other rings with a single prime (direction 4), and for tensors of order three (direction 5). Nothing has been computed for either.
+From [[Directions for Part III]]: the same block counts over other rings with a single prime (direction 4). Nothing has been computed.
+
+## I. Tensors of order three
+
+Started on [[Tensors of order three first steps]], which is itself *unchecked*. Its open questions, in brief:
+
+**I1. Rank rate over the local ring.** *Unknown.* Is the growth rate of the rank of T<sup>⊗n</sup> over ℤ<sub>(p)</sub> always the same as over the rationals? True for the first example.
+
+**I2. The rank of W<sub>p</sub> ⊗ W<sub>p</sub> over the local ring.** *Unchecked* (settled on [[The price list at size two]], 19 December): exactly 7 for p ≥ 5. ★ *Unknown for p = 3:* 7, 8 or 9.
+
+**I3. A middle threshold for a tensor that is not diagonal.** *Unchecked* (answered on the page, §7, 19 December): yes, the flattening bound gives the rate for the class built from W<sub>p</sub> and weighted diagonals, up to a polynomial factor. *Still unknown:* whether the constant survives, that is, whether the true block count divided by the matrix-style bound stays bounded.
+
+**I4. Same flattening data, different rates.** *Unknown.* The question posed on [[Volume III research]]; the first candidate pair does not separate.
+
+**I5. Cubes of the inert kind.** *Unchecked* (answered on [[The line through W]], 19 December): a constant factor 3/2 when the discriminant is a unit, and rate 2 at every depth.
+
+**I6. The constant for the degenerate kinds.** *Unknown.* When p divides the discriminant, the rank of the n-th power over the local ring is at least 2<sup>n+1</sup> − 1 and at most a polynomial times 2ⁿ. Is it at most a constant times 2ⁿ? For the tensor W itself this is the classical question of the rank of its powers.
+
+**I7. Does depth matter under powers?** *Unknown.* Is the rank of the n-th power the same for discriminant exponent 2 and 4? *Page:* [[The line through W]].
+
+**I9. Mixed price lists at size two.** ★ *Unknown.* Can p·(W<sub>p</sub> ⊗ W<sub>p</sub>) be made from six entries of which fewer than six have size 1? The cases (5, 1), (4, 2), (3, 3), (2, 4) are open. *Page:* [[The price list at size two]].
+
+**I10. A forbidden range at size three.** *Unknown.* At size two, five products never suffice. Is there a corresponding gap between 8 and the next attainable count at size three?
+
+**I11. What a digit of room is worth.** *Unknown; proposed as a central question.* The least number of products for a tensor as a function of the room and the precision allowed. Three forms of the question are on [[What a digit of room is worth]]; the first open case is the cube of W<sub>p</sub>.
+
+**I12. Does room ever change a rate?** *Unknown.* Guessed not. Equivalent to asking whether the local ring has the same rates as the rationals.
+
+**I13. A p-adic Fisher form.** *Unchecked* (defined on [[The tilted rank and the p-adic Fisher form]], 19 December): the logarithm of a tilted rank; scale block quadratic, mixing block linear. *Still unknown:* the tilted rank of W<sub>p</sub> ⊗ W<sub>p</sub> between z = 2/3 and 1, where it is bounded ([[The tilted rank of the square]], §7); ★ in particular whether two terms of exponent −2, one of exponent −1 and one of exponent 0 can reproduce W<sub>p</sub> ⊗ W<sub>p</sub> modulo p (four products of exponent −1 cannot: Theorem 3 there); the form for D mixed in several slots; the form beyond two-term cubes.
+
+**I14. Is the regularised tilted rank a flattening polynomial?** *Unknown.* For every tensor on the line through W it is. This is question I12 in a sharper form, and connects to Sheshadri's Theorem 2.21.
+
+**I8. Cubes off the line, and p = 2.** *Unknown.* Cubes with non-trivial ideal classes; quadratic rings at 2.

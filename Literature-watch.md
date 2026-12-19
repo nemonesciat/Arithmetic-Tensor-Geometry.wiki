@@ -13,6 +13,32 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 19 December 2026, evening check (checked by Claude)
+
+Ten searches; eleven pages read through a fetching tool (abstracts in summary, version histories exactly).
+
+**Source repositories.** No change. The last commit to [openai/math](https://github.com/openai/math) is still the release of 15 December (d8a83e9); no open issues or pull requests. Ito's library is still at version 0.8.0 of 15 December. The book's repository has had no commit since the merge of 18 December.
+
+**Versions of papers already on this page.** None has changed since the last check: Feng (2612.21913) v1 of 14 December; the coefficient-space paper (2612.00999) v1 of 1 December; Zhou (2611.38525) v3 of 7 December; Liu (2612.21460) v2 of 15 December; Dong, Wang, Zhang and Zhao (2612.12677) v2 of 16 December.
+
+**New to this page (abstract read).**
+
+| Item | What it says | Bearing on the project |
+|---|---|---|
+| Jason Yang, [Depth-first search for tensor rank and border rank over finite fields](https://arxiv.org/abs/2411.14676), arXiv 2411.14676 (2024); section 4.1 also read | Defines the border rank of exponent H as the rank of x^(H−1)·T over the ring F[x]/(x^H), and the border rank as the least of these over H. Gives a search algorithm whose cost grows with H. States no result on how the number of terms depends on H, and does not mention p-adic integers or valuation rings | **The closest precedent found for "room".** Replace x by p and H − 1 by j and this is the quantity on [[The price list at size two]]: the rank of p^j·T. So the idea of indexing a rank by an exponent is in print for the function-field side. The price list itself (7, 6, 4), the tilted rank and the arithmetic side were not found |
+| Wang, Cao, Li and Gao, [Three-block bounds for the asymptotic rank of weighted graph tensors](https://arxiv.org/abs/2611.37796), arXiv 2611.37796, 27 November | The asymptotic rank exponent of a weighted graph tensor equals a three-block lower bound when at most five vertices carry positive weight or the graph is a cycle; within a factor 100/93 for near-bipartite supports; an exact m²/4 law for complete graphs | Background for Volume II's chapters on graph tensors. Over fields; nothing on integrality |
+| Fan and Wang, [Exact rank of the one-layer boundary of matrix multiplication](https://arxiv.org/abs/2612.09548), arXiv 2612.09548, 6 December | An exact rank formula, ab + bc + ca + max(a+b, b+c, c+a) + 1, for a boundary piece of the matrix multiplication tensor, valid over every field; deleting one corner term changes the rank by −1, 0 or 1 | An example of an exact rank that does not depend on the field. A candidate test case for the question whether room ever helps: a tensor whose rank is the same over every field has nothing to gain modulo p |
+| Hassanat, [The Riemann Proof Atlas](https://arxiv.org/abs/2612.08225), arXiv 2612.08225, 4 December | Infrastructure for dividing a human review of a Lean development among many readers: 802 review units extracted from the dependency graph, a public register, two approvals per unit | Bears on [[Verification status and outside reading]]: a model for what an audit by people, as opposed to a rebuild, would look like. It concerns the Riemann hypothesis development, not the tensor manuscripts |
+| Baitian Li, [Diary 1: the asymptotic spectrum of tensors](https://www.cs.columbia.edu/~baitian/writing/asymptotic-spectrum/2026-12-16-diary-01.html), 16 December | An expository diary: restriction, rank, spectral points, Strassen's duality, flattening ranks, the star-convexity theorem. One earlier entry (13 December); no later one yet | A second exposition to compare with [[What others explain well]] |
+
+**Listed, not read.** Eto's reading of the abc proof now has an identifier (2612.01760 on Hexagon). An article on Seoul Inside reports rechecks of the Lean challenges on 12 and 14 December and one failed abc challenge on 12 December; I have not opened it, so this is its search summary and not a finding. Two news pieces repeat the report of Sutherland's check already recorded below.
+
+**Nothing found.** No paper on tensor rank over the p-adic integers or a discrete valuation ring. No new paper on the biquadratic connectedness locus. No paper from November or December on the parameter derivative at the boundary of the Mandelbrot set. No refereed publication of any of the manuscripts, and no third-party check of the adelic comparison theorem itself.
+
+**Follow-up this check suggests.** Read Yang's Lemmas 3 and 4 (rank of x^h times an identity; block-diagonal matrices) against Lemma 1 of [[Tensors of order three first steps]], and run the search algorithm's idea on W_p ⊗ W_p over F[x]/(x^H) to see whether 7, 6, 4 appears there too.
+
+---
+
 ## 18 December 2026, evening: the biquadratic connectedness locus (checked by Claude)
 
 A targeted search for the question on [[What survives infinite iteration]]: is the parameter set of the map (y², x²) + c connected? That set is the connectedness locus of the family (z² + b)² + a, called the biquadratic family.
@@ -157,3 +183,11 @@ I checked the proof: the inequality of means at each prime gives log r − log �
 ### 18 December 2026, late: reading for the biquadratic question
 
 Read in full text: Inou and Kiwi I (arXiv 0809.1262), DeMarco and Pilgrim (arXiv 0912.0505), Petersen and Tan Lei on Branner–Hubbard motions. None states that the biquadratic connectedness locus is connected. DeMarco and Pilgrim record that stretching is discontinuous on the full parameter space and continuous once maps with conjugate basins are identified. Not obtained: Winters's 1990 thesis (no copy online) and Part I of Branner and Hubbard (the address tried returned an error). Result recorded on [[Is the biquadratic locus connected]].
+
+### 19 December 2026: iterated and fractal tensors
+
+Eight searches for a systematic study of fractals arising from iterated tensors. No field by that name was found. Six bodies of work cover parts of it under other names: Kronecker-power fractals (arXiv 1803.02766, 1812.00814), matrix families and the joint spectral radius (Daubechies and Lagarias 1992; arXiv 1912.03220), regular polynomial endomorphisms (Bedford and Jonsson, arXiv math/9805080), quadratic maps as non-associative algebras (arXiv 1403.4623), tensor eigenvectors as fixed points (arXiv 1004.4953, 1505.05729), hypercomplex Mandelbrot sets (arXiv 1603.08548; a paper of this month, arXiv 2612.00842, not read), and renormalization on hierarchical lattices (arXiv 1009.4691). Summaries only were read. Sorted on [[Four ways to iterate a tensor]].
+
+### 19 December 2026, later: the parameter derivative on the boundary of the Mandelbrot set
+
+Five searches for a theorem that the derivative of the critical orbit with respect to the parameter is unbounded at every boundary point. None found. Found: Levin, arXiv 1111.6270 (the ratio of parameter to dynamical derivative has a non-zero limit at summable critical points; abstract read); Levin, Shen and van Strien, arXiv 1901.09941 and 1702.02582 (transversality, including at parabolic maps; abstracts read). Not read: Levin's 2002 paper in Fundamenta Mathematicae (the page refused the request) and Avila, arXiv math/0109172. Recorded on [[From D to W how the parameter set degenerates]], §9.
