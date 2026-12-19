@@ -82,6 +82,13 @@
 - [[What the integers permit in compression]]
 - [[A fourth moment is a count]]
 
+*Reference for the research*
+- [[Main results of the Volume III research]]
+- [[Central arguments]]
+- [[Outside theorems the research uses]]
+- [[Bibliography]]
+- [[Arithmetic tensor dynamics]]
+
 *Research*
 - [[The adelic comparison theorem]]
 - [[The comparison theorem for matrices]]
