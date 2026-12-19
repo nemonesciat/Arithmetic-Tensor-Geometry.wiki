@@ -1,5 +1,7 @@
 > **The split has landed.** The paper's own page is [[Paper III Moving prices in arithmetic tensor powers]]. This page was written before the split and keeps the review status, proofreading notes and open questions; its section and appendix letters refer to the combined draft.
 
+> **Proofread as a standalone paper on 19 December** ([issue 33](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/33)). The main point: the only exact statement at every depth (optimal up to 0.0925) is cited to a wiki page and is not in the paper. The new five-rectangle result holds: its sixteen integer inequalities were verified independently, one of them with equality, and a numerical search found no five-rectangle cover below cost 1.
+
 *Hub page for the third of [[The three papers]]. Compiled by Claude, 19 December 2026. Working title; the paper is Astra's, with one construction by Claude.*
 
 **Source.** Appendices P, Q and T to X of `notes/ternary-growth/ternary-growth.tex`, and five wiki pages that are not yet in any draft (listed below).

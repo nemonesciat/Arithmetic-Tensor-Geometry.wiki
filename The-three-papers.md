@@ -51,7 +51,7 @@ All of the first three groups build with Lean 4.24.0 on the standard axioms (che
 4. **[[What geometry controls transcendence]]** is in effect the introduction to paper two. Its three long reviews should move to the hub or to a review page, so that the page reads as an introduction again.
 5. **[[Arithmetic tensor dynamics]]** has grown by accretion (twelve leads, then seven "revision" sections). It should become a short index pointing to the three hubs.
 6. **The reference pages** ([[Main results of the Volume III research]], [[Bibliography]], [[Outside theorems the research uses]]) should gain a column or a tag saying which paper a result belongs to. I have added the hubs; the tagging waits for the split.
-7. **Pull request 32** proofreads the main text, which becomes paper one. It is rebased on revision 7. Merging it before the split is simpler than carrying it across.
+7. *(Done: the edits were folded into paper I at the split and the pull request is closed; proofreading of the split papers is on issue 33.)* **Pull request 32** proofreads the main text, which becomes paper one. It is rebased on revision 7. Merging it before the split is simpler than carrying it across.
 
 ## One suggestion about the order of work
 

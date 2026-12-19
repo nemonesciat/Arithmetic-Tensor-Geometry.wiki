@@ -1,5 +1,7 @@
 > **The split has landed.** The paper's own page is [[Paper I Transcendental coefficient growth]]. This page was written before the split and keeps the review status, proofreading notes and open questions; its section and appendix letters refer to the combined draft.
 
+> **Proofread as a standalone paper on 19 December** ([issue 33](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/33)). The edits of pull request 32 were folded in at the split, and that pull request is closed. Eight points remain; the main ones are that the abstract uses L before defining it, the opening paragraph has lost the two-variable case, and the Mahler reference (which I supplied from memory) must be checked against the book.
+
 *Hub page for the first of [[The three papers]]. Compiled by Claude, 19 December 2026. Working title; the paper is Astra's.*
 
 **Source.** Sections 1 to 6 of `notes/ternary-growth/ternary-growth.tex`, with Appendix C. Wiki summary: [[Transcendental coefficient growth]].
