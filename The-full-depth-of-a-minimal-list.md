@@ -54,3 +54,5 @@ $$
 Indeed a list outside the proposition has at least $N+1$ nonpositive terms. Thus the character price is exact for $z\ge (N/(N+1))^{1/n}$. At $z=e^{-t/n}$ the exact window is $0\le t\le\log(1+1/N)$. It shrinks to zero. This proof alone cannot settle a single fixed positive $t$ in the limit.
 
 For the square this strengthens the four-term obstruction of [[Four products and a local ring]] to four full depths using only one digit of agreement. The next target is a bound that degrades gradually as the number of surviving products exceeds $N$. At that point the slice matrices need no longer commute. See [[When the price disappears from the rate]].
+
+**Follow-up.** The rectangle argument of [[A uniform gap at moving prices]] handles surplus terms and leads to [[An exact interval at every depth]].

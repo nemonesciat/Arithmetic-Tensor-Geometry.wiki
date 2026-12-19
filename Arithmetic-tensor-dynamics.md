@@ -34,3 +34,7 @@ Use $V=\mathbb Z_{(p)}$ for rational numbers integral at $p$, and $\mathbb Z_p$ 
 ## First proof round
 
 A · [[The full depth of a minimal list]] · B · [[An irrational divisibility limit]] · C · [[Why the cheapest digits stop]]. Proposed arguments for independent review.
+
+## Second proof round
+
+A · [[A uniform gap at moving prices]] and [[An exact interval at every depth]]. Check the common column projection, the two truncation thresholds and the separate charges for exceptional terms. The proposed exact interval starts at zero and extends past 0.036 independently of depth.

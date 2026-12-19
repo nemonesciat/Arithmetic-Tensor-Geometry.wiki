@@ -110,7 +110,7 @@ Started on [[Tensors of order three first steps]], which is itself *unchecked*. 
 
 See [[Arithmetic tensor dynamics]] for all twelve articles. Three priority questions follow.
 
-**J1. Moving prices.** *Unknown.* Does the price of the nth power of W<sub>p</sub> divided by $2^n$ converge at $z_n=e^{-t/n}$ for fixed positive $t$? [[When the price disappears from the rate]] gives bounds.
+**J1. Moving prices.** *Partially answered, unchecked.* [[An exact interval at every depth]] proves the proposed limit $e^t$ up to the positive root of $18(e^t-1)e^{11t}=1$ and gives a positive gap above one for each fixed positive $t$. Beyond that root convergence remains open. Does the price of the nth power of W<sub>p</sub> divided by $2^n$ converge at $z_n=e^{-t/n}$ for fixed positive $t$? [[When the price disappears from the rate]] gives bounds.
 
 **J2. Feedback.** *Unchecked negative answer.* [[An irrational divisibility limit]] proposes a transcendental example. The two-variable case remains open here. Original question — Must the normalized coefficient valuation have a rational limit for every regular integral quadratic map? [[Divisibility in a contraction tree]] proposes a finite test for positivity.
 
