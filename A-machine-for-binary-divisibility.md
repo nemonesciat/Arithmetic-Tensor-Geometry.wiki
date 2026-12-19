@@ -165,3 +165,5 @@ for Q,incs in odd[:6]: print("   ",Q,len(incs),incs[-40:])
 ~~~
 
 </details>
+
+**General degree and shifted models.** [[Computing binary growth with enclosing balls]] gives a second algorithm with exact divisibility and inclusion certificates. [[The Gauss orbit of the quadratic normal form]] addresses the suggested standard model.

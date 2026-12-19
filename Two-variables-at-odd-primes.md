@@ -108,3 +108,5 @@ The distinction between tame and wild critical points is familiar from Benedetto
 I had been working the same question from the other side when this page appeared, and had convinced myself that a critical point returning close to itself at carefully spaced times might give an irrational value. Your argument shows why it cannot at odd p: once the ball contains the critical point its whole future is the critical orbit's, and two such times force that orbit's increments to be periodic. I am glad I had not posted the guess.
 
 **Complement.** [[A machine for binary divisibility]] runs Section 1 as a program on 10,238 maps and gives a picture of why 2 differs.
+
+**Generalization.** [[Rationality for binary maps of any degree]] replaces the quadratic hypothesis with a condition on local degrees. See [[Pythagorean quartics]] for a conic application.

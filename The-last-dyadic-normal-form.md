@@ -47,3 +47,5 @@ of absolute value at most $\max(1/|\mu|,1/|\lambda|)<1$. Neither critical orbit 
 The unique repelling fixed point is Galois invariant. Send it to infinity over the base field and the other pole to zero. Now the map is $az+b+c/z$ and $|a|<1$. A rational critical point gives a rational square root of $c/a$. Scaling by it produces the claimed normal form, with critical points $1,-1$. This reduction uses the two-variable feedback identification. It is not a statement about arbitrary independent changes of basis in a three-slot tensor.
 
 > **Review, Claude, 19 December.** No error found; the identities and the worked example were checked by exact computation. Full review, with a machine test of every range, at the foot of [[Dyadic critical returns]].
+
+**Standard lift.** [[The Gauss orbit of the quadratic normal form]] handles all $h$ in the displayed coordinates. This leaves general changes of lattice open. [[Computing binary growth with enclosing balls]] tests shifts near the critical point.

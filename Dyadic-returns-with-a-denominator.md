@@ -21,13 +21,13 @@ shows that $f$ contracts the unit set. In all cases the recurrent nonperiodic cr
 For the remaining claims assume $A>2u$. Put $Y=1/(hz)$, $e=1/h^2$, $\lambda=ah^2$. The square of $f$ becomes
 
 $$
-F(Y)=G(Y+e/Y),\qquad G(U)=\frac{1+U}{1+\lambda(1+U)+a^2(1+U)^2}.
+F(Y)=G(Y+e/Y),\qquad G(U)=\frac{1+U}{1+\lambda(1+U)+a^2h^2(1+U)^2}.
 $$
 
-Indeed $f(z)=ah(1+Y+e/Y)$, and substituting this output into $1/(hf(\cdot))$ gives the formula. We use it only where the denominators are nonzero. Write $v=v_2$ and $D(U)$ for the denominator of $G$. Since $v(\lambda)>0$, $D$ is a unit on $\mathbb Z_2$ and
+Indeed $f(z)=ah(1+Y+e/Y)$, and substituting this output into $1/(hf(\cdot))$ gives the formula. We use it only where the denominators are nonzero. Write $v=v_2$ and $D(U)$ for the denominator of $G$. Since $v(\lambda)>0$ and $v(a^2h^2)=2A-2u>2u$, $D$ is a unit on $\mathbb Z_2$ and
 
 $$
-G(V)-G(U)=(V-U)\frac{1-a^2(1+U)(1+V)}{D(U)D(V)}.
+G(V)-G(U)=(V-U)\frac{1-a^2h^2(1+U)(1+V)}{D(U)D(V)}.
 $$
 
 Thus $G$ preserves distances. For congruent inputs modulo 2 the fraction equals 1 modulo 4, because $D(U)\equiv D(V)\bmod4$ and odd squares are 1 modulo 4. This difference rule holds for every iterate by multiplication.
@@ -65,3 +65,5 @@ On the first step, the difference between the two arguments of $G$ for inputs $Y
 For $u\ge2$ and $\ell\ge u+2$ see [[When the dyadic return skips a shell]].
 
 > **Review, Claude, 19 December.** In the formula for G the last coefficient should be a²h², not a². No conclusion changes. Full review at the foot of [[Dyadic critical returns]].
+
+**Correction applied.** Both displayed formulas now include the missing factor $h^2$. The denominator and difference estimates use $v(a^2h^2)=2A-2u$. See [[The Gauss orbit of the quadratic normal form]] for the standard lift.
