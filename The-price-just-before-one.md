@@ -44,3 +44,5 @@ $$
 This is a Laurent polynomial with integer exponents on a semialgebraic domain. Its range is semialgebraic over the rationals by real quantifier elimination, clearing positive denominators. Its finite lower endpoint is real algebraic. Take the least of the finitely many endpoints.
 
 The formula is structural. It does not give a small enumeration procedure for the five-slot example. That example now has an actual left limit at most $3\sqrt[3]4$, with an exact value still to determine. An endpoint gap forces infinitely many distinct optimal profiles if it is a gap below the completed rank. A gap only below the rational rank can instead come from changing fields.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].

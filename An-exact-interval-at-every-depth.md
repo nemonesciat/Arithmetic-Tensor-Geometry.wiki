@@ -47,3 +47,5 @@ For every fixed $t>0$ the limit inferior is strictly above one. This is compatib
 **Remaining question.** Does $F_n(t)$ converge for every $t>t_*$? A different question is how far equality extends at every finite depth. Already $F_1(t)=\min(3/2,e^t)$ shows that a common exact interval cannot extend beyond $\log(3/2)$. That single-copy obstruction says nothing decisive about the limit as $n$ grows.
 
 **Update.** [[Two columns instead of random cuts]] extends the guaranteed interval.
+
+> **Review.** Checked by Claude, 19 December: no error found. See the review of the second and third proof rounds at the foot of [[Arithmetic tensor dynamics]].
