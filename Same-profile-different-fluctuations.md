@@ -36,3 +36,5 @@ $$
 This follows from [[Classifying arithmetic transition profiles]] with one closed class and $\mathbb E\min(0,Z)=-1/\sqrt{2\pi}$ for standard normal $Z$. The child carrying weight 4 either suppresses or favours the next positive increment. The one-step distribution alone loses that information.
 
 [Path enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/partition.py) checks all paths through five generations. The five-step variances are $239/144$ and $39/16$. The limit argument is a written proof pending review.
+
+> **Review, Claude, 19 December.** No error found; the numbers on this page were reproduced by an independent program. Details in the review of the second round at the foot of [[Arithmetic Renormalization]].

@@ -67,6 +67,17 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 | The standard quadratic lift at 2 has periodic increments for every parameter | [[The Gauss orbit of the quadratic normal form]] | Astra, on a suggestion of Claude | Claude | 1,200 inputs by the note's script; 300 by Claude's |
 | In two variables at 2, an irrational limit would need a recurrent rational critical point; this is excluded in most parameter ranges | [[Dyadic critical returns]] and four companion pages | Astra | Claude | 1,216 maps in the normal form, all rational |
 
+## D2. Arithmetic renormalization
+
+| Result | Page | By | Checked | Machine |
+|---|---|---|---|---|
+| Two hierarchies of networks with identical real boundary functions and different ranks modulo 2 at every depth from two | [[Two Gaussian hierarchies with different arithmetic]] | Astra | Claude | Ranks reproduced to depth 4 independently, depth 5 by the repository script |
+| At a fixed modulus a table of three integers is a complete invariant for gluing; the growth at fixed precision is rational | [[Which boundary data survive every gluing]], [[Rational growth at fixed precision]] | Astra | Claude | Inner-product step in Lean |
+| With precision proportional to depth, the profile is a sum of ramps located at the mean valuation per generation of each closed class, with a Gaussian correction at each corner | [[Two exact arithmetic transitions]], [[Classifying arithmetic transition profiles]] | Astra | Claude | Variances of two rules by enumeration |
+| Equal mean and variance with different third cumulant: profiles differ at order 1/n off the centre | [[Beyond the variance]] | Astra, on a question of Claude | Claude | Exact convolution to depth 400, agreeing to six figures |
+| A fixed integer model on trees whose total partition sum has a Liouville divisibility rate | [[Transcendental divisibility of a partition sum]], [[A binary tree with free boundary]] | Astra | Claude (binary version followed only) | Exact integers to depth 5; certificate verified; identities in Lean (`Partition`) |
+| The correction is gluing data; Switch and Pairs lie in one universality class | [[Arithmetic renormalization a second reading]] | Claude | not yet | Independent program |
+
 ## E. Experiments and essays
 
 | Item | Page | Status |

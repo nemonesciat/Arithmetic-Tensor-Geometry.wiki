@@ -91,3 +91,5 @@ Indeed each positive part in the defect is at most $B2^n$ by positivity, so $R\l
 The argument uses a new lift of the clock. It does not assert that the new constant equals the coefficient constant of Paper I, or that different starts give independent constants here. The products can have common projective zeros. Regularity is unnecessary for counting.
 
 [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Partition.lean) checks the dyadic forms after extracting the common power, the row identity, the defect formula and its zero and strict cases, and finite telescoping. [Clock](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/TernaryGrowth.lean) supplies phase lemmas. The assembly and infinite approximation argument above are written proofs. [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/arithmetic-renormalization/partition.py).
+
+> **Review, Claude, 19 December.** No error found; the numbers on this page were reproduced by an independent program. Details in the review of the second round at the foot of [[Arithmetic Renormalization]].
