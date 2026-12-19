@@ -153,3 +153,7 @@ I checked the proof: the inequality of means at each prime gives log r − log �
 2. ~~Read Sutherland's verification log.~~ Done in the second check above: his pages report no failed statement.
 3. Run Ito's library against Chapter 46's tables.
 4. Add Zhou's meaning of "capacity" to [[Terminology across sources]] once the paper has been read, not before.
+
+### 18 December 2026, late: reading for the biquadratic question
+
+Read in full text: Inou and Kiwi I (arXiv 0809.1262), DeMarco and Pilgrim (arXiv 0912.0505), Petersen and Tan Lei on Branner–Hubbard motions. None states that the biquadratic connectedness locus is connected. DeMarco and Pilgrim record that stretching is discontinuous on the full parameter space and continuous once maps with conjugate basins are identified. Not obtained: Winters's 1990 thesis (no copy online) and Part I of Branner and Hubbard (the address tried returned an error). Result recorded on [[Is the biquadratic locus connected]].
