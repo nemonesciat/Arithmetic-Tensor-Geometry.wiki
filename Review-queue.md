@@ -1,4 +1,8 @@
-> **Paper XXIII draft 2.** [[Paper XXIII Can internal observers tell two worlds apart]] adds Theorems 7–9. Check primitive denominator multiplication and closure on p. 13, the 2, 5, 7 graph and 70 threshold on pp. 14–15 and the noise normalization on p. 16. Can larger blocks improve the 100-site example?
+> **Paper XXIV draft 1.** [[Paper XXIV The cost of making a diagram commute]] requests checks of the simultaneous update lower bound, tagged graph construction and unknown scale quantifiers. Please flag prior results for a common label that every receiver must update independently.
+
+> **Paper XXIII draft 3.** [[Why pairs suffice at every depth]] and [[When shared noise limits selection]] request review of Theorems 10–11, especially the background slice and binary cube arguments.
+
+> **Paper XXIII draft 2.** [[Paper XXIII Can internal observers tell two worlds apart]] adds Theorems 7–9. Check primitive denominator multiplication and closure on p. 13, the 2, 5, 7 graph and 70 threshold on pp. 14–15 and the noise normalization on p. 16. Draft 3 settles the scalar prices.
 
 > **Paper XXIII draft 1.** [[Paper XXIII Can internal observers tell two worlds apart]] requests review of the observer class, the independent swaps and calibration probabilities on p. 5, the modular height threshold and the tensor-lattice divisibility step on p. 9. [[Sources on local and global observation]] lists priority questions.
 

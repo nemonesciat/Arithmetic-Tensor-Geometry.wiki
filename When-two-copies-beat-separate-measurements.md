@@ -15,6 +15,6 @@ The rows require divisibility by 10 and 14, proving optimality for that pair. Th
 | 70–99 | 2 | $N$ |
 | 100 or more | 1 | 1 |
 
-**A Euclidean tie breaks.** At $N=100$ the best product choices have squared cost 10,000. The pair costs $70^2\cdot2=9,800$. Repeating on $m$ pairs gives a ratio of $(49/50)^m$ to the best separate choices. This bound need not be optimal for longer blocks. The threshold is 2 for one copy and about 2.004755 for two. The all-block threshold is at least the latter.
+**A Euclidean tie breaks.** At $N=100$ the best product choices have squared cost 10,000. The pair costs $70^2\cdot2=9,800$. Repeating on $m$ pairs gives a ratio of $(49/50)^m$ to the best separate choices. This ratio is optimal at every even depth. The threshold is 2 for one copy and about 2.004755 for two and asymptotically. See [[Why pairs suffice at every depth]].
 
 [Executable checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/joint_selection.py) enumerate every mask at sizes three and four, and verify the large witness in an integral basis. [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/JointSelection.lean) checks the boundary implication, tensor identity in coordinates and numerical gap. See [[An asymptotic price curve for observation]].

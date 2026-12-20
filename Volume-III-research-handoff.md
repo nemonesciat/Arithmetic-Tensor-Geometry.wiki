@@ -1,6 +1,8 @@
 # Volume III research handoff
 
-[[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Draft 2 answers the correlated selection question positively. See [[When two copies beat separate measurements]] and [[How a shared reference changes observation]]. Next determine whether blocks longer than two improve the asymptotic price of the 100-site example and which geometry replaces isotropic variance for correlated noise.
+[[Paper XXIV The cost of making a diagram commute]] separates common prediction from common updates. [[When clocks share a register]] reduces the cost to linear Shannon capacity. Next study groups with partially shared calibration.
+
+[[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Draft 2 answers the correlated selection question positively. See [[When two copies beat separate measurements]] and [[How a shared reference changes observation]]. Draft 3 settles [[Why pairs suffice at every depth]] and [[When shared noise limits selection]]. General covariance remains open.
 
 [[Paper XXII The geometry beyond an orbit]] separates the information in an internal law from the information in its extensions. Draft 2 handles repeated positive-order additive kicks with truncated feedback. [[Can a tensor record its own law]] and [[Information geometry for internal observers]] introduce the observer programme. Next ask whether a record can certify its own wiring. Combining uniform spatial interactions, computational hardness and an unmarked input remains open.
 

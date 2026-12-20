@@ -1,5 +1,7 @@
 # Literature watch
 
+[[Paper XXIV The cost of making a diagram commute]] compares stable partitions and zero-error coding. [[When clocks share a register]] uses [Guruswami and Riazanov](https://arxiv.org/abs/2009.05685). [[Why pairs suffice at every depth]] uses a classical Reed–Muller bound.
+
 **XXIII draft 2.** [[Quadratic noise and the price of a reading]] compares Bach’s stochastic gradient analysis with cleared masks. [[When does a transformation survive translation]] connects the internal observation programme to compositional semantics.
 
 **Paper XXIII.** [[Sources on local and global observation]] connects generalized splines, parity trades and instrument calibration to [[The price of selecting a sector]].

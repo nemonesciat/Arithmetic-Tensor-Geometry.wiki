@@ -1,3 +1,5 @@
+**Follow-up.** [[Paper XXIV The cost of making a diagram commute]] asks how much information repairs the square permanently. Start with [[Predicting and maintaining a record]].
+
 Imagine applying a visual style to an image and then asking a viewer to describe the result. Could we instead transform the original description and obtain the same answer?
 
 Let $T$ act on images, let $h$ retain a description and let $U$ act on descriptions. The required square is $h\circ T=U\circ h$. The exact test is

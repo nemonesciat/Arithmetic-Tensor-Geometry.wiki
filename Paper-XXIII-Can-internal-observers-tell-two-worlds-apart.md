@@ -1,4 +1,4 @@
-**Review draft 2** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/LocalWorlds.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/local_worlds.py)
+**Review draft 3** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/LocalWorlds.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/local_worlds.py)
 
 [Draft 2 Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/JointSelection.lean) · [Joint selection checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/joint_selection.py)
 
@@ -19,7 +19,11 @@ Can every instrument an observer builds give the same answers in two different m
 | [[How a shared reference changes observation]] | A common phase permits a relational test. |
 | [[When does a transformation survive translation]] | A fiber criterion and a sharp error bound. |
 | [[What does a physical system compute]] | Evolution, prediction and readable information have different resource requirements. |
+| [[Why pairs suffice at every depth]] | Theorem 10 settles every scalar price in the 100-site example. |
+| [[When shared noise limits selection]] | The first pair ties at correlation $1/49$. |
 
-**Review priorities.** Check Theorem 9 on pp. 14–15 and the distinction between one-copy and asymptotic thresholds. Theorems 1 and 3 depend on which comparisons are permitted. For Theorem 6 check the divided difference in the tensor lattice and the optimality argument on pp. 8–10. [[Sources on local and global observation]] records antecedents. The paper claims no priority.
+[Draft 3 Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Depth checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py) · Next · [[Paper XXIV The cost of making a diagram commute]]
+
+**Review priorities.** Check the binary degree and valuation bounds on pp. 19–20 and simultaneous domination on p. 21. Check Theorem 9 on pp. 14–15 and the distinction between one-copy and asymptotic thresholds. Theorems 1 and 3 depend on which comparisons are permitted. For Theorem 6 check the divided difference in the tensor lattice and the optimality argument on pp. 8–10. [[Sources on local and global observation]] records antecedents. The paper claims no priority.
 
 Previous · [[Paper XXII The geometry beyond an orbit]]

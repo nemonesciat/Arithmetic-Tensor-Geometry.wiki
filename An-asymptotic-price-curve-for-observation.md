@@ -17,4 +17,4 @@ $$
 
 This is a restricted comparison inspired by [Fritz](https://arxiv.org/abs/1504.03661), [Christandl, Vrana and Zuiddam](https://arxiv.org/abs/1709.07851) and [Zuiddam](https://arxiv.org/abs/1807.00169). Completeness for general tensor conversion and the semiring axioms of a Strassen spectrum have not been established.
 
-For the four-site star $H(\lambda)=\max(0,2-\lambda)$. For the 100-site example $H(2)$ is strictly positive although the one-copy value vanishes. See [[When two copies beat separate measurements]] and [[Paper XXIII Can internal observers tell two worlds apart]], Theorem 8.
+For the four-site star $H(\lambda)=\max(0,2-\lambda)$. For the 100-site example $H(2)$ is strictly positive although the one-copy value vanishes. See [[When two copies beat separate measurements]] and [[Paper XXIII Can internal observers tell two worlds apart]], Theorem 8. Theorem 10 gives the entire curve in [[Why pairs suffice at every depth]].
