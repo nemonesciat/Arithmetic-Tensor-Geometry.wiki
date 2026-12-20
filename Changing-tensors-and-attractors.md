@@ -39,4 +39,4 @@ $$
 
 The three choices for the first term are separated by $\sqrt3$ while every remaining tail has magnitude at most $1/3$. Thus the first choice is recoverable. Subtract it, multiply by four and repeat. At each present angle the possible memories form a Cantor set. Taken over all angles these fibers form a solenoid, a classical type of attractor. The proof in Section 6 establishes attraction within the specified family.
 
-**Research frontier.** Remove the added gain by studying the original rule on directions. Can the interaction itself supply the expansion and contraction required for a solenoid? Separately, can memory affect the driving channel while preserving quantitative decoding bounds?
+**Next results.** [[One angle and three arithmetic behaviors]] proves attraction to a mixing circle on oriented rays in an invariant family of the original rule. [[Paper XIV Memory and angle]] adds genuine two-way feedback and explicit precision bounds in a different model. See [[Fractal tensors and recurrent networks]]. An intrinsic solenoid in the original shared update is still open.

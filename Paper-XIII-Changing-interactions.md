@@ -1,8 +1,10 @@
 # Paper XIII Changing interactions
 
-*Review draft 1 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ChangingTensor.lean) · [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/changing.py)*
+*Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ChangingTensor.lean) · [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/changing.py)*
 
 **Can the integer image keep changing when the rational relations have stopped changing?** Yes. In this example the relations stay fixed from the outset. The local lattice index has a transcendental growth rate at every prime from five onwards.
+
+**Draft 2.** [[One angle and three arithmetic behaviors]] gives a second integral example in Sections 8–10. The angle drives the valuation. See [[Paper XIV Memory and angle]] for two-way feedback in a separate higher-order system.
 
 ## Change the state and its interaction together
 

@@ -1,3 +1,5 @@
+> **Paper XIII draft 2 and XIV draft 1.** Check the overlapping valuation schedules, the restricted binary obstruction in [[One angle and three arithmetic behaviors]], the fixed-angle contraction, inverse estimate and integer lift in [[Paper XIV Memory and angle]]. No claim of angle equidistribution.
+
 > **Paper XIII draft 1.** Review [[Paper XIII Changing interactions]] for the scaling factors, determinantal divisor and Roth argument. Check the scope of attraction in [[Changing tensors and attractors]], especially which channels are added.
 
 > **Paper XII draft 2.** Check descent, the minimal stabilizer condition in [[The cost of a feedback catalyst]], maximal cycle projection and the kernel argument in [[Tensor feedback and time]]. Distinguish active catalysts from zero products.

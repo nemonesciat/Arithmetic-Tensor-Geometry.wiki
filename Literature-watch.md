@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Fractal memory and angular arithmetic
+
+See [[Fractal tensors and recurrent networks]] for the source links. Abstracts read for Gelß and Schütte on tensor-generated fractals, Mayer and Obst on echo-state representations, Irie et al. on self-modifying weights, Cornelissen and Reynolds on matrix divisibility and Sanna on Lucas valuations. Rumelhart et al. listed for backpropagation. These precedents cover individual mechanisms. Priority of either explicit realization is unresolved.
+
 ## 20 December 2026 UTC · Changing interactions
 
 Searched for adaptive networks, expanding-angle attractors, Roth approximation and lacunary series for [[Paper XIII Changing interactions]]. Read the abstracts of [Berner et al. on adaptive networks](https://arxiv.org/abs/2304.05652) and [Kruglov et al. on expanding phases](https://arxiv.org/abs/1401.0454). They give context for coevolution and solenoids. [Roth, 1955](https://doi.org/10.1112/S0025579300000644) is the cited approximation theorem. Priority of the specific integral construction remains unchecked.

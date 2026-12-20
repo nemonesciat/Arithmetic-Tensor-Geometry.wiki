@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Paper XIII draft 2 and XIV draft 1.** [[One angle and three arithmetic behaviors]] uses one shared update and one integral start. [[Paper XIV Memory and angle]] builds an attracting solenoid on oriented rays with two-way memory. Next seek two-way coupling with exact arithmetic, optimal observation bounds and intrinsic solenoids.
+
 **Paper XIII draft 1.** [[Paper XIII Changing interactions]] gives arbitrary rank loss delays and simultaneous local transcendence for one integer start. [[Changing tensors and attractors]] studies the obstruction from radial scaling. Next test projective attraction for the autonomous rule and the two-dimensional lattice problem.
 
 **Paper XII draft 2.** Read [[Tensor feedback and time]] and [[The cost of a feedback catalyst]]. Next test genuinely mixed active products, real separation of the binary rules, and the times of strict kernel growth for a changing tensor.
