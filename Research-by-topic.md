@@ -1,5 +1,7 @@
 # Research by topic
 
+**Outside reading.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] · [[Prior work on projections and group profiles]] · [[Literature watch]]
+
 **New manuscripts.** [[Paper VIII Realizing operations and growth by deletion]] and [[Paper IX How many inputs reveal a group law]] develop the programme in [[Are tensors or algebras more fundamental]].
 
 **Foundations.** [[Reconstructing algebra from questions]] studies which observations recover a law. [[Projected group multiplication and transcendence]] separates associative powers from iteration after projection.

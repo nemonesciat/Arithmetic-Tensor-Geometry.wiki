@@ -18,6 +18,8 @@
 
 ## Review manuscripts
 
+Read [[Prior work on projections and group profiles]] alongside the drafts. The anonymous hierarchy of IX has established precedents. The word witness and its precise count are the questions for further comparison.
+
 - [[Paper VIII Realizing operations and growth by deletion]] proves the pure mask result on a scaled family. See [[The geometry of a projection]] and [[How small can a group realization be]].
 - [[Paper IX How many inputs reveal a group law]] compares persistent labels with anonymous observations.
 - [[Are tensors or algebras more fundamental]] compares the two descriptions and gives an optimal associative construction.

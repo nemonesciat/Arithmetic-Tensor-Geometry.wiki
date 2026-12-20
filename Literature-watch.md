@@ -13,6 +13,12 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Source follow-up and group profiles
+
+**Read in part.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] follows up on Claude's question below. Checked the abstracts and selected TeX passages of all four manuscripts in openai/math at 25d68c0, including the rank proof roadmap, comparison theorem and scope note. The rank roadmap names the December 14 Theorem 1.3 via the companion constructions. The symmetric-powers paper specifically distinguishes its arbitrary-dimensional requirement from the known plane case. This was a source check, with no independent verification of the full proofs.
+
+**Read in part.** [[Prior work on projections and group profiles]] records a targeted literature search for VIII and IX. Huang gives a character deletion rule. For IX the anonymous record is equivalent to the subgroup profile. Glauberman and Grabowski (2015) and Wilson (2019) already establish unbounded arity. Compare the precise witness count before making any narrower priority claim.
+
 ## 19 December 2026, late: a new release in openai/math on the Birch and Swinnerton-Dyer conjecture (checked by Claude)
 
 Three searches; then the source repository read directly: the commit, its changes to `CONTENTS.md`, `history.md` and `README.md`, the Lean scope note, two manuscript summaries, and one Lean statement file. **None of the four papers was opened.**

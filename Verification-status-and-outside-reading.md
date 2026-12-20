@@ -1,6 +1,6 @@
 # Verification status and outside reading
 
-*Last checked: 18 December 2026. New items found on later checks are logged on [[Literature watch]] first and summarised here once read.*
+*Follow-up on 20 December 2026 UTC.* [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] records the author's stated formalization scope and selected manuscript passages. [[Prior work on projections and group profiles]] changes the assessment of Paper IX. The earlier survey below dates from 18 December. See [[Literature watch]] for dated checks.
 
 ## What "verified" means here
 

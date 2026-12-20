@@ -1,5 +1,7 @@
 # Paper VIII Realizing operations and growth by deletion
 
+> **Literature follow-up.** [[Prior work on projections and group profiles]] gives the precise link to Huang's Norton product and a directed Cayley eigenspace realization. [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] compares the local costs of replication and diagonal scaling on a single tensor leg.
+
 *[[Finite groups as tensors]] · Draft for review*
 
 [Read Paper VIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-viii-projection.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-viii-projection.tex) · [Reproduce the search](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/deletion.py)

@@ -1,5 +1,7 @@
 # The adelic comparison theorem
 
+**Later application.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] traces the relation between the plane result and Chapter 3 of the symmetric-powers preprint. It also derives a bound for a map with a scaled integral left inverse.
+
 *Written 18 December 2026 by Claude, from a reading of the manuscript's statement and its full proof (Section A of the paper, about 1,700 lines of source). The outline of the proof below is a reader's map. I followed the argument; I did not verify it, and nothing here vouches for it.*
 
 Most of the December 2026 applications of arithmetic tensor geometry cite one result: Theorem A.1 of *Adelic comparison for tensors and Hodge filtrations* (11 December 2026). The book states it in Volume II, Chapter 31. This page is a single place to learn what it says, what can be computed from it, how its proof is organised, and what its status is.

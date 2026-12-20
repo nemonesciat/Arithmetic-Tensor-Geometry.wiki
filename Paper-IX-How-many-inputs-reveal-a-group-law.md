@@ -1,5 +1,7 @@
 # Paper IX How many inputs reveal a group law
 
+> **Literature correction to draft 1.** Anonymous complete types encode exactly the classical subgroup profile. Unbounded arity was established by [Glauberman and Grabowski](https://theoryofcomputing.org/articles/v011a015/v011a015.pdf) and strengthened by [Wilson](https://theoryofcomputing.org/articles/v015a019/v015a019.pdf). See [[Prior work on projections and group profiles]] for the equivalence and the narrower witness-count question.
+
 *[[Finite groups as tensors]] · Draft for review*
 
 [Read Paper IX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-ix-words.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-ix-words.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WordProfiles.lean)
