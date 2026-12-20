@@ -1,3 +1,5 @@
+> **Paper XIX draft 1 and XVIII draft 3.** Check the one-bit bound, prescribed closed profiles, restriction to product frames, successive minima and moving Jacobian in [[Paper XIX What does a change of basis cost]]. Verify the higher-rank covering argument in XVIII Section 14. [[A spectrum of attainable resource splits]] uses budget inclusion, with computational conversion still open.
+
 > **Paper XVIII draft 2.** Review the laminar-ball and batch bounds, determinant distortion, finite-list persistence and coordinate transport in [[The geometry of resource exchange]]. Check the coset lower bound, direction changes and limsup identity in [[Two primes and the cost of a history]]. Check priority independently.
 
 > **Paper XVIII draft 1.** Check the rational box construction and the signed exponent lower bound, the difference between word and residue coverage, and the two-prime certificate in [[The price of restricting the seed primes]]. Audit shared polynomial costs and uncharged finite control in [[Paper XVIII The cost of an arithmetic invariant]].

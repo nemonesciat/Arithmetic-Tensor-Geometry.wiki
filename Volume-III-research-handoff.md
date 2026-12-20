@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**XIX draft 1 and XVIII draft 3.** Start with [[Paper XIX What does a change of basis cost]] and [[A spectrum of attainable resource splits]]. Next test closed profiles along one actual orbit, arbitrary frame mixing, effective conversion and the higher-prime lower exponent.
+
 **XVIII draft 2.** [[The geometry of resource exchange]] is the central thesis page. [[Two primes and the cost of a history]] settles the lower limiting exponent. Next price changing representations, test higher-dimensional observations and investigate the upper exponent for three and five.
 
 **XVIII draft 1.** [[Paper XVIII The cost of an arithmetic invariant]] gives separate realization and prediction bounds and a shared degree theorem. [[The price of restricting the seed primes]] gives exact heights and a two-prime counterexample. Next test asymptotic height with two primes and prediction with restricted tensor questions.

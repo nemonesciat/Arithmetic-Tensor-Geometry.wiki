@@ -1,6 +1,6 @@
 # The geometry of resource exchange
 
-*Volume III research thesis · [[Paper XVIII The cost of an arithmetic invariant]] · [Draft 2, Sections 9–13](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf#page=8)*
+*Volume III research thesis · [[Paper XVIII The cost of an arithmetic invariant]] · [Draft 3, Sections 9–13](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf#page=8)*
 
 > The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it.
 
@@ -47,6 +47,10 @@ Requiring only powers of three in the newly named coordinates defines a differen
 Finite prime support itself depends on coordinates. Squaring each coordinate from $(1,3)$ uses only three. Replacing the second coordinate by the sum introduces $1+3^{2^n}$, whose odd factors escape every finite list.
 
 There is a stronger invariant for irrational growth. If a regular integral homogeneous map has irrational normalized orbit content, fix any finite list of rational coordinate systems and any finite set of primes. Even choosing the best system at each step, the times when the primitive coordinates are all supported on those primes have upper Banach density zero. This uses the manuscript theorem in [[The cost of irrational arithmetic growth]]. It does not cover an unrestricted sequence of new coordinate systems.
+
+## A moving frame
+
+[[Paper XIX What does a change of basis cost]] gives a quantitative transfer theorem for reversible integer coordinates and a Jacobian bound on the transformed dynamics. [[A spectrum of attainable resource splits]] shows why a single weighted price can miss entire gaps in the feasible set.
 
 ## A research programme
 

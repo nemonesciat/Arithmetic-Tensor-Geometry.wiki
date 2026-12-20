@@ -1,6 +1,6 @@
 # Paper XVIII The cost of an arithmetic invariant
 
-*Review draft 2 · 20 December 2026 UTC · [[Paper XVII The geometry of arithmetic memory]]*
+*Review draft 3 · 20 December 2026 UTC · [[Paper XVII The geometry of arithmetic memory]]*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/resources.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MemoryResources.lean)
 
@@ -13,6 +13,8 @@ Yes in specific models. The first decision is what has to stay the same when res
 | Realization | Every requested output must occur for some allowed input. | A choice of rules can enlarge what the seed family generates. |
 | Prediction | Recover the output for every admissible input. | Known residue digits can reduce the number of answers required. |
 | Persistence | One orbit must continue to meet the restriction. | A fresh seed is no longer available. Prime support can become a barrier. |
+
+**Draft 3.** Section 14 treats any finite compatible set of odd primes. See [[Two primes and the cost of a history]] and [[Paper XIX What does a change of basis cost]] for the distinct roles of prime rank and ambient dimension.
 
 **Draft 2.** [[The geometry of resource exchange]] computes the feasible region for polynomial observations, proves invariance under transported rational coordinates, and explains the restriction on a finite list of changing bases. [[Two primes and the cost of a history]] solves the lower limiting exponent.
 

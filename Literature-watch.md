@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Moving bases and attainable splits
+
+**Read, abstracts.** [Laurent and Nogueira](https://arxiv.org/abs/1004.1326) on approximation along lattice orbits, [Roy](https://annals.math.princeton.edu/2015/182-2/p09) on parametric geometry of numbers, [Fritz](https://arxiv.org/abs/1504.03661) on ordered resource monoids and [Fradelizi et al.](https://arxiv.org/abs/1704.05486) on convexification by Minkowski sums. [[Paper XIX What does a change of basis cost]] applies classical tools to two simultaneous height budgets. [[A spectrum of attainable resource splits]] separates one-record budgets from pooled limits. Priority review remains open.
+
 ## 20 December 2026 UTC · Resource regions and approximation lattices
 
 **Read, abstracts.** [Fritz](https://arxiv.org/abs/1504.03661) gives a general framework for resource conversion. [Brânzei, Paparas and Recker](https://arxiv.org/abs/2012.00738) study search with rounds of questions. [De Weger](https://www.sciencedirect.com/science/article/pii/0022314X86900594) studies approximation lattices of p-adic numbers. See [[The geometry of resource exchange]] and [[Two primes and the cost of a history]] for the specific forecasting and height problems. Source comparison is preliminary. No priority claim.

@@ -36,4 +36,10 @@ The shortest direction must change infinitely often. A fixed direction would eve
 
 The remaining quantity $\omega$ is the limsup of $v_2(u^av^b-1)/\log_2\|(a,b)\|_2$ as exponent length grows. Excellent approximations to one create unusually short lattice vectors. Those can make the remaining independent direction expensive. For three and five we have not established $\omega=2$.
 
+## More than two primes
+
+[Section 14](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf#page=14) treats any $s$ distinct odd primes with a compatible generator. In the exponent lattice the relevant length is now the smallest radius containing $s$ independent vectors, the last successive minimum. Its binary logarithm divided by $m$ gives the height exponent up to an error of order $(\log m)/m$. For $s\ge2$ the lower limit lies between $1/s$ and $1/2$. Equality with $1/s$ for every larger family remains open here.
+
+The [finite computation](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/rank_cover.py) finds, at horizon ten, worst-case word heights of 244,140,625 for three and five, 5,625 after adding seven, and 539 after adding eleven. The tensor remains binary throughout.
+
 [Exact checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/exchange.py) use integer lattice reduction through horizon 256 for three pairs. These test the implementation and finite inequalities. They cannot decide a limiting exponent.

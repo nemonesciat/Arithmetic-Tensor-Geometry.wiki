@@ -14,7 +14,7 @@
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
-| Read the eighteen papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Paper XIII Changing interactions]] · [[Paper XIV Memory and angle]] · [[Paper XV Memory and learning]] · [[Paper XVI Arithmetic memory]] · [[Paper XVII The geometry of arithmetic memory]] · [[Paper XVIII The cost of an arithmetic invariant]] · [[The geometry of resource exchange]] |
+| Read the nineteen papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Paper XIII Changing interactions]] · [[Paper XIV Memory and angle]] · [[Paper XV Memory and learning]] · [[Paper XVI Arithmetic memory]] · [[Paper XVII The geometry of arithmetic memory]] · [[Paper XVIII The cost of an arithmetic invariant]] · [[The geometry of resource exchange]] · [[Paper XIX What does a change of basis cost]] |
 | Compare dynamical families | [[Catalogue of tensor dynamics]] · [[Two pasts in one smooth fiber]] |
 | Investigate memory | [[When memory changes the arithmetic]] · [[Memory precision and gradient stability]] |
 | Explore the changing product | [[Tensor feedback and time]] · [[Changing tensors and attractors]] · [[Fractal tensors and recurrent networks]] |
