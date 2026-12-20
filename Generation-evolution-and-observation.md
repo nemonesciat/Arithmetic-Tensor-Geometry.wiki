@@ -6,6 +6,8 @@
 
 **Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
 
+[[Paper XXII The geometry beyond an orbit]] asks what remains undecidable from a complete internal history. Start with [[What an internal observer can know]] and compare [[Counting transverse experiments]] with [[The first difference at high order]].
+
 [[Paper XXI Accessible invariants]] distinguishes the geometry of sufficient measurements from the complexity of finding them. [[The geometry of accessible invariants]] gives a translation criterion and [[Can one measurement be discarded]] isolates a proof for review.
 
 [[Paper XX The geometry of observation]] asks what changes when a fixed pair of rotations must generate every view. [[Six questions about projected measurements]] separates identification from stability and arithmetic cost.
@@ -70,7 +72,7 @@
 | Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback, XVIII on prime support and costs, XIX on moving bases | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All twenty-one manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All twenty-two manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

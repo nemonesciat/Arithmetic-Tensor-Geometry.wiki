@@ -1,5 +1,7 @@
 # Literature watch
 
+**Paper XXII.** [[Sources on transverse observation]] records the cubic interpolation exception, local identification literature, reversible simulation and unresolved priority questions.
+
 **Paper XXI.** [[Sources on computational tensor dynamics]] compares Boolean simulation, finite-field observation, linear reductions, unary automata and the three-body preprint. Novelty remains under review.
 
 **Paper XX.** [[Sources on projected observations]] collects work on fusion frames, adaptive information, cyclic orbits, coefficient fields and approximation. Priority remains open for the factored rotation constraint.

@@ -1,3 +1,5 @@
+> **Paper XXII draft 1.** [[Paper XXII The geometry beyond an orbit]] requests an independent check of the simple root and resultant multiplicity on pp. 3–4 and the all-time order estimate, endpoint wiring and sampling phase on pp. 6–9. Please flag earlier results with the same hypotheses.
+
 > **Paper XXI draft 3.** Review Theorem 8 on pp. 15–19, particularly the clock's least period, the prepared-input promise and the excess ranks. [[Hard questions without a selected wire]] and [[Same trajectories different derivatives]] separate orbit data from ambient data.
 
 > **Paper XXI draft 2.** Check [[Reversible computation on a regular tensor]] on pp. 10–14. [[A six variable regular gate]] has a Lean proof of local regularity. Review the assembly, metric change and sampling phase.  [[Can one measurement be discarded]] asks for a check of the three-parameter reduction. For [[Paper XXI Accessible invariants]] also check the weighted parity representation on page 3 and the prime clocks on page 4. [[Sources on computational tensor dynamics]] tracks priority questions.

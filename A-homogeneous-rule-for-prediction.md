@@ -1,0 +1,5 @@
+Can the same interaction be repeated everywhere? For prediction of the complete configuration, Theorem 5 of [[Paper XXII The geometry beyond an orbit]] transfers [Eppstein's reversible cellular automaton, Theorem 5.7](https://arxiv.org/pdf/2112.11607) to a fixed symmetric regular quadratic rule on rings for each odd prime.
+
+Copy the required neighbors onto clean tracks. Compute the local successor into a second register, swap registers and erase the old state using the local inverse. Each offset uses separate source and target tracks. Compile the same finite schedule into cyclic banks at each site using [[A six variable regular gate]]. A constant number of steps performs one automaton update. Reversibility holds on the prepared code.
+
+The output task is whole-state prediction at binary time, complete for polynomial-output polynomial-space functions under the source reductions. It differs from the decision problem in [[The first difference at high order]]. A common local law still permits a specially prepared input. The sharper goal is a natural geometric test with neither a designated readout wire nor an externally selected perturbation direction.

@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+[[Paper XXII The geometry beyond an orbit]] separates the information in an internal law from the information in its extensions. Next test whether the delayed response survives arbitrary repeated perturbations at the same site. A fixed spatial rule with the same threshold is open.
+
 [[Paper XXI Accessible invariants]] introduces binary-time and eventual-zero complexity. Start at [[The geometry of accessible invariants]]. Review fixed versus varying precision, recognition of minimal linear cost and the source of fractal input. Draft 2 proves a boundary under regularity on a reversible Boolean code. See [[Reversible computation on a regular tensor]]. Draft 3 gives projective period and Jacobian rank tests with bounded spatial range in two dimensions. See [[Hard questions without a selected wire]]. Next ask for a translation-invariant local rule or classification of regular extensions.
 
 [[Paper XX The geometry of observation]] derives the rational period restriction and cubic threshold. Draft 2 adds [[Conservation of observational sensitivity]], quantitative exclusion at five and [[Review a claim from Paper XX]] on coprime periods in odd dimensions. Next determine optimal five-view stability and look for equivalent classifications in [[Sources on projected observations]].

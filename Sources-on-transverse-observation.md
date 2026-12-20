@@ -1,0 +1,7 @@
+**Reading guide for [[Paper XXII The geometry beyond an orbit]].** No claim of priority. The closest established ingredients have distinct scopes.
+
+- [Sontag](https://arxiv.org/abs/2609.36423), [Vizuete and Hendrickx](https://arxiv.org/abs/2405.07636) and [Vanelli and Hendrickx](https://arxiv.org/abs/2412.08472) give context for input-output equivalence and identification with restricted access. Our internal observer uses exact interventions on an invariant subspace.
+- [Staglianò, Proposition 1.5](https://msp.org/jsag/2018/8-1/jsag-v8-n1-p03-s.pdf) supplies resultant transformation laws. [Hu and coauthors](https://arxiv.org/abs/1109.0348) treat tensor determinants. Check whether the reduced discriminant for this fixed restriction has already been obtained for cubic systems containing a linear space.
+- [Brambilla and Ottaviani](https://arxiv.org/abs/math/0701409) explain the Alexander–Hirschowitz theorem. The five-dimensional exception in [[Counting transverse experiments]] comes directly from their classical interpolation setting.
+- [Dvir and coauthors](https://arxiv.org/abs/0901.2529) give the formal derivative convention. [Bennett](https://doi.org/10.1137/0218053) supplies reversible simulation. [Eppstein](https://arxiv.org/abs/2112.11607) supplies the homogeneous prediction source.
+- The main outstanding comparison is a regular symmetric quadratic realization combining an all-time order bound and a hard leading difference at a single port. Earlier results on ordinary observability alone would not settle that question.

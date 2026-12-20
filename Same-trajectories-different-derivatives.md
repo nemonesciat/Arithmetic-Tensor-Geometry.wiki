@@ -2,6 +2,8 @@
 
 [[Hard questions without a selected wire]] · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/OrbitGeometry.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/orbit_geometry.py)
 
+For regular completions and experiments outside the code see [[Paper XXII The geometry beyond an orbit]].
+
 ## What can vary without changing any encoded state?
 
 In the paired coordinates of [[A six variable regular gate]], the forward space $U$ and auxiliary space $V$ have dimension $n$ each. Fix the map on $U$. Work over a field of odd characteristic with the same hyperbolic pairing. The trilinear forms for two symmetric extensions agree on every triple with at least two arguments in $U$, by polarization. Conversely this condition suffices. Values on all Boolean words already recover the quadratic restriction, by testing basis vectors and sums of two basis vectors.
