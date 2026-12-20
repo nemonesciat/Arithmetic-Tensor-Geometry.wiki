@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Paper XII draft 2.** Read [[Tensor feedback and time]] and [[The cost of a feedback catalyst]]. Next test genuinely mixed active products, real separation of the binary rules, and the times of strict kernel growth for a changing tensor.
+
 **Paper XII draft 1 and XI draft 2.** Start with [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] and [[The dyadic output orbit and its distributions]]. The full integral orbit is classified modulo four. A new question is whether real spectral points themselves separate the three binary rules already separated by simplicity and cross ratios. Further questions concern exact rank-two attainment and quantitative convergence of the sampled bins.
 
 **Paper XI draft 1 and X draft 5.** Start with [[Paper XI One tensor orbit three arithmetic spectra]]. The quadratic intermediate case is realized within one output orbit. [[Prevalence and diversity of arithmetic growth]] gives exact measure comparisons. [[Learning a growth rate from divisibility]] now prices reused and fresh precision. Next classify the rest of the output orbit and compare distributions of bins under tensor products.

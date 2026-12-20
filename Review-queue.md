@@ -1,3 +1,5 @@
+> **Paper XII draft 2.** Check descent, the minimal stabilizer condition in [[The cost of a feedback catalyst]], maximal cycle projection and the kernel argument in [[Tensor feedback and time]]. Distinguish active catalysts from zero products.
+
 > **Paper XII draft 1 and XI draft 2.** Review the allowed overhead, cycle criterion and equal-power obstruction in [[Paper XII Comparing tensor powers under embeddings that preserve iteration]]. In [[The dyadic output orbit and its distributions]] check the two odd-image cases, the conditional return probabilities, the rank-two norm argument and singularity under convolution. Keep exact output attainment separate from bin coverage.
 
 > **Paper XI draft 1 and X draft 5.** In [[Paper XI One tensor orbit three arithmetic spectra]] verify the three chart systems, dyadic endpoint counts, the pure tensor product interval and the primitive conditioning in [[Prevalence and diversity of arithmetic growth]]. Check the cost models in Section 21 of X independently. The two papers explicitly share counting examples.

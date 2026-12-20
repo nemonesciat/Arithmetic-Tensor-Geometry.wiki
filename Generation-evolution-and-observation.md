@@ -34,7 +34,7 @@
 
 ## Which comparisons respect repeated use?
 
-[[Paper XII Comparing tensor powers under embeddings that preserve iteration]] gives an exact comparison for permutation systems and an obstruction to real-valued completeness. [[The dyadic output orbit and its distributions]] separates the number of attainable outputs from the uncertainty of the sampled output. The two questions meet in the role of the output identification.
+[[Paper XII Comparing tensor powers under embeddings that preserve iteration]] extends the permutation criterion to field symmetries and discarded directions. See [[Tensor feedback and time]] and [[The cost of a feedback catalyst]]. [[The dyadic output orbit and its distributions]] separates the number of attainable outputs from the uncertainty of the sampled output. The two questions meet in the role of the output identification.
 
 ## How quickly does the number of distinguishable outputs grow?
 

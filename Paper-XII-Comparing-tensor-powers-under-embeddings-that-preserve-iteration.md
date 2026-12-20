@@ -1,6 +1,6 @@
 # Paper XII Comparing tensor powers under embeddings that preserve iteration
 
-*Review draft 1 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/FeedbackSpectrum.lean)*
+*Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/FeedbackSpectrum.lean)*
 
 **What changes when an output becomes the next input?** In an ordinary tensor comparison one may use separate maps for input and output. In a simulation required to work at every depth a single injection $J$ must satisfy $JF=GJ$. Then applying the rule and translating to the larger system give the same result in either order. In characteristic zero polarization makes this exactly an embedding of the associated commutative, possibly nonassociative algebras.
 
@@ -53,8 +53,14 @@ Section 6 of the paper splits the common binary pencil over the dyadic field ext
 
 The largest ordinary absolute cross ratios of the rational ratios in the split matrices are 95 for the original rule, 15 for the rotation and $115/19$ for the third rule. These maxima multiply under tensor products and are invariant under the allowed basis permutations and rescalings. Distinct maxima rule out isomorphism at every equal power. The same calculation gives infinitely many mutually incomparable output shears with identical full fractional rate spectra.
 
+## Beyond permutation systems
+
+[[Tensor feedback and time]] separates time, parallel composition and evolution of the rule itself. [[The cost of a feedback catalyst]] gives the four complete tests of Section 9, the minimum dimension in Section 10 and the limit of that result for the binary rules. The field symmetry and time shift must be tested jointly.
+
+Section 11 also shows that a finite list of tree flattening ranks is constant outside a finite exceptional set of integer shears. A single labelled projective answer at $(0,1)$ recovers the shear parameter exactly. This comparison uses exact outputs, so its cost differs from observing a bin.
+
 ## Open direction
 
-Can one extend the combination of real-valued and divisibility tests beyond permutation systems? In particular, can a real semiring character separate the specific binary rules of [[Paper XI One tensor orbit three arithmetic spectra]]? The paper gives a counterexample to unrestricted real completeness, not a general duality theorem.
+Can we extend completeness to active products that remain mixed over a splitting field? In particular, can a real semiring character separate the specific binary rules of [[Paper XI One tensor orbit three arithmetic spectra]]? The paper gives a counterexample to unrestricted real completeness, not a general duality theorem.
 
 [[The dyadic output orbit and its distributions]] · [[Counting distinguishable arithmetic outputs]] · [[Literature watch]]
