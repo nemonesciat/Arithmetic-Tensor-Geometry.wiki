@@ -1,6 +1,6 @@
 # Generated and encoded transcendence
 
-*Paper X · Review draft 3 · [Sections 11–14](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf#page=13) · [[Generation evolution and observation]]*
+*Paper X · Review draft 4 · [Sections 11–14](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf#page=13) · [[Generation evolution and observation]]*
 
 **Can one tell how a transcendental rate arises from the tensor and the number alone?** No. The very same integral quadratic tensor reaches the very same Liouville number at two starting points with different local behaviour. Keeping track of the allowed inputs, the starting point and the observable gives an invariant answer to a more precise question.
 
@@ -27,9 +27,11 @@ Take the nine-coordinate quadratic $Q$ of the open example and the two-coordinat
 - At $(2q,4(1,1))$ doubling adds one to the first rate. The other rate is at least two locally. A finite number of dyadic digits fixes $\alpha$ for every continuation.
 - At $(8q,(z,1))$ choose the survivor $z$ with rate $\alpha$. The first block is locally at least three. Every neighbourhood contains a whole interval of rates from the second block.
 
-This example uses independent blocks. A realization without a direct sum would strengthen the result.
+This example uses independent blocks. Section 18 gives a stronger example in [[Coupling generation and encoding]] with no proper nonzero linear quotient.
 
 ## A way to measure the difference
+
+[[Counting distinguishable arithmetic outputs]] develops the invariant for the full space of primitive inputs.
 
 Count the distinct integers obtained by taking the floor of $2^n L$.
 

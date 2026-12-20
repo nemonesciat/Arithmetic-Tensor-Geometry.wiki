@@ -32,6 +32,10 @@
 
 **Next decision.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes all switches at fixed weights. Can the three-input construction descend from the unramified extension to the original dyadic integers? Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
 
+## How quickly does the number of distinguishable outputs grow?
+
+[[Counting distinguishable arithmetic outputs]] compares four regular quartics at two on the same five-dimensional input space. [[Coupling generation and encoding]] removes the earlier independent summands. [[Binary returns in a ternary quadratic]] now includes a proof of a full interval. Next ask whether a regular quadratic can have an intermediate exponent on all primitive inputs.
+
 ## When can a finite observation certify transcendence?
 
 [[Generated and encoded transcendence]] divides local rate images into three cases. The intermediate case has countably many nearby values. [[Binary returns in a ternary quadratic]] shows how cancellations can transmit arbitrary binary choices.

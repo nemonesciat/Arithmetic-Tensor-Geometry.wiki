@@ -14,7 +14,7 @@
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
-| Read the ten papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Generated and encoded transcendence]] |
+| Read the ten papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Counting distinguishable arithmetic outputs]] |
 | Check a claim or contribute | [[Evidence and review]] · [[Review queue]] |
 
 ## A question to explore
