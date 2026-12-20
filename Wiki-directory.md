@@ -235,6 +235,8 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Paper XXVI Can a system discover its own consistency cost]]
 - [[Paper XXVII What geometry must every observer simulate]]
 - [[Paper XXVIII Can an observer recover the geometry of its world]]
+- [[Paper XXIX Can an observer learn the dimension of its world]]
+- [[How much of a world can it remember]]
 - [[What motion reveals about hidden geometry]]
 - [[Paying for all depth layers]]
 - [[Permissible observations]]

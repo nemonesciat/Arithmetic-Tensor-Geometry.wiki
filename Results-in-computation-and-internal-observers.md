@@ -2,7 +2,7 @@
 
 **What can observers discover about the laws of their world?** XXI separates computational tasks. XXII and XXIII compare experiments. XXIV prices shared memory. XXV and XXVI ask how to reconstruct a law with and without a cost oracle.
 
-[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii) · [Paper XXVIII](#paper-xxviii)
+[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii) · [Paper XXVIII](#paper-xxviii) · [Paper XXIX](#paper-xxix)
 
 A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
 
@@ -114,6 +114,18 @@ The full projection test checks elimination of the unknown shift. Read the rank 
 | [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L69-L78) | Size-two matrix experiments recover multiplication | [`recover`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L32) · [`schur`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L19) |
 | [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L98-L105) | Depth two or three for internal product tests | [`scalarResidual`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L70) |
 | [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L124-L130) | Exponential query cost for a marked law | — |
+
+## Paper XXIX
+
+[[Paper XXIX Can an observer learn the dimension of its world]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean)
+
+| Statement | Result | Formal evidence |
+|---|---|---|
+| [Theorem 1](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L42) | Compatible arithmetic dimensions are the divisors of a common gcd. | Written proof |
+| [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L60) | Sharp worst-case witness threshold under replacements and erasures. | Written proof |
+| [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L79) | Exact memory for evidence with downward closed prerequisites. | [Update and readout](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean#L67), [valid suffixes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean#L139), [injection](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean#L153) |
+| [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L99) | Exact clean reversible cost at a finite horizon. | [Recovery of history cuts](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean#L202) |
+| [Theorem 5](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L117) | The reversible state minimum persists through all fault budgets below the horizon. | [Cancellation under common padding](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean#L240). Construction of the padding is a written proof. |
 
 ## Paper XXVIII
 

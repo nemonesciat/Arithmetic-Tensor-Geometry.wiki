@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> **Paper XXIX draft 1.** [[Paper XXIX Can an observer learn the dimension of its world]] requests checks of common continuations on pp. 4 and 6 and prior state bounds for reversible learning with faults. [[How much of a world can it remember]] adds a fixed four-coordinate quadratic source for every horizon.
+
 > **Paper XXVIII draft 1.** [[Paper XXVIII Can an observer recover the geometry of its world]] asks for checks of the binary exception on p. 5 and the adaptive landmark adversary on p. 6. [[What motion reveals about hidden geometry]] adds a separate translation proposition for review.
 
 > **Paper XXVII draft 1.** [[Paper XXVII What geometry must every observer simulate]] asks for a check of the fixed-list lower bound on pp. 5–6 and earlier work on translated parity queries.
