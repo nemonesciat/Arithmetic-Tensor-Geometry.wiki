@@ -10,6 +10,12 @@
 * **Question 5.** Krieg, Novak and Ullrich, [On the power of adaption and randomization](https://arxiv.org/abs/2406.07108). Background on the scope of adaptive gains. XX gives the zero-transcript proof directly for vector-valued views and adversarial errors.
 * **Question 6.** Aldroubi, Cabrelli, Molter and Tang, [Dynamical sampling](https://arxiv.org/abs/1409.8333), study sampling through operator iterates. Chien and Waldron, [A classification of the harmonic frames up to unitary equivalence](https://www.math.auckland.ac.nz/~waldron/Preprints/Harmonic-equiv/harmonic-equiv.pdf), give the cyclic and abelian orbit context. Distinct Fourier characters producing a tight frame is standard.
 
+## Draft 2 · Three more connections
+
+* [Benedetto and Fickus, Finite Normalized Tight Frames](https://doi.org/10.1023/A:1021323312367) provide the frame potential background for the sum of squared inner products.
+* [Appel, Huber and Klöckl, Monogamy of correlations and entropy inequalities in the Bloch picture](https://arxiv.org/abs/1710.02473) give a related orthogonal separation of correlation terms. The projected measurement weights in XX follow by expanding the projections.
+* [Łaba and Londner, Combinatorial and harmonic-analytic methods for integer tilings](https://arxiv.org/abs/2106.14042) give context for cyclic factorizations. The partial-product case in [[Review a claim from Paper XX]] allows unused residues. We have not established priority for the lemma.
+
 ## Priority questions
 
 Searches included rational harmonic frames, group orbits, dynamical fusion frames, tensor products of cyclic frames, Kronecker sensing and projected operator recovery. We found no exact match for the following combination. This is a targeted search and may miss equivalent formulations.

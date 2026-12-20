@@ -1,6 +1,6 @@
 # Volume III research handoff
 
-[[Paper XX The geometry of observation]] derives the rational period restriction and cubic threshold. Next determine optimal five-view stability and look for equivalent classifications in [[Sources on projected observations]].
+[[Paper XX The geometry of observation]] derives the rational period restriction and cubic threshold. Draft 2 adds [[Conservation of observational sensitivity]], quantitative exclusion at five and [[Review a claim from Paper XX]] on coprime periods in odd dimensions. Next determine optimal five-view stability and look for equivalent classifications in [[Sources on projected observations]].
 
 **XIX draft 1 and XVIII draft 3.** Start with [[Paper XIX What does a change of basis cost]] and [[A spectrum of attainable resource splits]]. Next test closed profiles along one actual orbit, arbitrary frame mixing, effective conversion and the higher-prime lower exponent.
 

@@ -19,6 +19,12 @@ When a fixed rotation drives each factor, the axis and the two transverse comple
 
 For rational matrices the usable orders reduce to 3, 4 and 6. The joint period must be at least nine. Only twelve survives, and every positive multiple works by repetition. This restriction concerns consecutive, equally weighted views of a fixed matrix. Choosing nine rational pairs freely is easy.
 
-**Research status.** Theorems 4 and 5 are proposed contributions for review. The latter gives a height exponent for a fixed calibration. Priority remains open. Lean covers five supporting statements. The main proofs are in the manuscript.
+## Draft 2 · Conservation and higher dimensions
+
+[[Conservation of observational sensitivity]] explains the fixed trace and three terms in the deviation from equal sensitivity. Theorem 7 excludes the top 1/8000 of the former five-view upper bound in absolute units. The exact optimum remains open.
+
+Theorem 8 gives a necessary condition in odd dimensions. The experiment length must contain coprime factors at least as large as the two dimensions. At the rank threshold this works exactly for coprime dimensions. In odd square dimension d the minimum is at least d(d+1), with equality at five and at every dimension one less than a power of two starting at three. Real seeds are allowed.
+
+**Independent review wanted.** [[Review a claim from Paper XX]] isolates the roots-of-unity lemma. Priority remains open. Nine supporting Lean statements pass. The main proofs are in the manuscript.
 
 [[Six questions about projected measurements]] · [[Sources on projected observations]] · [[Generation evolution and observation]] · [[Paper XIX What does a change of basis cost]]

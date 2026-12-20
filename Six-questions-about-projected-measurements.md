@@ -16,7 +16,7 @@ For equal sensitivity the missing product vectors must themselves form a tight f
 
 ### 4. What does stability cost?
 
-Let $\lambda$ be the least observed squared energy of a unit matrix difference. In the injective case $\lambda\le N/n-1$ by normalizing the missing directions with the inverse square root of the input frame operator minus $\lambda I$. In three dimensions six views attain one. Five have optimum in $[1/2,2/3)$. The upper endpoint would require four perpendicular normals in three dimensions.
+Let $\lambda$ be the least observed squared energy of a unit matrix difference. In the injective case $\lambda\le N/n-1$ by normalizing the missing directions with the inverse square root of the input frame operator minus $\lambda I$. In three dimensions six views attain one. Five have optimum in $[1/2,2/3-1/8000)$. Theorem 7 makes the obstruction quantitative using the Gram matrix of four normals. See [[Conservation of observational sensitivity]] for the allocation of the fixed trace.
 
 **Next experiment.** Use three input lines at 0, 60 and 120 degrees in the first coordinate plane with three different coordinate normals. Use the remaining input axis twice with two perpendicular normals. This gives $1/2$. Search for a better arrangement, then certify a bound. The stability objective and view labels should remain visible when rotating the scene.
 
