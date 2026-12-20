@@ -53,6 +53,6 @@ $$
 
 This proves both the limit and the first discrepancy. It includes $m=0$.
 
-**Boundary of the claim.** To postpone visibility indefinitely this construction increases $b$ as well as $m$. It does not settle perturbations beyond a switch for one fixed baseline. A useful next experiment is to hold $b=4$ and follow perturbations through several switches.
+**Extension through switches.** [[Paper X Arithmetic instability under a fixed cyclic mask]] fixes $b$ once and for all. Count one digit at each unique minimum and pause at ties. The next unique minimum after the perturbation has consumed its available digits gives the first discrepancy.
 
 [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/checks.py) · [[The geometry of learning tensor properties]] · [[A language for observations]]

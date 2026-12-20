@@ -30,17 +30,17 @@
 
 **Current result.** [[The first visible digit of a perturbation]] proves an exact threshold for a two-state experiment. A perturbation by $2^m$ changes the limiting arithmetic type but first changes the content reading at depth $m+1$ under the specified starting conditions. The least cap needed on the raw valuation is $2^{m+2}-2$.
 
-**Next decision.** Hold the initial class weights fixed and pass the first phase switch. Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
+**Next decision.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes all switches at fixed weights. Can the three-input construction descend from the unramified extension to the original dyadic integers? Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
 
 ## How the papers fit
 
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on instability | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All nine manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All ten manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 
@@ -50,10 +50,10 @@
 4. Give a witness for an upper bound, an indistinguishable example or obstruction for a lower bound, and the assumptions needed for each. Record the first depth of divergence if known.
 5. Link the proof, computation, formalized lemmas, related literature and outstanding review questions. Mark conjectures and conditional implications explicitly.
 
-[[Experiments for TensorScript]] gives two runnable examples and the next language requirements. See also [[A language for observations]] and [[The economy of observations]].
+[[Experiments for TensorScript]] gives runnable examples and the next language requirements. See also [[A language for observations]] and [[The economy of observations]].
 
 ## References kept in view
 
 The December 19 release is a source of comparison tools, especially the geometric and local tensor functionals. The three results above do not assume the BSD rank claim. See [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]], [[How the symmetric powers paper uses arithmetic tensor geometry]] and [[How the rest of the December 19 release uses arithmetic tensor geometry]]. Keep the stated Lean scope separate from independent verification.
 
-**Review status.** These are research notes with written arguments, selected Lean lemmas and finite tests. No new manuscript number is assigned. Review the graph realization and the perturbation proof first. [[Review queue]] · [[Literature watch]]
+**Review status.** These are research notes with written arguments, selected Lean lemmas and finite tests. Paper X is a draft for review. Review the graph realization and the perturbation proof first. [[Review queue]] · [[Literature watch]]

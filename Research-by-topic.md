@@ -1,6 +1,6 @@
 # Research by topic
 
-**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the nine drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] gives two executable starting points.
+**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the ten drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] includes the replay for [[Paper X Arithmetic instability under a fixed cyclic mask]].
 
 **Outside reading.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] · [[Prior work on projections and group profiles]] · [[Literature watch]]
 

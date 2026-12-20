@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Current review.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes the first and subsequent switches with the same baseline. Next try to retain three inputs over the original dyadic ring. Check whether the reduced perturbation can cancel after a transfer.
+
 **20 December · [[Generation evolution and observation]].** Review the ordered graph construction for nilpotent algebras. For the cyclic example compare arbitrary partitions with the four subgroup refinements. Hold the starting weights fixed and track perturbations beyond the first switch. See [[Experiments for TensorScript]] for checked examples. Keep the December 19 comparison manuscripts as references with the stated verification limits. Before revising IX read [[Prior work on projections and group profiles]].
 
 [[Paper VIII Realizing operations and growth by deletion]] solves pure deletion with a specified lattice. Investigate transcendence with independent retained inputs and smaller masks. [[Paper IX How many inputs reveal a group law]] gives an unbounded anonymous hierarchy. Seek smaller pairs and compare existing word-distribution results.

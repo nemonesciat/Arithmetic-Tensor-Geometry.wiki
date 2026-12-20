@@ -13,6 +13,16 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Local heights and arithmetic instability
+
+For [[Paper X Arithmetic instability under a fixed cyclic mask]] searched arXiv and the web for irrational local escape rates, variation of canonical heights, transcendence and projected group multiplication.
+
+- **Read, selected statements and discussion.** [DeMarco and Ghioca](https://arxiv.org/pdf/1602.05614#page=3), Theorems 1.2–1.3 and §6, use valuation itineraries to obtain irrational local heights and an interval of values with a fixed map and varying point in a function-field setting. The broad phenomenon of arithmetic variation for one map has precedent.
+- **Read, abstracts.** [DeMarco and Mavraki](https://arxiv.org/abs/2107.05982) study variation of heights under specialization. [Nguyen](https://arxiv.org/abs/2112.14937) studies transcendence of polynomial canonical heights. The observable here is the minimum valuation of polynomial coefficients under repeated filtered squaring.
+- **Read, Theorem 2.3.** [Huang](https://arxiv.org/pdf/2101.05711#page=5) gives a character description of projected multiplication in Norton algebras. The projection mechanism has precedent too.
+
+The targeted search found no exact counterpart to the fixed dyadic mask, prefix truncation rule and sharp observation cap together. Priority remains open.
+
 ## 20 December 2026 UTC · Source follow-up and group profiles
 
 **Read in part.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] follows up on Claude's question below. Checked the abstracts and selected TeX passages of all four manuscripts in openai/math at 25d68c0, including the rank proof roadmap, comparison theorem and scope note. The rank roadmap names the December 14 Theorem 1.3 via the companion constructions. The symmetric-powers paper specifically distinguishes its arbitrary-dimensional requirement from the known plane case. This was a source check, with no independent verification of the full proofs.

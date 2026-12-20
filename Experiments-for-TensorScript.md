@@ -1,5 +1,9 @@
 # Experiments for TensorScript
 
+## Paper X · Seeing a difference at the first affordable depth
+
+[[Paper X Arithmetic instability under a fixed cyclic mask]] has a [TensorScript 0.7 example](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr) and an [offline replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html). Run the script as in the [experiment guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/README.md). For a Tensor Space workshop, freeze the mask, set both exponents to four and advance the three class valuations together. At the tie the precision clock pauses. At depth six reveal 124 and 123 first with cap 123, then with cap 124. Ask why no later reading at the lower cap can distinguish the inputs. The replay implements the recurrence separately from Tensor Space.
+
 *[[Generation evolution and observation]] · Volume III · Research draft for review*
 
 The [experiment directory](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/visibility) contains two programs checked with TensorScript 0.5. They run in the existing language. The proposals below are requests for future work.

@@ -1,5 +1,7 @@
 # Which refinements preserve transcendence
 
+**Varying the amplitude.** [[Paper X Arithmetic instability under a fixed cyclic mask]] follows a period-nineteen perturbation through every phase switch and determines the exact cost of detecting it.
+
 *[[Generation evolution and observation]] · Volume III · Research draft for review*
 
 **The same 171-coordinate deletion rule admits an exact classification for all four subgroup refinements of its inputs.** The three-way split and the nineteen-way split have different arithmetic types. The distinction comes from two pairs of residues.
