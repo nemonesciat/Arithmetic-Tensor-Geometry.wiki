@@ -1,5 +1,7 @@
 *[[Four transcendental factors and a rational contraction]] · [[The state needed for repeated contraction]] · Restricted classification*
 
+Related results · [[The minimum memory of a tensor]] and [[Visual proofs of arithmetic memory]]
+
 Related investigation · [[When every coordinate is essential]] and [[What a restricted observation remembers]]
 
 ## A complete arithmetic table for two slots

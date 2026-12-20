@@ -1,5 +1,7 @@
 *First research project for [[Volume III research]] · Working chapter plan and verification record*
 
+Related results · [[The minimum memory of a tensor]] and [[Visual proofs of arithmetic memory]]
+
 Related investigation · [[When every coordinate is essential]] and [[What a restricted observation remembers]]
 
 Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]

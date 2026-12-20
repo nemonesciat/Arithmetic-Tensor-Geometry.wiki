@@ -1,5 +1,7 @@
 *Volume III research programme · [[Arithmetic Renormalization]] · [[Permissible observations]]*
 
+Related results · [[The minimum memory of a tensor]] and [[Visual proofs of arithmetic memory]]
+
 **When is one observation complete?** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
 
 > Which properties belong to a tensor, which belong to the questions we ask of it, and which emerge only through the interaction between the two?

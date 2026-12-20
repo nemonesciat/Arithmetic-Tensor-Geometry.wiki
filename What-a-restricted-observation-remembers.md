@@ -1,5 +1,7 @@
 *[[When every coordinate is essential]] · [[The cost of remembering a wiring]] · Proposed results for review*
 
+Related results · [[The minimum memory of a tensor]] and [[Visual proofs of arithmetic memory]]
+
 ## An observation can forget every bit while a restriction remembers them all
 
 Let $P$ and $N$ be the grid rules on the preceding page with all signs positive and all signs negative respectively. Use two integer rules

@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Observation memory.** [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]. Next compare adaptive and fixed probe counts, extend the cap-three rank calculation to higher precision, and test which transformations preserve the finite state descriptions.
+
 **Essential coordinates and memory.** [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]. Proposed nine-path solution with a uniform deletion gap. A periodic clock turns the order probe into a single tensor. Next minimize path count, formalize the coefficient interpretation and classify probes under repeated contraction. The two-path version is still open.
 
 **Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]. Proposed solution in a fixed grid. Next formalize the polynomial interpretation of the finite certificate. The nine-path solution above changes the wiring and leaves the two-path question open.
