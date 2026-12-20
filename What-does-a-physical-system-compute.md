@@ -1,0 +1,7 @@
+Put three bodies into motion. A trajectory occurs. To use that trajectory as an algorithm, an observer also needs to encode the input, control preparation error and extract the requested output accurately enough.
+
+[Doron-Arad and Mossel](https://arxiv.org/abs/2612.22767) report PSPACE-hardness for a promised Newtonian distance-approximation problem, even at fixed prediction time with rational inputs and planar collision-free trajectories. The result concerns worst-case prediction. It neither asserts that all orbits are hard nor separates P from PSPACE.
+
+Our example asks about a different gap. An algebra may admit a modular observation at every precision while requiring a growing integral representative. See [[The height of a modular observation]]. In [[A weak probe on a homogeneous ring]] an interaction happens quickly while the number of noisy repetitions needed to read its effect can grow doubly exponentially.
+
+**A research agenda for physical models.** Specify the allowed preparations, time evolution, detector, admissible error and what the instrument retains. Then ask how the attainable distinctions change when one resource is held fixed and another increased. An abstract tensor alone gives no experimental budget. The operational equivalence in [[Paper XXIII Can internal observers tell two worlds apart]] concerns a defined apparatus class. It is not evidence for hidden physical dimensions or a different law of gravity.

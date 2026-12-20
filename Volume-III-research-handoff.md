@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+[[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Next consider a connected prime-labeled graph with no singleton of cheapest price. Can correlated masks outperform all product masks? Also ask what coupling between local devices can create a verifiable common reference.
+
 [[Paper XXII The geometry beyond an orbit]] separates the information in an internal law from the information in its extensions. Draft 2 handles repeated positive-order additive kicks with truncated feedback. [[Can a tensor record its own law]] and [[Information geometry for internal observers]] introduce the observer programme. Next ask whether a record can certify its own wiring. Combining uniform spatial interactions, computational hardness and an unmarked input remains open.
 
 [[Paper XXI Accessible invariants]] introduces binary-time and eventual-zero complexity. Start at [[The geometry of accessible invariants]]. Review fixed versus varying precision, recognition of minimal linear cost and the source of fractal input. Draft 2 proves a boundary under regularity on a reversible Boolean code. See [[Reversible computation on a regular tensor]]. Draft 3 gives projective period and Jacobian rank tests with bounded spatial range in two dimensions. See [[Hard questions without a selected wire]]. Next ask for a translation-invariant local rule or classification of regular extensions.

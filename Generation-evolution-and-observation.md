@@ -6,6 +6,8 @@
 
 **Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
 
+[[Paper XXIII Can internal observers tell two worlds apart]] asks whether a system can certify that different instruments refer to the same component. [[The triangle and the star]] shows the obstruction. [[The price of selecting a sector]] quantifies it on tensor powers.
+
 [[Information geometry for internal observers]] asks how the same tensor can preserve a distinction globally while hiding it from one observer. [[Can a tensor record its own law]] gives a positive reconstruction example. [[What must a measurement preserve]] prices the ability to answer future questions.
 
 [[Paper XXII The geometry beyond an orbit]] asks what remains undecidable from a complete internal history. Start with [[What an internal observer can know]] and compare [[Counting transverse experiments]] with [[The first difference at high order]].
@@ -74,7 +76,7 @@
 | Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback, XVIII on prime support and costs, XIX on moving bases | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All twenty-two manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All twenty-three manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

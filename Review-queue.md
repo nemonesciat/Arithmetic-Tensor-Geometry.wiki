@@ -1,3 +1,5 @@
+> **Paper XXIII draft 1.** [[Paper XXIII Can internal observers tell two worlds apart]] requests review of the observer class, the independent swaps and calibration probabilities on p. 5, the modular height threshold and the tensor-lattice divisibility step on p. 9. [[Sources on local and global observation]] lists priority questions.
+
 > **Paper XXII draft 2.** [[Paper XXII The geometry beyond an orbit]] adds Theorems 6–8. Check the unknown-law versus unknown-seed distinction on pp. 12–14 and the disjoint banks in the quadratic reading on p. 16. Compare [[What must a measurement preserve]] with the graph coding literature. Please flag prior regular symmetric realizations.
 
 > **Paper XXII draft 1.** [[Paper XXII The geometry beyond an orbit]] requests an independent check of the simple root and resultant multiplicity on pp. 3–4 and the all-time order estimate, endpoint wiring and sampling phase on pp. 6–9. Please flag earlier results with the same hypotheses.

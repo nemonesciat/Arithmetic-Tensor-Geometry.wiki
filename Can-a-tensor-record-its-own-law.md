@@ -24,4 +24,4 @@ The same $b_i$ appears in the writing interaction and its symmetric reverse. Thi
 
 [Lean induction and decoder](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/InternalRecord.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/internal_record.py) · [[Paper XXII The geometry beyond an orbit]], Theorem 6.
 
-Next ask whether an observer can check its own sensor wiring, learn up to relabeling or select its own stopping time.
+[[Can an observer certify its own instruments]] treats unknown calibration in a different model. Learning unknown wiring and choosing a stopping time in the ring remain open.

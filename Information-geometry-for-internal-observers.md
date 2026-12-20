@@ -33,4 +33,6 @@ For two outcomes of probabilities $p,q$ the lost information along a direction w
 
 When all lower mean derivatives vanish at a point, the first nonzero mean coefficient $J_k$ transforms tensorially there. With fixed positive Gaussian covariance $\Sigma$, the pullback $J_k^*\Sigma^{-1}J_k$ measures distinguishability on symmetric powers of parameter directions. On repeated vectors it gives twice the leading relative entropy coefficient. Without the lower-order vanishing hypothesis higher derivatives need additional care.
 
+See [[Paper XXIII Can internal observers tell two worlds apart]] for a pair of observationally equivalent orders with different prices for integral measurements.
+
 Continue to [[A hierarchy of observable questions]], [[Physical measurement and internal access]] and [[Paper XXII The geometry beyond an orbit]], pp. 13–18.

@@ -20,4 +20,6 @@ Start with [[What an internal observer can know]]. Even a complete internal law 
 
 **Review priorities.** Check the multiplicity argument in Theorem 2 and the regular computational endpoint and order induction in Theorem 4. Check the bank supports in Theorem 8 on p. 16. The Lean file proves supporting lemmas. The manuscript contains the general arguments. [[Sources on transverse observation]] separates known tools from candidate contributions.
 
+Next · [[Paper XXIII Can internal observers tell two worlds apart]]
+
 Previous · [[Paper XXI Accessible invariants]]

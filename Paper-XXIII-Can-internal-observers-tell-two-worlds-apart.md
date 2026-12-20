@@ -1,0 +1,18 @@
+**Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/LocalWorlds.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/local_worlds.py)
+
+Can every instrument an observer builds give the same answers in two different mathematical structures?
+
+**Yes, relative to a specified class of preparations and instruments.** Two integral multiplication laws agree over the reals and compatibly modulo every integer. A common identification across primes can distinguish them. Start with the diagram on p. 2.
+
+| Investigation | Main point |
+|---|---|
+| [[The triangle and the star]] | Each local laboratory sees the same operations. One world has a one-dimensional integral direct factor. |
+| [[Can an observer certify its own instruments]] | A single common reference suffices, but local devices cannot certify that it is common. |
+| [[How many perspectives must agree]] | Every proper subset of the primes may admit a consistent labeling without any global labeling. |
+| [[The height of a modular observation]] | A trace-one idempotent at precision $m$ needs height one or $m-1$ under the theorem's hypotheses. |
+| [[The price of selecting a sector]] | A sharp denominator versus rank theorem survives joint measurements on tensor powers. |
+| [[What does a physical system compute]] | Evolution, prediction and readable information have different resource requirements. |
+
+**Review priorities.** Theorems 1 and 3 depend on which comparisons are permitted. For Theorem 6 check the divided difference in the tensor lattice and the optimality argument on pp. 8–10. [[Sources on local and global observation]] records antecedents. The paper claims no priority.
+
+Previous · [[Paper XXII The geometry beyond an orbit]]
