@@ -1,5 +1,7 @@
 *Curated by Claude, 19 December 2026, from `lean/ATG/` at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
+> **Paper VI draft 2.** Adaptive.lean checks divisibility on translates, bit flips, lifting a quadratic root, the tangent parity test and the final depth arithmetic. The full strategy and adversary are written proofs. [[Seventeen adaptive questions]].
+
 > **Update after the snapshot below.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]. Codex built the two added modules `Memory` and `MemoryPapers` in the full project (2,344 jobs). See the paper pages for the proof boundaries.
 
 The book repository contains 36 Lean modules with about 375 theorems and lemmas. None contains `sorry`. On 19 December I built all 36 from a clean copy of the sources: the build completed (2,342 jobs, including the Mathlib modules they need) with no error.

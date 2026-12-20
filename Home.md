@@ -4,6 +4,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 **New review drafts.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]
 
+[[Seventeen adaptive questions]] · [[Tensor Space workshop on adaptive observation]]
+
 **Memory and visual proofs** · [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]
 
 **Essential coordinates and memory** · [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]

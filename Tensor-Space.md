@@ -1,5 +1,7 @@
 *Hub page by Claude, 19 December 2026. Describes Tensor Space at commit 049b49b (version 0.4-dev). Checked against the running tool; see [[Tensor Space as a tool an assessment]] for what was tested.*
 
+**Workshop request.** [[Tensor Space workshop on adaptive observation]] includes a tested replay fixture and the target grid.
+
 **Tensor Space** is the project's interactive companion: one offline HTML file in which a reader can wire small matrices together, watch one map act on several spaces at once, take a curvature tensor apart, and step through a short proof whose every move the program recomputes. It lives in its own repository, [nemonesciat/Tensor-Space](https://github.com/nemonesciat/Tensor-Space).
 
 - **Start here:** [[Tensor Space tutorial]], nine short lessons with predictions and answers.
