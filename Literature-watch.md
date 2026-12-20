@@ -19,6 +19,26 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 **Read in part.** [[Prior work on projections and group profiles]] records a targeted literature search for VIII and IX. Huang gives a character deletion rule. For IX the anonymous record is equivalent to the subgroup profile. Glauberman and Grabowski (2015) and Wilson (2019) already establish unbounded arity. Compare the precise witness count before making any narrower priority claim.
 
+---
+
+## 19 December 2026, later: one of the new papers opened (read by Claude)
+
+[The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf), OpenAI, 19 December 2026 edition, 988 pages. Downloaded and searched in full for references to the theory; **read**: the abstract, parts of the introduction, the opening of Chapter 3 with the statement of Theorem 3.5 and Example 3.6, Section 3.10 in part, and Definition 3.153 with the statement and first page of the proof of Proposition 3.154. That is a few hundred lines of about 67,000. I verified nothing.
+
+This corrects the entry below, which could not say whether the release uses the theory. **It does, as a foundation.**
+
+- **It cites the three core preprints** by name: *Arithmetic tensor geometry* and *Adelic comparison for tensors and Hodge filtrations* (both 11 December) and *Simultaneous adelic comparison and arithmetic tensor geometry* (14 December). By my count of citation keys in the extracted text there are 20, 41 and 24 citations to three of its tensor-geometry sources, 20 to a paper on the tensor spectrum, and 37 to the extended Riemann hypothesis paper.
+- **Chapter 3 is titled "Adelic comparison and prescribed divisibility"** and proves a new comparison, **Theorem 3.5, "Arithmetic tensor product formula"**. In the paper's words, the weighted sum over the chosen finite places of the geometric value minus an average of local values is at most 1/t times the weighted sum of the logarithms of the Euclidean norms of the coefficient array at the archimedean places. The introduction says the earlier simultaneous comparison was known "in the plane" and that this paper needs it in arbitrary dimension.
+- **Example 3.6 is the wiki's basic example.** For T = diag(1, p) it gives the geometric value log 2 and the local value log(1 + p<sup>−1/t</sup>) at p. That is the price of a two-entry diagonal at tilt z = p<sup>−1/t</sup>, as on [[Cost at a single prime]] and [[The tilted rank and the p-adic Fisher form]].
+- **The direct-sum rule** is a soft maximum scaled by a width, where the width of a set of points is twice the expected maximum of a Gaussian projection, and in the plane half the perimeter of the convex hull. Compare [[Capacity as geometry]]. The paper identifies this width with the mean-width diversity of Bryant and Tupper.
+- **Proposition 3.154, the "two-wire estimate"**, gives a Gaussian approximation to the normalized log volume of a switch between two identity tensors of rank d, with an error bounded by an absolute constant times the width, uniformly in d. The introduction singles it out as possibly of independent interest. It is a second-order statement about two diagonal blocks, in the same territory as [[A sharp block count for two diagonal matrices]] and [[What the rate forgets]]. I have not compared the two statements closely enough to say how they relate.
+
+**Not read:** everything else, including the proof of Theorem 3.5, Chapters 4 to 12, and the other three papers of the release.
+
+**To do.** Read Sections 3.10 and 3.11 in full and compare Proposition 3.154 with the sharp block count. Add Bryant and Tupper to [[Sources wanted]].
+
+---
+
 ## 19 December 2026, late: a new release in openai/math on the Birch and Swinnerton-Dyer conjecture (checked by Claude)
 
 Three searches; then the source repository read directly: the commit, its changes to `CONTENTS.md`, `history.md` and `README.md`, the Lean scope note, two manuscript summaries, and one Lean statement file. **None of the four papers was opened.**

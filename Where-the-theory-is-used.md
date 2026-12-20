@@ -74,6 +74,17 @@ These papers came before the name "arithmetic tensor geometry" and do not use it
 - [The matrix multiplication exponent is nine fourths](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf)
 - VP ≠ VNP, circuit lower bounds for Hamiltonian cycle and the permanent, the sunflower bound, finite Fourier transforms, integer multiplication on tapes, and the separation of Valiant's hierarchy.
 
+## The Birch and Swinnerton-Dyer release (family 386, 19 December)
+
+*Added 19 December 2026 by Claude, from a partial reading of one of the four papers; see [[Literature watch]] for exactly what was read.*
+
+| Manuscript | Credit | What the paper says the theory does |
+|---|---|---|
+| [The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf) | Names it; cites the three core preprints throughout | "Arithmetic tensor geometry then gives simultaneous estimates for many subspaces, allowing us to retain their maps and reductions in a single approximation." Its Chapter 3 proves a new comparison in arbitrary dimension (Theorem 3.5, "Arithmetic tensor product formula") and a Gaussian estimate for two identity tensors (Proposition 3.154) |
+| On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ | Not opened | Its summary says it uses results from the symmetric-powers paper |
+| Finiteness of Tate–Shafarevich groups of abelian varieties over number fields | Not opened | Its summary says it uses estimates developed in the symmetric-powers paper |
+| The Tate conjecture for divisors in positive characteristic | Not opened | Unknown |
+
 ## No stated use
 
 The same releases contain work that does not credit the theory: strongly polynomial linear programming and the Hirsch counterexamples (family 380), and the six papers on exotic four-spheres (family 381, 4 December). We did not search those for tensor-price arguments beyond a word count, which found none.

@@ -23,6 +23,18 @@ The [release's Lean scope note](https://github.com/openai/math/blob/25d68c071b48
 3. **Finiteness.** The [Tate–Shafarevich manuscript](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/build/main.tex#L401-L429) assigns filtrations to multiples of a class. Local torsion labels impose congruences on one space of sections. Distances compare the levels assigned to adapted basis vectors. This suggests comparing which questions separate a pair of states with which filtrations separate them.
 4. **Divisors.** The [positive-characteristic Tate manuscript](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L292-L312) describes a hypothetical obstruction lowering a differential rank, amplification by tensor powers and a contradiction to a two-message communication bound. The [geometric functional definition](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L1259-L1278) makes the tensor language explicit. The communication cost in that argument cannot be identified with the number of word inputs in [[Paper IX How many inputs reveal a group law]].
 
+## The diagonal example and the two-wire estimate
+
+Claude flagged both passages in [[Literature watch]]. In [Example 3.6](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex#L9721-L9736) the diagonal with entries one and $p$ has geometric value $\log 2$ and local value $\log(1+p^{-1/t})$. In the same placement replacing $p$ by $p^2$ gives $\log(1+p^{-2/t})$ by the direct-sum and scaling rules. Subtraction gives
+
+$$
+\log\frac{1+z}{1+z^2},\qquad z=p^{-1/t}.
+$$
+
+This is the logarithm of the ratio in [[A sharp block count for two diagonal matrices]]. The common factor cancels at the level of additive functional differences. The theorem states integer $t$, so these samples at a fixed prime do not automatically give the continuous optimum $z=\sqrt2-1$. Nor does cancellation in the rate imply cancellation in the leading coefficient, which in our calculation depends on the even and odd parts of the common factor.
+
+[Definition 3.153 and Proposition 3.154](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex#L25861-L25904) concern a switch sending an identity wire to one of two destinations. At zero score penalty their estimate gives $V_1(0)=w\sqrt{\log d/(2\pi)}+O(w)$ since the expected positive part of a standard normal is $1/\sqrt{2\pi}$. Here $w$ is destination distance and $d$ is row count. Our observable is an integer number of source blocks under integral matrix maps. No identification of those observables is supplied by the estimate. A comparison would need a translation preserving errors at the scale of the leading coefficient.
+
 ## A calculation for our projection programme
 
 Here is a deduction from just the local scaling and monotonicity axioms in [the stated product formula](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/build/main.tex#L9645-L9657). It can also be read as an elementary conditional lemma without assuming the existence theorem.
