@@ -1,3 +1,5 @@
+> **Paper XXV draft 1.** [[Paper XXV Can consistency costs recover multiplication]] requests review of the scalar-shift argument on p. 3, the marked depth distinction on p. 4, and the adaptive lower bound on p. 5. Please flag prior size-two recovery by minimum shifted ranks.
+
 > **Paper XXIV draft 2.** [[The intrinsic cost of consistency]] and [[How few readers certify the price]] need review of Theorems 7–12. Please check prior work on the operational meaning of Jordan length, the finite triple test, and the one-step versus maintained distinction.
 
 > **Paper XXIV draft 1.** [[Paper XXIV The cost of making a diagram commute]] requests checks of the simultaneous update lower bound, tagged graph construction and unknown scale quantifiers. Please flag prior results for a common label that every receiver must update independently.

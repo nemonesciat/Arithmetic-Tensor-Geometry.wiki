@@ -20,4 +20,6 @@ The clocks arise on coordinate states of regular symmetric integral quadratic ma
 
 **For review.** Check the nonlinear cell bound, error sampling and necessity for one-step certification on pp. 9–13. Check the subgroup argument and the quantifier order in Theorems 4–6. [Hartmanis](https://doi.org/10.1016/S0019-9958(62)90193-6) studied stable partitions. [Witsenhausen](https://doi.org/10.1109/TIT.1976.1055607) and [Ravi and Dey](https://arxiv.org/abs/1610.00867) give coding precedents. The proposed contribution is the simultaneous update separation and its reduction to an existing capacity. Priority is open.
 
+Next · [[Paper XXV Can consistency costs recover multiplication]]
+
 Previous · [[Paper XXIII Can internal observers tell two worlds apart]]

@@ -11,4 +11,4 @@ Two examples in dimension $n>1$ over $\mathbb F_q$ show the range.
 
 A field allows cancellation, so a nonzero member of $W$ would force every multiplier into the base field. In the second algebra all multipliers act by scalars on $U$, and a nonzero pure $U$ multiplier is not scalar on the whole algebra.
 
-A next question is which parts of an algebra can be reconstructed from the cost as the permitted multipliers vary. See [[The intrinsic cost of consistency]] and [[Paper XXIV The cost of making a diagram commute]].
+[[Paper XXV Can consistency costs recover multiplication]] answers the reconstruction question for ordinary families and coupled matrix experiments. See [[The intrinsic cost of consistency]] and [[Paper XXIV The cost of making a diagram commute]].
