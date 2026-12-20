@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> **Paper XXVIII draft 1.** [[Paper XXVIII Can an observer recover the geometry of its world]] asks for checks of the binary exception on p. 5 and the adaptive landmark adversary on p. 6. [[What motion reveals about hidden geometry]] adds a separate translation proposition for review.
+
 > **Paper XXVII draft 1.** [[Paper XXVII What geometry must every observer simulate]] asks for a check of the fixed-list lower bound on pp. 5–6 and earlier work on translated parity queries.
 
 > **Paper XXVI draft 1.** [[Paper XXVI Can a system discover its own consistency cost]] requests checks of minimal cost under subquotients, tree depth versus leaf count, the ambient cost interval and deterministic probe lower bounds. Please compare the examples with earlier work on multiplicity tree automata.

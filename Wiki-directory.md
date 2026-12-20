@@ -234,6 +234,8 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Paper XXV Can consistency costs recover multiplication]]
 - [[Paper XXVI Can a system discover its own consistency cost]]
 - [[Paper XXVII What geometry must every observer simulate]]
+- [[Paper XXVIII Can an observer recover the geometry of its world]]
+- [[What motion reveals about hidden geometry]]
 - [[Paying for all depth layers]]
 - [[Permissible observations]]
 - [[Physical measurement and internal access]]

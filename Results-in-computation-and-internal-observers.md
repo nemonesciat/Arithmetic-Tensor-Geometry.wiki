@@ -2,7 +2,7 @@
 
 **What can observers discover about the laws of their world?** XXI separates computational tasks. XXII and XXIII compare experiments. XXIV prices shared memory. XXV and XXVI ask how to reconstruct a law with and without a cost oracle.
 
-[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii)
+[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii) · [Paper XXVIII](#paper-xxviii)
 
 A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
 
@@ -114,6 +114,17 @@ The full projection test checks elimination of the unknown shift. Read the rank 
 | [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L69-L78) | Size-two matrix experiments recover multiplication | [`recover`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L32) · [`schur`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L19) |
 | [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L98-L105) | Depth two or three for internal product tests | [`scalarResidual`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L70) |
 | [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L124-L130) | Exponential query cost for a marked law | — |
+
+## Paper XXVIII
+
+[[Paper XXVIII Can an observer recover the geometry of its world]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean)
+
+| Statement | Result | Formal evidence |
+|---|---|---|
+| [Theorem 1](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex#L51) | Exact adaptive and fixed costs between interval scales. | [Default-branch arithmetic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean#L57) only |
+| [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex#L67) | The worse directed exponent gives a metric. | [Composition through triangle](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean#L20) in bound form |
+| [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex#L96) | Hamming drops classify all visible levels and remaining row symmetries. | [Contrast inequality](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean#L72) and [four-point obstruction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean#L101) |
+| [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex#L122) | Exact certificate and online landmark counts. | [Scalar identity](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean#L63) only |
 
 ## Paper XXVII
 
