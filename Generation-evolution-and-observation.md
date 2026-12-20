@@ -34,7 +34,7 @@
 
 ## How quickly does the number of distinguishable outputs grow?
 
-[[Counting distinguishable arithmetic outputs]] compares four regular quartics at two on the same five-dimensional input space. [[Coupling generation and encoding]] removes the earlier independent summands. [[Binary returns in a ternary quadratic]] now includes a proof of a full interval. Next ask whether a regular quadratic can have an intermediate exponent on all primitive inputs.
+[[Counting distinguishable arithmetic outputs]] compares four regular quartics at two on the same five-dimensional input space. [[Coupling generation and encoding]] removes the earlier independent summands. [[Binary returns in a ternary quadratic]] now includes a proof of a full interval. [[Paper XI One tensor orbit three arithmetic spectra]] gives an intermediate quadratic exponent even at fixed tensor rank and capacity. See [[Prevalence and diversity of arithmetic growth]].
 
 ## When can a finite observation certify transcendence?
 
@@ -47,10 +47,10 @@
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All ten manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All eleven manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

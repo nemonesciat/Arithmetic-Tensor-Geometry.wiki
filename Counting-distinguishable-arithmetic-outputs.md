@@ -1,6 +1,6 @@
 # Counting distinguishable arithmetic outputs
 
-*Paper X · Review draft 4 · [Sections 15–20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf#page=18) · [[Generation evolution and observation]]*
+*Paper X · Review draft 5 · [Sections 15–20](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf#page=18) · [[Generation evolution and observation]]*
 
 How many different arithmetic growth rates can an observer distinguish with $n$ digits? Hold the prime at two, degree at four and dimension at five. Allow **every primitive numerical start**, meaning at least one coordinate is odd. Four regular maps give the following answers.
 
@@ -12,6 +12,8 @@ How many different arithmetic growth rates can an observer distinguish with $n$ 
 | Coupled quartic | $4^n$ | 65,536 | 1 |
 
 The exponent records exponential growth. The counts distinguish the first two rows even though their exponents agree. These are examples, not a list of all possible growth laws.
+
+**Follow-up.** [[Paper XI One tensor orbit three arithmetic spectra]] realizes an intermediate exponent in degree two and compares rank and capacity. [[Prevalence and diversity of arithmetic growth]] compares the probability of transcendence with the entire output set.
 
 ## The invariant
 

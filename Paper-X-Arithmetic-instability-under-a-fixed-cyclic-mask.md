@@ -1,8 +1,8 @@
 # Paper X Arithmetic instability under a fixed cyclic mask
 
-*Review draft 4 · [[Generation evolution and observation]] · Evolution and observation*
+*Review draft 5 · [[Generation evolution and observation]] · Evolution and observation*
 
-[Read the twenty-seven-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
+[Read the twenty-eight-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
 
 **The same dynamics exhibit rigidity along one family and instability along another.** A period-three perturbation preserves every content reading. A period-nineteen perturbation with independent variables changes the Liouville rate to a rational number for every nonzero amplitude. The real rate remains continuous. Its arithmetic type changes arbitrarily close to a fixed baseline.
 
@@ -17,6 +17,8 @@ Sections 11–14 study [[Generated and encoded transcendence]] and [[Binary retu
 **Beyond the plane.** At $t$ of order $m$ the entire transcript survives arbitrary changes of all input coefficients modulo $2^{m+1}$, including changes outside the plane. Through $N_m$ the difference induction gives an extra digit. At that depth the normalized reductions coincide and the surviving term keeps them nonzero forever. The precision is sharp because modulo $2^m$ one can erase $t$. Consequently every point on the exceptional line has open rational regions arbitrarily close in the full input space. Openness elsewhere remains unresolved.
 
 Section 20 connects [[Learning a growth rate from divisibility]] to the observation programme. Sections 15–19 introduce [[Counting distinguishable arithmetic outputs]]. The regular ternary quadratic has a full interval, and [[Coupling generation and encoding]] realizes the same Liouville value by two mechanisms without independent summands.
+
+Section 21 prices repeated divisibility tests with and without reuse. [[Paper XI One tensor orbit three arithmetic spectra]] gives a shorter independent presentation of the counting examples and compares feedback at fixed rank.
 
 ## What varies
 

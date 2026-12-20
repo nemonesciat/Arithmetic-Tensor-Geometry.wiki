@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Paper XI draft 1 and X draft 5.** Start with [[Paper XI One tensor orbit three arithmetic spectra]]. The quadratic intermediate case is realized within one output orbit. [[Prevalence and diversity of arithmetic growth]] gives exact measure comparisons. [[Learning a growth rate from divisibility]] now prices reused and fresh precision. Next classify the rest of the output orbit and compare distributions of bins under tensor products.
+
 **Paper X draft 4.** [[Counting distinguishable arithmetic outputs]] and [[Coupling generation and encoding]] cover Sections 15–19. Section 20 gives [[Learning a growth rate from divisibility]]. The ternary quadratic fills a real interval. A separate family gives an intermediate exponent in every degree at least four. The seventh survivor search excludes height through 2048. Next target a full-space intermediate exponent for a regular quadratic and ask which observation costs realize the ideal bin counts.
 
 **Paper X draft 3.** Start with [[Generated and encoded transcendence]] and [[Binary returns in a ternary quadratic]]. The same tensor and Liouville value can have different local images. Next look for this contrast in a coupled system, a seventh rational survivor in the binary example, or an open ternary region away from the two-return set. The mask now has ambient open rational regions approaching the exceptional line.

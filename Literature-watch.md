@@ -13,6 +13,16 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Arithmetic spectra and feedback
+
+For [[Paper XI One tensor orbit three arithmetic spectra]] searched web and arXiv records for local canonical height itineraries, dyadic repellers, polynomial word complexity, tensor capacity, asymptotic restriction and changes of tensor outputs under iteration.
+
+- **Read, selected statements and abstract.** [DeMarco and Ghioca](https://arxiv.org/pdf/1602.05614#page=3) already give irrational local heights and an interval of values via valuation itineraries in a function-field setting. [Fan, Liao, Wang and Zhou](https://numdam.org/articles/10.1016/j.crma.2006.12.007/) give symbolic conjugacies for transitive weak repellers. The latter comparison is from the abstract.
+- **Read, abstract and introduction respectively.** [Simpson](https://arxiv.org/abs/1702.04394) relates subshift entropy and dimension. [Artigue, Carrasco-Olivera and Monteverde](https://arxiv.org/pdf/1801.08774#page=2) point to Cassaigne for polynomial exponents between one and two. A three-halves exponent in symbolic dynamics alone is not a novelty claim.
+- **Read, abstracts.** [Christandl, Vrana and Zuiddam](https://arxiv.org/abs/1709.07851) on asymptotic restriction and [Bürgisser et al.](https://arxiv.org/abs/1711.08039) on scaling and the null cone provide the static comparison. Equality of the invariants here follows directly from invertibility and determinant one.
+
+No exact match located for the three full dyadic spectra inside one output orbit, the common-format quartics or the specific prevalence change. The search cannot certify priority. Further review should include work on local height distributions and symbolic itineraries of quadratic rational maps.
+
 ## 20 December 2026 UTC · Local heights and arithmetic instability
 
 For [[Paper X Arithmetic instability under a fixed cyclic mask]] searched arXiv and the web for irrational local escape rates, variation of canonical heights, transcendence and projected group multiplication.

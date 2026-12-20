@@ -1,6 +1,6 @@
 # Research by topic
 
-**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the ten drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] includes the replay for [[Paper X Arithmetic instability under a fixed cyclic mask]]. See also [[Open regions of transcendental growth]] and [[A Cantor set of arithmetic growth rates]].
+**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the eleven drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] includes the replay for [[Paper X Arithmetic instability under a fixed cyclic mask]]. See also [[Paper XI One tensor orbit three arithmetic spectra]], [[Open regions of transcendental growth]] and [[A Cantor set of arithmetic growth rates]].
 
 **Outside reading.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] · [[Prior work on projections and group profiles]] · [[Literature watch]]
 

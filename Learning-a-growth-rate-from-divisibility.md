@@ -16,6 +16,12 @@ Fix the ternary countdown of [[Open regions of transcendental growth]]. An unkno
 
 Assign consecutive aligned binary intervals of lengths $2^{-\ell_h}$ with $\ell_h$ the rounded-up base-two logarithm of $(N(n)-1)/w_h$. The addresses give an ordered decision tree. Every split is a threshold on $h$. Once the group is known, balanced thresholds on $c$ finish the job. Rounding and the initial tests cost at most four answers above the counting bound.
 
-This compares **answer counts**. One divisibility test may require many input digits, and reading a distant rate digit may itself be expensive. The next question is how the optimum changes when precision is also charged.
+This compares **answer counts**. One divisibility test may require many input digits, and reading a distant rate digit may itself be expensive. Section 21 of draft 5 gives two pricing laws.
+
+## Charging for the digits inspected
+
+With reuse, pay the largest threshold per coordinate. The minimax total lies between $n$ and $n+2$. On the start $(1,p^h,0)$ distinguishing $h=n-1$ from $h=n$ requires testing threshold $n$. In the upper bound, once the first gap is known, stop inspecting the second as soon as it cannot place a second zero in the prefix.
+
+With fresh payment, pay the threshold again for each query. The total is $n\log_2 n-n\log_2\log_2 n+O_d(n)$. The lower bound uses first gaps close to $n$. For the upper bound first separate first gaps of order at most the square root of $n$. Only these can require learning the second gap. Group possible large orders into descending blocks and search inside the selected block. See [the proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf#page=27).
 
 [Check the code lengths and counts](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/output_growth.py) · [Lean gap lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/OutputGrowth.lean)
