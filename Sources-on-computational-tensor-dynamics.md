@@ -15,6 +15,15 @@
 | [Binder, Braverman and Yampolsky, On computational complexity of Siegel Julia sets](https://arxiv.org/abs/math/0502354) | Context for computational questions about fractals. The box dimension example here concerns a supplied family of seeds. |
 | [Doron-Arad and Mossel, The Three-Body Problem is Computationally Hard](https://arxiv.org/abs/2612.22767) | Motivation only. Fixed physical time, real trajectories and approximation are separate from iteration of finite-ring tensors. |
 
+## Reversibility and regularity in draft 2
+
+* [Bennett, Time/Space Trade-Offs for Reversible Computation](https://doi.org/10.1137/0218053) supplies the recursive computation with clean intermediate storage.
+* [Aaronson, Grier and Schaeffer, The Classification of Reversible Bit Operations](https://arxiv.org/abs/1504.05155) discusses dual-rail conservative universality and the role of ancillary bits.
+* [Eppstein, The Complexity of Iterated Reversible Computation](https://arxiv.org/abs/2112.11607) and [Demaine, Hearn, Hendrickson and Lynch, PSPACE-Completeness of Reversible Deterministic Systems](https://arxiv.org/abs/2207.07229) establish the computational scope of reversibility. Reversible hardness alone is established prior work.
+* [Abo, Seigal and Sturmfels, Eigenconfigurations of Tensors](https://arxiv.org/abs/1505.05729) gives the projective symmetric tensor and gradient context.
+
+The search covered reversible circuit iteration, conservative gates, symmetric homogeneous maps, cubic gradients and finite-field prediction. The proposed contribution in [[Reversible computation on a regular tensor]] is the simultaneous realization, especially [[A six variable regular gate]]. No exact match was located. Priority is unresolved.
+
 ## Claims worth checking for priority
 
 The targeted search covered finite dynamical systems, iterated circuit value, unary automata, polynomial maps over finite rings, observability, exact lumping, local polynomial lifts, linear sketches and complexity of fractals. It did not settle priority. Equivalent results could appear under automata or modular recurrence terminology.

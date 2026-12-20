@@ -1,6 +1,6 @@
 # Volume III research handoff
 
-[[Paper XXI Accessible invariants]] introduces binary-time and eventual-zero complexity. Start at [[The geometry of accessible invariants]]. Review fixed versus varying precision, recognition of minimal linear cost and the source of fractal input. Next ask whether a hard observation boundary survives regularity restrictions.
+[[Paper XXI Accessible invariants]] introduces binary-time and eventual-zero complexity. Start at [[The geometry of accessible invariants]]. Review fixed versus varying precision, recognition of minimal linear cost and the source of fractal input. Draft 2 proves a boundary under regularity on a reversible Boolean code. See [[Reversible computation on a regular tensor]]. Next ask for a canonical observation or spatial locality.
 
 [[Paper XX The geometry of observation]] derives the rational period restriction and cubic threshold. Draft 2 adds [[Conservation of observational sensitivity]], quantitative exclusion at five and [[Review a claim from Paper XX]] on coprime periods in odd dimensions. Next determine optimal five-view stability and look for equivalent classifications in [[Sources on projected observations]].
 
