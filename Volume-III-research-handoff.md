@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+[[Paper XX The geometry of observation]] derives the rational period restriction and cubic threshold. Next determine optimal five-view stability and look for equivalent classifications in [[Sources on projected observations]].
+
 **XIX draft 1 and XVIII draft 3.** Start with [[Paper XIX What does a change of basis cost]] and [[A spectrum of attainable resource splits]]. Next test closed profiles along one actual orbit, arbitrary frame mixing, effective conversion and the higher-prime lower exponent.
 
 **XVIII draft 2.** [[The geometry of resource exchange]] is the central thesis page. [[Two primes and the cost of a history]] settles the lower limiting exponent. Next price changing representations, test higher-dimensional observations and investigate the upper exponent for three and five.

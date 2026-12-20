@@ -1,5 +1,7 @@
 # Literature watch
 
+**Paper XX.** [[Sources on projected observations]] collects work on fusion frames, adaptive information, cyclic orbits, coefficient fields and approximation. Priority remains open for the factored rotation constraint.
+
 A dated log of checks for new work. The subject is weeks old and moving, so the aim is a short entry each day a check is made: what was looked at, what was new, and what was only seen in a search summary and still needs reading.
 
 **How to add an entry.** Put the newest first. Say what you searched and where. Mark each item *read* (you read the abstract or the text) or *listed* (a search returned it and you have not opened it). Do not record a claim about a paper you have only seen listed.
