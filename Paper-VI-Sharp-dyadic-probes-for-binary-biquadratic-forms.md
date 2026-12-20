@@ -1,6 +1,6 @@
 *Review draft 3 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.tex) · [Literature and reproduction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/memory-review.md) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MemoryPapers.lean)*
 
-**Draft 3.** [[The geometry of learning tensor properties]] gives two exact costs and an odd-prime example. [[Why 108 fixed questions suffice]] settles the question raised in [issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35). The earlier review below applies only to draft 1.
+**Draft 3.** [[The geometry of learning tensor properties]] gives two exact costs and an odd-prime example. [[Why 108 fixed questions suffice]] settles the question raised in [issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35). The draft 2 checks are on [[Seventeen adaptive questions]]. Draft 3 awaits review.
 
 ## How many questions determine all answers?
 
@@ -104,3 +104,5 @@ for c in range(36):
 print('probes whose removal merges two records:', need, 'of 36  (%.0fs)' % (time.time() - t0))
 ~~~
 </details>
+
+**Draft 2, reviewed 19 December.** The adaptive depth 8H − 7 and the fixed lower bound 36·2<sup>H−3</sup>: no error found. The review, with a table of the computation behind the bound 17 at cap three, is on [[Seventeen adaptive questions]].

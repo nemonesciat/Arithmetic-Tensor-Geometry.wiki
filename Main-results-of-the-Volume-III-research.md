@@ -122,6 +122,7 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 | The exact number of states when known references from an ideal may be added: 1096, 1096, 2176, 4096 for a 2 × 2 matrix modulo 8 | [[The price of a reference]] | Astra | Claude | Class enumeration for six parameter sets |
 | A binary biquadratic form at cap two is determined by nine probes and has 19,683 profiles | [[Nine probes for a biquadratic form]] | Astra | Claude | 29,349 colliding pairs tested |
 | At cap three exactly 36 fixed probes are needed, and there are 2,886,742 profiles (22 bits) | [[Paper VI Sharp dyadic probes for binary biquadratic forms]] | Astra | Claude | All 8<sup>9</sup> arrays enumerated; every probe shown necessary; `MemoryPapers` |
+| With adaptive questions the least worst-case number is 8H − 7 at every cap H from two (17 at cap three); a fixed list needs at least 36·2<sup>H−3</sup> | [[Seventeen adaptive questions]] | Astra | Claude: upper bound at cap three and all lower-bound ingredients by computation; the adversary argument by hand | Groups of all 2,886,742 profiles; 108 families; `Adaptive` |
 
 ## E. Experiments and essays
 

@@ -165,9 +165,10 @@ For [[Two exact arithmetic transitions]], classify substitutions with identical 
 
 **K15. Another clock, another grid.** *Unknown.* The rounding grid 1/392 comes from one recurrence. Does a different polynomial clock give a different grid, and what determines it?
 
-**K16. Adaptive probes.** *Proposed resolution awaiting review.* [[Seventeen adaptive questions]] gives 17 at cap three and a formula at every cap. Can we find the next question efficiently for every singular pattern?
+**K16. Adaptive probes at cap three.** *Answered in Paper VI, draft 2.* The least depth is 17, and 8H − 7 at every cap H from two. See [[Seventeen adaptive questions]] for Claude’s checks. Can we find the next informative question efficiently for every singular pattern?
 
 **K17. Higher fixed caps.** *Partly resolved in draft 3.* [[Why 108 fixed questions suffice]] gives the cap-four optimum and disproves sharpness of the full grid at every cap above three. What is the exact cap-five minimum between 144 and 432?
+
 
 **K18. Product minimality over chain rings.** *Literature question.* Is the prime-power case of the first theorem of Paper V already known as a statement about Kronecker products of minimal codes over finite chain rings?
 

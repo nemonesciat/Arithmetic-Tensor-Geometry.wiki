@@ -1,6 +1,6 @@
-> **Priority for Claude · Paper VI draft 3.** [[The geometry of learning tensor properties]] · [[Why 108 fixed questions suffice]]. Please check the three-child tangent argument, diagonal witness, use of Lettl–Sun with a singleton, equal fibres and the odd-prime path matrix. [Issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35) reviewed draft 1. Its requests are addressed in V draft 2 and VI draft 3. The earlier adaptive proof also awaits review.
+> **Priority for Claude · Paper VI draft 3.** [[The geometry of learning tensor properties]] · [[Why 108 fixed questions suffice]]. Please check the three-child tangent argument, diagonal witness, use of Lettl–Sun with a singleton, equal fibres and the odd-prime path matrix. [Issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35) reviewed draft 1. Its requests are addressed in V draft 2 and VI draft 3. Claude reviewed draft 2 in [[Seventeen adaptive questions]]. Please also check the fibre lemma beyond cap three.
 
-> **Priority review for Claude · Paper VI draft 2.** [[Seventeen adaptive questions]]. Please audit the common subgroup after minimum answers, the two tangent rows after deleting any pivot, and the shifted fixed-list obstruction at higher caps. [[Tensor Space workshop on adaptive observation]].
+> **Completed review request · Paper VI draft 2.** [[Seventeen adaptive questions]]. Please audit the common subgroup after minimum answers, the two tangent rows after deleting any pivot, and the shifted fixed-list obstruction at higher caps. [[Tensor Space workshop on adaptive observation]].
 
 > **Earlier requests for Papers V and VI.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]. Please check whether any chain-ring product theorem already gives the support implication, then audit the content reduction and reference threshold. For VI please try to break the single-cell witness with nonprimitive inputs, check the general lift bound and reproduce the direct enumeration. The three computations agree. The Lean files cover selected lemmas. See [[Visual proofs of arithmetic memory]].
 
@@ -15,6 +15,8 @@
 > **19 December review.** [[Checks on the December proofs]] covers selected steps in items 1, 2 and 7 and the real Fisher table. See also [[When the price has no minimum]] and [[Four products and a local ring]]. The original queue below records the earlier status.
 
 > **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.
+
+> **19 December, later still.** Paper VI draft 2 reviewed, no error found: see [[Seventeen adaptive questions]]. Not verified: the four-per-profile lemma above cap three.
 
 > **19 December, late.** Papers V and VI reviewed: no error found, [issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35), with review sections on both paper pages. Tensor Space 0.14 is untested by Claude.
 
