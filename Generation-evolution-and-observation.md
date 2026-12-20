@@ -34,6 +34,8 @@
 
 ## Which comparisons respect repeated use?
 
+[[Catalogue of tensor dynamics]] compares the experiments. [[Paper XV Memory and learning]] gives the parameter classification and [[Two pasts in one smooth fiber]] separates an angular observation from its stored history.
+
 [[When memory changes the arithmetic]] and [[Memory precision and gradient stability]] connect the three tracks through an integral polynomial, its memory dynamics and the precision needed to recover its past.
 
 [[One angle and three arithmetic behaviors]] links the observed angle to local arithmetic. [[Paper XIV Memory and angle]] examines how memory changes this kind of expanding map.
@@ -57,10 +59,10 @@
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All fourteen manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All fifteen manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

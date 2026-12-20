@@ -36,4 +36,4 @@ $$
 
 At gain $6/13$ it can vanish, yet the angle remains strictly determined by the output. For every $6/13<\kappa<6/7$, distinct inputs with the same output exist. Thus recovery can become arbitrarily sensitive before it becomes ambiguous. This is a one-step threshold on the trapping region. It does not prove a collision on the invariant attractor or determine the critical gain of the arctangent model.
 
-**Open experiment.** Compare how loss readouts align with the expanding direction. Can a learned observation attenuate the rapidly growing gradient while retaining the information needed to tell pasts apart?
+**Draft 3.** At the critical gain, the optimal inverse exponent on the trapping region is exactly one third. Recovering inputs to scale $2^{-k}$ in the worst case costs about $3k$ output bits per coordinate up to additive constants. Section 12 shows that no fixed nonconstant smooth readout can remove exponential angular-bias sensitivity everywhere on the degree-nine attractor. [[Paper XV Memory and learning]] classifies parameter directions and gives a stable comparison.

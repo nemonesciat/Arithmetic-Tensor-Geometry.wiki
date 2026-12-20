@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Memory and learning
+
+For [[Paper XV Memory and learning]], searched reservoir capacity, recurrent sensitivity and retention tradeoffs. Read the abstracts of [Dambre et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400147/) and [Zucchet and Orvieto](https://papers.neurips.cc/paper_files/paper/2024/hash/fbb07254ef01868967dc891ea3fa6c13-Abstract-Conference.html). The scalar capacity sum is classical. Increased parameter sensitivity with memory is also established. Review the specific stable-direction criterion and dense-curve hypotheses separately before any priority claim.
+
 ## 20 December 2026 UTC · Fractal memory and angular arithmetic
 
 See [[Fractal tensors and recurrent networks]] for the source links. Abstracts read for Gelß and Schütte on tensor-generated fractals, Mayer and Obst on echo-state representations, Irie et al. on self-modifying weights, Cornelissen and Reynolds on matrix divisibility and Sanna on Lucas valuations. Rumelhart et al. listed for backpropagation. These precedents cover individual mechanisms. Priority of either explicit realization is unresolved.

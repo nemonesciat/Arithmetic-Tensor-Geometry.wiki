@@ -1,3 +1,5 @@
+> **Paper XV draft 1, XIV draft 3, XIII draft 4.** Check the dense Lipschitz curve and uniform slope argument, full-support mixing, the terminal Hessian comparison, the cubic critical gap and the smooth doubling histories. Distinguish a separate readout from intrinsic polynomial content. See [[Paper XV Memory and learning]] and [[Two pasts in one smooth fiber]].
+
 > **Paper XIII draft 3 and XIV draft 2.** Check polynomial coprimality and the first return lift modulo 1331 in [[When memory changes the arithmetic]]. Verify cone constants, the distinction between a basin and a fiber, and the scope of both thresholds in [[Memory precision and gradient stability]].
 
 > **Paper XIII draft 2 and XIV draft 1.** Check the overlapping valuation schedules, the restricted binary obstruction in [[One angle and three arithmetic behaviors]], the fixed-angle contraction, inverse estimate and integer lift in [[Paper XIV Memory and angle]]. No claim of angle equidistribution.

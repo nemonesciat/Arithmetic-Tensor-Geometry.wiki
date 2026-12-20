@@ -1,8 +1,10 @@
 # Paper XIII Changing interactions
 
-*Review draft 3 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ChangingTensor.lean) · [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/changing.py)*
+*Review draft 4 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ChangingTensor.lean) · [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/changing.py)*
 
 **Can the integer image keep changing when the rational relations have stopped changing?** Yes. In this example the relations stay fixed from the outset. The local lattice index has a transcendental growth rate at every prime from five onwards.
+
+**Draft 4.** [[Two pasts in one smooth fiber]] gives distinct arithmetic rates for genuine infinite pasts with identical future angular observations, using a smooth rule and a separate readout.
 
 **Draft 3.** [[When memory changes the arithmetic]] gives a degree-nine polynomial with no common polynomial factor. Its normalized eleven-adic content rate changes from zero to transcendental on changing the direction of the initial memory. See Sections 11–13 and [[Memory precision and gradient stability]].
 

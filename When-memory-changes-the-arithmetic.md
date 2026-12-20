@@ -50,6 +50,6 @@ $$
 d_0=1,\qquad d_{n+1}=(5-x_n)^2d_n^9 .
 $$
 
-The zero past has rate zero. The one past gives the same series above because $5^5-1$ contains exactly one factor of eleven. This comparison separates the past from the future input. The observation is one-way. An exact pair of rational infinite pasts on the smooth two-way solenoid giving distinct rates is still open.
+The zero past has rate zero. The one past gives the same series above because $5^5-1$ contains exactly one factor of eleven. This comparison separates the past from the future input. The observation is one-way. [[Two pasts in one smooth fiber]] solves the comparison on a different smooth solenoid using an extra readout. It remains open for the original degree-nine polynomial.
 
 [Reproducible integer and sensitivity checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/memory_rate.py) · [[Memory precision and gradient stability]]

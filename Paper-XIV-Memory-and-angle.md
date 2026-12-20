@@ -1,8 +1,10 @@
 # Paper XIV Memory and angle
 
-*Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
+*Review draft 3 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
 
 **Can a fractal record of the past survive when memory changes the future?** In this model it can. The first memory example in [[Changing tensors and attractors]] was a recorder. Here the stored value also steers the expanding angle.
+
+**Draft 3.** Sections 11–13 establish the critical inverse exponent and an exponential sensitivity result for every nonconstant fixed smooth readout. [[Paper XV Memory and learning]] extends this to a criterion on parameter directions.
 
 **Draft 2.** Sections 6–10 give [[When memory changes the arithmetic]] and [[Memory precision and gradient stability]]. These include the degree-nine model, a sensitivity bound for a shared phase bias and two separate thresholds for loss of information. [New checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/memory_rate.py).
 
