@@ -24,4 +24,6 @@ Each use of the parameter contributes $\lambda_{j+1}\partial_a F_a(s_j)$ to the 
 
 Here is a simple distinction one can measure. For the one-way memory example, the derivative of the angle after $n$ steps with respect to its original angle is $3^n$ in local coordinates. The derivative of memory with respect to its original value at fixed original angle is $4^{-n}$. The same computation amplifies one perturbation and erases another. With two-way feedback the Jacobians mix these directions. The separate factors no longer describe the full derivative.
 
+**Partial answer.** [[Memory precision and gradient stability]] gives matching precision and derivative exponents in a separated binary model, and quantitative cone estimates in the smooth two-way model.
+
 **Research question.** Does the geometry of a memory fiber control the precision needed to decode the past and the conditioning of gradients used to train the system? Decoding and differentiation are different tasks, and a common bound would need a proof.

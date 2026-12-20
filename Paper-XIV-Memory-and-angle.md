@@ -1,10 +1,12 @@
 # Paper XIV Memory and angle
 
-*Review draft 1 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
+*Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
 
 **Can a fractal record of the past survive when memory changes the future?** In this model it can. The first memory example in [[Changing tensors and attractors]] was a recorder. Here the stored value also steers the expanding angle.
 
-## The feedback rule
+**Draft 2.** Sections 6–10 give [[When memory changes the arithmetic]] and [[Memory precision and gradient stability]]. These include the degree-nine model, a sensitivity bound for a shared phase bias and two separate thresholds for loss of information. [New checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/memory_rate.py).
+
+## The original feedback rule
 
 Use a unit complex number $u$ for angle and a complex number $w$ with $|w|\le3/2$ for memory. Set
 

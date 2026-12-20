@@ -15,6 +15,7 @@
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
 | Read the fourteen papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Paper XIII Changing interactions]] · [[Paper XIV Memory and angle]] |
+| Investigate memory | [[When memory changes the arithmetic]] · [[Memory precision and gradient stability]] |
 | Explore the changing product | [[Tensor feedback and time]] · [[Changing tensors and attractors]] · [[Fractal tensors and recurrent networks]] |
 | Check a claim or contribute | [[Evidence and review]] · [[Review queue]] |
 

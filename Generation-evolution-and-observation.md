@@ -34,6 +34,8 @@
 
 ## Which comparisons respect repeated use?
 
+[[When memory changes the arithmetic]] and [[Memory precision and gradient stability]] connect the three tracks through an integral polynomial, its memory dynamics and the precision needed to recover its past.
+
 [[One angle and three arithmetic behaviors]] links the observed angle to local arithmetic. [[Paper XIV Memory and angle]] examines how memory changes this kind of expanding map.
 
 [[Paper XIII Changing interactions]] studies a product that updates itself and its state. [[Changing tensors and attractors]] separates the autonomous law from controlled changes.
