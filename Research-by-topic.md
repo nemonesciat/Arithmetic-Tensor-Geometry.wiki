@@ -1,5 +1,7 @@
 # Research by topic
 
+[[Illustrated guide to the six papers]] includes a step-by-step replay of the learning theorem.
+
 [[Home]] · [[Course guide]] · [[Evidence and review]] · [[Open problems in the Volume III research]]
 
 ## Start with a question

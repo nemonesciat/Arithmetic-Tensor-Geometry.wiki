@@ -1,5 +1,7 @@
 *Volume III · [[Properties of tensors and questions]] · [Paper VI, draft 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · 19 December 2026*
 
+[Download the offline replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/learning.html) · [[Illustrated guide to the six papers]]
+
 ## Can geometry tell us the minimum cost of learning?
 
 **Yes, under explicit observation rules.** Three objects enter the answer. Which tensors could we have started with? Which ones count as the same answer to our question? Which measurements are allowed to distinguish them?

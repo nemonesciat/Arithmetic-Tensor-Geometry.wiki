@@ -1,5 +1,7 @@
 [Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-ii-geometry.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-ii-geometry.tex) · [[Three papers for review]]
 
+**Illustrated draft 3.** [[Illustrated guide to the six papers]] · [Figure PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/critical.pdf)
+
 ## Working thesis
 
 For a fixed regular ternary quadratic and prime, finitely many polynomial congruence tests determine the remaining growth precisely when the normalized limit is rational. **The open conjecture is that every singular critical cubic admits such tests.** This would imply that transcendental growth requires a smooth critical cubic.

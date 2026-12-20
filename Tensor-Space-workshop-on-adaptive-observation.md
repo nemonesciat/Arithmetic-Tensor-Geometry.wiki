@@ -1,5 +1,7 @@
 *[[Tensor Space]] · [[Seventeen adaptive questions]] · Workshop proposal and tested replay data*
 
+**Working companion.** [Download the offline replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/learning.html) · [[Illustrated guide to the six papers]]. The standalone demonstration implements the fixed transcript. The [Tensor Space roadmap](https://github.com/nemonesciat/Tensor-Space/blob/main/ROADMAP.md) records the requests for an integrated workshop and proof provenance.
+
 **Extension for the workshop.** Offer a known parity toggle for the three-odd-entry mask. Show 14 versus 17 calls at cap three. For [[Why 108 fixed questions suffice]], display each parent as a two-by-two tile. Hide any two children and draw the pair of forms that becomes indistinguishable. Use the [checked examples](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/companions/visual-proofs/learning.py).
 
 ## Guess the profile

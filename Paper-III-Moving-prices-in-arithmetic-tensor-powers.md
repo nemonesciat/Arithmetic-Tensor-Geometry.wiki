@@ -1,5 +1,7 @@
 [Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.tex) · [[Three papers for review]]
 
+**Illustrated draft 3.** [[Illustrated guide to the six papers]] · [Figure PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/cover.pdf)
+
 ## Thesis
 
 For odd $p$, the normalized cost $F_n(t)=2^{-n}R_{\exp(-t/n)}(W_p^{\otimes n})$ agrees asymptotically with $e^t$ near zero and admits a uniform proportional saving at large fixed $t$. The proposed bounds are

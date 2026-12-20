@@ -1,5 +1,7 @@
 [Read Paper IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.tex) · [[Arithmetic Renormalization]]
 
+**Illustrated draft 7.** [[Illustrated guide to the six papers]] · [Figure PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/siblings.pdf)
+
 ## What happens when the microscopic labels disappear?
 
 Fix a prime $p$. On the binary tree in this paper, every spin assignment is allowed. Its weight is a product of positive integers, none divisible by $p$. At full resolution there is no common factor of $p$ at all. Sum the weights, however, and the valuation of that single integer per leaf has a Liouville limit.
@@ -216,4 +218,3 @@ print('orientation example:', tot(w1, 0), tot(w2, 0), tot(w1, 8), tot(w2, 8))
 print('59/4 from recurrence: a(2r)/4^r -> 5, a(2r+1)/(2*4^r) -> 49/2; average', Fr(5+Fr(49, 2), 2), '; plain:', Fr(Fr(93, 3)+Fr(44+31, 2), 2))
 ~~~
 </details>
-

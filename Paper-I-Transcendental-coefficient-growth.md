@@ -1,5 +1,7 @@
 [Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.tex) · [[Three papers for review]]
 
+**Illustrated draft 3.** [[Illustrated guide to the six papers]] · [Figure PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/digits.pdf)
+
 ## Thesis
 
 Six integer coefficients suffice for transcendental normalized coefficient growth in ternary quadratic iteration. A recurrence on integers determines the binary digits and classifies every finite family's polynomial relations by orbit intersection.
