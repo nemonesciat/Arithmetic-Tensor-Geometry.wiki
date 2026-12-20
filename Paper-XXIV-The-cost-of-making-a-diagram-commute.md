@@ -1,3 +1,5 @@
+[[Paper library]] · [Statement index for XXIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxiv) · [[Lean proof index]]
+
 **Review draft 2** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py)
 
 [Draft 2 Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Consistency.lean) · [Draft 2 checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/consistency.py)

@@ -1,3 +1,5 @@
+[[Paper library]] · [Statement index for IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-iv) · [[Lean proof index]]
+
 [Read Paper IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.tex) · [[Arithmetic Renormalization]]
 
 **Illustrated draft 7.** [[Illustrated guide to the six papers]] · [Figure PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/siblings.pdf)

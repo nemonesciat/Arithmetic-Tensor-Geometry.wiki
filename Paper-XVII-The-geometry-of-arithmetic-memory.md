@@ -1,5 +1,7 @@
 # Paper XVII The geometry of arithmetic memory
 
+[[Paper library]] · [Statement index for XVII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xvii) · [[Lean proof index]]
+
 *The Geometry of Arithmetic Memory and the Emergence of Invariants · Review draft 2 · 20 December 2026 UTC*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvii-emergence.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvii-emergence.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Emergence.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/emergence.py)

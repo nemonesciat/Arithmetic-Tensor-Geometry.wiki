@@ -1,5 +1,7 @@
 # Paper XII Comparing tensor powers under embeddings that preserve iteration
 
+[[Paper library]] · [Statement index for XII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-xii) · [[Lean proof index]]
+
 *Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/FeedbackSpectrum.lean)*
 
 **What changes when an output becomes the next input?** In an ordinary tensor comparison one may use separate maps for input and output. In a simulation required to work at every depth a single injection $J$ must satisfy $JF=GJ$. Then applying the rule and translating to the larger system give the same result in either order. In characteristic zero polarization makes this exactly an embedding of the associated commutative, possibly nonassociative algebras.

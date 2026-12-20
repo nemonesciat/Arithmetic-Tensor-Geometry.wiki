@@ -1,5 +1,7 @@
 # Paper XX · The geometry of observation
 
+[[Paper library]] · [Statement index for XX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xx) · [[Lean proof index]]
+
 [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xx-observation.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xx-observation.tex) · [Exact checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/observation.py) · [Supporting Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RotationViews.lean)
 
 In the deformed Jacobi demonstration, looking straight along a nonzero residual hides it. What would it take to recover the whole operator from such images? Assume an arbitrary real three-by-three matrix, known input unit vectors and known plane normals. Each image gives the two coordinates of the projected output. Equal sensitivity means that every matrix difference of Frobenius norm one produces the same total squared change in the images.

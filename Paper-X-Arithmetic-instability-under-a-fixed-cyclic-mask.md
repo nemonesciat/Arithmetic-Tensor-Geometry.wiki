@@ -1,5 +1,7 @@
 # Paper X Arithmetic instability under a fixed cyclic mask
 
+[[Paper library]] · [Statement index for X](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-x) · [[Lean proof index]]
+
 *Review draft 5 · [[Generation evolution and observation]] · Evolution and observation*
 
 [Read the twenty-eight-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)

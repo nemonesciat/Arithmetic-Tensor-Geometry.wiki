@@ -1,11 +1,13 @@
 # Evidence and review
 
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
 [[Home]] · [[Research by topic]] · [[Course guide]]
 
 ## Review and contribute
 
 - [[Review queue]] · [[Volume III research handoff]] · [[How to contribute]]
-- [[Manuscripts and sources|Three papers for review]] · [[Open problems in the Volume III research]]
+- [[Paper library]] · [[Open problems in the Volume III research]]
 
 ## Verification and literature
 

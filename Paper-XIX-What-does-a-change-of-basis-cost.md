@@ -1,5 +1,7 @@
 # Paper XIX What does a change of basis cost
 
+[[Paper library]] · [Statement index for XIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xix) · [[Lean proof index]]
+
 *Review draft 1 · 20 December 2026 UTC · [[The geometry of resource exchange]]*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xix-frames.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xix-frames.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/FrameCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/frame_cost.py)

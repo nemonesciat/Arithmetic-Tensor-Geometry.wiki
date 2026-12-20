@@ -1,5 +1,7 @@
 # Paper XIV Memory and angle
 
+[[Paper library]] · [Statement index for XIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiv) · [[Lean proof index]]
+
 *Review draft 3 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
 
 **Can a fractal record of the past survive when memory changes the future?** In this model it can. The first memory example in [[Changing tensors and attractors]] was a recorder. Here the stored value also steers the expanding angle.

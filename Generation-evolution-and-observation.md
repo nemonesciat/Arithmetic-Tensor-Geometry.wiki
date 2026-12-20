@@ -1,5 +1,7 @@
 # Generation evolution and observation
 
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
 *Volume III · Research programme · 20 December 2026*
 
 **Which operations can generate a structure, what happens when we repeat them, and what can an observer recover?** These are three different experiments. Arithmetic cost enters each experiment. A short rule may still require a large ambient group, deep iteration or high precision to expose a difference.

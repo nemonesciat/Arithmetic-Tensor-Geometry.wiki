@@ -1,4 +1,8 @@
-This index covers seven papers and retains its original address. Papers I–III now incorporate the [standalone proofreading](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/33). Paper IV is a new draft on positive integer spin systems and partial observation.
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
+**Earlier collection · Papers I–VII.** For all 26 manuscripts use the [[Paper library]].
+
+Papers I–III now incorporate the [standalone proofreading](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/33). Paper IV is a new draft on positive integer spin systems and partial observation.
 
 [[Illustrated guide to the six papers]] · [Download the offline replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/learning.html)
 

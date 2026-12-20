@@ -1,5 +1,7 @@
 # Paper XVI Arithmetic memory
 
+[[Paper library]] · [Statement index for XVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xvi) · [[Lean proof index]]
+
 *Review draft 2 · 20 December 2026 UTC · [[Catalogue of tensor dynamics]]*
 
 [Nine-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Coupling.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/coupling.py)

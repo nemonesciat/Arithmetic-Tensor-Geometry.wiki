@@ -1,3 +1,5 @@
+[[Paper library]] · [Statement index for XXVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxvi) · [[Lean proof index]]
+
 **Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxvi-internal-cost.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxvi-internal-cost.tex) · [Seven Lean results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/InternalCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/internal_cost.py)
 
 Paper XXV supplied the minimum cost to the observer. Here each experiment returns one field element. Can the observer discover the cost and the multiplication itself?

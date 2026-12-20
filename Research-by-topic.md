@@ -1,16 +1,39 @@
 # Research by topic
 
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
+| Topic | Question |
+|---|---|
+| [Arithmetic growth](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth) | When does iteration produce rational or transcendental growth? |
+| [Prices and resources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources) | What does a change of scale, coordinates or viewpoint cost? |
+| [Observation and learning](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning) | Which observations preserve information, and how many suffice? |
+| [Groups and simulation](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation) | What survives projection, relabeling or simulation? |
+| [Feedback and memory](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory) | How does a changing tensor store its history? |
+| [Computation and internal observers](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers) | What can observers discover about the laws of their world? |
+
+## Reading paths
+
 **Internal experiments.** [[Paper XXVI Can a system discover its own consistency cost]] · [[What can a world discover about itself]] · [[The geometry of indistinguishable worlds]]
 
 **Reconstruction.** [[Paper XXV Can consistency costs recover multiplication]] · [[Two algebras with identical costs]] · [[Can an internal observer recover multiplication]]
 
 **Shared observations.** [[The intrinsic cost of consistency]] · [[When composition changes the price]] · [[What multiplication costs a reader]] · [[How few readers certify the price]]
 
-**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the twenty-six drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] includes the replay for [[Paper X Arithmetic instability under a fixed cyclic mask]]. See also [[Why the Euclidean exponent appears]], [[An asymptotic price curve for observation]], [[Paper XXIV The cost of making a diagram commute]], [[Paper XXIII Can internal observers tell two worlds apart]], [[Paper XXII The geometry beyond an orbit]], [[Paper XXI Accessible invariants]], [[The geometry of accessible invariants]], [[Paper XX The geometry of observation]], [[The geometry of resource exchange]], [[Paper XIX What does a change of basis cost]], [[A spectrum of attainable resource splits]], [[Two primes and the cost of a history]], [[Paper XVIII The cost of an arithmetic invariant]], [[The price of restricting the seed primes]], [[Paper XVII The geometry of arithmetic memory]], [[Algebraic irrationals from arithmetic feedback]], [[Catalogue of tensor dynamics]], [[Paper XVI Arithmetic memory]], [[Arithmetic memory in a Cantor set]], [[Paper XV Memory and learning]], [[When memory changes the arithmetic]], [[Memory precision and gradient stability]], [[Fractal tensors and recurrent networks]], [[Paper XIV Memory and angle]], [[Paper XIII Changing interactions]], [[Changing tensors and attractors]], [[Tensor feedback and time]], [[The cost of a feedback catalyst]], [[Paper XII Comparing tensor powers under embeddings that preserve iteration]], [[The dyadic output orbit and its distributions]], [[Open regions of transcendental growth]] and [[A Cantor set of arithmetic growth rates]].
+## Connections between topics
+
+- [[Why the Euclidean exponent appears]] · [[An asymptotic price curve for observation]] · [[The geometry of accessible invariants]]
+- [[The geometry of resource exchange]] · [[A spectrum of attainable resource splits]] · [[Two primes and the cost of a history]]
+- [[The price of restricting the seed primes]] · [[Algebraic irrationals from arithmetic feedback]] · [[Catalogue of tensor dynamics]]
+- [[Arithmetic memory in a Cantor set]] · [[When memory changes the arithmetic]] · [[Memory precision and gradient stability]]
+- [[Fractal tensors and recurrent networks]] · [[Changing tensors and attractors]] · [[Tensor feedback and time]]
+- [[The cost of a feedback catalyst]] · [[The dyadic output orbit and its distributions]] · [[Open regions of transcendental growth]]
+- [[A Cantor set of arithmetic growth rates]]
+
+[[Experiments for TensorScript]] includes a replay for [[Paper X Arithmetic instability under a fixed cyclic mask]].
 
 **Outside reading.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] · [[Prior work on projections and group profiles]] · [[Literature watch]]
 
-**New manuscripts.** [[Paper VIII Realizing operations and growth by deletion]] and [[Paper IX How many inputs reveal a group law]] develop the programme in [[Are tensors or algebras more fundamental]].
+**Group operations.** [[Paper VIII Realizing operations and growth by deletion]] and [[Paper IX How many inputs reveal a group law]] develop the programme in [[Are tensors or algebras more fundamental]].
 
 **Foundations.** [[Reconstructing algebra from questions]] studies which observations recover a law. [[Projected group multiplication and transcendence]] separates associative powers from iteration after projection.
 
@@ -29,7 +52,7 @@
 | What can we learn? | [[The geometry of learning tensor properties]] · [[Seventeen adaptive questions]] · [[Why 108 fixed questions suffice]] |
 | What survives observation? | [[Volume III project one]] · [[Permissible observations]] |
 | What changes under iteration? | [[Four ways to iterate a tensor]] · [[Volume III research]] |
-| Which results have manuscripts? | [Seven papers and their sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Three-papers-for-review) |
+| Which results have manuscripts? | [[Paper library]] · [[Theorem catalogue]] |
 
 ## Observation, cost and information
 

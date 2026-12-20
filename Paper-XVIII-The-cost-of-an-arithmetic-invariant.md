@@ -1,5 +1,7 @@
 # Paper XVIII The cost of an arithmetic invariant
 
+[[Paper library]] · [Statement index for XVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xviii) · [[Lean proof index]]
+
 *Review draft 3 · 20 December 2026 UTC · [[Paper XVII The geometry of arithmetic memory]]*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/resources.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MemoryResources.lean)

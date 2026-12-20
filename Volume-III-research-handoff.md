@@ -1,5 +1,9 @@
 # Volume III research handoff
 
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
+**Library checkpoint.** Papers I–XXVI are indexed by topic and linked to their manuscript statements and companion Lean files. Research is paused. When revising a paper, check its catalogue entries, statement links and verification scope against the new draft.
+
 [[Paper XXVI Can a system discover its own consistency cost]] identifies the least cost forced by internal experiments. See [[The geometry of indistinguishable worlds]] and [[Why both sides of a product matter]]. Next study noisy stopping certificates and recovery up to isomorphism with a unital or regular promise.
 
 [[Paper XXV Can consistency costs recover multiplication]] proves a failure for ordinary costs, an exact size-two recovery and an exponential marked query bound. Paper XXVI gives results under two scalar observation models.

@@ -1,3 +1,5 @@
+[[Paper library]] · [Statement index for XXV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxv) · [[Lean proof index]]
+
 **Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxv-reconstruction.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxv-reconstruction.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Reconstruction.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/reconstruction.py)
 
 An observer knows the vector space, addition, scalar multiplication and unit. The hidden object is an associative multiplication over a finite field. The observer can request the exact shared-memory cost for permitted experiments. What can they reconstruct?

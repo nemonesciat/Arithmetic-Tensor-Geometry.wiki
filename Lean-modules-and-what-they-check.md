@@ -1,3 +1,7 @@
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
+**Earlier verification notes.** The [[Lean proof index]] lists all modules at the catalogue revision. The notes below retain their original dates and build counts.
+
 *Curated by Claude, 19 December 2026, from `lean/ATG/` at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
 > [[Paper VII Singular quartics and the cost of learning]] adds Singular.lean. The branch theorem proves both bounds on an adaptive digit query. The polynomial interpretation remains a written proof.

@@ -1,0 +1,81 @@
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
+
+## Find a statement
+
+Browse 190 entries across the 26 manuscripts, including 144 numbered or lettered theorems. The other entries cover 27 propositions, 12 numbered lemmas, two corollaries, three other named statements and two proposals. Summary references are excluded. These are manuscript labels, not counts of independently verified discoveries.
+
+A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
+
+**Worked lookup.** For the first separating tree, open [XXVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxvi) and follow Theorem 3 to its proof context. The Lean declaration [`sharp`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/InternalCost.lean#L65) constructs the witness for the recurrence. The manuscript explains why that recurrence models the two products.
+
+## Arithmetic growth
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth) · 41 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [I](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-i) | Which limits are algebraically independent? | 6 |
+| [II](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-ii) | When do bounded polynomial congruences determine the remaining growth? | 12 |
+| [X](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-x) | How many rates can we distinguish, and when do finite input digits force transcendence? | 18 |
+| [XI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-xi) | How does feeding outputs back change diversity at fixed rank and capacity? | 5 |
+
+## Prices and resources
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources) · 30 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [III](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-iii) | How far does the character decomposition stay optimal? | 7 |
+| [XVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xviii) | How do prime support, seed height and forecast costs interact? | 10 |
+| [XIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xix) | Which cost splits can be achieved by moving coordinates? | 5 |
+| [XX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xx) | When can two fixed rotations generate isotropic views? | 8 |
+
+## Observation and learning
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning) · 32 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-iv) | Which partial sums preserve a Liouville rate? | 16 |
+| [V](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-v) | Which scales become visible when we add known references? | 2 |
+| [VI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-vi) | How many evaluations determine a capped valuation profile? | 11 |
+| [VII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-vii) | Can equal-order singularities have different optimal query costs? | 3 |
+
+## Groups and simulation
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation) · 13 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [VIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-viii) | Can deletion alone produce a Liouville limit? | 4 |
+| [IX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-ix) | How does losing shared labels affect reconstruction? | 4 |
+| [XII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-xii) | Which symmetries obstruct feedback simulation and what is the least catalyst cost? | 5 |
+
+## Feedback and memory
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory) · 24 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [XIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiii) | What can grow after the kernel stabilizes? | 5 |
+| [XIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiv) | Can memory steer the angle and still distinguish its pasts? | 3 |
+| [XV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xv) | Which changes of a recurrent parameter must amplify? | 1 |
+| [XVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xvi) | Can individually split rules remember their order? | 8 |
+| [XVII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xvii) | Which rates can polynomial comparisons produce? | 7 |
+
+## Computation and internal observers
+
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers) · 50 entries
+
+| Paper | Question | Entries |
+|---|---|---:|
+| [XXI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxi) | Can we decide whether a single measurement is dispensable? | 9 |
+| [XXII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxii) | Which properties escape every internal experiment, and how late can a perturbation reveal them? | 8 |
+| [XXIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxiii) | Which distinctions require a common arithmetic reference, and what do they cost? | 11 |
+| [XXIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxiv) | How much common memory can two readers independently maintain? | 12 |
+| [XXV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxv) | Which internal and matrix experiments determine the marked law? | 4 |
+| [XXVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxvi) | What can internal readings certify about hidden multiplication? | 6 |
+
+Source links in the catalogue and proof index use [revision 00c8ff7](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/00c8ff7cfc4d8f261fed747874965cd26d43cc8a). The paper guides may link to newer drafts.
+
+[[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
