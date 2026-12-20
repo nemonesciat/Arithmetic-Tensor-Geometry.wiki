@@ -32,6 +32,10 @@
 
 **Next decision.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes all switches at fixed weights. Can the three-input construction descend from the unramified extension to the original dyadic integers? Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
 
+## Which comparisons respect repeated use?
+
+[[Paper XII Comparing tensor powers under embeddings that preserve iteration]] gives an exact comparison for permutation systems and an obstruction to real-valued completeness. [[The dyadic output orbit and its distributions]] separates the number of attainable outputs from the uncertainty of the sampled output. The two questions meet in the role of the output identification.
+
 ## How quickly does the number of distinguishable outputs grow?
 
 [[Counting distinguishable arithmetic outputs]] compares four regular quartics at two on the same five-dimensional input space. [[Coupling generation and encoding]] removes the earlier independent summands. [[Binary returns in a ternary quadratic]] now includes a proof of a full interval. [[Paper XI One tensor orbit three arithmetic spectra]] gives an intermediate quadratic exponent even at fixed tensor rank and capacity. See [[Prevalence and diversity of arithmetic growth]].
@@ -47,10 +51,10 @@
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All eleven manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All twelve manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

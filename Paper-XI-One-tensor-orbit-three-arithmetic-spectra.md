@@ -1,6 +1,8 @@
-# Paper XI One tensor orbit three arithmetic spectra
+# Paper XI One tensor orbit, four arithmetic growth laws
 
-*Review draft 1 · [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.tex) · [Lean identities](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Feedback.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback.py)*
+*Review draft 2 · [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.tex) · [Lean identities](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Feedback.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback.py)*
+
+**New in draft 2.** [[The dyadic output orbit and its distributions]] gives the complete four-law classification and the distribution of occupied bins. The original three representatives below show why static invariants miss the distinction. [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] separates them at every equal power, even allowing arbitrarily many parallel copies.
 
 **Can rank, capacity or the standard asymptotic spectrum predict the diversity of arithmetic growth rates?** The following example gives a negative answer for determination by these invariants, even taken together. There is a positive comparison when a transformation respects iteration.
 

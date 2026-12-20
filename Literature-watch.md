@@ -13,6 +13,12 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Embeddings and repeated use
+
+For [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] searched for preordered semirings, asymptotic restriction, evolution algebras and tensor products. Read the abstracts of [Vrana on Strassen's spectral theorem](https://arxiv.org/abs/2003.14176) and [Cabrera Casado, Martín Barquero, Martín González and Tocino on tensor products of evolution algebras](https://arxiv.org/abs/2111.06114). The former explains why the hypotheses and overhead matter. The latter records closure under tensor product. The permutation basis construction belongs to that established framework.
+
+The draft proves its special cycle and binary comparisons directly. Check priority separately for asymptotic embedding with parallel-copy overhead, and for the use of cross ratios of perfect evolution algebras. No general completeness theorem or novelty determination is claimed.
+
 ## 20 December 2026 UTC · Arithmetic spectra and feedback
 
 For [[Paper XI One tensor orbit three arithmetic spectra]] searched web and arXiv records for local canonical height itineraries, dyadic repellers, polynomial word complexity, tensor capacity, asymptotic restriction and changes of tensor outputs under iteration.
