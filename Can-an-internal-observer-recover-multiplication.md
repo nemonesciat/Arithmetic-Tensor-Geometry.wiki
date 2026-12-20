@@ -8,4 +8,6 @@ $$
 
 For nonzero $u$ choose $w$ independent of $u$ and take the coefficient of $w$. This recovers the lost scalar. In dimension two, $x^2=2$ and $x^2=3$ over the five-element field yield different marked tables with identical costs through length two. These fields are isomorphic.
 
+**Follow-up.** [[Paper XXVI Can a system discover its own consistency cost]] removes the cost oracle. Compare [[What can a world discover about itself]].
+
 This is a statement about an observer with exact cost access, a known unit and calibrated linear operations. It gives no procedure for estimating costs from a passive trajectory. Compare [weighted automata realization](https://arxiv.org/abs/2009.01217) and [zero action determined modules](https://arxiv.org/abs/1707.09290). See [[Paper XXV Can consistency costs recover multiplication]].

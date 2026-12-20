@@ -1,6 +1,8 @@
 # Volume III research handoff
 
-[[Paper XXV Can consistency costs recover multiplication]] proves a failure for ordinary costs, an exact size-two recovery and an exponential marked query bound. Next investigate recovery up to isomorphism and the internal cost of certifying a minimum.
+[[Paper XXVI Can a system discover its own consistency cost]] identifies the least cost forced by internal experiments. See [[The geometry of indistinguishable worlds]] and [[Why both sides of a product matter]]. Next study noisy stopping certificates and recovery up to isomorphism with a unital or regular promise.
+
+[[Paper XXV Can consistency costs recover multiplication]] proves a failure for ordinary costs, an exact size-two recovery and an exponential marked query bound. Paper XXVI gives results under two scalar observation models.
 
 [[Paper XXIV The cost of making a diagram commute]] separates common prediction from common updates. [[When clocks share a register]] reduces the cost to linear Shannon capacity. Draft 2 adds [[The intrinsic cost of consistency]], [[When composition changes the price]] and [[How few readers certify the price]]. Classifying smaller families for maintenance alone remains open. Partial calibration remains open for larger odd groups.
 

@@ -1,3 +1,5 @@
+> **Paper XXVI draft 1.** [[Paper XXVI Can a system discover its own consistency cost]] requests checks of minimal cost under subquotients, tree depth versus leaf count, the ambient cost interval and deterministic probe lower bounds. Please compare the examples with earlier work on multiplicity tree automata.
+
 > **Paper XXV draft 1.** [[Paper XXV Can consistency costs recover multiplication]] requests review of the scalar-shift argument on p. 3, the marked depth distinction on p. 4, and the adaptive lower bound on p. 5. Please flag prior size-two recovery by minimum shifted ranks.
 
 > **Paper XXIV draft 2.** [[The intrinsic cost of consistency]] and [[How few readers certify the price]] need review of Theorems 7–12. Please check prior work on the operational meaning of Jordan length, the finite triple test, and the one-step versus maintained distinction.

@@ -6,6 +6,8 @@
 
 **Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
 
+[[Paper XXVI Can a system discover its own consistency cost]] replaces supplied prices with scalar readings. See [[What can a world discover about itself]] and [[The first experiment that separates two worlds]].
+
 [[Paper XXV Can consistency costs recover multiplication]] asks which experiments identify a hidden multiplication law. See [[Two coupled copies reveal multiplication]] and [[What it costs to identify the hidden law]].
 
 [[Paper XXIV The cost of making a diagram commute]] distinguishes prediction from a record that multiple readers can maintain. See [[When clocks share a register]] and [[Calibration and the pentagon]].
@@ -80,7 +82,7 @@
 | Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback, XVIII on prime support and costs, XIX on moving bases | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All twenty-five manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All twenty-six manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

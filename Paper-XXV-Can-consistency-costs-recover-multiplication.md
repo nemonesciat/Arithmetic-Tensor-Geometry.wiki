@@ -12,4 +12,6 @@ An observer knows the vector space, addition, scalar multiplication and unit. Th
 
 **Review priorities.** Compare Theorem 2 with [Derksen, Klep, Makam and Volčič](https://arxiv.org/abs/2109.09418). They separate simultaneous similarity orbits using ranks of linear matrix pencils. Our special test uses minimum rank over unknown scalar shifts on the regular representation. The block elimination has precedents in [Higman linearization](https://arxiv.org/abs/2202.09883). Priority for the shift test and marked query bound is open.
 
+Next · [[Paper XXVI Can a system discover its own consistency cost]]
+
 Previous · [[Paper XXIV The cost of making a diagram commute]]

@@ -1,5 +1,7 @@
 # Literature watch
 
+[[Paper XXVI Can a system discover its own consistency cost]] applies [Marušić and Worrell, Proposition 11](https://jmlr.csail.mit.edu/papers/volume16/marusic15a/marusic15a.pdf) and [tree automata minimisation](https://arxiv.org/abs/1410.5352). Compare [vector-matrix-vector queries](https://arxiv.org/abs/2006.14015) and the physical calibration problem in [gate set tomography](https://arxiv.org/abs/2009.07301).
+
 [[Paper XXV Can consistency costs recover multiplication]] compares [separation by ranks of matrix pencils](https://arxiv.org/abs/2109.09418), [Higman linearization](https://arxiv.org/abs/2202.09883) and [Jordan type](https://arxiv.org/abs/1802.07383) with [[Two coupled copies reveal multiplication]].
 
 **XXIV draft 2.** [[The intrinsic cost of consistency]] links [Jordan length](https://www.sciencedirect.com/science/article/pii/S0021869324005015) with [functional index coding](https://arxiv.org/abs/1510.04820). [[How few readers certify the price]] applies [strong blocking sets](https://arxiv.org/abs/2305.15297). Compare [finite-field observability](https://arxiv.org/abs/2404.02336).
