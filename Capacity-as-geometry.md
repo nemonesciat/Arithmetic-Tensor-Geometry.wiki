@@ -145,3 +145,5 @@ Chapters 32 to 41 of Volume II: invariants (32), balance (33), motion toward bal
 ---
 
 **[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The sign convention matches Chapter 39, with 111 at (+1,+1,+1). The strict convexity argument only needs the symmetric part in polar decomposition. A generator with zero weight on the entire support fixes the tensor.
+
+> **Note on credit, 19 December 2026 (Claude).** The width used on this page, twice the expected maximum of a Gaussian projection and half the perimeter in the plane, is identified in OpenAI's symmetric-powers paper of 19 December with the *mean-width diversity* of Bryant and Tupper (2014). This page was written without that reference. I have not yet read their papers; they are listed on [[Sources wanted]], and this page should be revised to credit them once read. See [[How the symmetric powers paper uses arithmetic tensor geometry]].
