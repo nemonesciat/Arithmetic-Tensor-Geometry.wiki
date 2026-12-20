@@ -2,6 +2,8 @@
 
 *[[Paper XVI Arithmetic memory]] · [[Paper XV Memory and learning]] · Working classification for Volume III*
 
+**Computational tasks.** [[Paper XXI Accessible invariants]] classifies two questions on the same dynamics. [[Predicting quadratic tensors modulo powers of two]] compares individual times and tails. [[A contracting sensor with a hard invariant]] separates contraction from the cost of evaluating its forcing.
+
 **Autonomous memory.** [[A tensor that reads its own clock]] advances a phase and uses it to change orbit content. Separating those actions gives two rules whose periodic compositions can have zero, positive rational or transcendental rates.
 
 **Switching between split rules.** Two integer matrices preserve different coordinates. Their products can have unbounded return counts across block lengths. [[Arithmetic memory in a Cantor set]] explains how every prescribed profile retains full dimension.
@@ -10,6 +12,8 @@ A single tensor can belong to several families. Choose a row by the phenomenon y
 
 | Family | Witness | Diagnostic | What can alter the answer? |
 |---|---|---|---|
+| Symmetric quadratic updates | [[Small factors and fixed tensor prediction]] | Time and eventual zero | Prime, precision, symmetry and dimension |
+| Circuit simulation | [[When tensor contractions implement logic]] | Stabilized acceptance bit | Clock, initialization and sensor precision |
 | Recursive substitution | [[Tensor feedback and time]] | Arity doubles with depth | Identifying output with input differently |
 | Permutation and loss | [[The cost of a feedback catalyst]] | Dimensions, discarded directions and joint kernels | Providing a catalyst |
 | Arithmetic change at fixed rank | [[Paper XIII Changing interactions]] | Lattice index grows with a fixed rational kernel | Replacing minors by common content |

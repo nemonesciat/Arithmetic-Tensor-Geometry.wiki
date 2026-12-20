@@ -19,6 +19,8 @@ When a fixed rotation drives each factor, the axis and the two transverse comple
 
 For rational matrices the usable orders reduce to 3, 4 and 6. The joint period must be at least nine. Only twelve survives, and every positive multiple works by repetition. This restriction concerns consecutive, equally weighted views of a fixed matrix. Choosing nine rational pairs freely is easy.
 
+**Follow-up.** [[Paper XXI Accessible invariants]] asks how difficult it is to decide whether a measurement can be discarded.
+
 ## Draft 2 · Conservation and higher dimensions
 
 [[Conservation of observational sensitivity]] explains the fixed trace and three terms in the deviation from equal sensitivity. Theorem 7 excludes the top 1/8000 of the former five-view upper bound in absolute units. The exact optimum remains open.

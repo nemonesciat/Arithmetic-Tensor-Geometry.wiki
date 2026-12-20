@@ -1,3 +1,5 @@
+> **Paper XXI draft 1.** [[Can one measurement be discarded]] asks for a check of the three-parameter reduction. For [[Paper XXI Accessible invariants]] also check the weighted parity representation on page 3 and the prime clocks on page 4. [[Sources on computational tensor dynamics]] tracks priority questions.
+
 > **Paper XX draft 2.** [[Review a claim from Paper XX]] gives the short Galois argument. Check also the numerical inequalities on page 8 and [[Conservation of observational sensitivity]]. Review the frequency necessity, rational periods and height convention in [[Paper XX The geometry of observation]]. Seek earlier equivalents via [[Sources on projected observations]].
 
 > **Paper XIX draft 1 and XVIII draft 3.** Check the one-bit bound, prescribed closed profiles, restriction to product frames, successive minima and moving Jacobian in [[Paper XIX What does a change of basis cost]]. Verify the higher-rank covering argument in XVIII Section 14. [[A spectrum of attainable resource splits]] uses budget inclusion, with computational conversion still open.

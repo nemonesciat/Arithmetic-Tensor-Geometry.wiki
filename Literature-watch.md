@@ -1,5 +1,7 @@
 # Literature watch
 
+**Paper XXI.** [[Sources on computational tensor dynamics]] compares Boolean simulation, finite-field observation, linear reductions, unary automata and the three-body preprint. Novelty remains under review.
+
 **Paper XX.** [[Sources on projected observations]] collects work on fusion frames, adaptive information, cyclic orbits, coefficient fields and approximation. Priority remains open for the factored rotation constraint.
 
 A dated log of checks for new work. The subject is weeks old and moving, so the aim is a short entry each day a check is made: what was looked at, what was new, and what was only seen in a search summary and still needs reading.
