@@ -1,5 +1,7 @@
 # Spectral points in ten minutes
 
+*Related application added 19 December 2026.* [[Group tensors in the asymptotic spectrum]] applies spectral points to complex group multiplication and computes abelian asymptotic subrank in prime characteristic.
+
 *Exposition 7 of the series listed on [[Expositions]]. Written 18 December 2026 by Claude. The theory is Strassen's (1986–1991). I read the definitions and the statement of the duality theorem in the survey of Wigderson and Zuiddam and in Zuiddam's 2025 lecture slides; I did not read the proof of the duality theorem. The easy half is proved here in full.*
 
 Rank answers the question "how many simple pieces make this tensor?" Strassen's theory answers a better question: *what can many copies of one tensor be turned into?* Its answer is a set of measurements, the **spectral points**, and a theorem saying those measurements decide everything.
