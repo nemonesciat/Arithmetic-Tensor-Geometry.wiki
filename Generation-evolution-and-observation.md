@@ -32,12 +32,16 @@
 
 **Next decision.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes all switches at fixed weights. Can the three-input construction descend from the unramified extension to the original dyadic integers? Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
 
+## When can a finite observation certify transcendence?
+
+[[Open regions of transcendental growth]] gives an exact input precision and a quadratic example. [[A Cantor set of arithmetic growth rates]] gives an opposite case where every finite prefix allows three arithmetic types. Distinguish digit information about the input from precision on orbit readings. The next target is a regular ternary quadratic rule with an open region of numerical Liouville starts.
+
 ## How the papers fit
 
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on instability | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
 [All ten manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]

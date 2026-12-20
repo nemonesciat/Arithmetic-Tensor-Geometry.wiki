@@ -1,6 +1,8 @@
 # Volume III research handoff
 
-**Current review.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes the first and subsequent switches with the same baseline. Next try to retain three inputs over the original dyadic ring. Check whether the reduced perturbation can cancel after a transfer.
+**Paper X draft 2.** [[Open regions of transcendental growth]] and [[A Cantor set of arithmetic growth rates]] compare numerical starts, rank-two input forms and a finite certificate for transcendence. Review sections 7–10. Next investigate regular ternary quadratic examples and openness for the original mask separately.
+
+**Cyclic mask review.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes the first and subsequent switches with the same baseline. Next try to retain three inputs over the original dyadic ring. Check whether the reduced perturbation can cancel after a transfer.
 
 **20 December · [[Generation evolution and observation]].** Review the ordered graph construction for nilpotent algebras. For the cyclic example compare arbitrary partitions with the four subgroup refinements. Hold the starting weights fixed and track perturbations beyond the first switch. See [[Experiments for TensorScript]] for checked examples. Keep the December 19 comparison manuscripts as references with the stated verification limits. Before revising IX read [[Prior work on projections and group profiles]].
 

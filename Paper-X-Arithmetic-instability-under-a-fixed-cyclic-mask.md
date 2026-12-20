@@ -1,10 +1,16 @@
 # Paper X Arithmetic instability under a fixed cyclic mask
 
-*Review draft 1 · [[Generation evolution and observation]] · Evolution and observation*
+*Review draft 2 · [[Generation evolution and observation]] · Evolution and observation*
 
-[Read the seven-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
+[Read the thirteen-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
 
 **The same dynamics exhibit rigidity along one family and instability along another.** A period-three perturbation preserves every content reading. A period-nineteen perturbation with independent variables changes the Liouville rate to a rational number for every nonzero amplitude. The real rate remains continuous. Its arithmetic type changes arbitrarily close to a fixed baseline.
+
+## Open and exceptional regions of arithmetic growth
+
+The revised title covers three rules. Sections 1–6 study this cyclic mask. Sections 7–8 prove [[Open regions of transcendental growth]] for a different family, including a quadratic rule with a full ball of numerical starts. Sections 9–10 construct [[A Cantor set of arithmetic growth rates]] and compare exact points with rank-two inputs.
+
+Even in the mask plane, tangency can mislead. The curves $(s,0)$ and $(s,s^r)$ agree to order $r-1$ for arbitrarily large $r$. The second has rational rate whenever $s$ is nonzero. No fixed finite order of contact decides preservation among these arcs.
 
 ## What varies
 
