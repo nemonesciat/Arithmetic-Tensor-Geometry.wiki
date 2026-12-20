@@ -1,5 +1,7 @@
 *[[A proposal for arithmetic tensor dynamics]] · Proposed theorem for review · [[The price of a reference]] · [[Visual proofs of arithmetic memory]]*
 
+**[[Paper V Pure tensor probes and the cost of a reference]]** strengthens necessity. Containment of zero sets alone forces a scalar multiple, possibly by a nonunit. At precision one this follows from the product theorem for minimal codes.
+
 ## What must a predictor retain?
 
 Fix a prime $p$, a positive precision $h$ and the shape of an integral multilinear form $T$ with $N$ coefficient positions. An observer can independently choose integral inputs for every slot and ask how many powers of $p$ divide the answer, up to $h$. Zero reads $h$. Before the question the observer may perform any sequence of integral polynomial transformations homogeneous of a common degree in the current state. The degrees may vary from step to step. The shape of each operation is specified. This includes integral basis changes, contractions with fixed tensors and unnormalized iteration. A sum of expressions with different degrees and a translation by a known constant are separate experiments.

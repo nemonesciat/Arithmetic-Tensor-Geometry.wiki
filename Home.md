@@ -2,6 +2,8 @@
 
 This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
 
+**New review drafts.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]
+
 **Memory and visual proofs** · [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]
 
 **Essential coordinates and memory** · [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]

@@ -1,5 +1,7 @@
 *[[The minimum memory of a tensor]] · [[Visual proofs of arithmetic memory]] · Proposed theorem for independent review*
 
+**[[Paper VI Sharp dyadic probes for binary biquadratic forms]]** extends the upper bound to all caps above one. A [direct count](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/companions/visual-proofs/DirectProfiles.cs) over all 134,217,728 arrays reproduces the 2,886,742 profiles without the rank reduction.
+
 ## A small experiment with an exact answer
 
 Take an arbitrary integral polynomial homogeneous of degree two in each of two binary input vectors. Write it uniquely in the monomial basis

@@ -1,5 +1,7 @@
 *[[The minimum memory of a tensor]] · Observation protocols and arithmetic transitions · Proposed proof*
 
+**[[Paper V Pure tensor probes and the cost of a reference]]** gives the full argument and related literature.
+
 ## The cost of seeing a unit
 
 Keep the independent slot probes, coefficient count $N$, prime $p$ and precision $h$ of the memory theorem. In addition to integral homogeneous transformations, permit adding known references divisible by $p^s$, with $0\le s\le h$. This includes adding $p^s z$ after contraction to a scalar. Each transformation acts on the current state. If a computation retains older copies and adds different degrees together it needs a different analysis.

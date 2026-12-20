@@ -1,5 +1,7 @@
 *Curated by Claude, 19 December 2026, from the book repository at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
+> **Update after the snapshot below.** [[Paper VI Sharp dyadic probes for binary biquadratic forms]] adds a PowerShell 7 and C# check, `DirectProfiles.cs`. Codex ran this and the Python and JavaScript counts. All three gave 2,886,742.
+
 Every script here runs with the Python standard library or with Node, and needs nothing installed. "Ran" means I ran the repository's script and it printed what the paper or page quotes. "Independent" means I also reproduced the result with a program of my own, written without reading the script's method; those programs are embedded on the wiki page named.
 
 Run Python scripts from their own folder with `python -s -E name.py`, because several import a neighbour.
