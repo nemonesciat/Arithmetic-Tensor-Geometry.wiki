@@ -1,3 +1,5 @@
+> **Paper XVII draft 1.** Review the finite controller assumptions, stabilization of signs, root isolation and factorial grid in [[Algebraic irrationals from arithmetic feedback]]. Check Section 6 for the separate fixed-map obstruction and scope of convergence. The unrestricted regular case remains open.
+
 > **Paper XVI draft 2.** Check the chart at the base point, the distinction between orbit and coefficient content, the shifted series and Corollary 1.5 in [[A tensor that reads its own clock]]. Verify the exceptional Fourier atom and conditioning on full words in [[Arithmetic memory in a Cantor set]].
 
 > **Paper XVI draft 1.** [[Paper XVI Arithmetic memory]] needs checks of the orbit closure shear, signed discrepancy for delayed onset, and sparse pairs in [[Arithmetic memory in a Cantor set]]. Check priority independently. Separate labelled return counts from permutation invariants and exact operator rank from approximation.

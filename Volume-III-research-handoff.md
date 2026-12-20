@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**XVII draft 1.** [[Paper XVII The geometry of arithmetic memory]] organizes five questions. [[Algebraic irrationals from arithmetic feedback]] gives the exact degree for one controlled pair. Next study internal comparisons at monomial ties in a single regular map.
+
 **XVI draft 2.** [[A tensor that reads its own clock]] gives autonomous transcendental orbit growth and a classification of periodic schedules. [[Arithmetic memory in a Cantor set]] now includes the conditional law and typical profile. Next test bounded pulses and a regular map. Eight Lean lemmas cover parts of [[Paper XVI Arithmetic memory]].
 
 **XIII draft 4, XIV draft 3 and XV draft 1.** [[Catalogue of tensor dynamics]] is the entry point. [[Paper XV Memory and learning]] classifies perturbations for a single expanding direction. Next test multiple expanding directions, finite-horizon stable parameter design and the same-fiber problem for the original degree-nine integer map.

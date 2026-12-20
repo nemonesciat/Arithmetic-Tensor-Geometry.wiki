@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Arithmetic memory and feedback
+
+**Read.** [Adamczewski and Bugeaud, Theorem 1](https://arxiv.org/pdf/math/0511674#page=3) supplies the superlinear complexity bound used in [[Paper XVII The geometry of arithmetic memory]]. [Shalizi and Crutchfield](https://arxiv.org/abs/cond-mat/9907176) and [Laurent and Nogueira](https://arxiv.org/abs/1704.05130), abstracts read, concern predictive states and contracted rotations respectively. Root isolation and binary subdivision are classical. The specific comparison model in [[Algebraic irrationals from arithmetic feedback]] needs priority review.
+
 ## 20 December 2026 UTC · Autonomous clock
 
 **Read.** [Adamczewski and Faverjon, Corollary 1.5](https://arxiv.org/pdf/1508.07158#page=4) supplies the regular-point specialization used in [[A tensor that reads its own clock]]. The draft proves functional linear independence by isolating a single arithmetic progression. [Lam, abstract](https://arxiv.org/abs/2512.14077) treats a related infinite product. This search did not establish priority for the orbit realization or the periodic-word classification.
