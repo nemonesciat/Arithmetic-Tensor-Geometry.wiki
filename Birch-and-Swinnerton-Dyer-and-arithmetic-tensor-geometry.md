@@ -4,6 +4,18 @@
 
 **The connection is explicit.** The rank manuscript points to two companion papers for its restriction families. The symmetric-powers manuscript develops an arithmetic tensor product formula for the higher-dimensional comparison it needs. This is directly relevant to Volume II, Chapter 31. Nothing here depends on Papers VIII or IX being cited or used by the authors.
 
+## What the register example gives us
+
+The [proof sketch](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L270-L305) converts a hypothetical obstruction into a saving in rank and amplifies it. Read the [modulo-five example and definition](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/build/main.tex#L809-L853) before interpreting the communication claim. A block can act arbitrarily on the second register. The restrictions concern the list of actions and the dimensions of pieces in the first register. The approximation model also allows bounded products, small relative rank errors and Zariski closure.
+
+Here is our own calculation for [[Paper XVI Arithmetic memory]]. At modulus $p^k$ where the linear base is stationary, the state update adds $bx$ to the second register. On vector spaces with basis the residues, let $E_x$ project onto label $x$ and $S$ shift by one. The permutation matrix is
+
+$$
+\sum_x E_x\otimes S^{bx}.
+$$
+
+Group terms with equal shifts. The grouped projectors have disjoint support. Applying the shifts to the zero-labelled basis vector proves their independence. The flattening rank therefore equals the number of shifts, exactly the maximum cycle length in this example. This explains why a return count can measure a tensor rank. It leaves the manuscript's approximation problem untouched.
+
 ## What is claimed
 
 For every elliptic curve over the rationals the [rank preprint](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex#L1166-L1176) claims

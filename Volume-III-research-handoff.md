@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**XVI draft 1.** [[Paper XVI Arithmetic memory]] gives a compatible splitting test, a switching maximum and full-dimensional prescribed profiles in [[Arithmetic memory in a Cantor set]]. Next investigate typical profiles and autonomous generation. Five Lean lemmas cover elementary parts. See [[Literature watch]] for the December 19 release.
+
 **XIII draft 4, XIV draft 3 and XV draft 1.** [[Catalogue of tensor dynamics]] is the entry point. [[Paper XV Memory and learning]] classifies perturbations for a single expanding direction. Next test multiple expanding directions, finite-horizon stable parameter design and the same-fiber problem for the original degree-nine integer map.
 
 **Paper XIII draft 3 and XIV draft 2.** [[When memory changes the arithmetic]] gives a memory-dependent transcendental rate in an integral degree-nine map. [[Memory precision and gradient stability]] treats the conditioning of a repeated parameter. Next seek distinct rates on one smooth invariant fiber, determine feedback dependence beyond the current schedule and study trainable readouts.

@@ -13,6 +13,14 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Coupling, communication and the December 19 release
+
+**Read, selected sections.** Checked [openai/math at the December 20 UTC merge](https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2), the [reported Lean coverage](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md) and the Tate manuscript's proof sketch and block definitions. [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] distinguishes the four manuscripts, the rank claim over the rationals and the full formula over global function fields. Added a controlled-shift calculation connecting the example to [[Paper XVI Arithmetic memory]]. The external formalization was not rebuilt here.
+
+**News, listed.** Searched December 19–20 coverage and independent checks, including [Venture Atlas](https://www.ventureatlas.org/news/2026-12-19-openai-bsd-rank) and [SI Agent News](https://siagentnews.com/articles/openai-preprints-claim-the-bsd-rank-conjecture-but-no-outside-check-has-c6d611.html). No independent end-to-end verification established in this check. Outside expositions and revision searches supplied no basis for upgrading the status.
+
+**Literature, abstracts read.** Searched arithmetic tensor geometry, adelic comparison, asymptotic spectra, triangular conjugacy, p-adic cocycles, switching, controlled operators and prescribed digit sets. [Maubach](https://www.math.ru.nl/~maubach/Papers/ConjugacyClasses_v15.pdf) treats triangular polynomial maps. [Cégielski, Grigorieff and Guessarian](https://arxiv.org/abs/1506.00149) develop congruence preservation. [Cohen and Yu](https://arxiv.org/abs/1211.5201) study operator Schmidt rank two and control. [Vrana and Zuiddam](https://arxiv.org/abs/2611.34664) prove path connectedness for the static complex tensor spectrum of order at least three, relevant to Paper XII. **Listed** [Fan, Li, Yao and Zhou on affine dynamics](https://doi.org/10.1016/j.crma.2005.11.017). The search did not settle priority for the switching formula or simultaneous full-dimension profiles in [[Arithmetic memory in a Cantor set]].
+
 ## 20 December 2026 UTC · Memory and learning
 
 For [[Paper XV Memory and learning]], searched reservoir capacity, recurrent sensitivity and retention tradeoffs. Read the abstracts of [Dambre et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400147/) and [Zucchet and Orvieto](https://papers.neurips.cc/paper_files/paper/2024/hash/fbb07254ef01868967dc891ea3fa6c13-Abstract-Conference.html). The scalar capacity sum is classical. Increased parameter sensitivity with memory is also established. Review the specific stable-direction criterion and dense-curve hypotheses separately before any priority claim.

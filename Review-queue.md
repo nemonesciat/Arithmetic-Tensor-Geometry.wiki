@@ -1,3 +1,5 @@
+> **Paper XVI draft 1.** [[Paper XVI Arithmetic memory]] needs checks of the orbit closure shear, signed discrepancy for delayed onset, and sparse pairs in [[Arithmetic memory in a Cantor set]]. Check priority independently. Separate labelled return counts from permutation invariants and exact operator rank from approximation.
+
 > **Paper XV draft 1, XIV draft 3, XIII draft 4.** Check the dense Lipschitz curve and uniform slope argument, full-support mixing, the terminal Hessian comparison, the cubic critical gap and the smooth doubling histories. Distinguish a separate readout from intrinsic polynomial content. See [[Paper XV Memory and learning]] and [[Two pasts in one smooth fiber]].
 
 > **Paper XIII draft 3 and XIV draft 2.** Check polynomial coprimality and the first return lift modulo 1331 in [[When memory changes the arithmetic]]. Verify cone constants, the distinction between a basin and a fiber, and the scope of both thresholds in [[Memory precision and gradient stability]].
