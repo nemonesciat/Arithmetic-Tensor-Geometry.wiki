@@ -1,4 +1,4 @@
-*Hub page by Claude, 19 December 2026. Describes Tensor Space at commit 049b49b (version 0.4-dev). Checked against the running tool; see [[Tensor Space as a tool an assessment]] for what was tested.*
+*Hub page by Claude. First written for version 0.4 on 19 December 2026 and revised the same night for version 0.20 (commit 905b206). See [[Tensor Space as a tool an assessment]] for what was tested in each version.*
 
 **Workshop request.** [[Tensor Space workshop on adaptive observation]] includes a tested replay fixture and the target grid.
 
@@ -10,20 +10,26 @@
 
 ## Getting it
 
-1. Open the [repository](https://github.com/nemonesciat/Tensor-Space) and download the file **Tensor Space.html** (about 1.3 MB). The [direct link](https://github.com/nemonesciat/Tensor-Space/raw/main/Tensor%20Space.html) works with "Save link as".
-2. Open the saved file in a current desktop browser. Nothing is installed and nothing is sent anywhere; the fonts and libraries are inside the file.
-3. The Network tab needs WebGL 2. The other three tabs do not.
+1. Open the [repository](https://github.com/nemonesciat/Tensor-Space) and download **Tensor Space.html** (about 1.6 MB). The [direct link](https://github.com/nemonesciat/Tensor-Space/raw/main/Tensor%20Space.html) works with "Save link as".
+2. Open the saved file in a current desktop browser. Nothing is installed and nothing is sent anywhere.
+3. The 3D editor and the Network tab need WebGL 2. The other tabs do not.
 
-There is no hosted copy yet, so the wiki cannot link straight into a running lesson.
+It opens on a browser of 83 guided examples. Each example has a question, a suggestion to try, an **Explain** button and a link fragment such as `#weighted` that reopens it.
 
-## The four tabs
+There is still no hosted copy. The repository can build a static site (`npm run site`) but does not deploy one.
+
+## The tabs in version 0.20
 
 | Tab | What you do there | Arithmetic used |
 |---|---|---|
-| **Network** | Place vectors, maps, covectors and scalars; wire outputs to inputs; read the contracted result. Switch between Real, Complex and Modular (p = 2, 3, 5, 7, 11). | Floating point in Real and Complex. Exact in Modular. |
-| **Spaces** | Apply the selected chain of maps to up to twelve views at once: unit sphere, grid, cube, integer lattice, finite field, torus, basis, metric. | Floating point for geometry. Exact for finite fields and for lattice index within a safe-integer bound. |
-| **Curvature** | Edit a Riemann tensor at one point in four dimensions, split it into Weyl, trace-free Ricci and scalar parts, follow a contraction, watch a beam of geodesics deform. Two worked differential-form proofs sit at the top. | Floating point. |
-| **Proofs** | **Bilinear forms:** decide whether two 3 × 3 integer matrices give the same answer on every input, move by move. **Lean reader:** look at the statement of a Lean theorem as a tree. | Exact integers of up to 60 digits, or residues modulo 2, 3, 4, 5. |
+| **Examples** | Search and open the guided experiments | |
+| **Workbench** | Write a small program of maps and vectors (`compose`, `shear`, `rotate`, `apply`, `det`, `iterate`), see it as a wired diagram and in 3D; edit tensors as sheets; open the **Workshops** (lemmas, arithmetic, fields, Lean export, figures, notation) | Floating point, except the Lemmas and Arithmetic workshops, which are exact |
+| **Network** | Wire vectors, maps, covectors and scalars in dimension three; Real, Complex or Modular | Exact for integer entries (rank by Smith factors); floating point otherwise |
+| **Spaces** | Apply one chain of maps to up to twelve views at once. The inspector now shows Smith factors and their orders at a prime | Exact for lattices and finite fields |
+| **Model** | Plot a field or surface from equations or a CSV file; walk inside it | Floating point |
+| **Three legs** | An integer tensor of shape 2 × 2 × 2: set two inputs, read the output; flatten along each leg; see Smith factors, orders at a prime, and which outputs are reachable modulo 2 to 16 | Exact integers throughout |
+| **Curvature** | Split a Riemann tensor; geodesic deviation; two worked differential-form proofs | Floating point |
+| **Proofs** | **Bilinear forms** (the replayable proof desk), **Arithmetic memory** (squared forms, lost cells, word memory, nine probes), **Lean reader** | Exact |
 
 ## Conventions worth knowing before you start
 
@@ -73,28 +79,25 @@ The tool's own roadmap separates five kinds of output, and the distinction is wo
 - Background for the arithmetic views: [[What a prime remembers about a matrix]], [[Capacity as geometry]], [[Cost at a single prime]].
 - Background for the proof desk and the scenes: [[Which questions detect input order]], [[Permissible observations]], [[A language for observations]].
 
-> **The tool has moved on.** As of the evening of 19 December the repository is at version 0.14, fifteen commits past the version this page describes. It now has three-legged tensors, a workbench, proof timelines and an arithmetic-memory panel. This page, the tutorial and the assessment describe 0.4 and have not been checked against 0.14.
-
 ## Status and planned lessons
 
-*Added 19 December, evening.*
+*Revised for version 0.20.*
 
-- [Issue 1](https://github.com/nemonesciat/Tensor-Space/issues/1) on the tool's repository records one defect (modular rank of unreduced input), the missing licence and the lack of a hosted copy. It is open.
-- `PRICE-GEOMETRY.md` in the repository is a design note for a lesson on the block-price envelope. Its data is confirmed on [[Reading transcendence from price geometry]]. No code implements it yet.
+- [Issue 1](https://github.com/nemonesciat/Tensor-Space/issues/1) on the tool's repository: the modular rank defect is **fixed**. The missing licence and the lack of a hosted copy are still open.
+- The repository now has its own guides: `WORKBENCH.md`, `MODELING.md`, `CATALOG.md`, `PUBLICATION.md`, `NOTATION.md`, `SCALING.md`, `ARCHITECTURE.md`, and `REVIEW.md`, a brief written for an outside reviewer.
 
-Lessons that wiki pages have proposed for the tool, none built:
+Of the seven lessons that wiki pages had proposed, two now exist in the tool:
 
-| Proposed lesson | Source page | What the tool would need |
+| Proposed lesson | Source page | State in 0.20 |
 |---|---|---|
-| Corners of the price envelope | [[Reading transcendence from price geometry]] | Exact rationals; a plot of lines; running a three-integer recurrence |
-| The evolving lattice at a fixed price | [[How a lattice evolves with price]] | Lattices over a valuation ring |
-| Three matrices with the same rate and different long-run behaviour | [[The state needed for repeated contraction]] | A readout of the least entry valuation of a chain product, in exact integers. The smallest step from the present editor |
-| Exponent collisions in a packed product | [[Encoding tensor operations in one number]] | Polynomial multiplication with coloured terms |
-| The relative bit of two wirings, and the third path weight | [[The cost of remembering a wiring]] | A three-legged vertex |
-| Three sensors on a switched rule | [[What a restricted observation remembers]] | A three-legged vertex and coordinate masks |
-| Sum is minimum, product is sum, on exponent triples | [[Addition in the cyclic family is a minimum]] | A three-legged vertex showing six exponents |
-
-Four of the seven need the three-legged vertex, which is the first item in the [assessment](Tensor-Space-as-a-tool-an-assessment)'s order of work.
+| A three-legged vertex with exact entries | [[Tensor Space as a tool an assessment]] | **Built** as the Three legs tab |
+| A valuation display | the same | **Built**: Smith factors and orders at a prime, in Three legs and in the Spaces inspector |
+| Squared forms, lost cells, word memory, nine probes | [[Visual proofs of arithmetic memory]] | **Built** as Proofs → Arithmetic memory |
+| Corners of the price envelope | [[Reading transcendence from price geometry]] | Design note only |
+| The evolving lattice at a fixed price | [[How a lattice evolves with price]] | Not built |
+| Three matrices with the same rate and different long-run behaviour | [[The state needed for repeated contraction]] | Not built. The new `iterate` node computes powers, in floating point, without a valuation readout |
+| Sum is minimum, product is sum, on exponent triples | [[Addition in the cyclic family is a minimum]] | Not built |
+| Seventeen adaptive questions | [[Tensor Space workshop on adaptive observation]] | Proposed |
 
 ## Versions
 
@@ -103,9 +106,14 @@ Four of the seven need the three-legged vertex, which is the first item in the [
 | 0.1 | Network editor: chains and traces in dimension three; Real, Complex, Modular |
 | 0.2 | Spaces: synchronized views, probes, basis and metric controls |
 | 0.3 | Curvature: decomposition, contraction tracing, rotating plane |
-| 0.4-dev | Lorentzian signature and geodesic deviation; two differential-form proofs; the proof desk with export and replay; the Lean reader |
+| 0.4 | Lorentzian signature and geodesic deviation; two differential-form proofs; the proof desk with export and replay; the Lean reader |
+| 0.5 to 0.6 | The guided library; the Three legs tab with exact Smith data; the Model tab; geodesic walks |
+| 0.7 to 0.10 | The Workbench: a schematic language, typed compound nodes, index notation, proof timelines, a Windows wrapper and a command-line runner |
+| 0.11 to 0.14 | Tensor atlas and symmetry projections; the lemma checker; a debugger; the finite arithmetic lab |
+| 0.15 to 0.17 | Parametric surfaces and Cartan's formula; a portable catalog; export of lemma notebooks to Lean with eight checked declarations |
+| 0.18 to 0.20 | Publication Studio (SVG, PDF, TikZ); transcription of indexed equations; repeated scaling |
 
-Tags `v0.1.0`, `v0.2.0` and `v0.3.0` exist. Scenes saved by older versions still open.
+Tags `v0.1.0`, `v0.2.0` and `v0.3.0` exist; later versions are untagged commits. Versions 0.5 to 0.20 were all committed within about three and a half hours on 19 December.
 
 ## For contributors
 

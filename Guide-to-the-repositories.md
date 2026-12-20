@@ -47,22 +47,28 @@ Two companion pages go down one level: [[Scripts and what they check]] and [[Lea
 
 ## The Tensor Space repository
 
-| File | Contents |
+*Revised for version 0.20, commit 905b206.*
+
+| File or folder | Contents |
 |---|---|
 | `Tensor Space.html` | The whole tool in one file. This is what a reader downloads |
-| `README.md` | Release notes for versions 0.1 to 0.4, newest first |
-| `ROADMAP.md` | Eight planned stages, the proof-record format, and the division of work with the book repository |
-| `PRICE-GEOMETRY.md` | Design notes for a lesson on Paper IV, Section 20. No code yet |
-| `math.ts`, `spaces.ts` | Contraction, rank, determinant; finite fields, lattices, metrics |
-| `curvature.ts`, `deviation.ts`, `proof.ts` | The Curvature tab and its two worked proofs |
-| `diagonal.ts`, `desk.ts` | The proof desk and its replay |
-| `lean-reader.ts`, `lean-ui.ts`, `gen_tensor.json` | The Lean reader and its bundled theorem |
-| `main.ts`, `lab.ts`, `projection.ts`, `curve-ui.ts` and the `.html`/`.css` files | Interface |
-| `test.mjs`, `build.mjs`, `package.json` | Tests and the build that produces the single file |
+| `README.md` | Where to begin, by question |
+| `REVIEW.md` | A brief for an outside reviewer: the claims of each version from 0.11 on |
+| `HISTORY.md` | Earlier versions and detailed controls |
+| `ROADMAP.md`, `ARCHITECTURE.md` | Plans; where each kind of code lives and how to add a workshop |
+| `WORKBENCH.md`, `MODELING.md`, `CATALOG.md`, `PUBLICATION.md`, `NOTATION.md`, `SCALING.md`, `PRICE-GEOMETRY.md` | One guide per feature |
+| `src/algebra/` | Matrices, exact integer Smith factors, the finite residue lab, expressions |
+| `src/geometry/` | Curvature, deviation, projections, fields, walks, repeated scaling |
+| `src/proofs/` | The lemma checker, arithmetic memory, proof timelines, the Lean reader and exporter |
+| `src/schematic/` | The Workbench language, index notation, tensor sheets, measurements |
+| `src/library/`, `public/` | The 83 guided examples and the portable catalog |
+| `src/views/`, `src/workshops/`, `main.ts` | Interface |
+| `formal/` | Five Lean files with eight declarations, and the record of the run that checked them |
+| `tests/`, `tools/` | Six test suites; import-boundary, catalog and Lean freshness checks |
+| `examples/`, `figures/` | Sample projects, proof records and exported figures |
+| `desktop/`, `tensor.mjs` | A Windows wrapper and a command-line runner |
 
 There is no licence file and no hosted copy; both are raised in issue 1.
-
-**Out of date as of the evening of 19 December.** The table above describes Tensor Space 0.4. The repository has since been reorganised into `src/`, `tests/` and `tools/` and has reached version 0.14, with three-legged tensors, a proof studio and an arithmetic-memory module. I have not yet examined that version; the table will be redone when I have.
 
 ## How the three places refer to each other
 

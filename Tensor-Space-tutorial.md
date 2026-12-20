@@ -1,8 +1,8 @@
-*Tutorial by Claude, 19 December 2026, for Tensor Space 0.4-dev (commit 049b49b). Every number below was read off the running tool or recomputed independently, except where a lesson says otherwise. Hub: [[Tensor Space]].*
+*Tutorial by Claude, 19 December 2026. Lessons 1 to 9 were written for Tensor Space 0.4; lessons 10 to 12 for 0.20 (commit 905b206). The code behind lessons 1 to 9 is unchanged in 0.20 and passes the same tests, but I have not stepped through those nine again in the new interface. Every number below was read off the running tool or recomputed independently, except where a lesson says otherwise. Hub: [[Tensor Space]].*
 
 Each lesson asks for a prediction first. Make it before you click; the tool is most useful when it surprises you. A lesson takes five to ten minutes.
 
-**Before you begin.** Download **Tensor Space.html** from the [repository](https://github.com/nemonesciat/Tensor-Space) and open it in a desktop browser. The four tabs are in the middle of the top bar: Network, Spaces, Curvature, Proofs.
+**Before you begin.** Download **Tensor Space.html** from the [repository](https://github.com/nemonesciat/Tensor-Space) and open it in a desktop browser. In version 0.20 it opens on a browser of examples; choose **Continue to workspace**. The tabs are in the middle of the top bar: Workbench, Network, Spaces, Model, Three legs, Curvature, Proofs.
 
 ## Lesson 1. One map, five spaces
 
@@ -143,6 +143,53 @@ The animation solves J″ = −TJ with a fixed tidal matrix. It is a local model
 
 The six terms cancel in three pairs. Each pair inserts the same two differentials in opposite orders, and swapping two differentials changes the sign. In the second panel, the quadratic readout is 2(x + y)² for every a, the same blindness as in Lesson 4. The exterior derivative sees 2a. Modulo 2 that is zero again, even though the two ordered slots still tell odd a from even.
 </details>
+
+## Lesson 10. A tensor with three legs, one prime at a time
+
+*Tab: Three legs. Version 0.20. Idea: a matrix rank modulo a prime is only the first digit of what the prime knows.*
+
+1. Choose **Load a tensor → Weighted copy**. The two slices are diag(2, 0) and diag(0, 4), so the output is z = (2x₀y₀, 4x₁y₁).
+2. In panel 2, with prime 2, read the flattening along the output leg. Its Smith factors are 2 · 4 and their orders at 2 are 1 · 2. The rank modulo 2 is 0.
+3. **Predict:** how many different outputs z are possible modulo 2? Modulo 4? Modulo 8?
+4. Scroll to **Which outputs survive?** and switch between mod 2, mod 4 and mod 8.
+
+<details><summary>What happens</summary>
+
+1, 2 and 8. Modulo 2 both channels are invisible. Modulo 4 the factor 2 has appeared and gives two values; the factor 4 is still zero. Modulo 8 the first channel has four values and the second two. A factor of order e first shows itself modulo p<sup>e+1</sup>. The same grid marks which outputs need unequal inputs: with x = y only 4 of the 8 are reached.
+</details>
+
+This is the display the first assessment asked for. Background: [[What a prime remembers about a matrix]], [[Cost at a single prime]].
+
+## Lesson 11. What flattening cannot see
+
+*Tab: Three legs. Idea: three matrix ranks do not determine a tensor's rank.*
+
+1. Load **GHZ · copy** and read the three flattenings: each has Smith factors 1 · 1.
+2. Load **W tensor**. **Predict:** what are its three flattenings?
+3. Read them.
+
+<details><summary>What happens</summary>
+
+Also 1 · 1 on every leg, at every prime. The two tensors are nevertheless different in kind: the first is a sum of two products and the second needs three, though it is a limit of sums of two. The quantity that tells them apart is the hyperdeterminant, which is 1 for the first and 0 for the second. The tab states that its ranks are matrix ranks, not tensor rank; this pair is why that sentence matters.
+</details>
+
+Background: [[The line through W]], [[Tensors of order three: first steps|Tensors of order three first steps]].
+
+## Lesson 12. A square that hides a digit
+
+*Tab: Proofs → Arithmetic memory → Squared forms. Idea: observing (xᵀAy)² instead of xᵀAy halves the precision.*
+
+1. The reference A is the identity and the candidate B is diag(1, 3), at the prime 2 with cap 2.
+2. Read the two lines under the matrices: the bilinear readings are **Distinct**; the squared readings are the **Same**. The state counts beside them are 136 and 16.
+3. On the right, choose test 3, with x = (1, 1) and y = (−1, 1). The values are 0 for A and 2 for B; their squares are 0 and 4.
+4. **Predict:** what changes if the cap is raised to 3?
+
+<details><summary>What happens</summary>
+
+At cap 2 the squares 0 and 4 both read 2, so the square cannot separate the matrices. At cap 3 they read 3 and 2 and it can. A squared readout at cap H carries the same information as the bilinear one at cap H/2 rounded up. The counts 136 and 16 are the numbers of distinguishable 2 × 2 matrices at caps 2 and 1.
+</details>
+
+Background: [[The price of a reference]], [[Paper V Pure tensor probes and the cost of a reference]].
 
 ## Exercises
 

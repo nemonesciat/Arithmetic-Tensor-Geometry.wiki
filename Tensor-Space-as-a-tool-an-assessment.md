@@ -82,6 +82,145 @@ Tensor Space gained one file since the assessment, `PRICE-GEOMETRY.md` (commit 9
 
 **From the new research pages, for the roadmap.** [[Addition in the cyclic family is a minimum]] and the entrywise-product identity in [[Intrinsic tensor contraction]] say that on this family tensor addition is an entrywise minimum of exponents and entrywise product is a sum. A three-legged vertex that shows the six exponents of a cyclic tensor, and lets the reader add or multiply two of them, would display that directly. This is another reason to build the three-legged vertex first.
 
+## Second assessment: version 0.20
+
+*Added by Claude late on 19 December, for commit 905b206.*
+
+**In one paragraph.** The two things the first assessment asked for first are built, and built correctly: an exact three-legged tensor and a display of valuations. The defect I reported is fixed. Every mathematical module I tested passes. The tool has also grown from four tabs and about 6,000 lines to eight tabs and about 29,000 lines in one evening, and most of that growth is outside what I have been able to test. My concern has moved from "it has no tensors" to "it has more surface than anyone has looked at".
+
+### Against the first assessment
+
+| Point raised for 0.4 | State in 0.20 |
+|---|---|
+| Modular rank wrong for unreduced input | **Fixed.** Reduces first, and uses exact Smith factors for integer input. My 20,000-matrix test now passes |
+| It has no tensors | **Addressed.** The Three legs tab holds an integer 2 × 2 × 2 tensor with flattenings, output grids and a hyperdeterminant in the code |
+| It cannot show a valuation | **Addressed.** Smith factors and their orders at a prime, to depth 8 |
+| Real-number rank uses a tolerance | **Addressed** for integer input |
+| It illustrates results; it has not produced one | Partly. The arithmetic-memory panel and the finite lab compute their own answers. Nothing yet computes a growth rate |
+| The proof desk handles one family | Extended: a lemma checker for identities among maps, proof timelines with branches, and an arithmetic-memory panel |
+| The Lean reader shows one theorem | Extended: lemma notebooks export to Lean, with eight declarations recorded as checked |
+| No licence | **Still missing** |
+| No hosted copy | Still none. A site build exists and is not deployed |
+| The README is release notes | **Addressed.** It now starts from questions, and the history has moved to its own file |
+
+### What I tested in 0.20
+
+| Area | Test | Result |
+|---|---|---|
+| Everything tested in 0.4 | The same program, against the reorganised sources | All pass, including modular rank |
+| Smith factors and image sizes | 400 random matrices of four shapes, against a brute-force count of solutions modulo p<sup>k</sup> | Pass |
+| Hyperdeterminant | 2,000 random tensors against Cayley's twelve-term formula | Pass |
+| Output grid | 60 random tensors at four moduli, against direct enumeration | Pass |
+| State counts | Against the values I enumerated for Paper V | 1096, 1096, 2176, 4096 and two other sets: pass |
+| Nine-probe interpolation | Round trip on 2,000 arrays; all 19,683 cap-two tables realised | Pass |
+| Lost cells, word memory | One nine-cycle for mixed signs, three three-cycles for constant; 0101 and 1010 | Pass |
+| Finite lab | The hidden square and the alternating matrix | Pass |
+| Lemma checker | The four bundled notebooks; five false or misused claims; three further true identities | Accepts and rejects correctly |
+| Lean files | All five files in `formal/`, with my local Lean 4.24 | Eight declarations check, standard axioms |
+| The tool's own tests | The four suites that need no packages | 21 of 21 pass |
+| In the browser | Examples browser; Three legs with Weighted copy and W; Arithmetic memory, squared forms; Workbench opening state | As documented; no console errors |
+
+**Not tested.** `npm run verify`, which needs packages downloaded. The Workbench language beyond its opening example. Model, ambient space, walks. The debugger. Publication Studio and its three output formats. Notation transcription. The catalog. The Windows wrapper and the command-line runner. Mouse interaction of any kind. That is most of the new code.
+
+### Findings
+
+1. **The recorded "uses" of a lemma are not what makes it check.** The lemma checker finishes by expanding both sides into words and comparing. For a statement with no assumptions that comparison is already a complete decision procedure. The bundled lemma `Triple` checks with both of its `use Product` lines deleted, and it checks with `Product` never stated. So the dependency graph in the Library records what the author wrote, not what the proof needs. This answers a question the tool's review brief asks: yes, the two should be distinguished. The simple test is to delete a step and re-check; a step whose removal changes nothing is decoration. Steps matter only under an assumption, as in the Commuting maps example, where removing the assumption is correctly rejected.
+2. **The formal content is small, and should be described as small.** Of the eight checked declarations, five are identities in an arbitrary ring (product rule twice, a conditional equality, Jacobi, polarisation) closed by one tactic. The other three are: a divisibility by four, the fact that 4 is not divisible by 8, and commutativity of integer multiplication under the name "alternating diagonal". All true, all checked. None is a theorem about tensors.
+3. **A floating-point zero is shown raw.** The opening Workbench example displays the entry 6.1232e-17 where the mathematics says 0 (the cosine of a right angle). In a tool whose arithmetic tabs are exact, a reader will wonder which kind of number they are looking at. Round for display, or mark the Workbench as approximate.
+4. **Small inconsistencies.** The README says 82 guided experiments and the browser says 83. The finite-field caption still reads "1 preimages each".
+5. **Limits that remain.** Network legs still have dimension three. The three-legged tensor is 2 × 2 × 2 only. The finite lab stops at modulus 16.
+
+### What it now does well
+
+- **Three legs** is the best single screen in the tool. Inputs, slices, three flattenings, Smith factors, orders, and the reachable outputs modulo 2 to 16 are on one page, all exact, and the page says in words that its ranks are matrix ranks and not tensor rank.
+- **Evidence labels have held up under growth.** The memory panel says its Lean buttons open exported statements and do not run the kernel. The formal folder says its report is "not a signed attestation". The scaling note says ambient iterations are view-only.
+- **It asks to be reviewed.** `REVIEW.md` lists claims per version and asks for attempts to falsify them. That is the right habit.
+
+### What I would do next
+
+1. **Stop adding tabs until the existing ones have been used by someone.** Sixteen versions in one evening is more than a reviewer, or a reader, can follow. One week with no new feature and a list of what broke would be worth more than version 0.30.
+2. **Add the licence.** It is a one-file change and has been outstanding since the first report.
+3. **Compute one growth rate.** The research is about the limit of valuation divided by 2<sup>n</sup> under iteration. The Three legs tab has the tensor and exact integers; iterating the diagonal map a few steps and plotting the content valuation would connect the tool to Papers I to VI directly. The cyclic family with exponents (1, 3, 30) should show 0, 1, 4, 11, 25, 53.
+4. **Then the drift lesson**, which needs only a valuation readout on a chain of integer matrices.
+5. **Make dependencies honest**, by the delete-and-recheck test in finding 1.
+
+### Answers to the review brief's two questions
+
+- *Should dependencies distinguish a rewrite actually used from a theorem that follows by normalisation?* Yes; see finding 1.
+- *Which hypothesis needs an explicit type before extending beyond endomorphisms?* The source and target space of every map. With one space, every composition is defined; with several, `A*B` needs the target of B to be the source of A, and a bracket needs both to be endomorphisms of the same space. The coefficient ring is the second: polarisation recovers a bilinear form from its diagonal only when 2 is invertible, which the bilinear-forms desk already shows modulo 4.
+
+<details><summary>Second test program (run as: node --experimental-strip-types probe2.mjs /path/to/Tensor-Space)</summary>
+
+~~~javascript
+import { pathToFileURL } from 'node:url'
+const dir = process.argv[2]; const imp = (f) => import(pathToFileURL(dir + '/' + f).href)
+const X = await imp('src/algebra/exact.ts'); const M = await imp('src/proofs/memory.ts'); const R = await imp('src/algebra/residues.ts')
+const St = await imp('src/proofs/statements.ts'); const It = await imp('src/geometry/iteration.ts')
+let fails = 0; const ok = (name, cond, extra = '') => { console.log((cond ? 'PASS ' : 'FAIL ') + name + (extra ? '  ' + extra : '')); if (!cond) fails++ }
+let seed = 99; const rnd = (n) => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed % n }
+// --- Smith factors against an independent method: count solutions of A x = 0 modulo p^k
+function kernelCount(a, q) { const n = a[0].length; let c = 0; const v = Array(n).fill(0)
+  const rec = (i) => { if (i === n) { if (a.every((r) => r.reduce((s, x, j) => s + Number(x) * v[j], 0) % q === 0)) c++; return } for (let t = 0; t < q; t++) { v[i] = t; rec(i + 1) } }
+  rec(0); return c }
+let bad = 0, n = 0
+for (let t = 0; t < 400; t++) { const shape = [[2, 2], [3, 3], [2, 4], [2, 3]][rnd(4)]; const p = [2, 3][rnd(2)], k = p === 2 ? 3 : 2, q = p ** k
+  const a = Array.from({ length: shape[0] }, () => Array.from({ length: shape[1] }, () => BigInt([0, 1, p, p * p, rnd(9) - 4, 2, 6][rnd(7)])))
+  let prof; try { prof = X.profile(a, p, k) } catch { continue }
+  // kernel of x -> A x on (Z/q)^n has size q^(n - channels) * prod p^min(k, e_i)
+  const pred = BigInt(q) ** BigInt(shape[1] - prof.orders.length) * prof.orders.reduce((s, e) => s * BigInt(p) ** BigInt(Math.min(k, e)), 1n)
+  n++; if (BigInt(kernelCount(a, q)) !== pred) bad++
+  const img = X.imageSizes(a, p, k).at(-1); if (img.image * BigInt(kernelCount(a, q)) !== BigInt(q) ** BigInt(shape[1])) bad++ }
+ok('Smith orders and image sizes agree with brute-force kernel counts', bad === 0, bad + ' of ' + n + ' matrices')
+// --- hyperdeterminant against Cayley's classical 12-term formula; flattenings
+bad = 0
+for (let t = 0; t < 2000; t++) { const T = Array.from({ length: 8 }, () => BigInt(rnd(13) - 6)); const [a, b, c, d, e, f, g, h] = T
+  const cl = a*a*h*h + b*b*g*g + c*c*f*f + d*d*e*e - 2n*(a*b*g*h + a*c*f*h + a*e*d*h + b*c*f*g + b*d*e*g + c*d*e*f) + 4n*(a*d*f*g + b*c*e*h)
+  if (cl !== X.cayley(T)) bad++
+  for (let ax = 0; ax < 3; ax++) { const F = X.flatten(T, ax); if (F.length !== 2 || F[0].length !== 4 || [...F[0], ...F[1]].map(String).sort().join() !== T.map(String).sort().join()) bad++ } }
+ok("hyperdeterminant equals Cayley's formula; flattenings are 2 x 4 rearrangements", bad === 0)
+const W = [0n, 1n, 1n, 0n, 1n, 0n, 0n, 0n], GHZ = [1n, 0n, 0n, 0n, 0n, 0n, 0n, 1n]
+console.log('   W tensor: hyperdeterminant', String(X.cayley(W)), ' flattening Smith factors', [0, 1, 2].map((ax) => X.smith(X.flatten(W, ax)).join(',')).join(' | '), '; diagonal tensor: hyperdeterminant', String(X.cayley(GHZ)))
+// --- output grid against an independent enumeration
+bad = 0
+for (let t = 0; t < 60; t++) { const q = [2, 3, 4, 8][rnd(4)]; const T = Array.from({ length: 8 }, () => BigInt(rnd(2 * q + 1) - q)); const g = X.outputGrid(T, q)
+  const all = new Set(), diag = new Set(); const vs = []; for (let a = 0; a < q; a++) for (let b = 0; b < q; b++) vs.push([BigInt(a), BigInt(b)])
+  for (const x of vs) for (const y of vs) { const z = X.branch(T, x, y).map((v) => ((Number(v % BigInt(q)) + q) % q)); all.add(z.join()); if (x === y) diag.add(z.join()) }
+  if (all.size !== g.independent || diag.size !== g.diagonal) bad++ }
+ok('output grid counts (independent and equal inputs) agree with direct enumeration', bad === 0)
+const wc = [1n, 0n, 0n, 0n, 0n, 0n, 0n, 2n]
+console.log('   diag(1,2)-type copy tensor outputs at moduli 2,4,8:', [2, 4, 8].map((q) => X.outputGrid(wc, q).independent).join(', '))
+// --- state count against the paper's values
+const sc = (p, N, h) => Array.from({ length: h + 1 }, (_, i) => String(M.stateCount(p, N, h, h - i))).join(',')
+ok('state counts: 2x2 mod 8', sc(2, 4, 3) === '1096,1096,2176,4096', sc(2, 4, 3)); ok('state counts: N=2 mod 9', sc(3, 2, 2) === '17,33,81', sc(3, 2, 2)); ok('state counts: N=2 mod 16', sc(2, 2, 4) === '46,46,88,160,256', sc(2, 2, 4))
+// --- interpolation and biquadratic evaluation
+bad = 0; const pts = [[1, 0], [0, 1], [1, 1]]
+for (let t = 0; t < 2000; t++) { const v = Array.from({ length: 9 }, () => rnd(17) - 8); const C = M.interpolate(v); pts.forEach((x, i) => pts.forEach((y, j) => { if (M.biquad(C, x, y) !== v[3 * i + j]) bad++ })) }
+ok('interpolate then evaluate returns the nine sample values', bad === 0)
+const seen = new Set(); for (let code = 0; code < 19683; code++) { let c = code; const v = Array.from({ length: 9 }, () => { const d = c % 3; c = (c - d) / 3; return [1, 2, 0][d] }); const C = M.interpolate(v); seen.add(pts.flatMap((x) => pts.map((y) => M.capped(((M.biquad(C, x, y) % 4) + 4) % 4, 2, 2))).join('')) }
+ok('all 19,683 cap-two tables are realised', seen.size === 19683)
+// --- cycles of the nine-cell predecessor map
+const cyc = (s) => M.cycles(s, 0, 8).order.map((r) => r.length).sort().join(',')
+ok('mixed signs give one nine-cycle, constant signs three three-cycles', cyc([1, 1, -1]) === '9' && cyc([1, -1, 1]) === '9' && cyc([1, 1, 1]) === '3,3,3' && cyc([-1, -1, -1]) === '3,3,3', [cyc([1, 1, -1]), cyc([1, 1, 1])].join(' / '))
+ok('removing one cell: all nine lost by step 8 for mixed signs, three for constant signs', M.cycles([1, 1, -1], 0, 8).lost.filter(Boolean).length === 9 && M.cycles([1, 1, 1], 0, 8).lost.filter(Boolean).length === 3)
+const w1 = M.wordState('0101'), w2 = M.wordState('1010'); ok('word memory: 0101 and 1010 give 5 and 10 over 16 and the same least rotation', w1.d === 5 && w2.d === 10 && w1.least === w2.least && w1.essential, w1.d + ',' + w2.d + ',' + w1.least)
+// --- finite observation lab
+const o1 = R.observe([1, 0, 0, 2], [1, 0, 0, 0], 2, 3, false, true), o2 = R.observe([1, 0, 0, 2], [1, 0, 0, 0], 2, 2, false, true), o3 = R.observe([0, 1, -1, 0], [0, 0, 0, 0], 2, 3, true, false), o4 = R.observe([0, 1, -1, 0], [0, 0, 0, 0], 2, 3, false, false)
+ok('hidden square: diag(1,2) and diag(1,0) squared agree modulo 4 and differ modulo 8', o2.different === 0 && o1.different > 0, 'differences at cap 3: ' + o1.different + ', first witness ' + JSON.stringify(o1.first))
+ok('alternating matrix against zero: invisible on tied inputs, visible on independent ones', o3.different === 0 && o4.different > 0)
+// --- lemma checker
+const good = Object.entries(St.scripts).every(([k, s]) => { try { St.prove(s); return true } catch { return false } })
+ok('the four bundled lemma notebooks check', good)
+const mustFail = [['false identity', 'lemma F(A,B): A*B = B*A\ncheck'], ['Jacobi with a sign changed', 'lemma J(A,B,C): [A,[B,C]] + [B,[C,A]] - [C,[A,B]] = 0\ncheck'], ['assumption removed but still used', 'lemma C(A,B,C): (A*B)*C = (B*A)*C\nuse assumption1()\ncheck'], ['conditional lemma reused', 'lemma C(A,B): A*B = B*A\nassume A*B = B*A\nuse assumption1()\ncheck\nlemma D(X,Y): X*Y = Y*X\nuse C(X,Y)\ncheck'], ['wrong argument count', St.scripts['Product of three'].replace('use Product(A,C,D)', 'use Product(A,C)')]]
+for (const [name, src] of mustFail) { let msg = ''; try { St.prove(src) } catch (e) { msg = e.message } ok('lemma checker rejects: ' + name, !!msg, msg.slice(0, 70)) }
+let t1 = ''; try { St.prove('lemma T(A,B,C): [A*B,C] = A*[B,C] + [A,C]*B\ncheck\nlemma Q(A,B): (A-B)*(A+B) = A*A + A*B - B*A - B*B\ncheck\nlemma Z(A): [A,A] = 0\ncheck') ; t1 = 'ok' } catch (e) { t1 = e.message }
+ok('lemma checker accepts three further true identities', t1 === 'ok', t1)
+// --- repeated scaling
+const rot = (a) => [Math.cos(a), -Math.sin(a), 0, Math.sin(a), Math.cos(a), 0, 0, 0, 1]; const P = It.iterateMatrix(rot(0.35), 1.25, 3)
+const col = Math.hypot(P[0], P[3], P[6]); ok('(sA)^3 with s = 1.25 and A a rotation stretches lengths by 1.953125', Math.abs(col - 1.953125) < 1e-12, String(col))
+console.log(fails ? fails + ' FAILED' : 'all passed')
+~~~
+</details>
+
 ## For Astra to check
 
 - The rank report: confirm with `rank` on twice the identity at p = 2.

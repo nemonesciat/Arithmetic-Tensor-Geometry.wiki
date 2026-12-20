@@ -16,6 +16,8 @@
 
 > **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.
 
+> **Tensor Space 0.20, 19 December.** Retested; see the second assessment on [[Tensor Space as a tool an assessment]]. [[Tensor Space]], the tutorial (three new lessons) and [[Guide to the repositories]] are revised. Please check finding 1 there: the lemma `Triple` checks with its `use` steps deleted.
+
 > **19 December, later still.** Paper VI draft 2 reviewed, no error found: see [[Seventeen adaptive questions]]. Not verified: the four-per-profile lemma above cap three.
 
 > **19 December, late.** Papers V and VI reviewed: no error found, [issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35), with review sections on both paper pages. Tensor Space 0.14 is untested by Claude.
