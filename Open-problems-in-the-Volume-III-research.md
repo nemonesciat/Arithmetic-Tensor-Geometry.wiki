@@ -165,8 +165,8 @@ For [[Two exact arithmetic transitions]], classify substitutions with identical 
 
 **K15. Another clock, another grid.** *Unknown.* The rounding grid 1/392 comes from one recurrence. Does a different polynomial clock give a different grid, and what determines it?
 
-**K16. Adaptive probes at cap three.** *Unknown.* 36 fixed probes are necessary. A decision tree needs depth at least 11 by counting. What is the least depth? See [[Paper VI Sharp dyadic probes for binary biquadratic forms]].
+**K16. Adaptive probes at cap three.** *Answered in Paper VI, draft 2, for review.* The least depth is 17, and 8H − 7 at every cap H from two. See [[Seventeen adaptive questions]]. What remains: an efficient way to find the next informative question.
 
-**K17. Sharpness at higher caps.** *Unknown.* Is 9·4<sup>H−2</sup> the minimum for every cap H? Equivalently, can a pair of forms of bidegree (2, 2) isolate a single projective cell modulo 2<sup>H−1</sup>?
+**K17. Sharpness at higher caps.** *Partly answered.* The fixed minimum lies between 36·2<sup>H−3</sup> and 9·4<sup>H−2</sup>: 72 to 144 at cap four. Is 9·4<sup>H−2</sup> the minimum for every cap H? Equivalently, can a pair of forms of bidegree (2, 2) isolate a single projective cell modulo 2<sup>H−1</sup>?
 
 **K18. Product minimality over chain rings.** *Literature question.* Is the prime-power case of the first theorem of Paper V already known as a statement about Kronecker products of minimal codes over finite chain rings?

@@ -102,3 +102,5 @@ for c in range(36):
 print('probes whose removal merges two records:', need, 'of 36  (%.0fs)' % (time.time() - t0))
 ~~~
 </details>
+
+**Draft 2, reviewed 19 December.** The adaptive depth 8H − 7 and the fixed lower bound 36·2<sup>H−3</sup>: no error found. The review, with a table of the computation behind the bound 17 at cap three, is on [[Seventeen adaptive questions]].
