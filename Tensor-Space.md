@@ -4,9 +4,13 @@
 
 **Tensor Space** is the project's interactive companion: one offline HTML file in which a reader can wire small matrices together, watch one map act on several spaces at once, take a curvature tensor apart, and step through a short proof whose every move the program recomputes. It lives in its own repository, [nemonesciat/Tensor-Space](https://github.com/nemonesciat/Tensor-Space).
 
-- **Start here:** [[Tensor Space tutorial]], nine short lessons with predictions and answers.
+- **Start here:** [[Tensor Space tutorial]], twelve short lessons with predictions and answers.
+- **User guide:** [[Using Tensor Space]]: which tab answers which question, the Workbench, and which Save button keeps what.
+- **For developers:** [[Working with the Tensor Space repository]]: commands, tests, how to add a feature, how to publish.
 - **Research scenes:** [[Tensor Space observation experiments]], four saved scenes tied to Paper IV.
 - **An outside opinion:** [[Tensor Space as a tool an assessment]].
+
+> **Version note.** The tables on this page describe version 0.20. The tool reached 0.31 the same night, adding labs for quantum mechanics and spacetime, a timeline, floating toolboxes and an adaptive-observation replay. [[Using Tensor Space]] lists those and says which parts have been tested.
 
 ## Getting it
 

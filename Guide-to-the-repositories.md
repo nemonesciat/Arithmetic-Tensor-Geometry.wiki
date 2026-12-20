@@ -22,7 +22,8 @@ Two companion pages go down one level: [[Scripts and what they check]] and [[Lea
 | A program that reproduces a number | [[Scripts and what they check]] |
 | Which statements a proof assistant has checked | [[Lean modules and what they check]] |
 | Theorems from the literature that the research leans on | [[Outside theorems the research uses]] and [[Bibliography]] |
-| The interactive tool, how to use it | [[Tensor Space]], [[Tensor Space tutorial]] |
+| The interactive tool, how to use it | [[Tensor Space]], [[Using Tensor Space]], [[Tensor Space tutorial]] |
+| How to build, test, change or publish the tool | [[Working with the Tensor Space repository]] |
 | An outside opinion of the tool | [[Tensor Space as a tool an assessment]]; [issue 1](https://github.com/nemonesciat/Tensor-Space/issues/1) on its repository |
 | The meaning of a term | [[Glossary for the Volume III research]], [[Terminology across sources]] |
 
