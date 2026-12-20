@@ -33,6 +33,8 @@ The sensor direction was chosen to hide the flag at the first digit. The unmixed
 
 A quadratic map identifies opposite vectors, so global reversibility on the whole odd-characteristic vector space is impossible. Regularity is a condition on common zeros, not on invertibility of every Jacobian. The construction imposes bounded incidence, with no bound on distances between wires. The integer lift is regular, while the reversible code is guaranteed over the specified finite rings.
 
-**Next investigation.** Can the precision jump be forced by an observation selected by a symmetry of the tensor, without choosing a direction to hide the flag? Can nearest-neighbor wiring preserve all the restrictions?
+**Draft 3.** [[Hard questions without a selected wire]] answers the question about removing the selected output, and proves bounded range on a cyclic strip. [[Same trajectories different derivatives]] characterizes the freedom to change derivatives.
+
+**Further questions.** Can the precision jump be forced by an observation selected by a symmetry of the tensor, without choosing a direction to hide the flag? Can nearest-neighbor wiring preserve all the restrictions?
 
 [[Sources on computational tensor dynamics]] · [[Can one measurement be discarded]]

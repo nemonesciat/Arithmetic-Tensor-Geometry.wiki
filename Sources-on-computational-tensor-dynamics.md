@@ -24,6 +24,12 @@
 
 The search covered reversible circuit iteration, conservative gates, symmetric homogeneous maps, cubic gradients and finite-field prediction. The proposed contribution in [[Reversible computation on a regular tensor]] is the simultaneous realization, especially [[A six variable regular gate]]. No exact match was located. Priority is unresolved.
 
+## Draft 3 · Orbit geometry
+
+[Goles, Meunier, Rapaport and Theyssier](https://arxiv.org/abs/0912.1777) study cycle-length questions for cellular automata, including reversible ones, in a communication complexity setting. [Eppstein](https://arxiv.org/abs/2112.11607) is also relevant for local reversible simulation. [Olechnowicz and Weinreich](https://arxiv.org/abs/2607.21923) study critical loci of projective self-maps, a geometric context for derivative rank, with different hypotheses and questions.
+
+The search included period parity, cycle length in reversible systems, iteration of permutations, critical loci and Jacobian rank along discrete orbits. We do not claim novelty for cycle length as an observable, reversible simulation, or the elementary block-rank identity. The simultaneous regular, fully symmetric realization and the two extensions agreeing on all encoded states in [[Hard questions without a selected wire]] merit a priority check. The proof deliberately constructs the rank signals. It makes no assertion about generic tensors.
+
 ## Claims worth checking for priority
 
 The targeted search covered finite dynamical systems, iterated circuit value, unary automata, polynomial maps over finite rings, observability, exact lumping, local polynomial lifts, linear sketches and complexity of fractals. It did not settle priority. Equivalent results could appear under automata or modular recurrence terminology.

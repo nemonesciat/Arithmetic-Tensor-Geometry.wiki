@@ -1,6 +1,6 @@
 # Paper XXI · Which invariants can we compute?
 
-[Fifteen-page draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxi-accessible.pdf) · [LaTeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxi-accessible.tex) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/accessible.py) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Accessible.lean)
+[Twenty-page draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxi-accessible.pdf) · [LaTeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxi-accessible.tex) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/accessible.py) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Accessible.lean)
 
 A coordinate is eventually zero if it vanishes at every sufficiently late time. Deleting a finite stretch from the beginning changes nothing about that answer. We can therefore use it as an invariant of a trajectory, even when the coordinate itself moves.
 
@@ -26,6 +26,10 @@ These are claims of the review draft. They concern worst-case decision problems,
 ## Draft 2 · Theorem 7
 
 [[Reversible computation on a regular tensor]] combines regularity, three-index symmetry and bounded incidence with a permutation on encoded states. The same physical output has an easy coarse invariant and a PSPACE-complete fine invariant. [[A six variable regular gate]] isolates the Lean-checked common-zero lemma. The full restriction theorem and priority remain under review.
+
+## Draft 3 · Theorem 8
+
+[[Hard questions without a selected wire]] studies projective period parity and the ranks of the differential around the orbit. [[Same trajectories different derivatives]] describes every symmetric extension before regularity and sparsity restrictions. The two new examples give the same dynamics on the forward subspace with different complexity for rank questions. See pages 15–19.
 
 ## Review
 

@@ -13,6 +13,7 @@ A single tensor can belong to several families. Choose a row by the phenomenon y
 | Family | Witness | Diagnostic | What can alter the answer? |
 |---|---|---|---|
 | Symmetric quadratic updates | [[Small factors and fixed tensor prediction]] | Time and eventual zero | Prime, precision, symmetry and dimension |
+| Reversible orbit geometry | [[Hard questions without a selected wire]] | Projective period and differential ranks | [[Same trajectories different derivatives]] |
 | Reversible dynamics on an invariant code | [[Reversible computation on a regular tensor]] | Recurring flag versus conserved weight | Sensor precision and sampling phase |
 | Circuit simulation | [[When tensor contractions implement logic]] | Stabilized acceptance bit | Clock, initialization and sensor precision |
 | Recursive substitution | [[Tensor feedback and time]] | Arity doubles with depth | Identifying output with input differently |
