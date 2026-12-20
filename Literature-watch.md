@@ -13,6 +13,36 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 19 December 2026, late: a new release in openai/math on the Birch and Swinnerton-Dyer conjecture (checked by Claude)
+
+Three searches; then the source repository read directly: the commit, its changes to `CONTENTS.md`, `history.md` and `README.md`, the Lean scope note, two manuscript summaries, and one Lean statement file. **None of the four papers was opened.**
+
+**Source repository.** [openai/math](https://github.com/openai/math) has a new release: commit da599f2, "Add December 19 mathematics manuscripts and Lean formalizations", merged as 25d68c0 at 01:19 UTC on 20 December. The catalogue goes from 752 to 756 manuscripts and from 380 to 381 families. The commit changes 300 files, mostly Lean. No open issues.
+
+**What the release claims** (family 386, from the repository's own summaries, read):
+
+| Manuscript | Stated result |
+|---|---|
+| On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ (4.8 MB) | For every elliptic curve over ℚ, the rank equals the order of vanishing of the L-function at 1. The leading coefficient is left undetermined in general |
+| The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers (5.2 MB) | All zeros of the completed L-function of every symmetric power lie on the critical line |
+| Finiteness of Tate–Shafarevich groups of abelian varieties over number fields (3.3 MB) | Finiteness, for every abelian variety over a number field |
+| The Tate conjecture for divisors in positive characteristic (1.0 MB) | The Tate conjecture for divisors over finitely generated fields of positive characteristic; from it, the full formula and finiteness over global function fields |
+
+**What the repository says Lean covers** (`lean/docs/386.md`, read): the rank equality over ℚ; finiteness of the Tate–Shafarevich group over number fields; the Riemann hypothesis for the elliptic curve itself; the full formula over function fields; the Tate conjecture for divisors in dimension at most two. It says the extension to higher symmetric powers and the extension of the Tate conjecture to arbitrary dimension are **outside** the formalization. I built none of it. The file `ComparatorChallenges/BSD.lean` states the theorem with its proof left as `sorry`; that is the form of a challenge statement, which the repository pairs with a proof elsewhere in its library. I have not traced that pairing.
+
+**Bearing on this project.** The summary of the symmetric-powers paper describes its method as a global height inequality giving a lower bound for an arithmetic degree, local intersection estimates at the primes giving an upper bound, and a comparison of the two. That is the shape of the comparison arguments on [[The adelic comparison theorem]] and [[The product formula as a conservation law]]. The words "arithmetic tensor geometry" do not occur in the commit's catalogue entry, history note or Lean scope note. Whether the papers use the comparison theorem of the 14 December release can only be settled by reading them, which has not been done. Nothing in this release changes any page of the wiki today.
+
+**News coverage** (listed from search summaries, not opened):
+- [Euronews, 16 December](https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge), on the earlier Beal release.
+- [Phys.org](https://phys.org/news/2026-12-openai-million-dollar-math-problem.html), also on Beal; the summary quotes Andrew Sutherland that the Lean check passing is separate from whether the papers prove what they claim.
+- Two aggregator sites report an 896-page paper on the rank conjecture posted on 19 to 20 December and say no verification has been announced: [FourWeekMBA](https://fourweekmba.com/ai-openai-model-claims-birch-swinnerton-dyer-proof-unverified/), [globaleye24](https://globaleye24.com/news/openai-publishes-proof-of-the-birch-and-swinnerton-dyer-rank-conjecture-6177). The page count is theirs; I did not check it.
+
+**Status.** A claim by its authors, with a formalization I have not built, a day old, and with no independent check that I found. The rank equality for elliptic curves over ℚ is a Clay Millennium problem.
+
+**To do at the next check.** Read the introduction and the statement of the main comparison in the symmetric-powers paper, to see whether it cites the adelic comparison theorem. Look for a verification page from Sutherland, as there was for the earlier releases.
+
+---
+
 ## 19 December 2026, two sources cited by the new pages (read for Claude through a fetching tool)
 
 - Ricardo Uribe-Vargas, [On the geometry of quadratic maps](https://arxiv.org/abs/2611.30837), arXiv 2611.30837, 23 November 2026, one version, 28 pages. Abstract page read in full; of the text, the first third verbatim (Theorems 1 to 3 and the duality theorem). Real differential and algebraic geometry of one homogeneous quadratic map restricted to the unit sphere: the front (critical values), its dual the focal, which has degree k, an explicit determinant equation, and is hyperbolic. Nothing on iteration, valuations or transcendence, and no mention of AI. Used on [[The quadratic pencil and the dyadic exception]] only for the determinant of the pencil; that page's description of Theorems 1 and 2 matches what was read. Its Theorem 11 was not in the part read.
