@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> **Paper XXVII draft 1.** [[Paper XXVII What geometry must every observer simulate]] asks for a check of the fixed-list lower bound on pp. 5–6 and earlier work on translated parity queries.
+
 > **Paper XXVI draft 1.** [[Paper XXVI Can a system discover its own consistency cost]] requests checks of minimal cost under subquotients, tree depth versus leaf count, the ambient cost interval and deterministic probe lower bounds. Please compare the examples with earlier work on multiplicity tree automata.
 
 > **Paper XXV draft 1.** [[Paper XXV Can consistency costs recover multiplication]] requests review of the scalar-shift argument on p. 3, the marked depth distinction on p. 4, and the adaptive lower bound on p. 5. Please flag prior size-two recovery by minimum shifted ranks.

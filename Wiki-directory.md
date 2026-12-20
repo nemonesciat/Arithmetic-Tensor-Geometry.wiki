@@ -233,6 +233,7 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Paper XXIV The cost of making a diagram commute]]
 - [[Paper XXV Can consistency costs recover multiplication]]
 - [[Paper XXVI Can a system discover its own consistency cost]]
+- [[Paper XXVII What geometry must every observer simulate]]
 - [[Paying for all depth layers]]
 - [[Permissible observations]]
 - [[Physical measurement and internal access]]
