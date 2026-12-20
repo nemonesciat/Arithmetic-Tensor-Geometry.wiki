@@ -35,4 +35,6 @@ When all lower mean derivatives vanish at a point, the first nonzero mean coeffi
 
 See [[Paper XXIII Can internal observers tell two worlds apart]] for a pair of observationally equivalent orders with different prices for integral measurements.
 
+[[Quadratic noise and the price of a reading]] identifies when denominator and rank directly measure output noise power. [[When does a transformation survive translation]] tests whether a new operation fits an existing description.
+
 Continue to [[A hierarchy of observable questions]], [[Physical measurement and internal access]] and [[Paper XXII The geometry beyond an orbit]], pp. 13–18.

@@ -21,4 +21,6 @@ The first column is the denominator budget. One extra bit of budget buys two bit
 
 **A change of norm.** For a cleared mask charge $d|S|^{1/q}$. The optimum is the smaller of $2^r$ and $4^{r/q}$. Below $q=2$ isolation wins, above two retaining everything wins, and at two all optimal steps tie. This transition concerns a specified cost for module projections.
 
+The four-site star is a special case. See [[Why the Euclidean exponent appears]] and [[When two copies beat separate measurements]] for a graph where joint choices win.
+
 See [[Paper XXIII Can internal observers tell two worlds apart]], pp. 8–10 and [[What must a measurement preserve]].

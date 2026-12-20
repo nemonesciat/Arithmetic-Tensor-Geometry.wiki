@@ -1,4 +1,6 @@
-**Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/LocalWorlds.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/local_worlds.py)
+**Review draft 2** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/LocalWorlds.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/local_worlds.py)
+
+[Draft 2 Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/JointSelection.lean) · [Joint selection checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/joint_selection.py)
 
 Can every instrument an observer builds give the same answers in two different mathematical structures?
 
@@ -11,8 +13,13 @@ Can every instrument an observer builds give the same answers in two different m
 | [[How many perspectives must agree]] | Every proper subset of the primes may admit a consistent labeling without any global labeling. |
 | [[The height of a modular observation]] | A trace-one idempotent at precision $m$ needs height one or $m-1$ under the theorem's hypotheses. |
 | [[The price of selecting a sector]] | A sharp denominator versus rank theorem survives joint measurements on tensor powers. |
+| [[Why the Euclidean exponent appears]] | The arithmetic tie depends on the graph. [[Quadratic noise and the price of a reading]] gives a separate reason for squared cost. |
+| [[An asymptotic price curve for observation]] | Supporting lines recover the closed two-resource region. |
+| [[When two copies beat separate measurements]] | A joint choice lowers squared cost from 10,000 to 9,800. |
+| [[How a shared reference changes observation]] | A common phase permits a relational test. |
+| [[When does a transformation survive translation]] | A fiber criterion and a sharp error bound. |
 | [[What does a physical system compute]] | Evolution, prediction and readable information have different resource requirements. |
 
-**Review priorities.** Theorems 1 and 3 depend on which comparisons are permitted. For Theorem 6 check the divided difference in the tensor lattice and the optimality argument on pp. 8–10. [[Sources on local and global observation]] records antecedents. The paper claims no priority.
+**Review priorities.** Check Theorem 9 on pp. 14–15 and the distinction between one-copy and asymptotic thresholds. Theorems 1 and 3 depend on which comparisons are permitted. For Theorem 6 check the divided difference in the tensor lattice and the optimality argument on pp. 8–10. [[Sources on local and global observation]] records antecedents. The paper claims no priority.
 
 Previous · [[Paper XXII The geometry beyond an orbit]]

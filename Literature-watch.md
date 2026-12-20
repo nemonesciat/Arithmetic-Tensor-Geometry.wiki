@@ -1,5 +1,7 @@
 # Literature watch
 
+**XXIII draft 2.** [[Quadratic noise and the price of a reading]] compares Bach’s stochastic gradient analysis with cleared masks. [[When does a transformation survive translation]] connects the internal observation programme to compositional semantics.
+
 **Paper XXIII.** [[Sources on local and global observation]] connects generalized splines, parity trades and instrument calibration to [[The price of selecting a sector]].
 
 **Paper XXII.** [[Sources on transverse observation]] records the cubic interpolation exception, local identification literature, reversible simulation and unresolved priority questions.

@@ -1,6 +1,6 @@
 # Volume III research handoff
 
-[[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Next consider a connected prime-labeled graph with no singleton of cheapest price. Can correlated masks outperform all product masks? Also ask what coupling between local devices can create a verifiable common reference.
+[[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Draft 2 answers the correlated selection question positively. See [[When two copies beat separate measurements]] and [[How a shared reference changes observation]]. Next determine whether blocks longer than two improve the asymptotic price of the 100-site example and which geometry replaces isotropic variance for correlated noise.
 
 [[Paper XXII The geometry beyond an orbit]] separates the information in an internal law from the information in its extensions. Draft 2 handles repeated positive-order additive kicks with truncated feedback. [[Can a tensor record its own law]] and [[Information geometry for internal observers]] introduce the observer programme. Next ask whether a record can certify its own wiring. Combining uniform spatial interactions, computational hardness and an unmarked input remains open.
 

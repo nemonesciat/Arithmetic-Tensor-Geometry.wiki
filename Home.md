@@ -11,6 +11,7 @@
 
 | I want to… | Start here |
 |---|---|
+| Compare measurement costs | [[Why the Euclidean exponent appears]] · [[When two copies beat separate measurements]] · [[An asymptotic price curve for observation]] |
 | Explore internal observers | [[The triangle and the star]] · [[Can a tensor record its own law]] · [[Information geometry for internal observers]] · [[Physical measurement and internal access]] |
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |

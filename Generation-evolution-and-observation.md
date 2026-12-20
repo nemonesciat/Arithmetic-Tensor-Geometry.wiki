@@ -6,7 +6,7 @@
 
 **Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
 
-[[Paper XXIII Can internal observers tell two worlds apart]] asks whether a system can certify that different instruments refer to the same component. [[The triangle and the star]] shows the obstruction. [[The price of selecting a sector]] quantifies it on tensor powers.
+[[Paper XXIII Can internal observers tell two worlds apart]] asks whether a system can certify that different instruments refer to the same component. [[The triangle and the star]] shows the obstruction. [[The price of selecting a sector]] quantifies it on tensor powers. [[When two copies beat separate measurements]] gives a strict joint gain. See [[An asymptotic price curve for observation]] and [[When does a transformation survive translation]].
 
 [[Information geometry for internal observers]] asks how the same tensor can preserve a distinction globally while hiding it from one observer. [[Can a tensor record its own law]] gives a positive reconstruction example. [[What must a measurement preserve]] prices the ability to answer future questions.
 

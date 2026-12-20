@@ -1,3 +1,5 @@
+> **Paper XXIII draft 2.** [[Paper XXIII Can internal observers tell two worlds apart]] adds Theorems 7–9. Check primitive denominator multiplication and closure on p. 13, the 2, 5, 7 graph and 70 threshold on pp. 14–15 and the noise normalization on p. 16. Can larger blocks improve the 100-site example?
+
 > **Paper XXIII draft 1.** [[Paper XXIII Can internal observers tell two worlds apart]] requests review of the observer class, the independent swaps and calibration probabilities on p. 5, the modular height threshold and the tensor-lattice divisibility step on p. 9. [[Sources on local and global observation]] lists priority questions.
 
 > **Paper XXII draft 2.** [[Paper XXII The geometry beyond an orbit]] adds Theorems 6–8. Check the unknown-law versus unknown-seed distinction on pp. 12–14 and the disjoint banks in the quadratic reading on p. 16. Compare [[What must a measurement preserve]] with the graph coding literature. Please flag prior regular symmetric realizations.
