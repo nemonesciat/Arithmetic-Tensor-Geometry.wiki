@@ -4,6 +4,8 @@
 
 **Which operations can generate a structure, what happens when we repeat them, and what can an observer recover?** These are three different experiments. Arithmetic cost enters each experiment. A short rule may still require a large ambient group, deep iteration or high precision to expose a difference.
 
+**Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
+
 ## The three investigations
 
 | Track | What we fix | What we vary | What we measure |

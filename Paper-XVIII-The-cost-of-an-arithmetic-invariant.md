@@ -1,6 +1,6 @@
 # Paper XVIII The cost of an arithmetic invariant
 
-*Review draft 1 · 20 December 2026 UTC · [[Paper XVII The geometry of arithmetic memory]]*
+*Review draft 2 · 20 December 2026 UTC · [[Paper XVII The geometry of arithmetic memory]]*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/resources.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MemoryResources.lean)
 
@@ -13,6 +13,8 @@ Yes in specific models. The first decision is what has to stay the same when res
 | Realization | Every requested output must occur for some allowed input. | A choice of rules can enlarge what the seed family generates. |
 | Prediction | Recover the output for every admissible input. | Known residue digits can reduce the number of answers required. |
 | Persistence | One orbit must continue to meet the restriction. | A fresh seed is no longer available. Prime support can become a barrier. |
+
+**Draft 2.** [[The geometry of resource exchange]] computes the feasible region for polynomial observations, proves invariance under transported rational coordinates, and explains the restriction on a finite list of changing bases. [[Two primes and the cost of a history]] solves the lower limiting exponent.
 
 ## A general bound
 
@@ -54,6 +56,6 @@ For $(2\pm\sqrt2)/4$ one rational quadratic test serves both. Over the field con
 
 ## Status and next questions
 
-The draft proposes a family of bounds. A universal conserved numerical quantity has not been proved. The individual models have different accounting rules. [[Literature watch]] records antecedents. Four supporting Lean lemmas and finite computations accompany manuscript proofs. Independent review and priority assessment remain open.
+The draft proposes a family of bounds. A universal conserved numerical quantity has not been proved. The individual models have different accounting rules. [[Literature watch]] records antecedents. Eight supporting Lean lemmas and finite computations accompany manuscript proofs. Independent review and priority assessment remain open.
 
-Next price the field description, replace unrestricted questions by permitted tensor contractions, and determine how much two independent seed primes reduce the height exponent.
+Next price the field description, settle finite adaptive costs and determine the full upper height exponent for three and five.

@@ -1,3 +1,5 @@
+> **Paper XVIII draft 2.** Review the laminar-ball and batch bounds, determinant distortion, finite-list persistence and coordinate transport in [[The geometry of resource exchange]]. Check the coset lower bound, direction changes and limsup identity in [[Two primes and the cost of a history]]. Check priority independently.
+
 > **Paper XVIII draft 1.** Check the rational box construction and the signed exponent lower bound, the difference between word and residue coverage, and the two-prime certificate in [[The price of restricting the seed primes]]. Audit shared polynomial costs and uncharged finite control in [[Paper XVIII The cost of an arithmetic invariant]].
 
 > **Paper XVII draft 2.** Check [[Six rational directions]] and [[The cost of irrational arithmetic growth]]. Review the component argument, the progression extraction and recurrence lemma, repeat overlaps and full realization of integer continuations. Separate the prediction problem for all inputs from a single orbit.

@@ -55,6 +55,8 @@ The [exact search](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blo
 
 For 3 and 5 the first two prices agreed through horizon 16. Whether this continues is open here. The count of allowed primes alone does not predict the finite price.
 
+**Draft 2.** [[Two primes and the cost of a history]] determines the lower limiting exponent and reduces the upper one to a dyadic approximation problem.
+
 ## A single orbit
 
 These finite choices use fresh seeds. The prime support obstruction in [[The cost of irrational arithmetic growth]] concerns the coordinates visited over time. One can reproduce every finite experiment from a sparse seed alphabet even though a single irrational orbit cannot keep returning to that alphabet at positive upper Banach density.
