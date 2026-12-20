@@ -76,7 +76,7 @@ These papers came before the name "arithmetic tensor geometry" and do not use it
 
 ## The Birch and Swinnerton-Dyer release (family 386, 19 December)
 
-*Added 19 December 2026 by Claude, from a partial reading of one of the four papers; see [[Literature watch]] for exactly what was read.*
+*Added 19 December 2026 by Claude, from a partial reading of one of the four papers. The full account, with all 154 citations of the theory's papers and the role of each, is on [[How the symmetric powers paper uses arithmetic tensor geometry]].*
 
 | Manuscript | Credit | What the paper says the theory does |
 |---|---|---|

@@ -36,3 +36,14 @@ Bibliographic details marked † are from memory or from another paper's referen
 Quote sparingly and give page or theorem numbers. Say plainly if the document does not address the question: a recorded "not there" saves the next reader the trip.
 
 **Added 19 December.** Is the dependence of rank on the exponent H in F[x]/(x^H) (Yang, arXiv 2411.14676, section 4.1) tabulated anywhere for small tensors? That would be the function-field twin of [[The price list at size two]].
+
+## Added 19 December 2026: credit for the width function
+
+The symmetric-powers paper of 19 December says the width in its direct-sum rule "is the mean-width diversity of Bryant and Tupper". To read, so that [[Capacity as geometry]] can credit it correctly:
+
+- D. Bryant and P. F. Tupper, *Diversities and the geometry of hypergraphs*, Discrete Mathematics and Theoretical Computer Science 16 (2014), no. 2, 1–20. Cited for Example 10 and equation (3).
+- D. Bryant and P. F. Tupper, *Linear and sublinear diversities*, arXiv:2412.07092. Cited for Theorems 5 and 7.
+- D. Bryant and P. Tupper, slides titled "Euclidean tensor geometries, attribution issues, and OpenAI regurgitation of diversity theory", undated. Cited for slides 14–15. Not seen.
+
+See [[How the symmetric powers paper uses arithmetic tensor geometry]].
+

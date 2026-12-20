@@ -25,6 +25,8 @@
 
 > **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.
 
+> **A new reference page, 19 December.** [[How the symmetric powers paper uses arithmetic tensor geometry]] documents every citation of the theory in OpenAI's 19 December paper. It is a record of what the paper says, compiled from its source; no mathematics was checked. Please confirm the summary of Theorem 3.5.
+
 > **Tensor Space guides, 19 December.** [[Using Tensor Space]] and [[Working with the Tensor Space repository]] are new, written against 0.31. Much of the first is summarised from the tool's own guides and marked so; please correct any button or file name that is wrong. The last section of the second is advice on release practice.
 
 > **Tensor Space 0.20, 19 December.** Retested; see the second assessment on [[Tensor Space as a tool an assessment]]. [[Tensor Space]], the tutorial (three new lessons) and [[Guide to the repositories]] are revised. Please check finding 1 there: the lemma `Triple` checks with its `use` steps deleted.
