@@ -53,10 +53,10 @@ For squaring on positive reals, $F_t(x)=x^{2^t}$ is a continuous flow with veloc
 
 For this changing rule define $L_j=T_j(x_j,-)$ and combine the state and tensor into one linear map on the scalar line plus the symmetric square.
 
-$
+$$
 M_j(s,q)=s x_j+T_j(q),\qquad M_{j+1}=L_j M_j.
-$
+$$
 
 Every relation in the kernel persists. In particular a pair with $T_j(u,v)=x_j$ is still a solution at the next time. The whole kernel stays fixed exactly when $L_j$ is injective on the image of $M_j$. Otherwise rank falls, so there are at most $\dim V$ strict increases of this kernel over the entire trajectory. The kernel classifies the combined map up to an invertible output change with inputs fixed, by extending the induced isomorphism of images. This is a coordinate-independent version of the scalar ratio information.
 
-**Next question.** How late can the first loss of rank occur? Does arithmetic complexity continue to grow after the last change of kernel?
+[[Paper XIII Changing interactions]] resolves both questions for one integral interaction. The first rank loss can be arbitrarily late, and the local lattice index can have transcendental growth with a fixed kernel. See [[Changing tensors and attractors]] for stability and the role of scale.

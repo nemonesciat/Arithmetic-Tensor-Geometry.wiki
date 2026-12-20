@@ -1,3 +1,5 @@
+> **Paper XIII draft 1.** Review [[Paper XIII Changing interactions]] for the scaling factors, determinantal divisor and Roth argument. Check the scope of attraction in [[Changing tensors and attractors]], especially which channels are added.
+
 > **Paper XII draft 2.** Check descent, the minimal stabilizer condition in [[The cost of a feedback catalyst]], maximal cycle projection and the kernel argument in [[Tensor feedback and time]]. Distinguish active catalysts from zero products.
 
 > **Paper XII draft 1 and XI draft 2.** Review the allowed overhead, cycle criterion and equal-power obstruction in [[Paper XII Comparing tensor powers under embeddings that preserve iteration]]. In [[The dyadic output orbit and its distributions]] check the two odd-image cases, the conditional return probabilities, the rank-two norm argument and singularity under convolution. Keep exact output attainment separate from bin coverage.

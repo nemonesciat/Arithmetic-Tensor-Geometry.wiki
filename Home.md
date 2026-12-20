@@ -14,7 +14,8 @@
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
-| Read the twelve papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] |
+| Read the thirteen papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Paper XIII Changing interactions]] |
+| Explore the changing product | [[Tensor feedback and time]] · [[Changing tensors and attractors]] |
 | Check a claim or contribute | [[Evidence and review]] · [[Review queue]] |
 
 ## A question to explore

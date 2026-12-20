@@ -34,6 +34,8 @@
 
 ## Which comparisons respect repeated use?
 
+[[Paper XIII Changing interactions]] studies a product that updates itself and its state. [[Changing tensors and attractors]] separates the autonomous law from controlled changes.
+
 [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] extends the permutation criterion to field symmetries and discarded directions. See [[Tensor feedback and time]] and [[The cost of a feedback catalyst]]. [[The dyadic output orbit and its distributions]] separates the number of attainable outputs from the uncertainty of the sampled output. The two questions meet in the role of the output identification.
 
 ## How quickly does the number of distinguishable outputs grow?
@@ -51,10 +53,10 @@
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All twelve manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All thirteen manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

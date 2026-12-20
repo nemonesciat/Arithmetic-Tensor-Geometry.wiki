@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Paper XIII draft 1.** [[Paper XIII Changing interactions]] gives arbitrary rank loss delays and simultaneous local transcendence for one integer start. [[Changing tensors and attractors]] studies the obstruction from radial scaling. Next test projective attraction for the autonomous rule and the two-dimensional lattice problem.
+
 **Paper XII draft 2.** Read [[Tensor feedback and time]] and [[The cost of a feedback catalyst]]. Next test genuinely mixed active products, real separation of the binary rules, and the times of strict kernel growth for a changing tensor.
 
 **Paper XII draft 1 and XI draft 2.** Start with [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] and [[The dyadic output orbit and its distributions]]. The full integral orbit is classified modulo four. A new question is whether real spectral points themselves separate the three binary rules already separated by simplicity and cross ratios. Further questions concern exact rank-two attainment and quantitative convergence of the sampled bins.

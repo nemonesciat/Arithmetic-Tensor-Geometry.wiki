@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Changing interactions
+
+Searched for adaptive networks, expanding-angle attractors, Roth approximation and lacunary series for [[Paper XIII Changing interactions]]. Read the abstracts of [Berner et al. on adaptive networks](https://arxiv.org/abs/2304.05652) and [Kruglov et al. on expanding phases](https://arxiv.org/abs/1401.0454). They give context for coevolution and solenoids. [Roth, 1955](https://doi.org/10.1112/S0025579300000644) is the cited approximation theorem. Priority of the specific integral construction remains unchecked.
+
 ## 20 December 2026 UTC · Embeddings and repeated use
 
 For [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] searched for preordered semirings, asymptotic restriction, evolution algebras and tensor products. Read the abstracts of [Vrana on Strassen's spectral theorem](https://arxiv.org/abs/2003.14176) and [Cabrera Casado, Martín Barquero, Martín González and Tocino on tensor products of evolution algebras](https://arxiv.org/abs/2111.06114). The former explains why the hypotheses and overhead matter. The latter records closure under tensor product. The permutation basis construction belongs to that established framework.
