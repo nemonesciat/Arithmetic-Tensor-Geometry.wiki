@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Costs across arithmetic and observation
+
+For [[Paper XVIII The cost of an arithmetic invariant]] searched S-unit dynamics, height counts, p-adic coding, zero-error computation and observation rates. **Read, selected statements** [Fili and Miner](https://math.okstate.edu/people/fili/dirichlet-aa.pdf) on the S-unit logarithm lattice and the Bell, Chen and Hossain results recorded below. **Read, abstracts** [Everest and Loxton](https://researchers.mq.edu.au/en/publications/counting-algebraic-units-with-bounded-height/) on unit counts, [Charpenay, Le Treust and Roumy](https://doi.org/10.3390/e26040338) on zero-error side information, and [Kawan, Hafstein and Giesl](https://arxiv.org/abs/2103.11131) on remote state estimation. The observation tasks differ from our exact pulse forecast. The finite counting inequality and height lattice bound are background. Review the sharp costs in [[The price of restricting the seed primes]] and the comparison sharing theorem for priority.
+
 ## 20 December 2026 UTC · Regular map obstructions
 
 **Read, selected statements.** [Bell, Chen and Hossain, Theorem 1.1 and Corollary 1.3](https://arxiv.org/pdf/2005.04281#page=2) give the progression and recurrence inputs to [[The cost of irrational arithmetic growth]]. [Tao on Szemerédi's theorem](https://arxiv.org/abs/math/0405251), abstract read, gives context for the density step. [Adamczewski and Bugeaud, Condition (*) and Theorem 5](https://arxiv.org/pdf/math/0511674#page=7) allow bounded integer pulses. The early-repeat criterion is an application of their result. The review draft makes no priority claim.

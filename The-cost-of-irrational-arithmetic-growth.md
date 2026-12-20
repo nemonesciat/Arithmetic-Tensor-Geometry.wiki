@@ -4,6 +4,8 @@
 
 For a single regular integral homogeneous map of degree $d\ge2$ and a nonzero integer seed, record the minimum coordinate valuation $c_n$ at $p$. Write $e_n=c_{n+1}-dc_n$. These pulses are bounded because the map has no zero on the compact set of primitive local vectors. The normalized rate is the initial content plus their base-$d$ discounted sum.
 
+**Follow-up.** [[Paper XVIII The cost of an arithmetic invariant]] connects the bounds below to finite seed height. [[The price of restricting the seed primes]] shows why fresh seeds and one continuing orbit give different answers.
+
 ## Arithmetic support for any irrational rate
 
 Choose any finite set of primes $S$. At a given step ask whether **any coordinate attaining the minimum** is supported only on $S$, meaning its absolute value has no prime factors outside $S$.

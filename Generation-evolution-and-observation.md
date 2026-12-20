@@ -34,7 +34,7 @@
 
 ## Which comparisons respect repeated use?
 
-[[Paper XVII The geometry of arithmetic memory]] connects five investigations through the geometry of observable distinctions and feedback. [[Paper XVI Arithmetic memory]] studies switching between individually split rules. [[Catalogue of tensor dynamics]] compares the experiments. [[Paper XV Memory and learning]] gives the parameter classification and [[Two pasts in one smooth fiber]] separates an angular observation from its stored history.
+[[Paper XVIII The cost of an arithmetic invariant]] compares the costs of generating a history, predicting it and maintaining a restriction on one orbit. [[Paper XVII The geometry of arithmetic memory]] connects five investigations through the geometry of observable distinctions and feedback. [[Paper XVI Arithmetic memory]] studies switching between individually split rules. [[Catalogue of tensor dynamics]] compares the experiments. [[Paper XV Memory and learning]] gives the parameter classification and [[Two pasts in one smooth fiber]] separates an angular observation from its stored history.
 
 [[When memory changes the arithmetic]] and [[Memory precision and gradient stability]] connect the three tracks through an integral polynomial, its memory dynamics and the precision needed to recover its past.
 
@@ -59,10 +59,10 @@
 | Track | Main reading | Connections |
 |---|---|---|
 | Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback | IV on partition functions and VIII on deletion |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback, XVIII on prime support and costs | IV on partition functions and VIII on deletion |
 | Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
 
-[All seventeen manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+[All eighteen manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

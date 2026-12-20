@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**XVIII draft 1.** [[Paper XVIII The cost of an arithmetic invariant]] gives separate realization and prediction bounds and a shared degree theorem. [[The price of restricting the seed primes]] gives exact heights and a two-prime counterexample. Next test asymptotic height with two primes and prediction with restricted tensor questions.
+
 **XVII draft 2.** [[Six rational directions]] gives an irrational orbit from (1,2) and a complete rationality test for one regular map. [[The cost of irrational arithmetic growth]] separates prime support, prediction and answer costs. Next classify the seed's irrational rate and look for a genuine algebraic example.
 
 **XVII draft 1.** [[Paper XVII The geometry of arithmetic memory]] organizes five questions. [[Algebraic irrationals from arithmetic feedback]] gives the exact degree for one controlled pair. Next study internal comparisons at monomial ties in a single regular map.

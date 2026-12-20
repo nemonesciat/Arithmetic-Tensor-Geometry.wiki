@@ -1,3 +1,5 @@
+> **Paper XVIII draft 1.** Check the rational box construction and the signed exponent lower bound, the difference between word and residue coverage, and the two-prime certificate in [[The price of restricting the seed primes]]. Audit shared polynomial costs and uncharged finite control in [[Paper XVIII The cost of an arithmetic invariant]].
+
 > **Paper XVII draft 2.** Check [[Six rational directions]] and [[The cost of irrational arithmetic growth]]. Review the component argument, the progression extraction and recurrence lemma, repeat overlaps and full realization of integer continuations. Separate the prediction problem for all inputs from a single orbit.
 
 > **Paper XVII draft 1.** Review the finite controller assumptions, stabilization of signs, root isolation and factorial grid in [[Algebraic irrationals from arithmetic feedback]]. Check Section 6 for the separate fixed-map obstruction and scope of convergence. The unrestricted regular case remains open.
