@@ -1,5 +1,7 @@
 # Paper VIII Realizing operations and growth by deletion
 
+**New investigations.** [[Generation by pure deletion]] · [[Which refinements preserve transcendence]] · [[The first visible digit of a perturbation]]
+
 > **Literature follow-up.** [[Prior work on projections and group profiles]] gives the precise link to Huang's Norton product and a directed Cayley eigenspace realization. [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] compares the local costs of replication and diagonal scaling on a single tensor leg.
 
 *[[Finite groups as tensors]] · Draft for review*

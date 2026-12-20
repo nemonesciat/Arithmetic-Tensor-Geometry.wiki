@@ -1,5 +1,7 @@
 # Finite groups as tensors
 
+**Programme.** [[Generation evolution and observation]] connects the ordered graph construction, the four subgroup refinements of the cyclic mask and the first visible perturbation digit.
+
 *Volume III · Group theory and arithmetic tensor geometry · Started 19 December 2026*
 
 **How much of a group survives when we change what we can observe about its multiplication tensor?** Start with four symbols. Over the complex numbers both possible groups have the same multiplication algebra. In characteristic two their asymptotic subranks differ. With the original basis available, two square tests suffice to distinguish them.

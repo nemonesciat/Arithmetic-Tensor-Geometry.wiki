@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**20 December · [[Generation evolution and observation]].** Review the ordered graph construction for nilpotent algebras. For the cyclic example compare arbitrary partitions with the four subgroup refinements. Hold the starting weights fixed and track perturbations beyond the first switch. See [[Experiments for TensorScript]] for checked examples. Keep the December 19 comparison manuscripts as references with the stated verification limits. Before revising IX read [[Prior work on projections and group profiles]].
+
 [[Paper VIII Realizing operations and growth by deletion]] solves pure deletion with a specified lattice. Investigate transcendence with independent retained inputs and smaller masks. [[Paper IX How many inputs reveal a group law]] gives an unbounded anonymous hierarchy. Seek smaller pairs and compare existing word-distribution results.
 
 [[Finite groups as tensors]] opens a parallel investigation. Compare the modular asymptotic subranks of the two exponent-three groups of order 27 and seek lower bounds for the commutator query graph. The abelian reconstruction proof relies on the primary cyclic decomposition.

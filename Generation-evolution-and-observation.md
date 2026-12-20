@@ -1,0 +1,59 @@
+# Generation evolution and observation
+
+*Volume III · Research programme · 20 December 2026*
+
+**Which operations can generate a structure, what happens when we repeat them, and what can an observer recover?** These are three different experiments. Arithmetic cost enters each experiment. A short rule may still require a large ambient group, deep iteration or high precision to expose a difference.
+
+## The three investigations
+
+| Track | What we fix | What we vary | What we measure |
+|---|---|---|---|
+| I. Generation | Target law, coefficient ring and permissible operations | Ambient algebra, encoding and projection | Size, coefficient cost and symmetry required for realization |
+| II. Evolution | Iteration rule, prime and normalization | Starting lattice, ties between inputs and perturbations | Growth rate, arithmetic type and stability |
+| III. Observation | Family of possible states, target property and permitted questions | Depth, precision, labels and adaptive strategy | Least cost of distinguishing the possibilities |
+
+**A running example.** Start with addition modulo 4447. Keep a fixed set of 171 coordinates after squaring in the group ring. Three orbits encode a ternary operation. Splitting those orbits changes the growth rate even when the multiplication and mask remain fixed. A finite-precision observer can miss that change for a prescribed number of steps.
+
+### I. Generation
+
+**Current result.** [[Generation by pure deletion]] gives a realization of every nilpotent finite free integral algebra, allowing nonassociativity, by a mask built from an ordered graph. Its converse holds within that model. [[Paper VIII Realizing operations and growth by deletion]] gives full universality for linear projections.
+
+**Next decision.** What changes when paths are allowed to close into cycles? Start with one oriented cycle and specified shortcuts. Check for unintended products in the permutation representation. Seek an exact criterion for which cyclic multiplication tables embed, or an invariant that rules one out. Keep the input encoding cost visible.
+
+### II. Evolution
+
+**Current result.** [[Which refinements preserve transcendence]] classifies the four common subgroup refinements of the mask. Tying entries modulo three in each orbit preserves the original content at every depth. Allowing period nineteen supplies a nonvanishing character modulo two.
+
+**Next decision.** Test inputs tied according to arbitrary partitions rather than subgroups. Separate a sufficient Fourier witness from a necessary condition. The existence of a mask giving transcendence with a fully independent variable at every retained label remains open.
+
+### III. Observation
+
+**Current result.** [[The first visible digit of a perturbation]] proves an exact threshold for a two-state experiment. A perturbation by $2^m$ changes the limiting arithmetic type but first changes the content reading at depth $m+1$ under the specified starting conditions. The least cap needed on the raw valuation is $2^{m+2}-2$.
+
+**Next decision.** Hold the initial class weights fixed and pass the first phase switch. Compare raw content, content after known scalar factors are removed and access to one chosen coefficient. A theorem for one oracle need not transfer to another. For the distinction between labels and counts see [[Prior work on projections and group profiles]].
+
+## How the papers fit
+
+| Track | Main reading | Connections |
+|---|---|---|
+| Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
+| Evolution | I on coefficient growth, II on critical geometry, III on moving prices | IV on partition functions and VIII on deletion |
+| Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
+
+[All nine manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+
+## A common record for every experiment
+
+1. Give the ring, spaces, basis, operation and admissible transformations. State whether coordinates may be discarded, combined, copied or rescaled.
+2. Specify the input family and every identification among its variables. Write the recurrence, the observable at depth $n$ and the normalization. Distinguish polynomial coefficients from values on a single numerical input.
+3. State what the observer already knows, what one question returns and the competing possibilities. Price each resource separately before combining costs.
+4. Give a witness for an upper bound, an indistinguishable example or obstruction for a lower bound, and the assumptions needed for each. Record the first depth of divergence if known.
+5. Link the proof, computation, formalized lemmas, related literature and outstanding review questions. Mark conjectures and conditional implications explicitly.
+
+[[Experiments for TensorScript]] gives two runnable examples and the next language requirements. See also [[A language for observations]] and [[The economy of observations]].
+
+## References kept in view
+
+The December 19 release is a source of comparison tools, especially the geometric and local tensor functionals. The three results above do not assume the BSD rank claim. See [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]], [[How the symmetric powers paper uses arithmetic tensor geometry]] and [[How the rest of the December 19 release uses arithmetic tensor geometry]]. Keep the stated Lean scope separate from independent verification.
+
+**Review status.** These are research notes with written arguments, selected Lean lemmas and finite tests. No new manuscript number is assigned. Review the graph realization and the perturbation proof first. [[Review queue]] · [[Literature watch]]

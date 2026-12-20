@@ -1,5 +1,7 @@
 # Research by topic
 
+**Start with the Volume III programme.** [[Generation evolution and observation]] organizes the nine drafts by research question, with a worked example in each direction. [[Experiments for TensorScript]] gives two executable starting points.
+
 **Outside reading.** [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] · [[Prior work on projections and group profiles]] · [[Literature watch]]
 
 **New manuscripts.** [[Paper VIII Realizing operations and growth by deletion]] and [[Paper IX How many inputs reveal a group law]] develop the programme in [[Are tensors or algebras more fundamental]].

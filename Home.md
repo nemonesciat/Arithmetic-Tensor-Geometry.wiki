@@ -12,7 +12,7 @@
 | I want to… | Start here |
 |---|---|
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
-| Explore the research | [[Research by topic]] · [[Main results of the Volume III research]] |
+| Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
 | Read the nine papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) |
 | Check a claim or contribute | [[Evidence and review]] · [[Review queue]] |
