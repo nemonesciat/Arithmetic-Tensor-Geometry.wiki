@@ -62,7 +62,9 @@ Here is the stability argument. For maps with the same ordered support, suppose 
 
 First apply this to $U,V$. Next compare $W$ with $(T+R)\otimes U$. At each supported position the two contributions on the left have strictly different valuations, since the original triples differ at every index. The right weights have identical valuations and residues after normalization, so the winning term and its initial unit are unchanged. The reference product attains every predicted minimum by [[Recovering products from one growth rate]]. Stability proves the claim. With $U=T_{(1,3,30)}$ instead, all four individual factors have transcendental growth and the output has rate $3/7+L_{30}$, still giving a transcendental discrepancy.
 
-## What remains open
+## A stronger example
+
+[[Four transcendental factors and a rational contraction]] answers the question below in the given grid. The proof uses [[A finite certificate for crossed contraction]].
 
 The rational flattening has rank two but the normalized leading coefficients still agree with a product model. Can one certify a rational output when every factor has transcendental growth and the leading data admit no such product comparison?
 

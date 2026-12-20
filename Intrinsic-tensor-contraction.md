@@ -1,5 +1,7 @@
 *[[A proposal for arithmetic tensor dynamics]] · [[Recovering a tensor from its own growth]] · Proposed results for review*
 
+New results for review · [[Four transcendental factors and a rational contraction]] and [[The cost of remembering a wiring]]
+
 **Beyond uniform blocks.** [[When adding two transcendentals erases their growth]] gives a proposed sum with transcendental path rates and rational output.
 
 ## Can two growth rates predict a contraction?

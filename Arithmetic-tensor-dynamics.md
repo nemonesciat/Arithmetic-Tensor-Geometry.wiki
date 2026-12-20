@@ -1,5 +1,7 @@
 **[[Transcendental coefficient growth]]** · Paper, Lean proof status and related literature.
 
+New results for review · [[Four transcendental factors and a rational contraction]] and [[The cost of remembering a wiring]]
+
 # Arithmetic tensor dynamics
 
 *19 December 2026 · [[Volume III research]] · [[Open problems in the Volume III research]]*
