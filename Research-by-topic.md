@@ -1,5 +1,7 @@
 # Research by topic
 
+**New manuscripts.** [[Paper VIII Realizing operations and growth by deletion]] and [[Paper IX How many inputs reveal a group law]] develop the programme in [[Are tensors or algebras more fundamental]].
+
 **Foundations.** [[Reconstructing algebra from questions]] studies which observations recover a law. [[Projected group multiplication and transcendence]] separates associative powers from iteration after projection.
 
 **Group theory and asymptotic spectra.** [[Finite groups as tensors]] connects representations, modular subrank, arithmetic growth and the cost of learning a multiplication law.

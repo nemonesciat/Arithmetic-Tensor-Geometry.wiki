@@ -1,6 +1,6 @@
 # Volume III research handoff
 
-[[Projected group multiplication and transcendence]] settles the idempotent projection question. The next restriction is a diagonal mask in the group basis. [[Reconstructing algebra from questions]] gives a second target, finding smaller groups invisible to every two-variable identity test.
+[[Paper VIII Realizing operations and growth by deletion]] solves pure deletion with a specified lattice. Investigate transcendence with independent retained inputs and smaller masks. [[Paper IX How many inputs reveal a group law]] gives an unbounded anonymous hierarchy. Seek smaller pairs and compare existing word-distribution results.
 
 [[Finite groups as tensors]] opens a parallel investigation. Compare the modular asymptotic subranks of the two exponent-three groups of order 27 and seek lower bounds for the commutator query graph. The abelian reconstruction proof relies on the primary cyclic decomposition.
 

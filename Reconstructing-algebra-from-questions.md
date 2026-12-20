@@ -1,5 +1,7 @@
 # Reconstructing algebra from questions
 
+**Follow-up.** [[Paper IX How many inputs reveal a group law]] proves an unbounded hierarchy after forgetting the links between tuples. See also [[Are tensors or algebras more fundamental]].
+
 *[[Finite groups as tensors]] · Research draft for review*
 
 **Programme.** Classify algebraic structures by the questions needed to recover them from their tensors. A question has an arity, a permitted expression, an answer type and a cost. Specify also what counts as the same answer to reconstruction, such as equality of labeled tables, isomorphism, or agreement of one invariant.

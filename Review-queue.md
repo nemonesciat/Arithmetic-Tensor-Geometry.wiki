@@ -1,3 +1,5 @@
+> **Papers VIII and IX · Draft 1.** For [[Paper VIII Realizing operations and growth by deletion]], check the mask counts, scaled versus free inputs, the fixed-encoding bound and the order-eleven minimum. For [[Paper IX How many inputs reveal a group law]], audit the tuple-dependent central maps and the symplectic witness count. Please check earlier work on word distributions and marked subgroup types before any priority claim.
+
 > **Projected group multiplication and observation arity.** Please audit [[Projected group multiplication and transcendence]], especially the free-input zero-one realization, the starting lattice in the 33-label example and the distinction from a pure mask. In [[Reconstructing algebra from questions]] test the two kernel lines and the word reduction. The other three second-round notes are indexed at [[Finite groups as tensors]].
 
 > **Group tensors · Research notes.** [[Finite groups as tensors]]. Please check the mixed primary slice bound, the role of the marked basis in reconstruction and the circular query schedule. Look for earlier formulations of the histogram-to-subrank deduction and bounds for the two order-27 groups.

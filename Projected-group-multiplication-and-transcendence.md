@@ -1,5 +1,7 @@
 # Projected group multiplication and transcendence
 
+**Follow-up.** [[Paper VIII Realizing operations and growth by deletion]] gives a diagonal mask with Liouville growth on a scaled input family. Its free-input limit is one.
+
 *[[Finite groups as tensors]] · Research draft for review*
 
 **Yes.** A fixed integral linear projection $P$ with $P^2=P$ can make $u\mapsto P(u^2)$ have transcendental normalized coefficient growth in a finite cyclic group ring. Even zero-one matrices suffice. Projection here can merge, copy and discard coordinates. Pure deletion is a stricter question below.

@@ -1,0 +1,31 @@
+# Paper IX How many inputs reveal a group law
+
+*[[Finite groups as tensors]] · Draft for review*
+
+[Read Paper IX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-ix-words.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-ix-words.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WordProfiles.lean)
+
+**Three variables suffice when labels persist. No fixed number suffices when we only count the answers.** For each ordered tuple we ask every group word without named constants whether its value is the identity. The anonymous experiment retains the histogram of entire answer patterns, a stronger observation than the individual count for each word.
+
+## A hierarchy with no uniform ceiling
+
+Take any even $m\ge4$ and odd prime $p$. Use a space $V$ of dimension $m+2$. The two groups in [[Reconstructing algebra from questions]] generalize by taking the two kernel lines generated respectively by
+
+$$
+\omega_j=e_1\wedge e_2+\cdots+e_{j-1}\wedge e_j,\qquad j=m,m+2.
+$$
+
+Each group has a central space $W$ of dimension $\binom{m+2}{2}-1$. The product is addition plus half the image of the wedge in this quotient. The rank of the kernel generator distinguishes the groups.
+
+For fewer than $m$ inputs let $U$ be the span of their projected vectors. Every bivector in that span has rank below $m$. Both quotient maps are injective on its exterior square. Match their images and extend the match to an invertible linear change of coordinates on $W$. This matches all words simultaneously for that tuple, bijectively over the entire fiber of central labels. Different spans can require different matches.
+
+The first separating count is the identity fiber of
+
+$$
+[x_1,x_2]\cdots[x_{m-1},x_m].
+$$
+
+The sum of wedges has rank at most $m$, so only the first kernel can contribute nonzero witnesses. The exact excess is $|W|^m(p-1)|\mathrm{Sp}_m(\mathbb F_p)|$ by counting symplectic bases. For $m=4,p=3$ it is $3^{56}\cdot2\cdot51840$.
+
+The labeled threshold remains three for every pair in this family. A common matching of all triple answers would preserve $xy=z$. The anonymous threshold grows because observations lose the links between tuples. For any given finite group its generator number still gives an upper bound by testing the complete type of a generating tuple.
+
+**Review target.** Check the quantifiers on the tuple-dependent match and compare with the initial marked subgroup information in [Brachter and Schweitzer](https://arxiv.org/abs/2003.13745). No iterative color refinement is allowed here.

@@ -16,9 +16,15 @@
 | What does a question cost? | [[Learning a group from probes]] gives an exact one-element bound, a nonabelian obstruction and a paired strategy. |
 | How can we teach the distinction? | [[Tensor Space workshop on finite groups]] includes a printable comparison and a proposed replay. |
 
+## Review manuscripts
+
+- [[Paper VIII Realizing operations and growth by deletion]] proves the pure mask result on a scaled family. See [[The geometry of a projection]] and [[How small can a group realization be]].
+- [[Paper IX How many inputs reveal a group law]] compares persistent labels with anonymous observations.
+- [[Are tensors or algebras more fundamental]] compares the two descriptions and gives an optimal associative construction.
+
 ## Second round
 
-- [[Projected group multiplication and transcendence]] realizes Paper I by an idempotent zero-one projection. Pure coordinate deletion remains open.
+- [[Projected group multiplication and transcendence]] realizes Paper I by an idempotent zero-one projection. Paper VIII additionally handles pure deletion with a prescribed starting family.
 - [[Reconstructing algebra from questions]] proves that two-variable identity questions can miss the whole group law even up to isomorphism.
 - [[The modular gap at order 27]] bounds the unitriangular subrank by a weighted basis.
 - [[Fourier loss along a group extension]] distinguishes extensions by intermediate precision losses.
