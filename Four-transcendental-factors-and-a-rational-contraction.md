@@ -1,5 +1,7 @@
 *[[A proposal for arithmetic tensor dynamics]] · Proposed theorem for independent review · [[A finite certificate for crossed contraction]]*
 
+**Follow-up to the review below.** The unit substitution is valid for nonzero grid coefficients. The valuation matrix uses the actual coefficient sums at ties. At 11 the unweighted crossed pair has valuation 5 at 2, although the minimum of the two valuations is 4. This is consistent with the one-sided bound in the certificate. See [[Addition in the cyclic family is a minimum]].
+
 ## One choice of wiring changes the answer
 
 Fix any prime $p$, including 2. Use zero-based cyclic indices and the ordered bilinear tensor

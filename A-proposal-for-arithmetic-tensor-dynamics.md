@@ -1,5 +1,7 @@
 *Volume III · Research proposal for review · [[Arithmetic Renormalization]] · [[Volume III project one]]*
 
+**A finite-precision answer.** [[The minimum memory of a tensor]] treats independent inputs and homogeneous transformations. [[The price of a reference]] changes the permitted operations. [[Nine probes for a biquadratic form]] handles a repeated-slot geometry where the earlier projective answer fails.
+
 **Current test of the thesis.** [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]. One family of schedules requires one state for full growth, four for a test of essentiality under concatenation and unbounded memory for exact restricted growth. This makes the choice of observations part of the mathematics.
 
 ## When can a measurement become a state variable?
