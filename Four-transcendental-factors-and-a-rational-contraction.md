@@ -67,4 +67,4 @@ See [[A finite certificate for crossed contraction]] for the full proof. Two fac
 
 ## What is still open
 
-The example settles coupling in the fixed grid and at the level of its valuation pattern. A stronger question asks whether every proper coordinate restriction can have strictly larger growth. Another asks for the same phenomenon when no coordinate subspace is invariant. Neither follows from the present construction. See [[The cost of remembering a wiring]] for the observation problem.
+The example settles coupling in the fixed grid and at the level of its valuation pattern. A stronger question asks whether every proper coordinate restriction can have strictly larger growth. Another asks for the same phenomenon when no coordinate subspace is invariant. Neither follows from the present construction. [[When every coordinate is essential]] answers the first question using nine paths. The two-path question remains open. See [[The cost of remembering a wiring]] for the observation problem.

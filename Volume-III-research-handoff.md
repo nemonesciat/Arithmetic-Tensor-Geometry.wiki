@@ -1,6 +1,8 @@
 # Volume III research handoff
 
-**Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]. Proposed solution in a fixed grid. Next formalize the polynomial interpretation of the finite certificate. Seek a contraction with no proper coordinate restriction attaining its rate.
+**Essential coordinates and memory.** [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]. Proposed nine-path solution with a uniform deletion gap. A periodic clock turns the order probe into a single tensor. Next minimize path count, formalize the coefficient interpretation and classify probes under repeated contraction. The two-path version is still open.
+
+**Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]. Proposed solution in a fixed grid. Next formalize the polynomial interpretation of the finite certificate. The nine-path solution above changes the wiring and leaves the two-path question open.
 
 **Dynamics proposal** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]. Compare exact alignment, residue compatibility and the cost of retaining state. The newer crossed example addresses the mixing question.
 

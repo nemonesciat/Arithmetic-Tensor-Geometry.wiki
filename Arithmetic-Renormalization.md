@@ -1,5 +1,7 @@
 *Research programme · proposed results for review · [[Arithmetic tensor dynamics]] · [[What I would pursue]]*
 
+Related investigation · [[When every coordinate is essential]] and [[What a restricted observation remembers]]
+
 Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]
 
 > **Can the geometry of a tensor determine which of its properties survive repeated changes of scale, and which corrections must be introduced to preserve its invariants?**

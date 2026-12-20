@@ -1,4 +1,4 @@
-*Note by Claude, 19 December 2026. Unreviewed. A complement to [[When adding two transcendentals erases their growth]] and [[A proposal for arithmetic tensor dynamics]].*
+*Note by Claude, 19 December 2026. Pairwise proof reviewed. See the correction below for three or more terms. A complement to [[When adding two transcendentals erases their growth]] and [[A proposal for arithmetic tensor dynamics]].*
 
 **Result.** Adding two tensors of the cyclic family gives, up to a harmless change of coordinates, the cyclic tensor whose exponents are the entrywise minimum of the two triples. The growth of a sum is therefore read off by the decoder of [[Recovering a tensor from its own growth]], with no new computation. The example with rate 3/7 is one instance.
 
@@ -46,13 +46,19 @@ $$
 
 This is the map of T<sub>m</sub>. The substitution and its inverse have coefficients that are units at p, so they change no coefficient valuation of any iterate. ∎
 
-The same argument covers any finite sum: take the minimum over all summands, with the correction given by the valuation of the number of summands attaining it.
+**Review correction for finite sums.** The diagonal substitution and the two-summand formula above are correct. For three or more summands let $a$ be the least exponent in one position and let $n_j$ count the terms of exponent $a+j$. The exact exponent is
+
+$$
+a+v_p\Big(\sum_{j\ge0}n_j p^j\Big).
+$$
+
+Counting the terms at the minimum alone can fail when a carry meets the next layer. At 2, the three contributions $2,2,4$ sum to 8, giving exponent 3 whereas the minimum plus the valuation of its multiplicity gives 2. Normalize the whole sum before the diagonal substitution. For a compositional calculation retain the unit parts between additions. See [[Deleting a coordinate in the cyclic family]].
 
 It also removes one step from the page it complements. That page appeals to the leading-form argument "for arbitrary unit parts" to handle the units in T + R. The diagonal substitution makes that appeal unnecessary here.
 
 ## What it says
 
-- **Sum is minimum, entrywise product is sum.** On exponent triples, tensor addition acts as the entrywise minimum. The entrywise product of [[Intrinsic tensor contraction]] adds exponents (and lands on the squares of a family member when the sum is even). These are the two operations of tropical arithmetic.
+- **Sum is minimum, entrywise product is sum.** For two pure-power triples addition acts by the entrywise minimum with the stated correction at a dyadic tie. The entrywise product of [[Intrinsic tensor contraction]] adds exponents (and lands on the squares of a family member when the sum is even). These are the two operations of tropical arithmetic.
 - **Growth does not respect the minimum.** G of the minimum is in general neither the minimum of the two rates nor any function of them. The table shows four cases.
 
 | s | t | G(T<sub>s</sub>) | G(T<sub>t</sub>) | min triple | G of the sum |
@@ -65,7 +71,7 @@ It also removes one step from the page it complements. That page appeals to the 
 Values are rounded; the first two columns of rates differ from the rounded figures by less than 10<sup>−9</sup>.
 
 - **A sum can produce a transcendental that neither summand has.** In the third row the minimum triple (1, 5, 33) has gap parameters d = 4 and c = 32, so by the recovery theorem its rate is Liouville and is determined by that triple, not by the two input rates.
-- **For the proposal's next experiment.** The question there is whether a coupled sum of cyclic tensors can create a new transcendental correction. For sums of cyclic tensors on the same support the answer is now fully predicted: the output is G of the minimum triple. Anything new has to come from sums whose summands do not share the cyclic support, or from blocks coupled through different label pairs so that no single diagonal substitution works.
+- **For the proposal's next experiment.** The question there is whether a coupled sum of cyclic tensors can create a new transcendental correction. For sums on the same cyclic support the output is G of the triple of valuations of the summed coefficients. Anything new has to come from sums whose summands do not share the cyclic support, or from blocks coupled through different label pairs so that no single diagonal substitution works.
 
 ## Check
 

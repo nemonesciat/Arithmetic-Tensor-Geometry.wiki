@@ -1,5 +1,7 @@
 *[[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · Written proofs for independent review*
 
+The drift below is the least eigenvalue valuation over an algebraic closure of the local field. With the reciprocal polynomial $\det(I-zA)$ it is the first lower Newton polygon slope. The limiting statement is the non-Archimedean spectral radius formula. The proof below also gives an explicit finite window and a periodicity argument.
+
 New results for review · [[Four transcendental factors and a rational contraction]] and [[The cost of remembering a wiring]]
 
 The [test script](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py) also checks the drift bounds in 1,572 three-channel cases through length 24 or nilpotence, including weighted cycles.

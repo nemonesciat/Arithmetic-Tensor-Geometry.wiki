@@ -1,5 +1,7 @@
 *[[Tensor Space]] · [[Tensor Space tutorial]] · [[Permissible observations]] · [Four downloadable scenes and a lesson](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/arithmetic-renormalization/scenes) · Tensor Space 0.2*
 
+Related investigation · [[When every coordinate is essential]] and [[What a restricted observation remembers]]
+
 New results for review · [[Four transcendental factors and a rational contraction]] and [[The cost of remembering a wiring]]
 
 Related investigation · [[A proposal for arithmetic tensor dynamics]] and [[Intrinsic tensor contraction]]

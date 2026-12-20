@@ -1,5 +1,7 @@
 *Volume III · Research proposal for review · [[Arithmetic Renormalization]] · [[Volume III project one]]*
 
+**Current test of the thesis.** [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]. One family of schedules requires one state for full growth, four for a test of essentiality under concatenation and unbounded memory for exact restricted growth. This makes the choice of observations part of the mathematics.
+
 ## When can a measurement become a state variable?
 
 A measuring device returns one real number for a tensor. We can iterate the tensor before measuring it. Can we instead compose measurements and predict the behavior of a whole network? Which geometric data must accompany the number for that prediction to be exact?
@@ -14,7 +16,7 @@ Specify the arity, dimensions, integral lattices, interface bases and allowed wi
 
 Call two same-type tensors equivalent if replacing one by the other in **every allowed experiment with one open slot** gives the same final observation. Include the identity experiment whenever defined. Require the experiments to be closed under insertion of compatible wirings.
 
-This relation respects composition. Replace one operand at a time and absorb all other fixed operands into the surrounding experiment. Conversely every compositional state that predicts all observations must distinguish tensors separated by some experiment. The equivalence classes therefore give a minimal exact state up to relabelling. This is a statement about distinguishability. Effective representation, precision and runtime remain separate questions.
+In the language of automata this is the syntactic congruence for the allowed contexts, a Myhill–Nerode style construction for the specified observation. This relation respects composition. Replace one operand at a time and absorb all other fixed operands into the surrounding experiment. Conversely every compositional state that predicts all observations must distinguish tensors separated by some experiment. The equivalence classes therefore give a minimal exact state up to relabelling. This is a statement about distinguishability. Effective representation, precision and runtime remain separate questions.
 
 In particular a scalar law $F(G(X),G(Y))=G(X\star Y)$ exists exactly when independently replacing either argument by another of equal growth never changes the result. Proving injectivity modulo a symmetry only helps if the wiring respects that symmetry.
 

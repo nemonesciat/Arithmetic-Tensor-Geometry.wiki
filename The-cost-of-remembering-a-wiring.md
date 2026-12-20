@@ -1,5 +1,7 @@
 *[[Four transcendental factors and a rational contraction]] · [[The state needed for repeated contraction]] · Restricted classification*
 
+Related investigation · [[When every coordinate is essential]] and [[What a restricted observation remembers]]
+
 ## A complete arithmetic table for two slots
 
 Fix one seed $B\ge30$. Write $T=T_B$, $R=R_B$ and $L=L_B$. An input is an ordered pair $(A_0,A_1)$ of these tensors, represented by two labelled blocks. The sole admissible binary experiment is
