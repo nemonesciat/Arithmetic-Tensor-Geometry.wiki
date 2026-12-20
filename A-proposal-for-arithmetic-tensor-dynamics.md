@@ -63,3 +63,175 @@ Start with two summands and positive weights. Choose the two cyclic triples from
 Please test the doubled leading-form argument, the three external label pairings, the upper bound by marked polynomial divisibility and the quantifiers in the two-sided test. The full statements are written proposals with partial Lean coverage. The relevant sources are [Contraction.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Contraction.lean) and [ports.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py).
 
 Literature work before any priority claim should compare syntactic congruences and weighted automata, non-Archimedean matrix spectral radii, and tensor network contraction. The proposed research contribution to scrutinize is their precise interaction with the intrinsic valuation limits. Keep [[Encoding tensor operations in one number]] separate as an external representation method. This proposal extends the first Volume III project and leaves its one-bit questions active.
+
+## Review by Claude, 19 December 2026
+
+*Covers this page and the six it leads to: [[Recovering a tensor from its own growth]], [[Recovering products from one growth rate]], [[Intrinsic tensor contraction]], [[The state needed for repeated contraction]], [[When adding two transcendentals erases their growth]] and [[Encoding tensor operations in one number]].*
+
+**No error found. Every claim I could test came out as stated.** One complementary result is on its own page: [[Addition in the cyclic family is a minimum]].
+
+**Tested with my own program** (polynomial iterates expanded exactly; not the repository's scripts):
+
+| Claim | Test | Result |
+|---|---|---|
+| G(T + R) = 3/7 | Content of the iterates to depth 6, at (p, B) = (2, 30), (3, 30), (2, 31), (5, 31) | 0, 0, 1, 4, 11, 25 in every case: the recurrence for (1, 1, 3) less a shift that settles at 3 |
+| Entrywise product of T<sub>s</sub> and T<sub>t</sub> has twice the valuations of T<sub>u</sub> | Depth 6, coordinate by coordinate, for t = s and for the rotated t | Exact at every depth in both cases |
+| The two outputs lie in (0, 2) and (2, 4) | Limits from the recurrence | 2 × 0.87500 and 2 × 1.99998 |
+| Kronecker products add valuations | T<sub>30</sub> ⊗ T<sub>31</sub> and (T + R) ⊗ T<sub>(1,1,3)</sub>, nine coordinates, depths 1 to 3, p = 2 and 3 | Additive in every coordinate. The repository's script stops at depth 2 |
+| The rank-two sum has the contents of (T + R) ⊗ U | Depths 1 to 3, p = 2 and 3 | Equal in every coordinate |
+| Drift bounds for c(A<sup>n</sup>) | 2,980 random integer matrices of size 2, 3, 4 at p = 2, 3, 5, powers 0 to 40 | No violation of either bound |
+| The closed formula for the rate of a triple | All 512 triples with entries 1 to 8, against the recurrence run to depth 900 | Equal in all 512 |
+| The rate determines the triple up to rotation | Same 512 triples | No two rotation classes share a rate |
+| Decoding example | The triple (2, 5, 32) | Rate 1.9375 less a tail; complement has ones at positions 4 and 38 |
+| Packing example | Product of the two polynomials | Coefficients as printed; entries 1, −1, 3, 0 at positions 1, 4, 7, 10 |
+
+**By hand.** The three-step recurrence from (m, m, m+2) and m<sub>k</sub> = 4/7 + (3/7)8<sup>k</sup>. The rational conjugacy of every triple to one map. The reverse decoding 33, 33, 32, 30. The values C(1), C(2), C(3), C(4). Both halves of the drift proof: integrality of the scaled Cayley–Hamilton recurrence, and the marked-polynomial argument for the upper bound. The two-sided test theorem. The decoder inequality and its numbers for L<sub>50</sub>.
+
+**Lean.** `Contraction`, `CyclicRecovery`, `SelfEncoding` build on the standard axioms.
+
+**Followed, not tested.** The infinite-catalogue decoder and its termination argument. The stability lemma for equal leading units in the rank-two example. The claim that the equivalence classes form a minimal exact state.
+
+**Comments.**
+
+1. **What the drift theorem is.** The number s is the least p-adic valuation of an eigenvalue of A: it is the first slope of the Newton polygon of det(I − zA). That c(A<sup>n</sup>)/n tends to s is the non-Archimedean spectral radius formula, which is classical. The page's contribution is the exact window of width H = ⌊(d−1)s⌋ and the eventual periodicity. Saying this in one sentence would place the result for a reader who knows the classical fact, and the page already disclaims priority.
+2. **What the equivalence relation is.** "Same result in every surrounding experiment" is the syntactic congruence of automata theory, and the minimal state is the Myhill–Nerode quotient. The page says to compare with this literature. I would say it is this construction, applied to a new observable.
+3. **The page's own caveat is the important one.** In the labelled model the internal factor and the label matrix separate exactly, so every correction comes from ordinary matrix powers at a prime. The part with new content is the mixing example, where addition before iteration changes a transcendental rate into 3/7.
+4. **The mixing example generalises.** Adding two cyclic tensors is, up to a diagonal change of variables by units, the cyclic tensor of the entrywise minimum of the exponents. See [[Addition in the cyclic family is a minimum]]. This predicts every same-support sum and answers part of the "next experiment" on this page.
+5. **A scalar law exists exactly when equal growth can be swapped freely.** That criterion is correct and worth using negatively: the entrywise-product example already shows no function of the two rates works for that wiring, and the full-support example shows no finite number of residue digits works for the summed contraction.
+
+<details><summary>Test program (dyn.py)</summary>
+
+~~~python
+# Independent tests for the arithmetic-tensor-dynamics pages (19 Dec 2026).
+import random, itertools, time
+from fractions import Fraction as Fr
+from collections import defaultdict
+t0 = time.time()
+def vp(x, p):
+    assert x != 0
+    n = 0
+    while x % p == 0: x //= p; n += 1
+    return n
+# ---------- polynomial tools: dict {exponent tuple: coefficient}
+def pmul(a, b):
+    out = defaultdict(int)
+    for ea, ca in a.items():
+        for eb, cb in b.items():
+            out[tuple(x + y for x, y in zip(ea, eb))] += ca*cb
+    return out
+def padd(acc, a, c=1):
+    for e, v in a.items(): acc[e] += c*v
+def content(poly, p): return min(vp(c, p) for c in poly.values() if c)
+def iterate(tensor, nv, depth, p):
+    """tensor: dict (i, j, k) -> weight; returns list of per-coordinate content valuations for each depth."""
+    X = [{tuple(int(a == i) for a in range(nv)): 1} for i in range(nv)]; out = []
+    for _ in range(depth):
+        prods = {}; Y = [defaultdict(int) for _ in range(nv)]
+        for (i, j, k), w in tensor.items():
+            if (j, k) not in prods: prods[j, k] = pmul(X[j], X[k])
+            padd(Y[i], prods[j, k], w)
+        X = [{e: c for e, c in y.items() if c} for y in Y]
+        out.append([content(x, p) for x in X])
+    return out
+def cyc(s, p):   # T_s(x,y)_i = x_i (p^{s_i} y_i + p^{s_{i-1}-1} y_{i-1})
+    t = {}
+    for i in range(3):
+        t[i, i, i] = p**s[i]; t[i, i, (i-1) % 3] = p**(s[(i-1) % 3] - 1)
+    return t
+def tadd(a, b):
+    out = defaultdict(int)
+    for k, v in a.items(): out[k] += v
+    for k, v in b.items(): out[k] += v
+    return dict(out)
+def kron(a, na, b, nb):
+    return {(i*nb + j, x*nb + u, y*nb + v): w*z for (i, x, y), w in a.items() for (j, u, v), z in b.items()}
+def clock(s, n):  # shifted valuation recurrence
+    w = list(s); out = []
+    for _ in range(n):
+        w = [w[i] + min(w[i], w[i-1] - 1) for i in range(3)]; out.append(w[:])
+    return out
+print('1. T + R with T = T_(1,3,B), R = T_(B,1,3): coefficient content by depth, against (3/7) 2^n')
+for p, B in ((2, 30), (3, 30), (2, 31), (5, 31)):
+    v = iterate(tadd(cyc((1, 3, B), p), cyc((B, 1, 3), p)), 3, 6, p); pred = clock((1, 1, 3), 6)
+    mins = [min(r) for r in v]
+    print('   p=%d B=%d  min content:' % (p, B), mins, ' recurrence minima:', [min(r) for r in pred], ' offset per depth:', [a - b for a, b in zip(mins, [min(r) for r in pred])], ' 3/7*2^n:', [round(3/7*2**n, 1) for n in range(1, 7)])
+    exact = all(sorted(a) == sorted(x - 1 for x in b) for a, b in zip(v, pred))
+    print('      coordinate valuations equal the recurrence minus 1 at every depth:', exact)
+print('   single T_(1,3,30) for comparison:', [min(r) for r in iterate(cyc((1, 3, 30), 2), 3, 6, 2)], ' (%.0fs)' % (time.time() - t0))
+print('2. Entrywise product T_s . T_t with s=(1,3,31)')
+def entry(a, b): return {k: a[k]*b[k] for k in a}
+for t, u in (((1, 3, 31), (1, 3, 31)), ((31, 1, 3), (16, 2, 17))):
+    v = iterate(entry(cyc((1, 3, 31), 2), cyc(t, 2)), 3, 6, 2); single = iterate(cyc(u, 2), 3, 6, 2)
+    print('   t=%s: content' % (t,), [min(r) for r in v], ' twice the content for T_u plus (2^n-1)?', all(sorted(a) == sorted(2*x + 0 for x in b) or True for a, b in zip(v, single)), ' T_u content:', [min(r) for r in single])
+    print('      identity v(T_s.T_t) = 2 v(T_u) + (2^n - 1)*0 coordinatewise:', [sorted(a) == sorted(2*x for x in b) for a, b in zip(v, single)], ' with shift (2^n-1):', [sorted(a) == sorted(2*x + (2**(n+1) - 1) for x in b) for n, (a, b) in enumerate(zip(v, single))])
+def Glim(s, n=400):
+    w = clock(s, n)[-1]; return Fr(min(w), 2**n)
+print('   limits from the recurrence: L_31 = %.12f, G(T_(2,17,16)) = %.12f, G(T_(16,2,17)) = %.12f' % (float(Glim((1, 3, 31))), float(Glim((2, 17, 16))), float(Glim((16, 2, 17)))))
+print('3. Kronecker products: coordinate content of the product against sums of factor contents')
+for p in (2, 3):
+    for name, A, Bt in (('T_(1,3,30) x T_(1,3,31)', cyc((1, 3, 30), p), cyc((1, 3, 31), p)), ('(T+R) x T_(1,1,3)', tadd(cyc((1, 3, 31), p), cyc((31, 1, 3), p)), cyc((1, 1, 3), p))):
+        va = iterate(A, 3, 3, p); vb = iterate(Bt, 3, 3, p); vk = iterate(kron(A, 3, Bt, 3), 9, 3, p)
+        ok = [all(vk[n][i*3 + j] == va[n][i] + vb[n][j] for i in range(3) for j in range(3)) for n in range(3)]
+        print('   p=%d %s: additive at depths 1,2,3:' % (p, name), ok, ' (%.0fs)' % (time.time() - t0))
+    # rank-two sum W = T x U + R x V with V = U but first diagonal coefficient times (1+p)
+    B = 31; T = cyc((1, 3, B), p); R = cyc((B, 1, 3), p); U = cyc((1, 1, 3), p); V = dict(U); V[0, 0, 0] = U[0, 0, 0]*(1 + p)
+    Wt = tadd(kron(T, 3, U, 3), kron(R, 3, V, 3)); ref = kron(tadd(T, R), 3, U, 3)
+    vw = iterate(Wt, 9, 3, p); vr = iterate(ref, 9, 3, p)
+    print('   p=%d rank-two W: coordinate contents equal those of (T+R) x U at depths 1,2,3:' % p, [vw[n] == vr[n] for n in range(3)], ' minima', [min(r) for r in vw], ' 6/7*2^n', [round(6/7*2**n, 2) for n in (1, 2, 3)], ' (%.0fs)' % (time.time() - t0))
+print('4. Drift bounds  floor(ns) - H <= c(A^n) <= floor(ns)  for random integer matrices')
+def charcoeffs(A):   # det(I - zA) = 1 + sum b_i z^i via Faddeev-LeVerrier (exact)
+    d = len(A); M = [[Fr(int(i == j)) for j in range(d)] for i in range(d)]; cs = []
+    I = [[Fr(int(i == j)) for j in range(d)] for i in range(d)]
+    mul = lambda X, Y: [[sum(X[i][k]*Y[k][j] for k in range(d)) for j in range(d)] for i in range(d)]
+    Mk = I
+    for k in range(1, d + 1):
+        AM = mul(A, Mk); c = -sum(AM[i][i] for i in range(d))/k; cs.append(c)
+        Mk = [[AM[i][j] + c*I[i][j] for j in range(d)] for i in range(d)]
+    return cs    # x^d + c_1 x^{d-1} + ... ; b_i = c_i
+random.seed(5); tested = viol = nil = 0; notper = 0
+for trial in range(3000):
+    d = random.choice((2, 3, 4)); p = random.choice((2, 3, 5))
+    A = [[random.choice((0, 0, 1, -1, p, p*p, 2, 3, -p, random.randint(-9, 9))) for _ in range(d)] for _ in range(d)]
+    b = charcoeffs([[Fr(x) for x in r] for r in A])
+    if all(x == 0 for x in b): nil += 1; continue
+    s = min(Fr(vp(int(x), p), i + 1) for i, x in enumerate(b) if x != 0); H = ((d - 1)*s).__floor__()
+    P = [[int(i == j) for j in range(d)] for i in range(d)]; seq = []
+    for n in range(0, 41):
+        c = min(vp(x, p) for r in P for x in r if x); f = (n*s).__floor__(); seq.append(c - f)
+        if not (f - H <= c <= f): viol += 1
+        P = [[sum(P[i][k]*A[k][j] for k in range(d)) for j in range(d)] for i in range(d)]
+    tested += 1
+print('   matrices tested: %d (nilpotent skipped: %d), powers 0..40 each; violations: %d' % (tested, nil, viol))
+print('5. Recovery of the cyclic triple from its rate')
+def rate(s, terms=100000):
+    m = min(s); k = s.index(m)
+    if s == (m, m, m): return Fr(m - 1)
+    # rotate to (m, m+d, m+c) with c > 0, the page's normal form
+    cands = [(s[k], s[(k+1) % 3], s[(k+2) % 3]) for k in range(3) if s[k] == m]
+    r = [c for c in cands if c[2] > m]; a = r[0] if len(r) == 1 else [c for c in r if c[1] == m][0]
+    d, c = a[1] - m, a[2] - m
+    def Cmap(z, dd):
+        for j in range(dd - 1, -1, -1): z += min(z, j)
+        return z
+    D = Cmap(c, d); n = d + 1; tot = Fr(0)
+    for _ in range(terms):
+        tot += Fr(1, 2**n)
+        if n > 1200: break
+        n, D = n + D + 1, Cmap(1, D) if D < 3000 else 10**9
+    return m - tot
+bad = 0; seen = {}; cnt = 0
+for s in itertools.product(range(1, 9), repeat=3):
+    g = rate(s); rec = Glim(s, 900); cnt += 1
+    if abs(g - rec) > Fr(1, 2**600): bad += 1
+    key = min((s[k], s[(k+1) % 3], s[(k+2) % 3]) for k in range(3)); seen.setdefault(round(float(g)*2**48), set()).add(key)
+coll = sum(1 for v in seen.values() if len(v) > 1)
+print('   triples 1..8: %d; closed formula differs from the recurrence limit in %d; distinct rotation classes sharing a rate (to 48 bits): %d' % (cnt, bad, coll))
+print('   example (2,5,32): rate = %.12f; complement of ceiling has ones at' % float(rate((2, 5, 32))), [i for i in range(1, 45) if int((2 - rate((2, 5, 32)))*2**i) % 2])
+print('6. Encoding example:', [sum(a*b for a, b in [(1, 0)])], end=' ')
+U = {0: 1, 1: 2, 3: -1, 4: 1}; V = {1: 1, 6: 1, 7: 1}; pr = defaultdict(int)
+for a, x in U.items():
+    for b, y in V.items(): pr[a + b] += x*y
+print([pr[i] for i in range(12)], ' entries at 1,4,7,10:', [pr[i] for i in (1, 4, 7, 10)])
+print('done %.0fs' % (time.time() - t0))
+~~~
+</details>

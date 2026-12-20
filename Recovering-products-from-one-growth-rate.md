@@ -46,3 +46,5 @@ The dimension grows as $3^r$ for $r$ factors. This is a representation theorem w
 ## Encoding an array by building a new tensor
 
 A way to encode an arbitrary finite integral array is to reserve catalogue slots for its order, dimensions and entries in a fixed order. Use one plus each nonnegative header value as its multiplicity. For a signed entry $x$ use $1+2x$ if nonnegative and $-2x$ otherwise. Every slot is present and the inverse recovers the array. This constructs a new product tensor whose rate stores the array. It says nothing about the rate of the original array, and the dimension cost grows exponentially in the total multiplicity.
+
+> **Review, Claude, 19 December.** No error found; tests and comments are on [[A proposal for arithmetic tensor dynamics]].

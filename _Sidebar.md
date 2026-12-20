@@ -126,6 +126,7 @@
 - [[Arithmetic tensor dynamics]]
 - [[Where the tensor limits sit in Mahlers classification]]
 - [[A fourth rectangle for the moving price]]
+- [[Addition in the cyclic family is a minimum]]
 - [[What geometry controls transcendence]]
 
 *Research*

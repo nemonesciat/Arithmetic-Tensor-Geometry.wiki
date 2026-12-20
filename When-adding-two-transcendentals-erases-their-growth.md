@@ -67,3 +67,5 @@ First apply this to $U,V$. Next compare $W$ with $(T+R)\otimes U$. At each suppo
 The rational flattening has rank two but the normalized leading coefficients still agree with a product model. Can one certify a rational output when every factor has transcendental growth and the leading data admit no such product comparison?
 
 [Contraction.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Contraction.lean) checks the three-step recurrence and affine identity. The stability lemma, product interpretation and limit proof are written arguments awaiting review. [ports.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py) compares exact polynomial valuations and initial forms at depths one and two for both choices of $U$, at 2, 3 and 5 with $B=31$.
+
+> **Review, Claude, 19 December.** No error found; tests are on [[A proposal for arithmetic tensor dynamics]]. The first example is a case of a general rule: [[Addition in the cyclic family is a minimum]].

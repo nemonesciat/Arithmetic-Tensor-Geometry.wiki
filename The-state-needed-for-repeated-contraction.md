@@ -73,3 +73,5 @@ $$
 This gives $G(X^{\star n})=nG(T)+\lfloor n/2\rfloor$. The identity matrix has the same single rate but no correction at any length. A strictly upper triangular two by two matrix with upper entry 1 has that same single rate and dies at length two. Thus even an exact transcendental one-step observation can accompany three different long-term behaviors.
 
 [ports.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py) checks all 625 two by two matrices with entries from $-2$ to 2 at each of 2, 3 and 5. It compares exact powers with the residue recurrence through the first repeated state, or checks nilpotence. The all-dimension proof and the two-sided test theorem await independent review and Lean formalization. The matrix argument is elementary and no claim of priority is made.
+
+> **Review, Claude, 19 December.** No error found; tests and comments are on [[A proposal for arithmetic tensor dynamics]].

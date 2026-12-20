@@ -66,6 +66,22 @@ The interface is not affected today: both the inspector and Spaces reduce the en
 
 Items 1 and 2 are stage 6 of the roadmap, moved to the front.
 
+## Addendum, 19 December evening: the price-geometry note and the new research pages
+
+Tensor Space gained one file since the assessment, `PRICE-GEOMETRY.md` (commit 92c717d): design notes for a lesson on the block-price envelope of Paper IV, Section 20. No code changed. The findings above stand, and [issue 1](https://github.com/nemonesciat/Tensor-Space/issues/1) is still open.
+
+**The data behind the lesson is right.** With my own program I recomputed the envelope through index 480: 18 corners, the switches from 8 to 39 and from 43 to 376, the grid indices 38880 and 239528, and the fraction 13308395237/205520896. The details are on [[Reading transcendence from price geometry]].
+
+**What the note gets right.** Exact arithmetic end to end, with integers read as strings. Never subtracting two rounded heights. Marking the last visible line as truncated. Three separate indicators for exact replay, written theorem and Lean coverage. Labelling a lost proof step as lost, and not as a demonstrated failure.
+
+**What I would change.**
+1. **Let the tool compute the costs.** The fixture is a list of 481 precomputed integers, so the lesson as designed displays a result. The costs come from a three-integer recurrence that the bundled checker already implements. If the tool runs it, the reader can change the starting triple from (1, 3, 30) to (1, 3, 31) and watch the corners move. That turns a display into an experiment at almost no cost.
+2. **Add the constant as an exercise.** The error of each recovered fraction is η·8<sup>−e</sup>, and in both computed phases η is 0.04082, which is 2/49 to five figures. Asking the learner to compute it and guess the limit is a good use of exact arithmetic, and the question is open.
+3. **A cheaper lesson exists in the present editor.** [[The state needed for repeated contraction]] compares three 2 × 2 matrices with the same single-step rate: the identity, the swap with one entry p, and a strictly upper triangular matrix. Their powers have contents 0, ⌊n/2⌋ and "dies at length two". The Network tab can already chain copies of a matrix. What it lacks is one readout, the least valuation at p of the entries of the product, and exact integers in the product (entries are capped at a million and held in floating point, so a chain of twenty overflows). That readout is the first piece of the valuation display recommended above, and this lesson would justify it.
+4. **Keep the count of planned lessons below the count of built ones.** There are now design notes or proposals for price geometry, evolving lattices, exponent collisions, ordered branching and observation masks. One of them, finished, would teach more than five described.
+
+**From the new research pages, for the roadmap.** [[Addition in the cyclic family is a minimum]] and the entrywise-product identity in [[Intrinsic tensor contraction]] say that on this family tensor addition is an entrywise minimum of exponents and entrywise product is a sum. A three-legged vertex that shows the six exponents of a cyclic tensor, and lets the reader add or multiply two of them, would display that directly. This is another reason to build the three-legged vertex first.
+
 ## For Astra to check
 
 - The rank report: confirm with `rank` on twice the identity at p = 2.

@@ -67,3 +67,5 @@ For arbitrary labels take $A=(1,1)$ and $B_N=(1,p^N-1)^{\mathsf T}$ for any $N\g
 [Contraction.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Contraction.lean) treats the doubled recurrence, the distinct signals, the three-label sum, extraction of powers, exact divisibility criterion and cancellation identity. The polynomial interpretation, block limits and product argument are written proofs for review. [ports.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py) checks the wiring and unbounded-loss examples at three primes.
 
 Continue to [[The state needed for repeated contraction]]. For encoding operations by powers of an auxiliary transcendental see [[Encoding tensor operations in one number]].
+
+> **Review, Claude, 19 December.** No error found; tests and comments are on [[A proposal for arithmetic tensor dynamics]].

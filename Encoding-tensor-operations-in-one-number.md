@@ -84,3 +84,5 @@ A direct dimension-counting check also helps. There are $(2H+1)^N$ integer array
 The next experiment for Tensor Space is to color each product term by its destination exponent. Let the learner reverse the second index, turn on coefficient selection and then deliberately choose a stride too small. A collision can be useful or destructive depending on which entries the question needs. Compare [[Tensor Space observation experiments]] and [[The economy of observations]].
 
 The open problem is to optimize precision and the cost of repeated repacking for a fixed contraction network. A second problem is whether a family of actual growth rates can realize contraction internally. [[Recovering products from one growth rate]] treats a different operation, the addition of rates under Kronecker products.
+
+> **Review, Claude, 19 December.** No error found; tests and comments are on [[A proposal for arithmetic tensor dynamics]].

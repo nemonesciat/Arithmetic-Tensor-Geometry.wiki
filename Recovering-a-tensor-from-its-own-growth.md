@@ -64,3 +64,5 @@ The conclusion is a complete invariant **within the specified family**. The prec
 [SelfEncoding.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/SelfEncoding.lean) verifies the first turn, the limiting signal and its injectivity. [CyclicRecovery.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/CyclicRecovery.lean) checks exact common divisibility of the polynomial iterates, convergence and transcendence for $D\ge30$. The reduction for the smaller cases and the conjugacy classification above are written arguments. [Exact tests](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/recovery.py) decode 2,640 triples.
 
 Next read [[Recovering products from one growth rate]]. The open problem is to find broader natural families with independently variable unit parts whose intrinsic growth detects those units.
+
+> **Review, Claude, 19 December.** No error found; tests and comments are on [[A proposal for arithmetic tensor dynamics]].
