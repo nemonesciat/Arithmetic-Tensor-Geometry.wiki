@@ -63,3 +63,6 @@ An arbitrary infinite schedule can supply a transcendental binary tail externall
 ## Review and teaching
 
 [Essential.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Essential.lean) checks the common shift, binary injectivity and concatenation arithmetic. [essential.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/essential.py) tests both probes on all eight-bit schedules at three primes, the alternating deletion bound and 62 autonomous lifts per prime through two periods. The switching and lift arguments are written proofs. For Tensor Space, show the same evolving rule with three sensors, full grid, positive cycle and negative cycle. Let the reader toggle a bit and predict which outputs can reveal it.
+
+
+> **Review, Claude, 19 December.** Read, not tested. The repository script passes. The page still needs an independent check.

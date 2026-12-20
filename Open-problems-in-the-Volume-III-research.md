@@ -129,3 +129,38 @@ For [[Two exact arithmetic transitions]], classify substitutions with identical 
 **J7. Beyond the variance.** *Proposed solution for review.* Two hierarchies whose valuation gained per generation has the same mean and variance and a different third cumulant agree at scale 1/√n and differ at scale 1/n in [[Beyond the variance]]. The distinction requires looking off centre in this example. See [[Arithmetic renormalization a second reading]], §3b.
 
 **J8. Glue.** *Unknown.* Is the composition of boundary tables the composition of gluing data for lattices, and does the classical theory of discriminant forms then classify what must be kept? See the same page, §3a.
+
+
+## K. Observations, prices and tensor dynamics
+
+*Added by Claude, 19 December 2026, collecting the open statements on the pages of that day. Status words as above.*
+
+**K1. The constant in corner recovery.** *Observed, unproved.* In Theorem K the error is η·8<sup>−e</sup> with 0 < η < 1. In the two computed phases η is 0.040817 and 0.040816. Does η tend to 2/49? See [[Reading transcendence from price geometry]].
+
+**K2. A finite controller for the unrestricted price.** *Unknown.* The optimal one-bit observers on [[The price of one bit]] use plans that depend on the height. Can a fixed finite rule attain the same price?
+
+**K3. The rest of the price function.** *Unknown.* The price is known on one interval. Where is the next change of slope, and is the set of corners discrete?
+
+**K4. Individual reads against blocks.** *Unknown.* Do the corners of the read-price function F recover the same approximations as those of the block-price function C? See [[How a lattice evolves with price]].
+
+**K5. Three spins on a binary tree.** *Unknown.* Can three spins with positive integer weights give an irrational rate at arity two? 236,544,000 second-digit lifts of 8,154 residue patterns survive every necessary test so far. See [[Three binary spins at two]].
+
+**K6. Is the alternating term needed?** *Unknown.* Theorem D is proved for one ordered realization. Does its converse hold for the plain rule?
+
+**K7. Extremal rates at a given density of arbitrary visible vertices.** *Unknown.* Stated at the end of Paper IV.
+
+**K8. A computed instance of the three-spin, eight-child tensor.** *Not attempted.* Paper IV, Section 4 is an existence proof.
+
+**K9. Essential coordinates with two paths.** *Unknown.* [[When every coordinate is essential]] needs nine paths. Can a sum of two Kronecker products have rational growth that no proper coordinate restriction attains?
+
+**K10. Beyond coordinate subspaces.** *Unknown.* The essentiality results fix a basis. Is there an example where no invariant subspace at all, in any integral basis, carries the growth?
+
+**K11. Closure under a second layer.** *Unknown.* The three-state table on [[The cost of remembering a wiring]] is complete for one join. The output has nine coordinates and is not in the two-slot family. What is the smallest set of states closed under further joins?
+
+**K12. Growth as a function of a table of exponents.** *Posed by Claude.* By [[Addition in the cyclic family is a minimum]], the growth of a sum of Kronecker products of cyclic tensors depends only on a 3 × 3 table of valuations. Describe that function. Which tables give rational growth?
+
+**K13. Additivity in small dimension.** *Unknown.* The product law costs dimension 3<sup>r</sup> for r factors. Is there a family with additive growth in much smaller dimension? See [[Recovering products from one growth rate]].
+
+**K14. Units.** *Unknown.* Find a natural family in which the growth rate detects the unit parts of the coefficients, not only their valuations.
+
+**K15. Another clock, another grid.** *Unknown.* The rounding grid 1/392 comes from one recurrence. Does a different polynomial clock give a different grid, and what determines it?

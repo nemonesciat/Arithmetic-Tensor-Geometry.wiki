@@ -104,7 +104,7 @@ for s, t in ex:
 
 ## The same on the nine-variable grid
 
-The sums of Kronecker products in [[Four transcendental factors and a rational contraction]] have the update F<sub>i</sub> times a sum of (H<sub>j</sub>/p<sup>a+b</sup>)F<sub>j</sub> over the four neighbours j of the cell i. Writing H<sub>j</sub> as a unit times a power of p and substituting Y<sub>i</sub> = u<sub>i</sub>X<sub>i</sub> gives the map with all units equal to 1. So growth there depends only on the 3 × 3 matrix of valuations of H. A single product has a matrix of the form s<sub>i</sub> + t<sub>j</sub>; a sum of products has the entrywise minimum of such matrices.
+The sums of Kronecker products in [[Four transcendental factors and a rational contraction]] have the update F<sub>i</sub> times a sum of (H<sub>j</sub>/p<sup>a+b</sup>)F<sub>j</sub> over the four neighbours j of the cell i. Writing H<sub>j</sub> as a unit times a power of p and substituting Y<sub>i</sub> = u<sub>i</sub>X<sub>i</sub> gives the map with all units equal to 1. So growth there depends only on the 3 × 3 matrix of valuations of H. A single product has a matrix of the form s<sub>i</sub> + t<sub>j</sub>; a sum of products has the valuations of the summed coefficients, which is the entrywise minimum of such matrices whenever no two terms tie.
 
 ## Not claimed
 

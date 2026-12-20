@@ -125,6 +125,9 @@
 - [[Arithmetic renormalization a second reading]]
 
 *Reference for the research*
+- [[Guide to the repositories]]
+- [[Scripts and what they check]]
+- [[Lean modules and what they check]]
 - [[Main results of the Volume III research]]
 - [[Central arguments]]
 - [[Outside theorems the research uses]]

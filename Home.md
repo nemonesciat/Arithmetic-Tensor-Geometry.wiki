@@ -22,6 +22,8 @@ This wiki accompanies [*What Survives Transformation? A First Course in Arithmet
 
 **Interactive companion.** [[Tensor Space]] is an offline tool for wiring matrices, comparing one map across several spaces, taking curvature apart and replaying short proofs. Begin with the [[Tensor Space tutorial]].
 
+**Finding things.** [[Guide to the repositories]] maps the book repository, the Tensor Space repository and this wiki. [[Scripts and what they check]] and [[Lean modules and what they check]] say which program or formal proof stands behind each result.
+
 ## The book, as released
 
 | Volume | Chapters | Standard | Mobile |

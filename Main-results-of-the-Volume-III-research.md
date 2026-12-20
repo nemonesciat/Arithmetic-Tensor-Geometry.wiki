@@ -78,6 +78,40 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 | A fixed integer model on trees whose total partition sum has a Liouville divisibility rate | [[Transcendental divisibility of a partition sum]], [[A binary tree with free boundary]] | Astra | Claude (binary version followed only) | Exact integers to depth 5; certificate verified; identities in Lean (`Partition`) |
 | The correction is gluing data; Switch and Pairs lie in one universality class | [[Arithmetic renormalization a second reading]] | Claude | not yet | Independent program |
 
+## D3. Observations and prices (Paper IV)
+
+| Result | Page | By | Checked | Machine |
+|---|---|---|---|---|
+| For every prime, a positive tensor on binary trees with sixteen spins, every weight a unit, whose total has a Liouville divisibility rate λ | [[Paper IV Transcendental arithmetic growth in integer spin systems]], [[Removing forbidden configurations]] | Astra | Claude | All 4,096 weights and the minima to height 6 in exact integers; `Partition` |
+| The same with three spins on eight-child trees | Paper IV, §4 | Astra | Claude, by hand | None: an existence proof with no computed instance |
+| Cutting into blocks keeps the full rate exactly when the blocks are sublinear in number; the attainable (density, rate) pairs are a convex hull | [[How much microscopic information can survive]] | Astra | Claude, followed | `Visibility` |
+| For one ordered realization the full rate survives exactly when the visible vertices are sublinear, wherever they lie | [[Arbitrary visible vertices]] | Astra | Claude | Propagation identities exact to height 5; `Observation` |
+| Equal visible counts at every level with limits λ/2 and 59/4 | [[Same visibility different arithmetic]] | Astra | Claude | Slab costs 44, 15, 93 recomputed |
+| Finite instructions with visible boundaries have phase limits qλ + b, with q a stopping probability | [[Which questions preserve transcendence]] | Astra | Claude, followed | `Questions`; `classify.py` |
+| Exact criterion for a question to be blind to input order; decidable at all heights | [[Which questions detect input order]] | Astra | Claude, followed | `detect.py` |
+| One bit, with the cut spins hidden, retains any rational fraction of λ | [[When the boundaries disappear]] | Astra | Claude, followed; identities checked numerically | `Pooling`; `pool.py` |
+| The price of one bit: reads per leaf on an interval, and the strict cost of symmetry (0.416, 1.019, 1.5 at one third) | [[The price of one bit]] | Astra | Claude | Lattice certificate rebuilt independently; `QueryCost` |
+| At every rational price the normalized lattices repeat and the price function is rational | [[How a lattice evolves with price]] | Astra | Claude | Tested at three prices and on a control |
+| Corners of the block-price envelope recover the Liouville approximations | [[Reading transcendence from price geometry]] | Astra | Claude: finite part confirmed, visibility estimates not checked | Envelope to index 480 recomputed; `PriceGeometry` |
+| Necessary conditions for three binary spins at the prime 2: 170,006 of 262,144 residue patterns excluded | [[Three binary spins at two]] | Astra | Claude: counts recomputed; the lifting analysis not checked | Own enumeration |
+
+## D4. Arithmetic tensor dynamics
+
+| Result | Page | By | Checked | Machine |
+|---|---|---|---|---|
+| The growth rate of a cyclic tensor determines its exponent triple up to rotation | [[Recovering a tensor from its own growth]] | Astra | Claude | All 512 small triples; `SelfEncoding`, `CyclicRecovery` |
+| Growth is additive under Kronecker product on the cyclic family; one rate recovers a multiset of factors | [[Recovering products from one growth rate]] | Astra | Claude | Additivity to depth 3 in nine coordinates |
+| A summed contraction adds growth plus the content of the product of label matrices; no finite precision predicts the correction in general | [[Intrinsic tensor contraction]] | Astra | Claude | Entrywise identity exact to depth 6; `Contraction` |
+| Powers of one labelled tensor: drift equal to the least eigenvalue valuation, with a bounded, eventually periodic correction | [[The state needed for repeated contraction]] | Astra | Claude | 2,980 random matrices, no violation |
+| Adding two tensors with the same transcendental rate can give rate 3/7 | [[When adding two transcendentals erases their growth]] | Astra | Claude | Content to depth 6 at four (p, B) |
+| Adding two cyclic tensors is, up to units, the entrywise minimum of exponents (two summands; for more, the valuation of the sum) | [[Addition in the cyclic family is a minimum]] | Claude; finite-sum statement corrected by Astra | Astra, pairwise proof | 120 random pairs |
+| Four transcendental factors: aligned wiring gives 6/7, crossed gives 17/12, and a unit third path gives 7/6 | [[Four transcendental factors and a rational contraction]], [[A finite certificate for crossed contraction]] | Astra | Claude | Bounds meet to depth 11 in 36 cases; `Crossed` |
+| A complete table for one join of two slots; first ambiguity of a product readout at length 178 at the prime 2 | [[The cost of remembering a wiring]] | Astra | Claude | Enumeration at 177 and 178 |
+| A nine-path sum with rate 1/3 in which, for six of eight sign patterns, every proper coordinate restriction grows strictly faster | [[When every coordinate is essential]] | Astra | Claude: full grid and three deletions | Bounds meet to depth 10; `Essential` |
+| Every proper coordinate restriction of a cyclic tensor has rational growth strictly above the full rate; a rationality transition at height two | [[Deleting a coordinate in the cyclic family]] | Astra | Claude | Pair formula on five triples; the transition table |
+| A switched rule whose full growth forgets the schedule while a three-cell restriction records every bit | [[What a restricted observation remembers]] | Astra | Claude, read only | `essential.py` |
+| Matrix multiplication packed into one real product, with a precision bound for decoding | [[Encoding tensor operations in one number]] | Astra | Claude | Example and bound by hand |
+
 ## E. Experiments and essays
 
 | Item | Page | Status |

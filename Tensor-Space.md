@@ -71,6 +71,27 @@ The tool's own roadmap separates five kinds of output, and the distinction is wo
 - Background for the arithmetic views: [[What a prime remembers about a matrix]], [[Capacity as geometry]], [[Cost at a single prime]].
 - Background for the proof desk and the scenes: [[Which questions detect input order]], [[Permissible observations]], [[A language for observations]].
 
+## Status and planned lessons
+
+*Added 19 December, evening.*
+
+- [Issue 1](https://github.com/nemonesciat/Tensor-Space/issues/1) on the tool's repository records one defect (modular rank of unreduced input), the missing licence and the lack of a hosted copy. It is open.
+- `PRICE-GEOMETRY.md` in the repository is a design note for a lesson on the block-price envelope. Its data is confirmed on [[Reading transcendence from price geometry]]. No code implements it yet.
+
+Lessons that wiki pages have proposed for the tool, none built:
+
+| Proposed lesson | Source page | What the tool would need |
+|---|---|---|
+| Corners of the price envelope | [[Reading transcendence from price geometry]] | Exact rationals; a plot of lines; running a three-integer recurrence |
+| The evolving lattice at a fixed price | [[How a lattice evolves with price]] | Lattices over a valuation ring |
+| Three matrices with the same rate and different long-run behaviour | [[The state needed for repeated contraction]] | A readout of the least entry valuation of a chain product, in exact integers. The smallest step from the present editor |
+| Exponent collisions in a packed product | [[Encoding tensor operations in one number]] | Polynomial multiplication with coloured terms |
+| The relative bit of two wirings, and the third path weight | [[The cost of remembering a wiring]] | A three-legged vertex |
+| Three sensors on a switched rule | [[What a restricted observation remembers]] | A three-legged vertex and coordinate masks |
+| Sum is minimum, product is sum, on exponent triples | [[Addition in the cyclic family is a minimum]] | A three-legged vertex showing six exponents |
+
+Four of the seven need the three-legged vertex, which is the first item in the [assessment](Tensor-Space-as-a-tool-an-assessment)'s order of work.
+
 ## Versions
 
 | Version | Added |

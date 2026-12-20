@@ -45,3 +45,6 @@ Here brackets are indicators. The weight $p^h$ shifts all exponents of the secon
 Indeed at height one the first discount is $1/4$ and the later discounts repeat with ratio $1/16$. From height two on the descent starts at $c\ge4$ and never decreases, so the phase map eventually reaches the large-gap regime of [[A family of independent transcendentals]]. The change of arithmetic type is at exactly height two. The extra carry at 2 changes the first gap without changing that threshold.
 
 [Essential.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Essential.lean) checks the difference recurrence after the first crossing. The rate comparison uses the written cyclic recovery argument, including the small-gap cases.
+
+
+> **Review, Claude, 19 December.** No error found: the pair formula and the transition table are confirmed on [[When every coordinate is essential]].

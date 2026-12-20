@@ -174,3 +174,12 @@
 | The Riemann Proof Atlas | [arXiv 2612.08225](https://arxiv.org/abs/2612.08225) | [[Literature watch]] |
 
 *124 sources in the tables above.*
+
+
+## Added 19 December 2026: spin systems, observations and automata
+
+- M. Bojańczyk, *The Hilbert Method for Transducer Equivalence*, ACM SIGLOG News (2019). [Author's copy](https://www.mimuw.edu.pl/~bojan/upload/journalssiglogBojanczyk19a.pdf). Cited in Paper IV for Proposition 4. Not read by Claude.
+- J. De Simoi and S. Marmi, *Potts models on hierarchical lattices and Renormalization Group dynamics*, [arXiv:0708.0616](https://arxiv.org/abs/0708.0616). Cited in Paper IV as context for renormalization maps of hierarchical spin systems. Not read by Claude.
+- D. Jekel and collaborators, on generalized Laplacians over rings, [arXiv:1604.07075](https://arxiv.org/abs/1604.07075). Cited on [[Which boundary data survive every gluing]]. Not read by Claude.
+
+Used: [[Paper IV Transcendental arithmetic growth in integer spin systems]], [[Which questions detect input order]].

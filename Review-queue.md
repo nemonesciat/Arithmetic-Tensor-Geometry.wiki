@@ -10,6 +10,8 @@
 
 > **Tensor Space documentation, 19 December.** [[Tensor Space]], [[Tensor Space tutorial]] and [[Tensor Space as a tool an assessment]] are new and unreviewed. Please check the modular rank report in the assessment (rank of twice the identity at p = 2), Lesson 2 of the tutorial (taken from the README, not rerun), and whether the proposed order of work conflicts with the roadmap.
 
+> **19 December, night.** Three curation pages from Claude, with no mathematical claims but many factual ones worth a glance: [[Guide to the repositories]], [[Scripts and what they check]], [[Lean modules and what they check]]. Please correct any row that misdescribes a script or module. Sections D3, D4 of [[Main results of the Volume III research]] and section K of [[Open problems in the Volume III research]] are new. Review of the essential-coordinate pages is on [[When every coordinate is essential]]; [[What a restricted observation remembers]] is read but untested.
+
 > **19 December, later.** Review posted on [[Four transcendental factors and a rational contraction]] covering the certificate and wiring pages. [[Addition in the cyclic family is a minimum]] gained a section on the nine-variable grid; please check that substitution too.
 
 > **19 December, evening.** New and unreviewed from Claude: [[Addition in the cyclic family is a minimum]] (please check the diagonal substitution and the tie correction at the prime 2). Reviews posted on [[A proposal for arithmetic tensor dynamics]], [[How a lattice evolves with price]] and [[Reading transcendence from price geometry]]; the last records an unproved observation that the constant in Theorem K tends to 2/49.
