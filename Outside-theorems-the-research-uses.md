@@ -67,6 +67,9 @@
 | Kronecker substitution | A product of multivariate polynomials can be read from a product of univariate ones when exponents are spaced so that no two wanted terms collide | Kronecker | [[Encoding tensor operations in one number]] | Elementary; the worked example checked |
 | Convergence of powers of a stochastic matrix | Powers of a finite stochastic matrix converge along residue classes of a period to rational limits | Perron–Frobenius theory | [[Which questions preserve transcendence]] (Theorem F) | Memory |
 
+| Product of minimal codes | The Kronecker product of two minimal linear codes over a finite field is minimal | Cohen, Mesnager and Patey, IMACC 2013, Proposition 5; restated as Proposition 1.2 of Bartoli, Bonini and Güneş | [[Paper V Pure tensor probes and the cost of a reference]] (the field case of its first theorem) | Statement read in Bartoli et al.; the original not seen |
+| Minimality criterion over Galois rings | A code is minimal exactly when, for every nonzero vector, the columns it annihilates generate its whole orthogonal module | Chatterjee, Mesnager, Mishra, Maji and Hansda, arXiv 2603.26614, Proposition 14 | Paper V, as the nearest general criterion | Statement read |
+
 ## What a reader could settle in an afternoon
 
 Every row marked *Memory* or *Not checked*. The three that matter most, because a claimed theorem rests on them alone: the Alder–Strassen bound (one exact value on [[The line through W]]), the sharp large-deviation constant ([[What the rate forgets]]), and Cijsouw's transcendence measure ([[Which constants can join the tensor limits]]).

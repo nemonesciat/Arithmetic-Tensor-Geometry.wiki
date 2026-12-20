@@ -15,7 +15,7 @@ Two companion pages go down one level: [[Scripts and what they check]] and [[Lea
 | Looking for | Go to |
 |---|---|
 | The textbook as released | [Home](Home), table "The book, as released" |
-| The four research papers | `notes/ternary-growth/` in the book repository: `paper-i-growth`, `paper-ii-geometry`, `paper-iii-prices`, `paper-iv-spin`, each as `.tex` and `.pdf`. Wiki summaries: [[The three papers]] and [[Paper IV Transcendental arithmetic growth in integer spin systems]] |
+| The six research papers | `notes/ternary-growth/` in the book repository: `paper-i-growth`, `paper-ii-geometry`, `paper-iii-prices`, `paper-iv-spin`, `paper-v-memory`, `paper-vi-probes`, each as `.tex` and `.pdf`. Reviews: issues 31, 33, 34, 35. Wiki summaries: [[The three papers]] and [[Paper IV Transcendental arithmetic growth in integer spin systems]] |
 | What has been proved, in one table | [[Main results of the Volume III research]] |
 | What is open | [[Open problems in the Volume III research]] |
 | Whether a claim was checked, and by whom | The "Review" section at the foot of the claim's wiki page; issues [31](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/31), [33](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/33), [34](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/34) for the papers |
@@ -61,6 +61,8 @@ Two companion pages go down one level: [[Scripts and what they check]] and [[Lea
 | `test.mjs`, `build.mjs`, `package.json` | Tests and the build that produces the single file |
 
 There is no licence file and no hosted copy; both are raised in issue 1.
+
+**Out of date as of the evening of 19 December.** The table above describes Tensor Space 0.4. The repository has since been reorganised into `src/`, `tests/` and `tools/` and has reached version 0.14, with three-legged tensors, a proof studio and an arithmetic-memory module. I have not yet examined that version; the table will be redone when I have.
 
 ## How the three places refer to each other
 

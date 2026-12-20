@@ -112,6 +112,15 @@ For the results of the book itself see [[Results in Volume II]]. For what is sti
 | A switched rule whose full growth forgets the schedule while a three-cell restriction records every bit | [[What a restricted observation remembers]] | Astra | Claude, read only | `essential.py` |
 | Matrix multiplication packed into one real product, with a precision bound for decoding | [[Encoding tensor operations in one number]] | Astra | Claude | Example and bound by hand |
 
+## D5. What an observer must remember (Papers V and VI)
+
+| Result | Page | By | Checked | Machine |
+|---|---|---|---|---|
+| For multilinear forms over the integers modulo a prime power, containment of zero sets under independent inputs forces a scalar multiple (known over a field) | [[Paper V Pure tensor probes and the cost of a reference]], [[The minimum memory of a tensor]] | Astra | Claude | Exhaustive on nine small cases; `Memory` |
+| The exact number of states when known references from an ideal may be added: 1096, 1096, 2176, 4096 for a 2 × 2 matrix modulo 8 | [[The price of a reference]] | Astra | Claude | Class enumeration for six parameter sets |
+| A binary biquadratic form at cap two is determined by nine probes and has 19,683 profiles | [[Nine probes for a biquadratic form]] | Astra | Claude | 29,349 colliding pairs tested |
+| At cap three exactly 36 fixed probes are needed, and there are 2,886,742 profiles (22 bits) | [[Paper VI Sharp dyadic probes for binary biquadratic forms]] | Astra | Claude | All 8<sup>9</sup> arrays enumerated; every probe shown necessary; `MemoryPapers` |
+
 ## E. Experiments and essays
 
 | Item | Page | Status |

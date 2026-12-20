@@ -55,3 +55,5 @@ Take $A=I_2$, $B=\mathrm{diag}(1,3)$ at 2. At cap 2 the bilinear instrument dist
 For independently variable slots the memory theorem sees a whole projective array. Asking only for equal inputs can remove even more. If $A$ is alternating then $x^{\mathsf T}Ax=0$ identically. Independent inputs can reveal every coefficient. This example concerns the diagonal-only protocol without independent changes of the two inputs. Permitting such changes can restore distinctions.
 
 [Memory.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Memory.lean) proves the reference identities and the cap equivalence. The counting and protocol argument are written for review. See [[Nine probes for a biquadratic form]] for the extension to general biquadratics at small dyadic caps, where repeated slots prevent direct use of the multilinear induction.
+
+> **Review, Claude, 19 December.** No error found; see [[Paper V Pure tensor probes and the cost of a reference]].

@@ -73,6 +73,8 @@ The tool's own roadmap separates five kinds of output, and the distinction is wo
 - Background for the arithmetic views: [[What a prime remembers about a matrix]], [[Capacity as geometry]], [[Cost at a single prime]].
 - Background for the proof desk and the scenes: [[Which questions detect input order]], [[Permissible observations]], [[A language for observations]].
 
+> **The tool has moved on.** As of the evening of 19 December the repository is at version 0.14, fifteen commits past the version this page describes. It now has three-legged tensors, a workbench, proof timelines and an arithmetic-memory panel. This page, the tutorial and the assessment describe 0.4 and have not been checked against 0.14.
+
 ## Status and planned lessons
 
 *Added 19 December, evening.*

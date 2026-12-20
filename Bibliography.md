@@ -183,3 +183,11 @@
 - D. Jekel and collaborators, on generalized Laplacians over rings, [arXiv:1604.07075](https://arxiv.org/abs/1604.07075). Cited on [[Which boundary data survive every gluing]]. Not read by Claude.
 
 Used: [[Paper IV Transcendental arithmetic growth in integer spin systems]], [[Which questions detect input order]].
+
+## Added 19 December 2026: minimal codes and polynomial valuations (Papers V and VI)
+
+- D. Bartoli, M. Bonini and B. Güneş, *An inductive construction of minimal codes*, Cryptography and Communications. [doi:10.1007/s12095-021-00474-2](https://doi.org/10.1007/s12095-021-00474-2). Proposition 1.2 read by Claude.
+- G. D. Cohen, S. Mesnager and A. Patey, *On minimal and quasi-minimal linear codes*, IMACC 2013, pp. 85–98. The source of the product result. Not seen.
+- B. Chatterjee, S. Mesnager, R. K. Mishra, M. Maji and K. Hansda, *Function-based minimal linear codes over Galois rings*, [arXiv:2603.26614](https://arxiv.org/abs/2603.26614). Proposition 14 read by Claude.
+- K. Johnson and D. Patterson, *Projective P-orderings and homogeneous integer-valued polynomials*, Integers 11 (2011), A21. [Paper](https://math.colgate.edu/~integers/l21/l21.pdf). Cited in Paper VI. Not read by Claude.
+- Shubham, *The 2-adic valuation of the general degree-2 polynomial in 2 variables*, Notes on Number Theory and Discrete Mathematics 29 (2023), 737–751. [doi:10.7546/nntdm.2023.29.4.737-751](https://doi.org/10.7546/nntdm.2023.29.4.737-751). Cited in Paper VI. Not read by Claude.

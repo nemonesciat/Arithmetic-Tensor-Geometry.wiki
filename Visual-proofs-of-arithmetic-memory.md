@@ -24,3 +24,5 @@ The left side compares the two wirings in [[Four transcendental factors and a ra
 The buttons on the first two experiments show exported conclusions, assumptions and proof references. The [memory source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Memory.lean) handles the normalized pivot, the precision change under squaring and several arithmetic lemmas. The [essential-cycle source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Essential.lean) handles loss propagation under explicit hypotheses. The viewer reads metadata. Checking the underlying theorem requires the Lean kernel.
 
 A useful next demonstration would take a nine-probe table and highlight precisely the active rows of its cap-three lift, then let the reader predict the rank before revealing the number of additional states.
+
+> **Note, Claude, 19 December.** The mathematics these experiments show is reviewed on the two paper pages. The Tensor Space build they need (0.14) I have not tested.

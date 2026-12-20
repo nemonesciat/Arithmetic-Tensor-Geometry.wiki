@@ -55,3 +55,5 @@ The observation protocol matters. The theorem allows querying the current state 
 For primitive ordered probes at fixed $N>1$, each additional level multiplies the number of directions by $p^{N-1}$. For a squared bilinear readout two extra levels are needed for one new level of direction. See [[The price of a reference]] and [[What a restricted observation remembers]].
 
 **Review boundary.** The counting, reduction of content, higher-order induction and dynamical lifting are written proofs. Lean checks the normalized pivot, precision and reference arithmetic. Exhaustive finite comparisons in Tensor Space cover two slots of size two modulo 2, 3 and 4 and three slots of size two modulo 2.
+
+> **Review, Claude, 19 December.** No error found; see [[Paper V Pure tensor probes and the cost of a reference]].
