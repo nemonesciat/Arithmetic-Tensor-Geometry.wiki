@@ -1,8 +1,8 @@
 # Paper X Arithmetic instability under a fixed cyclic mask
 
-*Review draft 2 · [[Generation evolution and observation]] · Evolution and observation*
+*Review draft 3 · [[Generation evolution and observation]] · Evolution and observation*
 
-[Read the thirteen-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
+[Read the eighteen-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.tex) · [Offline interactive replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/instability.html) · [TensorScript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/switch.tsr)
 
 **The same dynamics exhibit rigidity along one family and instability along another.** A period-three perturbation preserves every content reading. A period-nineteen perturbation with independent variables changes the Liouville rate to a rational number for every nonzero amplitude. The real rate remains continuous. Its arithmetic type changes arbitrarily close to a fixed baseline.
 
@@ -11,6 +11,10 @@
 The revised title covers three rules. Sections 1–6 study this cyclic mask. Sections 7–8 prove [[Open regions of transcendental growth]] for a different family, including a quadratic rule with a full ball of numerical starts. Sections 9–10 construct [[A Cantor set of arithmetic growth rates]] and compare exact points with rank-two inputs.
 
 Even in the mask plane, tangency can mislead. The curves $(s,0)$ and $(s,s^r)$ agree to order $r-1$ for arbitrarily large $r$. The second has rational rate whenever $s$ is nonzero. No fixed finite order of contact decides preservation among these arcs.
+
+Sections 11–14 study [[Generated and encoded transcendence]] and [[Binary returns in a ternary quadratic]]. A single quadratic tensor exhibits two different local behaviours at exactly the same Liouville value.
+
+**Beyond the plane.** At $t$ of order $m$ the entire transcript survives arbitrary changes of all input coefficients modulo $2^{m+1}$, including changes outside the plane. Through $N_m$ the difference induction gives an extra digit. At that depth the normalized reductions coincide and the surviving term keeps them nonzero forever. The precision is sharp because modulo $2^m$ one can erase $t$. Consequently every point on the exceptional line has open rational regions arbitrarily close in the full input space. Openness elsewhere remains unresolved.
 
 ## What varies
 

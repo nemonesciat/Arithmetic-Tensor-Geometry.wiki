@@ -1,6 +1,6 @@
 # A Cantor set of arithmetic growth rates
 
-*Paper X · Review draft 2 · [Sections 9–10](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [[Open regions of transcendental growth]]*
+*Paper X · Review draft 3 · [Sections 9–10](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [[Open regions of transcendental growth]]*
 
 One fixed integral binary quadratic rule realizes every real rate in $[1,2]$ on a set of dyadic numerical starts of measure zero. The input can supply infinitely many digits. This does not settle irrational growth from an ordinary integer point or the coefficient norm of a free binary quadratic.
 
@@ -41,6 +41,12 @@ s=\log_2((1+\sqrt5)/2).
 $$
 
 The two branch diameters give $2^{-s}+4^{-s}=1$. Word covers give the upper bound. Assigning independent symbol weights $2^{-s}$ and $4^{-s}$ gives every ball of radius $2^{-h}$ mass at most $2^s 2^{-hs}$ by taking the longest affordable prefix. This gives the lower bound. Algebraic rates remove countably many addresses, each of zero mass.
+
+## Which rational starts survive with rational rate?
+
+Exactly $-5,-4,-1,0,1,4$ among rational dyadic integers surviving forever. A rational rate has eventually periodic digits. Since addresses determine points, the orbit is preperiodic. For a primitive pair $(a,b)$ with height $H$, the common factor after one step divides 12 and the larger absolute output is at least $H^2/2$. Above height 24 the reduced height grows strictly. The [finite enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/origins.py) leaves the six points. [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Origins.lean) independently verifies that only these six stay in the box with odd denominator through three steps. The proof in Section 13 does not classify rational starts outside the survivor set as part of this list. Any further rational survivor would have irrational rate.
+
+See [[Generated and encoded transcendence]] for the same value produced in two different ways.
 
 ## Exact points and uncertain inputs
 

@@ -34,6 +34,8 @@
 
 ## When can a finite observation certify transcendence?
 
+[[Generated and encoded transcendence]] divides local rate images into three cases. The intermediate case has countably many nearby values. [[Binary returns in a ternary quadratic]] shows how cancellations can transmit arbitrary binary choices.
+
 [[Open regions of transcendental growth]] gives an exact input precision and a quadratic example. [[A Cantor set of arithmetic growth rates]] gives an opposite case where every finite prefix allows three arithmetic types. Distinguish digit information about the input from precision on orbit readings. The next target is a regular ternary quadratic rule with an open region of numerical Liouville starts.
 
 ## How the papers fit

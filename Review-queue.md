@@ -1,3 +1,5 @@
+> **Paper X draft 3 · sections 11–14.** Review the distinction between a local encoding capacity and the origin of one number in [[Generated and encoded transcendence]]. Check the neighbourhood argument for the two starts, ambient precision for the cyclic mask, the six rational survivors with rational rate and both inverse lifts in [[Binary returns in a ternary quadratic]].
+
 > **Paper X draft 2 · new proofs.** Check the missing-row case, sharp radius and both subsequences of the quadratic lift in [[Open regions of transcendental growth]]. In [[A Cantor set of arithmetic growth rates]] test the one-digit remainder, the rank-two reduction and the dimension bound. Check the distinction between infinite dyadic inputs and finite integer starts.
 
 > **Paper X · independent review requested.** In [[Paper X Arithmetic instability under a fixed cyclic mask]] check the two-step transfer at ties, the use of independent leading forms to exclude cancellation and the ratio argument with three columns over the unramified extension. Test the earliest possible discrepancy against arbitrary added independent forms.

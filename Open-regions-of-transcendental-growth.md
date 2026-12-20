@@ -1,8 +1,10 @@
 # Open regions of transcendental growth
 
-*Paper X · Review draft 2 · [Sections 7–8](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [[Generation evolution and observation]]*
+*Paper X · Review draft 3 · [Sections 7–8](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [[Generation evolution and observation]]*
 
 **Can a finite number of input digits force transcendence for every continuation?** Yes. In a nine-coordinate quadratic example, knowing just the residue of each input modulo four suffices at the point $(1,2,2,0,\ldots,0)$. The topology is dyadic and every coordinate can vary.
+
+For a comparison with the same rate produced by an entire binary address, see [[Generated and encoded transcendence]]. In the regular ternary quadratic case [[Binary returns in a ternary quadratic]] finds a compact coding set.
 
 ## The three-coordinate rule
 

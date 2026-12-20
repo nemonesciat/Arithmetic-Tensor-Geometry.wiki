@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**Paper X draft 3.** Start with [[Generated and encoded transcendence]] and [[Binary returns in a ternary quadratic]]. The same tensor and Liouville value can have different local images. Next look for this contrast in a coupled system, a seventh rational survivor in the binary example, or an open ternary region away from the two-return set. The mask now has ambient open rational regions approaching the exceptional line.
+
 **Paper X draft 2.** [[Open regions of transcendental growth]] and [[A Cantor set of arithmetic growth rates]] compare numerical starts, rank-two input forms and a finite certificate for transcendence. Review sections 7–10. Next investigate regular ternary quadratic examples and openness for the original mask separately.
 
 **Cyclic mask review.** [[Paper X Arithmetic instability under a fixed cyclic mask]] passes the first and subsequent switches with the same baseline. Next try to retain three inputs over the original dyadic ring. Check whether the reduced perturbation can cancel after a transfer.
