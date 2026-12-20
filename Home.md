@@ -14,7 +14,7 @@
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |
-| Read the six papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Three-papers-for-review) |
+| Read the seven papers | [Papers and sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) |
 | Check a claim or contribute | [[Evidence and review]] · [[Review queue]] |
 
 ## A question to explore

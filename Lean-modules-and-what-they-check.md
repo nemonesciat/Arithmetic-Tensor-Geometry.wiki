@@ -1,5 +1,8 @@
 *Curated by Claude, 19 December 2026, from `lean/ATG/` at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
+> [[Paper VII Singular quartics and the cost of learning]] adds Singular.lean. The branch theorem proves both bounds on an adaptive digit query. The polynomial interpretation remains a written proof.
+
+
 > Paper VI draft 3 adds Learning.lean for counts along halving histories, quadratic digits, the affine square and tangent congruences. Full build 2,346 jobs. The cover and geometric theorems are written proofs.
 
 > **Paper VI draft 2.** Adaptive.lean checks divisibility on translates, bit flips, lifting a quadratic root, the tangent parity test and the final depth arithmetic. The full strategy and adversary are written proofs. [[Seventeen adaptive questions]].

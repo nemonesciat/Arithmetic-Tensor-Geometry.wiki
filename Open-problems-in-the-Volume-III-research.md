@@ -174,3 +174,6 @@ For [[Two exact arithmetic transitions]], classify substitutions with identical 
 
 
 **K19. Learning a property.** [[The geometry of learning tensor properties]] gives an exact law for smooth paths with independent directions. Which higher derivatives control learning when smooth paths fail? What is the unrestricted odd-prime depth?
+
+
+**K20. Learning a crossing.** [[Paper VII Singular quartics and the cost of learning]] settles the subgroup case. For a translated product of two linear coordinates, can we compute the adaptive cost at all caps despite the intersecting branches?

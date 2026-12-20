@@ -8,7 +8,7 @@
 
 [[The geometry of learning tensor properties]] explains the equal-fibre theorem. [[Seventeen adaptive questions]] gives the lower bound against all deterministic strategies. This replay follows one path through that decision tree.
 
-## Seven figures in six papers
+## Eight figures in seven papers
 
 The figures below use Tensor Space's vector renderer and a custom script. The diagrams illustrate proof steps. Review status and formalization scope remain those of the corresponding arguments.
 
@@ -65,5 +65,13 @@ Residues change at all four corners. Only the off-diagonal valuations change. Th
 ![How two missed probes hide a difference](https://raw.githubusercontent.com/nemonesciat/Arithmetic-Tensor-Geometry/main/notes/ternary-growth/figures/corners.svg)
 
 [Paper VI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · [Vector PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/corners.pdf) · [SVG](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/corners.svg)
+
+### VII · Why one tree costs more
+
+[[Paper VII Singular quartics and the cost of learning]] compares two ways to identify 27 possibilities. One tree uses three ternary comparisons. The second ends with a nine-way comparison. Missing one pair leaves both coordinates in doubt.
+
+![Two trees of depth six and ten in query cost](https://raw.githubusercontent.com/nemonesciat/Arithmetic-Tensor-Geometry/main/notes/ternary-growth/figures/branches.svg)
+
+[Paper VII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vii-singular.pdf) · [Vector PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/branches.pdf) · [SVG](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/branches.svg)
 
 [Source, checks and reproduction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/README.md) · [[Tensor Space workshop on adaptive observation]]

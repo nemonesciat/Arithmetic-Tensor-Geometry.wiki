@@ -1,5 +1,8 @@
 # Volume III research handoff
 
+[[Paper VII Singular quartics and the cost of learning]] is ready for review. Next test the translated crossing xy, where the congruence sets fail to be subgroups.
+
+
 **Papers awaiting review.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]. The direct enumeration now checks the cap-three count without the rank reduction.
 
 **Observation memory.** [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]. [[Seventeen adaptive questions]] proposes a sharp adaptive count at every precision. [[The geometry of learning tensor properties]] gives an efficient strategy on the hard patterns. [[Why 108 fixed questions suffice]] resolves cap four. Next study singular patterns, the fixed cap-five minimum and odd primes without a promise. [[Tensor Space workshop on adaptive observation]].

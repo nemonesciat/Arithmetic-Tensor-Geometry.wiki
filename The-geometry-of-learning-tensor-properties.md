@@ -1,5 +1,8 @@
 *Volume III · [[Properties of tensors and questions]] · [Paper VI, draft 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · 19 December 2026*
 
+**Singular follow-up.** [[Paper VII Singular quartics and the cost of learning]] gives an exact cost when the congruence neighbourhoods are subgroups. Order and tangent cone alone do not determine the cost.
+
+
 [Download the offline replay](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/figures/learning.html) · [[Illustrated guide to the six papers]]
 
 ## Can geometry tell us the minimum cost of learning?

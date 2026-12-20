@@ -1,6 +1,6 @@
 # Research by topic
 
-[[Illustrated guide to the six papers]] includes a step-by-step replay of the learning theorem.
+[[Illustrated guide to the papers|Illustrated guide to the six papers]] includes a step-by-step replay of the learning theorem.
 
 [[Home]] · [[Course guide]] · [[Evidence and review]] · [[Open problems in the Volume III research]]
 
@@ -13,9 +13,12 @@
 | What can we learn? | [[The geometry of learning tensor properties]] · [[Seventeen adaptive questions]] · [[Why 108 fixed questions suffice]] |
 | What survives observation? | [[Volume III project one]] · [[Permissible observations]] |
 | What changes under iteration? | [[Four ways to iterate a tensor]] · [[Volume III research]] |
-| Which results have manuscripts? | [Six papers and their sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Three-papers-for-review) |
+| Which results have manuscripts? | [Seven papers and their sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Three-papers-for-review) |
 
 ## Observation, cost and information
+
+[[Paper VII Singular quartics and the cost of learning]] compares the learning costs of singularities with the same leading term.
+
 
 **[[Volume III project one]]** asks what it costs to preserve a property. [[The price of one bit]] compares three exact prices for the same tensor and target.
 

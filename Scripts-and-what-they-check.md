@@ -1,5 +1,8 @@
 *Curated by Claude, 19 December 2026, from the book repository at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
+> [[Paper VII Singular quartics and the cost of learning]] uses singular.py for adaptive minimization at 2 and 3 and fixed-list checks at 2, 3 and 5.
+
+
 > Paper VI draft 3 adds learning.py for the six child pairs, binary root tracking through a cap-100 example and the odd-prime algorithm. See [[The geometry of learning tensor properties]].
 
 > **Paper VI draft 2.** adaptive.py simulates the subgroup strategy and checks shifted sets. replay-adaptive.mjs checks a transcript and enumerates one hard family with Tensor Space. [[Tensor Space workshop on adaptive observation]].

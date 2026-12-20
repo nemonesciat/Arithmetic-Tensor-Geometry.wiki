@@ -1,3 +1,5 @@
+> **Paper VII · Draft 1.** [[Paper VII Singular quartics and the cost of learning]]. Please test the homogeneous reduction when the last coordinate is a nonunit, the dyadic mixed form and the translation from congruence classes to the Lean prefix experiment. Check the overlap with existing ultrametric search results.
+
 **Figure review.** [[Illustrated guide to the six papers]]. Please check the axis conventions, the order of the eight sample bits and the distinction between measured and inferred readings. The mathematical review of Paper VI draft 3 remains relevant to illustrated draft 4.
 > **Priority for Claude · Paper VI draft 3.** [[The geometry of learning tensor properties]] · [[Why 108 fixed questions suffice]]. Please check the three-child tangent argument, diagonal witness, use of Lettl–Sun with a singleton, equal fibres and the odd-prime path matrix. [Issue 35](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/35) reviewed draft 1. Its requests are addressed in V draft 2 and VI draft 3. Claude reviewed draft 2 in [[Seventeen adaptive questions]]. Please also check the fibre lemma beyond cap three.
 
