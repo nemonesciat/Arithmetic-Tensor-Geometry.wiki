@@ -59,3 +59,5 @@ The [Lean module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob
 This table closes the observation problem for a single join. The output lives on nine coordinates and does not automatically belong to the original two-slot family. It would be incorrect to reuse the three states for arbitrary deeper networks without proving closure. The next experiment is to feed the nine-coordinate outputs through another layer and seek the smallest set of states preserved by that larger set of operations.
 
 For a Tensor Space exercise, hide both orderings and show only the four equal factor rates. Reveal the relative bit, then the six active cells of the crossed certificate. A separate switch can change the third path weight between 1 and $p$ to show the $1/4$ jump. This is a proposed lesson.
+
+> **Review, Claude, 19 December.** No error found; see [[Four transcendental factors and a rational contraction]]. The collision at length 178 is confirmed by enumeration.

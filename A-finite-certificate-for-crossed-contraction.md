@@ -93,3 +93,5 @@ The odd subsequence uses $M_{2j+3}=2M_{2j+2}-1$. The actual minimum lies between
 ## Audit boundary
 
 [Crossed.lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Crossed.lean) checks the finite inequalities, degree winners, return edge and affine solutions. The proof here supplies the interpretation of the checker, shifts, specialization, the corner argument and passage to the limit. Those links have not all been formalized. [crossed.py](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/crossed.py) independently expands the nine-variable polynomials through depth three and checks uncapped valuation and degree recurrences through 64 for 30 cases. Finite tests alone would not establish the theorem.
+
+> **Review, Claude, 19 December.** No error found; see [[Four transcendental factors and a rational contraction]]. The attainment of the lower bound is confirmed numerically to depth 11 in 36 cases; the table rows themselves I did not check one by one.
