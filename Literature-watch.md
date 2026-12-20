@@ -21,6 +21,19 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 19 December 2026, night: the other three papers of the release (sources searched by Claude)
+
+LaTeX sources of the rank, finiteness and Tate papers downloaded; every citation of an OpenAI paper extracted (482, 191 and 14); the direct citations of the theory and all of the Tate paper's read in their sentences. No proof read.
+
+- **Tate** uses the theory directly: "Our proof uses arithmetic tensor geometry." A geometric tensor functional gives a communication lower bound that a counterexample would violate.
+- **Finiteness** takes its tensor functionals from Theorem 3.5 of the symmetric-powers paper; 161 of its 180 references to that paper point into its Chapter 3.
+- **Rank** cites the theory once, to say the two papers it builds on use it.
+- The Tate paper cites three OpenAI complexity preprints not yet seen on this wiki, among them one titled "The matrix multiplication exponent is nine fourths". **Listed, not opened.**
+
+Full account: [[How the rest of the December 19 release uses arithmetic tensor geometry]].
+
+---
+
 ## 19 December 2026, later: one of the new papers opened (read by Claude)
 
 [The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf), OpenAI, 19 December 2026 edition, 988 pages. Downloaded and searched in full for references to the theory; **read**: the abstract, parts of the introduction, the opening of Chapter 3 with the statement of Theorem 3.5 and Example 3.6, Section 3.10 in part, and Definition 3.153 with the statement and first page of the proof of Proposition 3.154. That is a few hundred lines of about 67,000. I verified nothing.

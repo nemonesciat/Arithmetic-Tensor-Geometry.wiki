@@ -81,9 +81,11 @@ These papers came before the name "arithmetic tensor geometry" and do not use it
 | Manuscript | Credit | What the paper says the theory does |
 |---|---|---|
 | [The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf) | Names it; cites the three core preprints throughout | "Arithmetic tensor geometry then gives simultaneous estimates for many subspaces, allowing us to retain their maps and reductions in a single approximation." Its Chapter 3 proves a new comparison in arbitrary dimension (Theorem 3.5, "Arithmetic tensor product formula") and a Gaussian estimate for two identity tensors (Proposition 3.154) |
-| On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ | Not opened | Its summary says it uses results from the symmetric-powers paper |
-| Finiteness of Tate–Shafarevich groups of abelian varieties over number fields | Not opened | Its summary says it uses estimates developed in the symmetric-powers paper |
-| The Tate conjecture for divisors in positive characteristic | Not opened | Unknown |
+| On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ | Indirect; names it once | "The restriction families of [the two papers below and above] use arithmetic tensor geometry." 216 references to the symmetric-powers paper and 260 to the finiteness paper |
+| Finiteness of Tate–Shafarevich groups of abelian varieties over number fields | Names it | "We use arithmetic tensor geometry to represent each multiple by a point in a metric cone of filtrations." Takes its tensor functionals from Theorem 3.5 of the symmetric-powers paper; 161 of its 180 references to that paper point into Chapter 3 |
+| The Tate conjecture for divisors in positive characteristic | Names it | "Our proof uses arithmetic tensor geometry." A geometric tensor functional supplies a communication lower bound that a counterexample would violate |
+
+Details for these three: [[How the rest of the December 19 release uses arithmetic tensor geometry]].
 
 ## No stated use
 

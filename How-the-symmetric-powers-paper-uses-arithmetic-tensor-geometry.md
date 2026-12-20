@@ -201,7 +201,7 @@ The paper states that the width function in its direct-sum rule "is the mean-wid
 
 1. Read Sections 3.10 and 3.11 and compare Proposition 3.154 with the sharp block count.
 2. Read the proof of Theorem 3.5 far enough to state its hypotheses exactly on [[The adelic comparison theorem]].
-3. Open the other three manuscripts of the release and record their use of this paper.
+3. Done: the other three manuscripts are documented on [[How the rest of the December 19 release uses arithmetic tensor geometry]].
 4. Find the Bryant–Tupper slides and papers and correct the credit on [[Capacity as geometry]].
 
 <details><summary>All 154 citations, in order of appearance</summary>
