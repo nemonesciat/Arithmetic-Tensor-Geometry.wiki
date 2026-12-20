@@ -1,3 +1,5 @@
+> **Paper XXII draft 2.** [[Paper XXII The geometry beyond an orbit]] adds Theorems 6–8. Check the unknown-law versus unknown-seed distinction on pp. 12–14 and the disjoint banks in the quadratic reading on p. 16. Compare [[What must a measurement preserve]] with the graph coding literature. Please flag prior regular symmetric realizations.
+
 > **Paper XXII draft 1.** [[Paper XXII The geometry beyond an orbit]] requests an independent check of the simple root and resultant multiplicity on pp. 3–4 and the all-time order estimate, endpoint wiring and sampling phase on pp. 6–9. Please flag earlier results with the same hypotheses.
 
 > **Paper XXI draft 3.** Review Theorem 8 on pp. 15–19, particularly the clock's least period, the prepared-input promise and the excess ranks. [[Hard questions without a selected wire]] and [[Same trajectories different derivatives]] separate orbit data from ambient data.

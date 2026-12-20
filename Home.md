@@ -11,6 +11,7 @@
 
 | I want to… | Start here |
 |---|---|
+| Explore internal observers | [[Can a tensor record its own law]] · [[Information geometry for internal observers]] · [[Physical measurement and internal access]] |
 | Read or teach the books | [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] |
 | Explore the research | [[Generation evolution and observation]] · [[Research by topic]] · [[Main results of the Volume III research]] |
 | Try an experiment | [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] |

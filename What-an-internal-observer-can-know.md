@@ -14,4 +14,6 @@ A single preparation $(0,1)$ followed by reading the first coordinate settles th
 
 Being part of a system does not by itself impose this limitation. The decisive condition is closure of the allowed experiments. Additional structural assumptions can also shrink the set of alternatives. Identification by this criterion gives no running-time bound.
 
+A complementary positive result is [[Can a tensor record its own law]]. Compare [[A hierarchy of observable questions]] and [[What must a measurement preserve]].
+
 See [[Paper XXII The geometry beyond an orbit]] and [[Regular extensions of a quadratic law]].

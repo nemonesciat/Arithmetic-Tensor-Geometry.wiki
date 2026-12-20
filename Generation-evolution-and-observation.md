@@ -6,6 +6,8 @@
 
 **Research thesis.** The complexity of a mathematical invariant may be understood through the geometry of the resources required to realize, observe and preserve it. [[The geometry of resource exchange]] gives a worked region, the transformations preserving it and a counterexample when the preparation rule changes.
 
+[[Information geometry for internal observers]] asks how the same tensor can preserve a distinction globally while hiding it from one observer. [[Can a tensor record its own law]] gives a positive reconstruction example. [[What must a measurement preserve]] prices the ability to answer future questions.
+
 [[Paper XXII The geometry beyond an orbit]] asks what remains undecidable from a complete internal history. Start with [[What an internal observer can know]] and compare [[Counting transverse experiments]] with [[The first difference at high order]].
 
 [[Paper XXI Accessible invariants]] distinguishes the geometry of sufficient measurements from the complexity of finding them. [[The geometry of accessible invariants]] gives a translation criterion and [[Can one measurement be discarded]] isolates a proof for review.

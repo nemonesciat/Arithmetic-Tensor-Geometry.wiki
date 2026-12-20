@@ -1,3 +1,7 @@
+**Draft 2 additions.** [Laing](https://www.sciencedirect.com/science/article/pii/0022519377902946) studies automata inspecting themselves, [Wolpert](https://arxiv.org/abs/0708.1362) studies inference limits and [Stanhope and coauthors](https://doi.org/10.1137/130937913) study identification from one trajectory. Compare the narrower quadratic construction in [[Can a tensor record its own law]].
+
+[[A hierarchy of observable questions]] uses Blackwell comparison. [[Information geometry for internal observers]] draws on [Ay and coauthors](https://arxiv.org/abs/1207.6736) and [Pollard](https://arxiv.org/abs/1107.3797). Compare the [singular statistical models of Hallin and Ley](https://arxiv.org/abs/1209.4177). [[What must a measurement preserve]] applies graph coding. These frameworks precede the ring examples.
+
 **Reading guide for [[Paper XXII The geometry beyond an orbit]].** No claim of priority. The closest established ingredients have distinct scopes.
 
 - [Sontag](https://arxiv.org/abs/2609.36423), [Vizuete and Hendrickx](https://arxiv.org/abs/2405.07636) and [Vanelli and Hendrickx](https://arxiv.org/abs/2412.08472) give context for input-output equivalence and identification with restricted access. Our internal observer uses exact interventions on an invariant subspace.
