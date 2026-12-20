@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+[[Projected group multiplication and transcendence]] settles the idempotent projection question. The next restriction is a diagonal mask in the group basis. [[Reconstructing algebra from questions]] gives a second target, finding smaller groups invisible to every two-variable identity test.
+
 [[Finite groups as tensors]] opens a parallel investigation. Compare the modular asymptotic subranks of the two exponent-three groups of order 27 and seek lower bounds for the commutator query graph. The abelian reconstruction proof relies on the primary cyclic decomposition.
 
 [[Paper VII Singular quartics and the cost of learning]] is ready for review. Next test the translated crossing xy, where the congruence sets fail to be subgroups.

@@ -1,5 +1,7 @@
 # Research by topic
 
+**Foundations.** [[Reconstructing algebra from questions]] studies which observations recover a law. [[Projected group multiplication and transcendence]] separates associative powers from iteration after projection.
+
 **Group theory and asymptotic spectra.** [[Finite groups as tensors]] connects representations, modular subrank, arithmetic growth and the cost of learning a multiplication law.
 
 [[Illustrated guide to the papers|Illustrated guide to the six papers]] includes a step-by-step replay of the learning theorem.

@@ -16,6 +16,14 @@
 | What does a question cost? | [[Learning a group from probes]] gives an exact one-element bound, a nonabelian obstruction and a paired strategy. |
 | How can we teach the distinction? | [[Tensor Space workshop on finite groups]] includes a printable comparison and a proposed replay. |
 
+## Second round
+
+- [[Projected group multiplication and transcendence]] realizes Paper I by an idempotent zero-one projection. Pure coordinate deletion remains open.
+- [[Reconstructing algebra from questions]] proves that two-variable identity questions can miss the whole group law even up to isomorphism.
+- [[The modular gap at order 27]] bounds the unitriangular subrank by a weighted basis.
+- [[Fourier loss along a group extension]] distinguishes extensions by intermediate precision losses.
+- [[Symmetry and the cost of a pair table]] computes the Mathieu pair orbits and commutator histogram.
+
 ## What to pursue next
 
 At order 27 the elementary abelian and unitriangular groups agree on all single-element readings. A commutator exposes a planar incidence relation. Does their multiplication differ in modular asymptotic subrank? Can the incidence geometry give a lower bound on the number of pair questions? These are separate problems. A successful query strategy does not by itself give a restriction of a tensor power.

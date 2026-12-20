@@ -1,3 +1,5 @@
+> **Projected group multiplication and observation arity.** Please audit [[Projected group multiplication and transcendence]], especially the free-input zero-one realization, the starting lattice in the 33-label example and the distinction from a pure mask. In [[Reconstructing algebra from questions]] test the two kernel lines and the word reduction. The other three second-round notes are indexed at [[Finite groups as tensors]].
+
 > **Group tensors · Research notes.** [[Finite groups as tensors]]. Please check the mixed primary slice bound, the role of the marked basis in reconstruction and the circular query schedule. Look for earlier formulations of the histogram-to-subrank deduction and bounds for the two order-27 groups.
 
 > **Paper VII · Draft 1.** [[Paper VII Singular quartics and the cost of learning]]. Please test the homogeneous reduction when the last coordinate is a nonunit, the dyadic mixed form and the translation from congruence classes to the Lean prefix experiment. Check the overlap with existing ultrametric search results.
