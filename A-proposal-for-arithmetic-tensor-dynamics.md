@@ -43,7 +43,9 @@ The main limitation is that the internal factor and the label dynamics separate 
 
 ## First mixing result and next experiment
 
-[[When adding two transcendentals erases their growth]] gives a proposed rank-two example with two transcendental path rates and rational output $6/7$. It uses a product comparison at the level of initial forms. The next experiment should rule out that simplification.
+[[When adding two transcendentals erases their growth]] gives a proposed rank-two example with two transcendental path rates and rational output $6/7$. It uses a product comparison at the level of initial forms. The new [[Four transcendental factors and a rational contraction]] gives a fixed-grid solution with a nonseparable valuation pattern. See [[A finite certificate for crossed contraction]] and [[The cost of remembering a wiring]].
+
+### Original experiment for comparison
 
 **Can a genuinely coupled sum of cyclic tensors create a new transcendental correction?** Give each pair of labels its own cyclic factor $T_{ij}$ instead of a shared $T$. A join now produces blocks
 

@@ -2,6 +2,8 @@
 
 This wiki accompanies [*What Survives Transformation? A First Course in Arithmetic Tensor Geometry*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry). The book teaches the ideas from the ground up. The wiki tracks the research around it: where the theory is used, what has been checked, and which results make good examples for teaching.
 
+**Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]
+
 **Arithmetic tensor dynamics** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]
 
 **Inverse problems and computation** · [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]

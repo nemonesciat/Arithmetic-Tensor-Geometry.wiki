@@ -1,6 +1,8 @@
 # Volume III research handoff
 
-**Dynamics proposal** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]. Compare exact alignment, residue compatibility and the cost of retaining state. Seek a mixing example beyond the initial-form comparison.
+**Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]. Proposed solution in a fixed grid. Next formalize the polynomial interpretation of the finite certificate. Seek a contraction with no proper coordinate restriction attaining its rate.
+
+**Dynamics proposal** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]. Compare exact alignment, residue compatibility and the cost of retaining state. The newer crossed example addresses the mixing question.
 
 **19 December · Inverse problems.** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
 

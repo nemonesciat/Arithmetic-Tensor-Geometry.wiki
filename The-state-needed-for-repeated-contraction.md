@@ -1,5 +1,7 @@
 *[[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · Written proofs for independent review*
 
+New results for review · [[Four transcendental factors and a rational contraction]] and [[The cost of remembering a wiring]]
+
 The [test script](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/ports.py) also checks the drift bounds in 1,572 three-channel cases through length 24 or nilpotence, including weighted cycles.
 
 ## What must survive a cut?
