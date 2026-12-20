@@ -1,4 +1,4 @@
-*[[Paper VI Sharp dyadic probes for binary biquadratic forms]] · [Draft 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · [[Tensor Space workshop on adaptive observation]]*
+*[[Paper VI Sharp dyadic probes for binary biquadratic forms]] · [Draft 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · [[Tensor Space workshop on adaptive observation]]*
 
 ## What is the price of choosing the next question?
 
@@ -12,9 +12,9 @@ $$
 |---|---:|---:|
 | 2 | 9 | 9 |
 | 3 | 17 | 36 |
-| 4 | 25 | 72–144 |
-| 5 | 33 | 144–576 |
-| 6 | 41 | 288–2,304 |
+| 4 | 25 | 108 |
+| 5 | 33 | 144–432 |
+| 6 | 41 | 288–1,728 |
 
 At cap three, **22 bits** store the profile. **17 questions** acquire it adaptively. **36 questions** are necessary when the list is fixed. These measure different resources.
 
@@ -44,6 +44,6 @@ The adversary keeps at least half on each other call. The depth is at least $3+8
 
 ## The gap grows exponentially
 
-For $H\ge3$ replace the isolating perturbation from the fixed proof by $2^{H-2}x^2yz$. Inside the same projective cell the separating condition picks out a unique slope $t/x$ modulo $2^{H-1}$ for each $z/y$. Shifting the slope by multiples of four makes $2^{H-3}$ disjoint tests necessary in each of 36 cells. This proves a fixed lower bound of $36\cdot2^{H-3}$. The exact fixed optimum above cap three and the cost of finding the next informative question efficiently are open here.
+For $H\ge3$ replace the isolating perturbation from the fixed proof by $2^{H-2}x^2yz$. Inside the same projective cell the separating condition picks out a unique slope $t/x$ modulo $2^{H-1}$ for each $z/y$. Shifting the slope by multiples of four makes $2^{H-3}$ disjoint tests necessary in each of 36 cells. This proves a fixed lower bound of $36\cdot2^{H-3}$. [[Why 108 fixed questions suffice]] sharpens the result at cap four. [[The geometry of learning tensor properties]] gives efficient selection on the hard patterns. The unrestricted singular case remains open.
 
 [Simulator](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/companions/visual-proofs/adaptive.py) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Adaptive.lean) · [Review scope](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/memory-review.md). The full decision-tree and determinant proofs are written arguments for review.

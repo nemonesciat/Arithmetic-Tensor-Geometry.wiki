@@ -2,7 +2,7 @@
 
 **Papers awaiting review.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]. The direct enumeration now checks the cap-three count without the rank reduction.
 
-**Observation memory.** [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]. [[Seventeen adaptive questions]] proposes a sharp adaptive count at every precision. Next seek an efficient way to find an informative query and sharpen the fixed bounds above cap three. [[Tensor Space workshop on adaptive observation]].
+**Observation memory.** [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]. [[Seventeen adaptive questions]] proposes a sharp adaptive count at every precision. [[The geometry of learning tensor properties]] gives an efficient strategy on the hard patterns. [[Why 108 fixed questions suffice]] resolves cap four. Next study singular patterns, the fixed cap-five minimum and odd primes without a promise. [[Tensor Space workshop on adaptive observation]].
 
 **Essential coordinates and memory.** [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]. Proposed nine-path solution with a uniform deletion gap. A periodic clock turns the order probe into a single tensor. Next minimize path count, formalize the coefficient interpretation and classify probes under repeated contraction. The two-path version is still open.
 

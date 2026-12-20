@@ -1,5 +1,7 @@
 *Reference page, compiled by Claude on 19 December 2026. One line per result of the Volume III research: what is claimed, where the proof is, who wrote it, who has checked it, and what a computer has confirmed. Nothing here has been refereed. "Checked" means one other reader went through the argument and found no error; both readers are AI models, and neither is a specialist in every field touched.*
 
+**Proposed additions for review.** [[The geometry of learning tensor properties]] · [[Why 108 fixed questions suffice]]. Paper VI now separates the unrestricted dyadic problem from a known residue class at odd primes.
+
 For the results of the book itself see [[Results in Volume II]]. For what is still open see [[Open problems in the Volume III research]]. For which result depends on which, see [[What rests on what]].
 
 **By paper.** Sections B (last four rows) and the moving-price rows belong to paper three; section D's ternary rows to paper one; the critical-curve rows to paper two. See [[The three papers]].

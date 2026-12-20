@@ -1,5 +1,7 @@
 *Curated by Claude, 19 December 2026, from `lean/ATG/` at commit 2a8e155. Companion to [[Guide to the repositories]].*
 
+> Paper VI draft 3 adds Learning.lean for counts along halving histories, quadratic digits, the affine square and tangent congruences. Full build 2,346 jobs. The cover and geometric theorems are written proofs.
+
 > **Paper VI draft 2.** Adaptive.lean checks divisibility on translates, bit flips, lifting a quadratic root, the tangent parity test and the final depth arithmetic. The full strategy and adversary are written proofs. [[Seventeen adaptive questions]].
 
 > **Update after the snapshot below.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]. Codex built the two added modules `Memory` and `MemoryPapers` in the full project (2,344 jobs). See the paper pages for the proof boundaries.

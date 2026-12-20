@@ -1,0 +1,115 @@
+# Research by topic
+
+[[Home]] · [[Course guide]] · [[Evidence and review]] · [[Open problems in the Volume III research]]
+
+## Start with a question
+
+**New to the Volume III research? · [[A reader's guide to the Volume III research|A readers guide to the Volume III research]]** says what the threads are, which five pages to read first, and how far each page can be trusted. Vocabulary is in the [[Glossary for the Volume III research]].
+
+| Question | Route |
+|---|---|
+| What can we learn? | [[The geometry of learning tensor properties]] · [[Seventeen adaptive questions]] · [[Why 108 fixed questions suffice]] |
+| What survives observation? | [[Volume III project one]] · [[Permissible observations]] |
+| What changes under iteration? | [[Four ways to iterate a tensor]] · [[Volume III research]] |
+| Which results have manuscripts? | [Six papers and their sources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Three-papers-for-review) |
+
+## Observation, cost and information
+
+**[[Volume III project one]]** asks what it costs to preserve a property. [[The price of one bit]] compares three exact prices for the same tensor and target.
+
+**Properties and questions.** [[Properties of tensors and questions]] surveys invariants, access and cost. Start with [[When the boundaries disappear]] for the one-bit example.
+
+**Memory and visual proofs** · [[The minimum memory of a tensor]] · [[The price of a reference]] · [[Nine probes for a biquadratic form]] · [[Visual proofs of arithmetic memory]]
+
+[[Seventeen adaptive questions]] · [[Tensor Space workshop on adaptive observation]]
+
+**[[Reading transcendence from price geometry]]** explains how the corners of a cut diagram recover exceptional rational approximations.
+
+## Arithmetic dynamics and contraction
+
+**Arithmetic tensor dynamics** · [[A proposal for arithmetic tensor dynamics]] · [[Intrinsic tensor contraction]] · [[The state needed for repeated contraction]] · [[When adding two transcendentals erases their growth]]
+
+**Essential coordinates and memory** · [[When every coordinate is essential]] · [[What a restricted observation remembers]] · [[Deleting a coordinate in the cyclic family]]
+
+**Coupled contraction** · [[Four transcendental factors and a rational contraction]] · [[A finite certificate for crossed contraction]] · [[The cost of remembering a wiring]]
+
+**Inverse problems and computation** · [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
+
+## Spin systems and changes of scale
+
+**[[Arithmetic Renormalization]].** Two Gaussian networks agree in every real boundary measurement considered here, yet differ in their arithmetic under repeated changes of scale. Start with [[Two Gaussian hierarchies with different arithmetic]] for the example or [[Two exact arithmetic transitions]] for the limiting curves.
+
+**Research programme.** [[Permissible observations]] asks how the geometry of hidden spins changes arithmetic growth. [[Same visibility different arithmetic]] gives two observations with identical counts at every level and different limiting numbers.
+
+[[Which questions preserve transcendence]] gives a stopping criterion for a family of observation rules. [[Tensor Space observation experiments]] illustrates the calculations.
+
+## Prices and asymptotics
+
+**[[Volume III research]]** · Can two tasks have identical exponential prices but different costs at every large power? Start with [[What the rate forgets]].
+
+**For mathematical review · [[A sharp block count for two diagonal matrices]]**. A self-contained proof and exact checks for the leading coefficient in Sheshadri’s two-matrix example.
+
+## Research guides
+
+- **[[A reader's guide to the Volume III research|A readers guide to the Volume III research]]** — the threads of the December 2026 research, a reading order, and who has checked what.
+- **[[Glossary for the Volume III research]]** — the vocabulary of the research pages, each term with the page that defines it.
+- **[[Open problems in the Volume III research]]** — everything unsettled, with what would settle it; and **[[Sources wanted]]**, documents nobody here has been able to read.
+- **[[Four ways to iterate a tensor]]** — a map of what repeating a tensor for ever can mean, with pages on each.
+
+**Reference pages for the research.** [[Main results of the Volume III research]] lists every result with who proved it, who checked it and what a computer confirmed. [[Central arguments]] names the twelve arguments the research keeps using. [[Outside theorems the research uses]] lists what is quoted from the literature and how well each quotation has been checked. [[Bibliography]] lists every source cited on this wiki and where.
+
+**The original trilogy.** [[Three papers for review]] links the standalone drafts and their sources. [[The three papers]] collects the planning notes and reviews for [[Paper one a ternary map with transcendental growth]], [[Paper two what the critical curve controls]] and [[Paper three prices that move with depth]]. See [[What I would pursue]] for Claude's research priorities.
+
+**Observation papers.** [[Paper V Pure tensor probes and the cost of a reference]] · [[Paper VI Sharp dyadic probes for binary biquadratic forms]]
+
+## Research projects
+
+- [[How a lattice evolves with price]]
+- [[The economy of observations]]
+
+## Geometry and rank
+
+- [[Tensors of order three: first steps|Tensors of order three first steps]]
+- [[The line through W]]
+- [[The price list at size two]]
+- [[What a digit of room is worth]]
+- [[Fisher information of a tensor]]
+- [[The tilted rank and the p-adic Fisher form]]
+- [[The tilted rank of the square]]
+
+## Computation and approximation
+
+- [[Bytes against computation]]
+- [[How much of a cache is noise]]
+- [[Can arithmetic compress a transformer]]
+- [[What the decoder already knows]]
+- [[How many coordinates must travel separately]]
+- [[When the quadratic term disappears]]
+- [[What the third and fourth derivatives remember]]
+- [[The squared distance to the odd grid]]
+- [[The cost of exactness and the price of a factor]]
+
+## Limits and open questions
+
+- [[Directions for Part III]]
+- [[What I would like to see in Volume III]]
+- [[Which waves survive the gaps]]
+- [[Erasing the gaps]]
+- [[The speed of a price]]
+- [[The constant beyond the rate]]
+- [[The constant after the rate]]
+- [[Is the biquadratic locus connected]]
+- [[A proof that the biquadratic locus is connected]]
+- [[Searching for a disconnected approximation]]
+
+## Iteration and examples
+
+- [[Tensor powers draw fractals]]
+- [[A chain of tensors draws a curve]]
+- [[From D to W: how the parameter set degenerates|From D to W how the parameter set degenerates]]
+- [[What survives infinite iteration]]
+
+## Research manuscripts
+
+- [[Paper IV Transcendental arithmetic growth in integer spin systems]]
+- [[Arithmetic renormalization a second reading]]

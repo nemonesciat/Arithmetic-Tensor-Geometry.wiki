@@ -1,5 +1,7 @@
 *[[Tensor Space]] · [[Seventeen adaptive questions]] · Workshop proposal and tested replay data*
 
+**Extension for the workshop.** Offer a known parity toggle for the three-odd-entry mask. Show 14 versus 17 calls at cap three. For [[Why 108 fixed questions suffice]], display each parent as a two-by-two tile. Hide any two children and draw the pair of forms that becomes indistinguishable. Use the [checked examples](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/companions/visual-proofs/learning.py).
+
 ## Guess the profile
 
 Start from the Arithmetic workshop in Tensor Space 0.14 or later. Try the alternating form against zero with tied inputs, then separate the inputs. Next use the hidden square at cap three. Ask which question distinguishes the pair. The proposed next exercise asks the learner to determine all possible answers for one hidden form.

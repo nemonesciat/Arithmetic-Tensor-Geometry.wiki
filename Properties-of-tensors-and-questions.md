@@ -1,5 +1,7 @@
 *Volume III research programme · [[Arithmetic Renormalization]] · [[Permissible observations]]*
 
+**Learning a property.** [[The geometry of learning tensor properties]] compares the cost of learning two one-bit properties and gives conditions for a sharp price.
+
 Related results · [[The minimum memory of a tensor]] and [[Visual proofs of arithmetic memory]]
 
 **When is one observation complete?** [[Recovering a tensor from its own growth]] · [[Recovering products from one growth rate]] · [[Encoding tensor operations in one number]]
