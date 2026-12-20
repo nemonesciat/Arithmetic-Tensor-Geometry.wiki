@@ -1,4 +1,6 @@
-**Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py)
+**Review draft 2** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py)
+
+[Draft 2 Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Consistency.lean) · [Draft 2 checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/consistency.py)
 
 A description can predict everything its reader will see and still fail to update itself. How much extra information makes the diagram commute at every step?
 
@@ -8,9 +10,14 @@ A description can predict everything its reader will see and still fail to updat
 | [[Predicting and maintaining a record]] | One bit for every prediction can coexist with an arbitrarily large shared register. |
 | [[When clocks share a register]] | Independent ticks force an additive code. The rate is determined by linear Shannon capacity. |
 | [[Calibration and the pentagon]] | Two clocks need 20 labels jointly. Unknown independent scales raise the price to 100. |
+| [[When composition changes the price]] | Two reflections can generate arbitrarily high cost. |
+| [[The intrinsic cost of consistency]] | The exact linear price is a codimension. |
+| [[What multiplication costs a reader]] | Two algebras of dimension $n$ cost one and $n$ symbols. |
+| [[Small errors and shared memory]] | A matching gives a robust lower bound. |
+| [[How few readers certify the price]] | Strong blocking sets certify the price. |
 
 The clocks arise on coordinate states of regular symmetric integral quadratic maps. The theorems concern those states and the specified readers. They do not establish a universal physical law.
 
-**For review.** Check the subgroup argument and the quantifier order in Theorems 4–6. [Hartmanis](https://doi.org/10.1016/S0019-9958(62)90193-6) studied stable partitions. [Witsenhausen](https://doi.org/10.1109/TIT.1976.1055607) and [Ravi and Dey](https://arxiv.org/abs/1610.00867) give coding precedents. The proposed contribution is the simultaneous update separation and its reduction to an existing capacity. Priority is open.
+**For review.** Check the nonlinear cell bound, error sampling and necessity for one-step certification on pp. 9–13. Check the subgroup argument and the quantifier order in Theorems 4–6. [Hartmanis](https://doi.org/10.1016/S0019-9958(62)90193-6) studied stable partitions. [Witsenhausen](https://doi.org/10.1109/TIT.1976.1055607) and [Ravi and Dey](https://arxiv.org/abs/1610.00867) give coding precedents. The proposed contribution is the simultaneous update separation and its reduction to an existing capacity. Priority is open.
 
 Previous · [[Paper XXIII Can internal observers tell two worlds apart]]

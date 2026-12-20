@@ -1,3 +1,5 @@
+> **Paper XXIV draft 2.** [[The intrinsic cost of consistency]] and [[How few readers certify the price]] need review of Theorems 7–12. Please check prior work on the operational meaning of Jordan length, the finite triple test, and the one-step versus maintained distinction.
+
 > **Paper XXIV draft 1.** [[Paper XXIV The cost of making a diagram commute]] requests checks of the simultaneous update lower bound, tagged graph construction and unknown scale quantifiers. Please flag prior results for a common label that every receiver must update independently.
 
 > **Paper XXIII draft 3.** [[Why pairs suffice at every depth]] and [[When shared noise limits selection]] request review of Theorems 10–11, especially the background slice and binary cube arguments.

@@ -1,5 +1,7 @@
 # Literature watch
 
+**XXIV draft 2.** [[The intrinsic cost of consistency]] links [Jordan length](https://www.sciencedirect.com/science/article/pii/S0021869324005015) with [functional index coding](https://arxiv.org/abs/1510.04820). [[How few readers certify the price]] applies [strong blocking sets](https://arxiv.org/abs/2305.15297). Compare [finite-field observability](https://arxiv.org/abs/2404.02336).
+
 [[Paper XXIV The cost of making a diagram commute]] compares stable partitions and zero-error coding. [[When clocks share a register]] uses [Guruswami and Riazanov](https://arxiv.org/abs/2009.05685). [[Why pairs suffice at every depth]] uses a classical Reed–Muller bound.
 
 **XXIII draft 2.** [[Quadratic noise and the price of a reading]] compares Bach’s stochastic gradient analysis with cleared masks. [[When does a transformation survive translation]] connects the internal observation programme to compositional semantics.

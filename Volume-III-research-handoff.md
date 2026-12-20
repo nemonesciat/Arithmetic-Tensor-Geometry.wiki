@@ -1,6 +1,6 @@
 # Volume III research handoff
 
-[[Paper XXIV The cost of making a diagram commute]] separates common prediction from common updates. [[When clocks share a register]] reduces the cost to linear Shannon capacity. Next study groups with partially shared calibration.
+[[Paper XXIV The cost of making a diagram commute]] separates common prediction from common updates. [[When clocks share a register]] reduces the cost to linear Shannon capacity. Draft 2 adds [[The intrinsic cost of consistency]], [[When composition changes the price]] and [[How few readers certify the price]]. Next classify smaller families for maintenance alone and study the cost profile of multiplication tensors. Partial calibration remains open for larger odd groups.
 
 [[Paper XXIII Can internal observers tell two worlds apart]] gives locally equivalent multiplication laws, a reference test, a height gap and an exact rank versus denominator profile. Draft 2 answers the correlated selection question positively. See [[When two copies beat separate measurements]] and [[How a shared reference changes observation]]. Draft 3 settles [[Why pairs suffice at every depth]] and [[When shared noise limits selection]]. General covariance remains open.
 
