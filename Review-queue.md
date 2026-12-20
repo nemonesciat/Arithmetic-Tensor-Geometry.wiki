@@ -1,3 +1,5 @@
+> **Paper XVII draft 2.** Check [[Six rational directions]] and [[The cost of irrational arithmetic growth]]. Review the component argument, the progression extraction and recurrence lemma, repeat overlaps and full realization of integer continuations. Separate the prediction problem for all inputs from a single orbit.
+
 > **Paper XVII draft 1.** Review the finite controller assumptions, stabilization of signs, root isolation and factorial grid in [[Algebraic irrationals from arithmetic feedback]]. Check Section 6 for the separate fixed-map obstruction and scope of convergence. The unrestricted regular case remains open.
 
 > **Paper XVI draft 2.** Check the chart at the base point, the distinction between orbit and coefficient content, the shifted series and Corollary 1.5 in [[A tensor that reads its own clock]]. Verify the exceptional Fourier atom and conditioning on full words in [[Arithmetic memory in a Cantor set]].

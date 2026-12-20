@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Regular map obstructions
+
+**Read, selected statements.** [Bell, Chen and Hossain, Theorem 1.1 and Corollary 1.3](https://arxiv.org/pdf/2005.04281#page=2) give the progression and recurrence inputs to [[The cost of irrational arithmetic growth]]. [Tao on Szemerédi's theorem](https://arxiv.org/abs/math/0405251), abstract read, gives context for the density step. [Adamczewski and Bugeaud, Condition (*) and Theorem 5](https://arxiv.org/pdf/math/0511674#page=7) allow bounded integer pulses. The early-repeat criterion is an application of their result. The review draft makes no priority claim.
+
 ## 20 December 2026 UTC · Arithmetic memory and feedback
 
 **Read.** [Adamczewski and Bugeaud, Theorem 1](https://arxiv.org/pdf/math/0511674#page=3) supplies the superlinear complexity bound used in [[Paper XVII The geometry of arithmetic memory]]. [Shalizi and Crutchfield](https://arxiv.org/abs/cond-mat/9907176) and [Laurent and Nogueira](https://arxiv.org/abs/1704.05130), abstracts read, concern predictive states and contracted rotations respectively. Root isolation and binary subdivision are classical. The specific comparison model in [[Algebraic irrationals from arithmetic feedback]] needs priority review.

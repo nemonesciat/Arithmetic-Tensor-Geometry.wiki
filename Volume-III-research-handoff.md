@@ -1,5 +1,7 @@
 # Volume III research handoff
 
+**XVII draft 2.** [[Six rational directions]] gives an irrational orbit from (1,2) and a complete rationality test for one regular map. [[The cost of irrational arithmetic growth]] separates prime support, prediction and answer costs. Next classify the seed's irrational rate and look for a genuine algebraic example.
+
 **XVII draft 1.** [[Paper XVII The geometry of arithmetic memory]] organizes five questions. [[Algebraic irrationals from arithmetic feedback]] gives the exact degree for one controlled pair. Next study internal comparisons at monomial ties in a single regular map.
 
 **XVI draft 2.** [[A tensor that reads its own clock]] gives autonomous transcendental orbit growth and a classification of periodic schedules. [[Arithmetic memory in a Cantor set]] now includes the conditional law and typical profile. Next test bounded pulses and a regular map. Eight Lean lemmas cover parts of [[Paper XVI Arithmetic memory]].

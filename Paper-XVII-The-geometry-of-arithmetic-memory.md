@@ -1,10 +1,12 @@
 # Paper XVII The geometry of arithmetic memory
 
-*The Geometry of Arithmetic Memory and the Emergence of Invariants · Review draft 1 · 20 December 2026 UTC*
+*The Geometry of Arithmetic Memory and the Emergence of Invariants · Review draft 2 · 20 December 2026 UTC*
 
 [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvii-emergence.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvii-emergence.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Emergence.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/emergence.py)
 
 **Thesis.** Which arithmetic invariants emerge depends on what information survives, which distinctions can be observed and how the answers change subsequent interactions.
+
+**Draft 2.** [[Six rational directions]] settles rationality for the integer seeds of one regular tensor. [[The cost of irrational arithmetic growth]] gives a prime support obstruction, a forecast bound and the exact exchange between dyadic precision and answers. The algebraic type of the irrational seed (1,2) remains unresolved.
 
 ## The five investigations
 
@@ -32,4 +34,4 @@ An irrational component requires a tie at the limiting scale. A tie need not pro
 
 Start with [[Generation evolution and observation]], then compare [[Arithmetic memory in a Cantor set]] with the two memory measures in Section 5. Full Hausdorff dimension, frequency and number of distinguishable futures answer different questions.
 
-Five Lean lemmas check elementary steps. The main necessity, realization and single-map proofs are on paper. The integer checks verify four sets of 256 prefixes and the first twelve actual orbit gcds per example. Independent review and priority assessment remain pending.
+Twelve Lean lemmas check elementary steps. The main necessity, realization and single-map proofs are on paper. The [regular map script](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/regular_memory.py) checks the rational exceptions, forecasts through horizon twelve and a sample of 8,192 pulses. The original integer checks verify four sets of 256 prefixes and the first twelve actual orbit gcds per example. Independent review and priority assessment remain pending.
