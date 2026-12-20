@@ -2,6 +2,8 @@
 
 *[[Paper XVI Arithmetic memory]] · [[Paper XV Memory and learning]] · Working classification for Volume III*
 
+**Autonomous memory.** [[A tensor that reads its own clock]] advances a phase and uses it to change orbit content. Separating those actions gives two rules whose periodic compositions can have zero, positive rational or transcendental rates.
+
 **Switching between split rules.** Two integer matrices preserve different coordinates. Their products can have unbounded return counts across block lengths. [[Arithmetic memory in a Cantor set]] explains how every prescribed profile retains full dimension.
 
 A single tensor can belong to several families. Choose a row by the phenomenon you want to explain. Then check which changes to the experiment preserve that phenomenon.

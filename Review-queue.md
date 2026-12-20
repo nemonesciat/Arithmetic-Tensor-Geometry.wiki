@@ -1,3 +1,5 @@
+> **Paper XVI draft 2.** Check the chart at the base point, the distinction between orbit and coefficient content, the shifted series and Corollary 1.5 in [[A tensor that reads its own clock]]. Verify the exceptional Fourier atom and conditioning on full words in [[Arithmetic memory in a Cantor set]].
+
 > **Paper XVI draft 1.** [[Paper XVI Arithmetic memory]] needs checks of the orbit closure shear, signed discrepancy for delayed onset, and sparse pairs in [[Arithmetic memory in a Cantor set]]. Check priority independently. Separate labelled return counts from permutation invariants and exact operator rank from approximation.
 
 > **Paper XV draft 1, XIV draft 3, XIII draft 4.** Check the dense Lipschitz curve and uniform slope argument, full-support mixing, the terminal Hessian comparison, the cubic critical gap and the smooth doubling histories. Distinguish a separate readout from intrinsic polynomial content. See [[Paper XV Memory and learning]] and [[Two pasts in one smooth fiber]].

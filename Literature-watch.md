@@ -13,6 +13,10 @@ A dated log of checks for new work. The subject is weeks old and moving, so the 
 
 ---
 
+## 20 December 2026 UTC · Autonomous clock
+
+**Read.** [Adamczewski and Faverjon, Corollary 1.5](https://arxiv.org/pdf/1508.07158#page=4) supplies the regular-point specialization used in [[A tensor that reads its own clock]]. The draft proves functional linear independence by isolating a single arithmetic progression. [Lam, abstract](https://arxiv.org/abs/2512.14077) treats a related infinite product. This search did not establish priority for the orbit realization or the periodic-word classification.
+
 ## 20 December 2026 UTC · Coupling, communication and the December 19 release
 
 **Read, selected sections.** Checked [openai/math at the December 20 UTC merge](https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2), the [reported Lean coverage](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md) and the Tate manuscript's proof sketch and block definitions. [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] distinguishes the four manuscripts, the rank claim over the rationals and the full formula over global function fields. Added a controlled-shift calculation connecting the example to [[Paper XVI Arithmetic memory]]. The external formalization was not rebuilt here.

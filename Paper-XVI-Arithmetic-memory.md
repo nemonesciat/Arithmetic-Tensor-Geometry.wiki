@@ -1,10 +1,12 @@
 # Paper XVI Arithmetic memory
 
-*Review draft 1 · 20 December 2026 UTC · [[Catalogue of tensor dynamics]]*
+*Review draft 2 · 20 December 2026 UTC · [[Catalogue of tensor dynamics]]*
 
-[Five-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Coupling.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/coupling.py)
+[Nine-page paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Coupling.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/coupling.py)
 
 **Can a coupling disappear geometrically and still leave arithmetic memory?** Yes, relative to an integral lattice. At a given precision, follow one orbit. Every time the first coordinate comes back, record the second. Count the distinct values. A count above one means the visible coordinate alone leaves the phase unresolved.
+
+**New in draft 2.** [[A tensor that reads its own clock]] proves transcendental orbit content for a fixed ternary quadratic and classifies every periodic schedule of two rules. Section 8 gives the typical memory law in [[Arithmetic memory in a Cantor set]].
 
 ## The smallest experiment in the draft
 
@@ -41,10 +43,10 @@ $$
 
 Constant words preserve their original defect. Two words differing in the first position realize the discrepancy bound between them. Unrestricted switching has bounded defect over all lengths exactly when all rules coincide. Length matters through divisibility, so the maximum need not increase monotonically.
 
-3. **Fractal history.** For the two matrices every admissible sequence of defects at lengths $3^r$ for $r\ge2$ occurs on a set of full dimension in the real attractor. The digits are chosen to prescribe a profile. Autonomous generation of a profile remains a separate problem.
+3. **Fractal history.** For the two matrices every admissible sequence of defects at lengths $3^r$ for $r\ge2$ occurs on a set of full dimension in the real attractor. The digits are chosen to prescribe a profile. The autonomous example uses a different clock and does not generate arbitrary prescribed profiles.
 
 ## What is intrinsic?
 
 Zero versus positive defect distinguishes the split rule even when finite coordinates are freely relabelled. The general numerical count uses a chosen projection. In the linear example at precision $3^{r+1}$ the maximum period itself is the count, independent of labels. Across the specified two registers it also equals the exact operator Schmidt rank. See [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] for the controlled-shift comparison.
 
-**Proof status.** Five Lean lemmas cover integer identities and obstructions. The general theorems are manuscript proofs. Finite checks cover 3,024 returns, 36 maxima and all correction residues at scales 2 through 9. See [[Literature watch]] for prior work. Priority and independent review are pending.
+**Proof status.** Eight Lean lemmas cover integer identities and obstructions. The general theorems are manuscript proofs. Finite checks cover 3,024 returns, 36 maxima and all correction residues at scales 2 through 9. See [[Literature watch]] for prior work. [Additional checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/autonomous.py) cover 504 word–prime pairs, four autonomous orbits and six exact distributions. Priority and independent review are pending.

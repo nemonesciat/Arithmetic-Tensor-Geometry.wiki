@@ -28,4 +28,10 @@ Fix any sequence $0\le e_r\le r$. Require $d_r=e_r$ simultaneously. For large $r
 
 Through digit $n$ only $O((\log n)^2)$ positions need be reserved. Fair choices at the other positions give a cylinder mass bound proving dimension $1/2$, the same as the entire attractor. This holds for permanent splitting at the sampled lengths, maximal defect, and alternating extremes. Dimension alone says nothing about their relative probabilities.
 
-**Next experiment.** Under independent fair letters, measure the frequency of deficits $r-d_r$ along one nested past. Can a finite deterministic generator force a prescribed oscillation? These questions separate the abundance of available histories from how a particular mechanism samples them.
+## What happens almost surely?
+
+[Draft 2, Section 8](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.pdf#page=9) gives an exact conditional law. Choose independent fair digits. Given the most recent $h=3^{r-1}$ letters, the residue of $A_r$ is uniform with probability $1-4^{-h}$. With the remaining probability it equals the known contribution plus $h$ modulo $3^r$. The proof multiplies the Fourier factors for two complete runs of older weights.
+
+The exceptional probabilities sum to a finite number. Almost surely $d_r/r$ tends to one, and the limiting frequency of losing exactly $j$ units from maximum is $2/3^{j+1}$. Thus exact maximum occurs two thirds of the time. Every single prescribed infinite profile has probability zero, even though its set has dimension one half.
+
+[[A tensor that reads its own clock]] gives a separate autonomous mechanism.
