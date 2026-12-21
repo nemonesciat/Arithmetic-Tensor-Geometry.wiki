@@ -54,4 +54,12 @@ The independent grid search allows changes between any two populations. The anal
 
 A laboratory analogue would first require independent calibration of all three dispersion curves and mixed nonlinearities. Measure the pulse energy at opposite momenta and compare curvature with the separately measured energy landscape at fixed populations. Failure to switch under a particular drive cannot by itself falsify a path theorem.
 
-**Next question.** Keep the spatial variance of the total intensity bounded throughout the path. How much more energy is needed to change an internal record if the object has to stay together? This removes the freedom on which the present upper bound relies.
+## What if the pulse has to stay together?
+
+**Supplementary proposition for review.** In the equal-mass model of Theorem 12 take a strictly positive mixed penalty, for example the manuscript interaction with κ > 0. Fix a finite radius R. Require the variance of the total intensity divided by total charge to be at most R² at every stage, measured about its instantaneous center. If paths exist, their barrier is strictly greater than mg²N³/32.
+
+**Argument.** Otherwise choose a sequence of paths approaching that price. On each choose a point with half of the total charge in the initial winding, translate its center to zero and undo the common boost. This preserves the variance and subtracts the same kinetic energy on every path. The fixed charge and bounded energies bound the first derivatives in square norm by the one-dimensional estimate preceding Theorem 11. The charge outside distance A is at most NR²/A². Local compactness on each bounded interval followed by this tail estimate gives a subsequence converging strongly in square norm on the full line. Uniform bounds on the amplitudes then give strong fourth-power norm convergence. All channel charges, quartic integrals and offsets converge. The derivative energy is weakly lower semicontinuous.
+
+The limit would attain the unrestricted half-charge lower bound. Equality requires zero auxiliary charge since its offset is positive. Both remaining channels must attain their scalar square bounds, hence each has a translated sech profile of positive charge. Such profiles are nonzero at every finite position, so the integral of their squared product is strictly positive. This contradicts the required zero mixed penalty. The argument proves a strict gap for each finite R without calculating its size.
+
+**Next question.** How fast does this extra price vanish as the allowed radius grows? Can it protect a record even when the unrestricted momentum threshold has been passed? This supplementary argument is a written proof for the equal-mass case only.
