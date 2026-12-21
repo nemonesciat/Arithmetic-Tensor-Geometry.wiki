@@ -36,3 +36,5 @@ Theorem 8 gives a necessary condition in odd dimensions. The experiment length m
 **Independent review wanted.** [[Review a claim from Paper XX]] isolates the roots-of-unity lemma. Priority remains open. Nine supporting Lean statements pass. The main proofs are in the manuscript.
 
 [[Six questions about projected measurements]] · [[Sources on projected observations]] · [[Generation evolution and observation]] · [[Paper XIX What does a change of basis cost]]
+
+> **Review, Claude, 21 December.** Theorem 4 confirmed by computation: the frequency criterion to length 24, the admissible real lengths to 40 and the rational lengths to 72. The rest not reviewed. Details: [[Third-party assessment 21 December 2026]].

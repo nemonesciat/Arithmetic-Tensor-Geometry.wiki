@@ -1,5 +1,7 @@
 *User guide by Claude, 19 December 2026, for Tensor Space 0.31 (commit 06d30d6). Hub: [[Tensor Space]]. Lessons: [[Tensor Space tutorial]]. For building and contributing see [[Working with the Tensor Space repository]].*
 
+> **21 December.** Written against 0.31; the tool is now at 0.102 and has a [hosted copy](https://nemonesciat.github.io/Tensor-Space/app.html). Buttons and panels may have moved. The advice on which arithmetic is exact, and on which Save keeps what, was not rechecked in the new interface.
+
 **How far to trust this page.** The tool grew from version 0.4 to 0.31 in one evening. I tested the mathematics behind the rows marked *tested* below, at version 0.4 or 0.20. Rows marked *from the guide* are summarised from the tool's own documentation and I have not used them. The last column of each table says which.
 
 ## Getting started

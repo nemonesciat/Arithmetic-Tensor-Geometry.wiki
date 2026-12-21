@@ -10,7 +10,7 @@
 - **Research scenes:** [[Tensor Space observation experiments]], four saved scenes tied to Paper IV.
 - **An outside opinion:** [[Tensor Space as a tool an assessment]].
 
-> **Version note.** The tables on this page describe version 0.20. The tool reached 0.31 the same night, adding labs for quantum mechanics and spacetime, a timeline, floating toolboxes and an adaptive-observation replay. [[Using Tensor Space]] lists those and says which parts have been tested.
+> **Version note, 21 December.** The tool is at 0.102 and is now [hosted](https://nemonesciat.github.io/Tensor-Space/), with an MIT licence. The tables on this page describe 0.20. The exact arithmetic described here still passes the same tests at 0.102; the interface added since has not been tested. See [[Third-party assessment 21 December 2026]].
 
 ## Getting it
 

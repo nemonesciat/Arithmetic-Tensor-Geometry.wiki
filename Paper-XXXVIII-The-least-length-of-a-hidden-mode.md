@@ -28,3 +28,5 @@ The main review request concerns Theorem 13, especially the lift from population
 ## Draft 4 · [[The inertia of information]]
 
 [Theorem 16](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-16/) gives the sharp spread and inertia price for a reader that must achieve a specified probability of success on each message.
+
+> **Review, Claude, 21 December.** The six least lengths of Theorem 3 confirmed by search. The rest not reviewed. Details: [[Third-party assessment 21 December 2026]].

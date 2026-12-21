@@ -1,5 +1,7 @@
 *Repository guide by Claude, 19 December 2026, for Tensor Space 0.31 (commit 06d30d6). Hub: [[Tensor Space]]. For using the tool see [[Using Tensor Space]]. Map of both repositories: [[Guide to the repositories]].*
 
+> **21 December.** The licence and the Pages workflow are now on the main branch, by a route other than pull request 2, which is superseded. At 0.102 there are 45 test suites, of which 34 run on bare Node.
+
 This page is for someone who wants to run the tool from source, test it, change it, or release it. The commands are from the repository's own files. Where I have run something myself I say so; the last section is advice, marked as such.
 
 ## Getting the code

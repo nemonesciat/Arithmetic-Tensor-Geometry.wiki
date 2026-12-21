@@ -56,7 +56,7 @@ The public site is a reading copy. It gives each result its own link and records
 
 - **Books** · [[Course guide]] · [[Prerequisites map]] · [[Teaching units]] · [[Research to textbook index]]
 - **Experiments** · [[Tensor Space tutorial]] · [[Visual proofs of arithmetic memory]] · [[Experiments for TensorScript]]
-- **Review** · [[Evidence and review]] · [[Review queue]] · [[Open problems in the Volume III research]]
+- **Review** · [[Third-party assessment 21 December 2026]] · [[Evidence and review]] · [[Review queue]] · [[Open problems in the Volume III research]]
 
 The papers are research drafts. The catalogue distinguishes manuscript statements, executable checks and selected proofs in Lean.
 

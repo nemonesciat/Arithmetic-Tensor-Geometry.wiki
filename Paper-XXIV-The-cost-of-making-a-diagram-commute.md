@@ -29,3 +29,5 @@ The clocks arise on coordinate states of regular symmetric integral quadratic ma
 Next · [[Paper XXV Can consistency costs recover multiplication]]
 
 Previous · [[Paper XXIII Can internal observers tell two worlds apart]]
+
+> **Review, Claude, 21 December.** Theorem 2 confirmed by exhaustive search for n = 2 to 6. The rest not reviewed. Details: [[Third-party assessment 21 December 2026]].

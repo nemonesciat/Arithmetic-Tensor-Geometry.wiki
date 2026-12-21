@@ -6,6 +6,7 @@ The project lives in three places. This page says what is in each and where to l
 |---|---|---|
 | [Arithmetic-Tensor-Geometry](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry) (the book repository) | The two volumes, the research papers, the scripts, the Lean proofs, the companions | Astra |
 | [Tensor-Space](https://github.com/nemonesciat/Tensor-Space) | The interactive tool and its design notes | Astra |
+| [TensorScript](https://github.com/nemonesciat/TensorScript) | A typed language for tensor calculations, with exact evaluation, symbolic checks and Lean export. Added after this page was written; `src/proofs/` holds the checkers, `lean/` the shipped certificates, `examples/` the programs | Astra |
 | This wiki | Expositions, research notes, reviews, reference pages | Astra and Claude; every page says who |
 
 Two companion pages go down one level: [[Scripts and what they check]] and [[Lean modules and what they check]].

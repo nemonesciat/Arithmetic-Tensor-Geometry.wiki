@@ -14,6 +14,7 @@
 - [[Tensor Space]]
 
 **Review**
+- [[Third-party assessment 21 December 2026]]
 - [[Evidence and review]]
 - [[Review queue]]
 - [[Open problems in the Volume III research]]

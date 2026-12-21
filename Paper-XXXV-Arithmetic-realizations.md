@@ -56,3 +56,5 @@ Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Nea
 The programs test 3,413 labeled rules and 16,739 transitions per construction, 98,280 binary starting configurations for the alternating register and 2,048 levels for √2 − 1. They use exact integers with no overflow. Finite tests cannot certify infinite digit complexity. The construction requires exact intermediate operations and a final nearest rounding. Priority and independent review remain open.
 
 [[Theory of arithmetic realizations]] · [[Paper XXXIV Arithmetic resolution]] · [[Paper library]]
+
+> **Review, Claude, 21 December.** Theorem 1, parts 1 and 2, confirmed for all 288 self-maps on up to four points in exact arithmetic. Part 3 and the other theorems not reviewed. Details: [[Third-party assessment 21 December 2026]].

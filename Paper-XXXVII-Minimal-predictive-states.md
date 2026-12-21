@@ -10,3 +10,5 @@
 [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Predictive.lean) checks selected implications including the paired-mask count. The full orbit and entropy proofs remain written. [TensorScript](https://github.com/nemonesciat/TensorScript/blob/main/examples/realization.thm) verifies the parity and shear identities. [Python and raw results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/05-prediction) cover the eight-state cube and the linear network pilot.
 
 Review priority is the orbit inequality. Can a known result on approximate equivariance or compression already imply it? The quotient and the possibility of changing quantization error by rotating a representation have established precedents.
+
+> **Review, Claude, 21 December.** Theorems 3 and 4 confirmed on all 4,140 records of three bits. A robust form of Theorem 2 for any finite group is on [[Persistence forces a homogeneous geometry]]. Details: [[Third-party assessment 21 December 2026]].
