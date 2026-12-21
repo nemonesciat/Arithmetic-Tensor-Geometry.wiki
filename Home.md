@@ -1,5 +1,7 @@
 # Arithmetic Tensor Geometry
 
+[[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
+
 [[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)
 
 **Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)

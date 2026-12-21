@@ -1,5 +1,7 @@
 # Entire recurrent graphs and unbounded computation
 
+[[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
+
 [[Paper XXXV Arithmetic realizations]] · [[Theory of arithmetic realizations]] · [Exact tests](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
 
 ## Why “entire” matters
@@ -22,4 +24,4 @@ A finite-dimensional contraction on a fixed grid eventually repeats. Put the sam
 - Replication and averaging correct sufficiently sparse binary flips in each coordinate block. Fixed physical separation costs a number of replicas proportional to inverse grid spacing squared.
 - A scalar fixed-point signal reveals binary differences, but even all limiting block frequencies can agree between an algebraic irrational and a transcendental center. Changing digits at square positions proves this obstruction.
 
-The next question is whether the rank bound can be attained with no unwanted cycles and a margin robust to arithmetic errors inside each update.
+Revision 3 attains the bound with a single cycle in rank one and no unwanted cycles. The analogous question for higher ranks remains open.

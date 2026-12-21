@@ -1,6 +1,6 @@
 # Paper XXXV · The arithmetic dynamics of representation
 
-[Review draft 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
+[Review draft 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
 
 **Can a contraction realize arbitrary finite dynamics through rounding?** Yes on an invariant code. For each deterministic rule on n states, we construct a rational affine contraction in 2(n+1) coordinates. Each rounded update simulates one transition. Without rounding all inputs coalesce by step two. A rational rotation makes all rounded inputs coalesce by step two as well, at every grid spacing.
 
@@ -26,6 +26,15 @@ Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Nea
 | 7. Two ticks per elementary cellular step | Written construction, 32,256 finite ring checks. Unbounded computation requires unbounded storage. |
 | 8. Image rank and a hyperplane region bound | Written proof under maximum row sum below one half and no recurrent rounding ties. |
 | 9. Frequency obstruction and replicated memory | Written proof. Limiting block frequencies miss sparse changes. Distributed repetition corrects a bounded fraction of flips per coordinate block. |
+
+## Revision 3 · [[Computational power of a fixed tensor]]
+
+| Result | Evidence |
+|---|---|
+| 10. A finite decision procedure for algebraic affine contractions | Written proof using a trapping box and real quantifier elimination. |
+| 11. Classification of small rank-one operators under changes of frame and grid origin | Written proof, exact tests of the square-zero case. |
+| 12. One cycle attains p+1 states at rank one with inverse-dimension rounding margin | Written proof, 66 dimensions checked through p = 512. |
+| Projected error preserves entropy on recurrent states for square-zero linear part | TensorScript expansion and [Lean abstract injectivity](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean). The same module verifies the staircase encoding and integer threshold. |
 
 ## Checks and limitations
 

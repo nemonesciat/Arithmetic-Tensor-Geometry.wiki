@@ -1,5 +1,7 @@
 # A theory of arithmetic realizations
 
+[[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
+
 [[Paper XXXV Arithmetic realizations]] · [[Paper XXXIV Arithmetic resolution]] · [[Paper XXXIII Learning order]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations)
 
 A geometric law F becomes a computation after choosing coordinates U, arithmetic Q and observations O. Changing representation while carrying the grid and readout along preserves the experiment. Changing coordinates inside a fixed arithmetic system may change what happens.
