@@ -31,6 +31,23 @@ The [scalar sine-fourth kink](https://doi.org/10.1143/PTP.128.615), [orientation
 
 The second instrument buys lower precision requirements with finer control of the interaction. Compare [Gerth and colleagues on moment inversion](https://arxiv.org/abs/2104.06029).
 
+## Does the kink have an arithmetic ladder of internal frequencies?
+
+**No positive square-integrable linear vibration exists in either polarization of the round example.** This is a supplementary calculation in the same spirit as [Khare and Saxena on power-law tails](https://arxiv.org/abs/1810.12907).
+
+Set the center to zero and use the dimensionless coordinate y = μx. The two tangent zero modes are translation and orientation. Their amplitudes in an orthonormal frame, up to constants, are f₁ = 1/(1+y²) and f₂ = 1/√(1+y²). For orientation the orthonormal amplitude is sin(θ) times the change in azimuth.
+
+The quadratic energy separates because the background azimuth is constant. In the longitudinal direction expand the completed square of Theorem 1. In the transverse direction the spatial term is the integral of sin²(θ) times the squared azimuth derivative. Each gives a scalar operator D*D, with D = d/dy − f′/f for its own zero mode. Hence the potential is f″/f. Explicitly the two potentials are
+
+$$
+V_1(y)=\frac{6y^2-2}{(1+y^2)^2},\qquad
+V_2(y)=\frac{2y^2-1}{(1+y^2)^2}.
+$$
+
+Both are bounded and integrable. Factorization excludes negative eigenvalues and fixes the one-dimensional kernel in each channel. To see why positive eigenvalues fail, suppose −u″ + Vu = k²u for k > 0 and u square integrable. Bounded V gives a square-integrable second derivative and therefore a square-integrable first derivative. The vector (u, u′/k) tends to zero at infinity. Rotate away the free oscillation. The remaining vector has derivative bounded in norm by |V|/k times its norm. A nonzero solution therefore has norm bounded below on the positive half-line by its initial norm times exp(−∫|V|/k), a contradiction.
+
+The kink has a definite rest mass and two zero modes. There is no discrete ladder of positive trapped frequencies here. The prime ratios in Paper XXXVIII depended on closing multiple paths under simultaneous resonance constraints. This model provides a control where those constraints are absent.
+
 ## Review priorities
 
 Check the diffuse-tail construction, the existence of a data set attaining each momentum in Theorem 3 and the variance estimate at the critical matching in Theorem 6. We have not established priority for these refinements. The next experiment should compare the recovery methods under simultaneous calibration and measurement error.
