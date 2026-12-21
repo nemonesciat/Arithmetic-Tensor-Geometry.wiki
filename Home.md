@@ -30,7 +30,7 @@ The public site is a reading copy. It gives each result its own link and records
 
 ## Three ways into the research
 
-[[Research synthesis]] · [All 38 drafts and 260 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+[[Research synthesis]] · [All 38 drafts and 265 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
 
 **Internal transport.** [[Internal transport and effective mass]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 

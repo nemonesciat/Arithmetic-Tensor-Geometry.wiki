@@ -1,6 +1,6 @@
 # Volume III research
 
-[[Research synthesis]] · [All 38 drafts and 260 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [All 38 drafts and 265 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 ## The Geometry of Mathematical Information
 
