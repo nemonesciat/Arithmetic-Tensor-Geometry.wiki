@@ -1,5 +1,7 @@
 # Circuits in a frame
 
+[[Space faults and radix]] extends the compiler to nearest-neighbor routing and bounded stored-bit repair.
+
 [[Paper XXXV Arithmetic realizations]] · [[How many bits are in a frame]] · [Revision 5](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf)
 
 A truth table for 1,000 input bits has 2¹⁰⁰⁰ rows. A circuit can describe the same answer by a short list of operations. Does a geometric representation have to expand the table? Theorem 16 gives a direct compiler from NAND wires.
