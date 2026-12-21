@@ -1,6 +1,8 @@
 # Paper XXXVI · Radix, orthogonal frames and the loss of arithmetic memory
 
-[Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvi-radix.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvi-radix.tex) · [[Space faults and radix]]
+[[Arithmetic links and spatial cuts]] · XXXVI, Theorems 3–7 · [Try the five-tick exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/)
+
+[Review draft 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvi-radix.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvi-radix.tex) · [[Space faults and radix]]
 
 A change of frame rotates or reflects the affine update while the integer grid stays put. Every frame coefficient must be exactly representable with finitely many digits in the chosen base. Its height is the smallest positive integer clearing all its denominators.
 

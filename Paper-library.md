@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[Arithmetic links and spatial cuts]] · XXXVI, Theorems 3–7 · [Try the five-tick exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/)
+
 [[How many bits are in a frame]] · [Applied theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/) · XXXV, Theorems 13–21 · [[Circuits in a frame]] · [[Space faults and radix]] · [[Paper XXXVI Radix and arithmetic memory]]
 
 [[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)

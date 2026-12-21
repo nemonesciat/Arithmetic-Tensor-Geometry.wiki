@@ -1,5 +1,7 @@
 # Space, faults and radix
 
+[[Arithmetic links and spatial cuts]] · XXXVI, Theorems 3–7 · [Try the five-tick exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/)
+
 [[Paper XXXV Arithmetic realizations]] · [[Paper XXXVI Radix and arithmetic memory]] · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations)
 
 A line of cells can compute universally with a growing tape. An arbitrary message crossing that line can still take time proportional to its length. Changing the number of coordinates inside each cell is a third operation. It can change the allowed arithmetic frames without shortening the line.
