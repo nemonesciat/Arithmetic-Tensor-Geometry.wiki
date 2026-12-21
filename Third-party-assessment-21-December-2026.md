@@ -13,7 +13,7 @@ The mathematics I could test is right, and better than its packaging. Every fini
 | Read in full | Papers XL and XLI |
 | Read the statements and part of the proofs | Selected theorems of XX, XXIV, XXXV, XXXVI, XXXVII, XXXVIII |
 | Read the abstract or opening only | The other papers from VII to XXXIX |
-| Built | All 90 Lean modules: the build completes. TensorScript's five exported theorem files and ten shipped Lean files check |
+| Built | All 90 Lean modules present before Paper XLI, and its module `CarrierScale`: both builds complete. TensorScript's five exported theorem files and ten shipped Lean files check |
 | Ran | TensorScript: 70 of 71 suites pass, one needs a download. Tensor Space: 34 of 45 pass, eleven need downloads. My earlier 44 tests of Tensor Space still pass |
 | Not examined | The training experiments, the generated websites, almost all of the Tensor Space interface, the two textbooks |
 
