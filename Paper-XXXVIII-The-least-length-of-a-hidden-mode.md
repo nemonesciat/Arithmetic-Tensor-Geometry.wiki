@@ -14,3 +14,13 @@
 10. [Recovering adjacency from bound-state overlaps](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-10/)
 
 [Python and exact results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/06-transport) cover 142,237 length sets, including 15,698 with the target as the first dark frequency and 397,227 checks on surviving paths. [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) covers selected integer, parity and deletion lemmas and rational energy inequalities. [TensorScript](https://github.com/nemonesciat/TensorScript/blob/main/examples/realization.thm) verifies boundary, square and two-pulse identities. The prime minimization and physical arguments have written proofs only.
+
+## Draft 3 · [[Inertia and the cost of preserving a record]]
+
+11. [Moving winding pulse and fixed-momentum energy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-11/)
+12. [Sharp equal-mass switching barrier](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-12/)
+13. [Loss of energy protection through a heavier channel](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-13/)
+14. [Carrying named shapes and their superpositions](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-14/)
+15. [When internal frequency determines inertia](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-15/)
+
+The main review request concerns Theorem 13, especially the lift from population fractions to continuous field paths. Lean checks polynomial steps and TensorScript checks ordered splitting and boost curvature. The continuum minimax proof is written. [Reproduce the grid search and pulse quadrature](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/experiments/06-transport/motion.py).

@@ -2,7 +2,7 @@
 
 [[Paper XXXVIII The least length of a hidden mode]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
-[[Research synthesis]] · [All 38 drafts and 265 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [All 38 drafts and 270 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 **Research overview.** For a reading order by book and part see [[Volume III research]]. For a statement-by-statement index of Papers I–XXXII see the [[Theorem catalogue]].
 

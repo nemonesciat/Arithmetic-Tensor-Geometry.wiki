@@ -63,4 +63,6 @@ This is a classical lattice model with a supplied adjacency law. The pair does n
 
 **What is intrinsic about mass?** For a wave operator that separates, an internal eigenvalue λ gives an inverse length √λ. The dimensionless number mcL/ℏ compares that scale with a specified total length L. An absolute rest mass additionally requires a propagation law and physical units. An energy gap for a bound pair alone does not supply them.
 
-Next test a current-carrying loop with active background transmission. Can one prove both phase winding and a uniform escape bound under the same perturbation?
+## Carrying a current
+
+[[Inertia and the cost of preserving a record]] studies an exact moving pulse with two possible windings. A heavier third channel can remove their switching barrier at fixed momentum. This changes models from the pinned pair. Stable circulation in a self-generated loop under generic background hopping remains open.
