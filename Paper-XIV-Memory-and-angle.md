@@ -2,6 +2,10 @@
 
 [[Paper library]] · [Statement index for XIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiv) · [[Lean proof index]]
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiv/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiv/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 *Review draft 3 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/phase_memory.py)*
 
 **Can a fractal record of the past survive when memory changes the future?** In this model it can. The first memory example in [[Changing tensors and attractors]] was a recorder. Here the stored value also steers the expanding angle.

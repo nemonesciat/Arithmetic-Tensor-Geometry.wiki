@@ -2,6 +2,10 @@
 
 [[Paper library]] · [Statement index for XII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-xii) · [[Lean proof index]]
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xii/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 *Review draft 2 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.tex) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/FeedbackSpectrum.lean)*
 
 **What changes when an output becomes the next input?** In an ordinary tensor comparison one may use separate maps for input and output. In a simulation required to work at every depth a single injection $J$ must satisfy $JF=GJ$. Then applying the rule and translating to the larger system give the same result in either order. In characteristic zero polarization makes this exactly an embedding of the associated commutative, possibly nonassociative algebras.

@@ -2,6 +2,10 @@
 
 **Paper XXVII · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/paper-xxvii-observation.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/paper-xxvii-observation.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/lean/ATG/ObservationCore.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/observation_core.py)
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxvii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxvii/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 ## A minimum depends on the questions
 
 Suppose an observer must commit to a record before learning which experiment will be requested. Two inputs can share a record only if all allowed answers agree. Recording just the row of answers is sufficient. Every exact deterministic record projects uniquely onto this space of rows after removing unused states. If the question family is closed under a transformation, its action descends too.

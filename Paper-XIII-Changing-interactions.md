@@ -2,6 +2,10 @@
 
 [[Paper library]] · [Statement index for XIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiii) · [[Lean proof index]]
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiii/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 *Review draft 4 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ChangingTensor.lean) · [Integer checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/changing.py)*
 
 **Can the integer image keep changing when the rational relations have stopped changing?** Yes. In this example the relations stay fixed from the outset. The local lattice index has a transcendental growth rate at every prime from five onwards.

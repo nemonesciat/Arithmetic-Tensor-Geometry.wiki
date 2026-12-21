@@ -2,6 +2,10 @@
 
 [[Paper library]] · [Statement index for XI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-xi) · [[Lean proof index]]
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xi/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xi/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 *Review draft 2 · [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.tex) · [Lean identities](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Feedback.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback.py)*
 
 **New in draft 2.** [[The dyadic output orbit and its distributions]] gives the complete four-law classification and the distribution of occupied bins. The original three representatives below show why static invariants miss the distinction. [[Paper XII Comparing tensor powers under embeddings that preserve iteration]] separates them at every equal power, even allowing arbitrarily many parallel copies.

@@ -2,6 +2,10 @@
 
 **Paper XXXI · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/exchange_reconstruction.py)
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxi/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxi/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 ## The observer who only sees returns
 
 Suppose a finite world is strongly connected, has at most $N$ vertices and assigns positive probabilities to all its edges. At each vertex the next edge depends only on that vertex. The observer sees distinct, stable edge names, recognizes returns to one root and knows the exact probabilities of all returning words through length $2N$. No coordinate system is given.

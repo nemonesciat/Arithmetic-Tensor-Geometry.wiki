@@ -2,6 +2,10 @@
 
 **Paper XXIX · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/internal_dimension.py)
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 ## An experiment with 64 states
 
 Suppose you can follow a motion from every one of 64 states. Sixteen destinations occur. The motion inserts two zero bits into a six-bit string, discarding the two highest bits. Another observer describes two parallel coordinates of three bits each, with one zero inserted in each. Interleaving their digits gives the same transitions.

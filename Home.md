@@ -1,5 +1,9 @@
 # Arithmetic Tensor Geometry
 
+> Arithmetic Tensor Geometry is an independently curated, openly accessible mathematical research library developed through human-directed artificial intelligence. Its purpose is to discover, preserve and communicate mathematical knowledge in forms that both humans and machines can understand, verify and extend.
+
+[[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
+
 [*What Survives Transformation?*](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry) is a two-volume course on tensors and arithmetic. This wiki also hosts the research for Volume III.
 
 | Volume | Chapters | Standard | Mobile |

@@ -2,6 +2,10 @@
 
 [[Paper library]] · [Statement index for VIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-viii) · [[Lean proof index]]
 
+**[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/viii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/viii/source.zip) · [[Research credits]]
+
+OpenAI Codex developed the arguments, wrote the manuscript and formalized selected steps in the series. [Ben Krueger](https://orcid.org/0009-0006-4942-2716) directed the research, connected ideas and curated the collection.
+
 **New investigations.** [[Generation by pure deletion]] · [[Which refinements preserve transcendence]] · [[The first visible digit of a perturbation]]
 
 > **Literature follow-up.** [[Prior work on projections and group profiles]] gives the precise link to Huang's Norton product and a directed Cayley eigenspace realization. [[Birch and Swinnerton-Dyer and arithmetic tensor geometry]] compares the local costs of replication and diagonal scaling on a single tensor leg.
