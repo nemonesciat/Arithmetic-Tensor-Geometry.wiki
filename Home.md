@@ -9,6 +9,10 @@
 
 ## Research library
 
+[Search the public library](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/) · [Find a theorem](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/) · [Browse Lean declarations](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/lean/) · [Download JSON and BibTeX](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/)
+
+The public site is a reading copy. It gives each result its own link and records the revisions used to build the catalogue. The wiki remains the place to edit articles.
+
 | I want to | Start here |
 |---|---|
 | Study RH, abc, BSD and practical limits | [[Applied arithmetic tensor geometry]] |

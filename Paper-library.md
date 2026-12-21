@@ -2,7 +2,9 @@
 
 ## Choose a question
 
-The 32 manuscripts are research drafts for independent review. Start with a question below. Each **Guide** explains the manuscript, **Results** opens its catalogue, and **PDF** opens the paper. The catalogue also links to the TeX and Lean sources. Papers XXVII–XXXI link to their first review drafts. Earlier PDFs use [revision 00c8ff7](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/00c8ff7cfc4d8f261fed747874965cd26d43cc8a). Check the guide for subsequent drafts.
+[Browse the website](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/) for abstracts, PDF downloads, TeX archives and citations. [Download the bibliography](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/references.bib).
+
+The 32 manuscripts are research drafts for independent review. Start with a question below. Each **Guide** explains the manuscript, **Results** opens its catalogue, and **PDF** opens the paper. The catalogue also links to the TeX and Lean sources. Papers XXVII–XXXII link to their first review drafts. Earlier PDFs use [revision 00c8ff7](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/00c8ff7cfc4d8f261fed747874965cd26d43cc8a). Check the guide for subsequent drafts.
 
 | Topic | Research question | Papers |
 |---|---|---|

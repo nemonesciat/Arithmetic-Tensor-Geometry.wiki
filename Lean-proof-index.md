@@ -2,6 +2,10 @@
 
 ## Read the formal evidence
 
+[Search the Lean index](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/lean/) · [Declaration metadata](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/lean.json) · [Catalogue links](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/proof-dependencies.json)
+
+The links record the supporting steps identified by editors. The file is not a complete dependency trace from the Lean compiler.
+
 The index covers **76 modules and 729 named declarations**. See [[From internal observation to arithmetic]] for the assumptions behind these six companions.
 
 ### Papers XXVII–XXXII

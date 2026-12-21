@@ -2,6 +2,8 @@
 
 ## Find a statement
 
+[Search individual results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/) · [Download the statement catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/theorems.json) · [Example record](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/results/i-theorem-1.json)
+
 Browse 219 entries across the 32 manuscripts, including 173 numbered or lettered theorems. The other entries cover 27 propositions, 12 numbered lemmas, two corollaries, three other named statements and two proposals. Summary references are excluded. These are manuscript labels, not counts of independently verified discoveries.
 
 A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
