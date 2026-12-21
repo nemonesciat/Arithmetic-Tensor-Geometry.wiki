@@ -52,6 +52,7 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Applied ATG and the abc inequality]]
 - [[Applied ATG and the BSD rank theorem]]
 - [[Arithmetic complexity across scales]]
+- [[Arithmetic homotopy and the cost of a proof]]
 - [[Arithmetic memory in a Cantor set]]
 - [[Arithmetic Renormalization]]
 - [[Arithmetic renormalization a second reading]]

@@ -4,6 +4,7 @@
 
 | Topic | Question |
 |---|---|
+| [[Arithmetic homotopy and the cost of a proof]] | What resource is needed to rewrite one correct execution into another? |
 | [[Applied arithmetic tensor geometry]] | Which tensor estimates yield external theorems, and what do they cost on finite examples? |
 | [Arithmetic growth](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth) | When does iteration produce rational or transcendental growth? |
 | [Prices and resources](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources) | What does a change of scale, coordinates or viewpoint cost? |
