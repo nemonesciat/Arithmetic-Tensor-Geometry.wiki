@@ -236,6 +236,8 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Paper XXVII What geometry must every observer simulate]]
 - [[Paper XXVIII Can an observer recover the geometry of its world]]
 - [[Paper XXIX Can an observer learn the dimension of its world]]
+- [[Paper XXX Dimension from within]]
+- [[When do observers measure the same dimension]]
 - [[How much of a world can it remember]]
 - [[What motion reveals about hidden geometry]]
 - [[Paying for all depth layers]]
