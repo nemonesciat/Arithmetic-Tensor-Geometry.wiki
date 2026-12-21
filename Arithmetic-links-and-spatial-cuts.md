@@ -1,5 +1,7 @@
 # Arithmetic links and spatial cuts
 
+[[Paper XXXVII Minimal predictive states]] · [[Minimum predictive geometry]] · [Explore the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
 [[Paper XXXVI Radix and arithmetic memory]] · [[Space faults and radix]] · [Try the four-message experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/)
 
 **Where does a distinction have to go, how many alternatives can cross, and when must they be told apart?** These are separate questions. Spatial dimension controls distances and the number of parallel routes in a regular mesh. The clock and locality set the speed of a hop. The arithmetic of a local instrument can constrain the number of symbols those routes carry. A deadline determines which prefixes of the received data must already be informative.
