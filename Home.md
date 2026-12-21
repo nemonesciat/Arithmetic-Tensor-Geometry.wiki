@@ -22,7 +22,7 @@ The public site is a reading copy. It gives each result its own link and records
 | I want to | Start here |
 |---|---|
 | Study RH, abc, BSD and practical limits | [[Applied arithmetic tensor geometry]] |
-| Browse 37 review drafts by question | [[Paper library]] |
+| Browse 38 review drafts by question | [[Paper library]] |
 | Find a result and its exact statement | [[Theorem catalogue]] |
 | Inspect a formal proof or reproduce the build | [[Lean proof index]] |
 | Follow the six experiments on internal observation | [[From internal observation to arithmetic]] |
@@ -30,7 +30,9 @@ The public site is a reading copy. It gives each result its own link and records
 
 ## Three ways into the research
 
-[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+[[Research synthesis]] · [All 38 drafts and 260 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+**Internal transport.** [[Internal transport and effective mass]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
 **Applied route.** Begin with [[Minimum predictive geometry]], then compare [[Arithmetic links and spatial cuts]]. For training, contraction and rounding examples see [[Paper library]].
 

@@ -1,12 +1,12 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+[[Research synthesis]] · [All 38 drafts and 260 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
 
 **OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.
 
 [[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
 
-## Applied papers · XXXIII–XXXVII
+## Applied papers · XXXIII–XXXVIII
 
 | Question | Draft and experiment |
 |---|---|
@@ -15,6 +15,7 @@
 | Can a contraction run a finite machine? | [[Paper XXXV Arithmetic realizations]] · [[Circuits in a frame]] |
 | Can a bit of precision save a tick? | [[Paper XXXVI Radix and arithmetic memory]] · [Exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) |
 | Can an observer keep a compressed prediction current? | [[Paper XXXVII Minimal predictive states]] · [Rotation sweep](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/) |
+| Can internal transport give discrete masses? | [[Paper XXXVIII The least length of a hidden mode]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/) |
 
 <details>
 <summary>Working pages, theorem links and code</summary>

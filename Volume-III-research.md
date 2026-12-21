@@ -1,12 +1,14 @@
 # Volume III research
 
-[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [All 38 drafts and 260 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 ## The Geometry of Mathematical Information
 
 [Working outline](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md) · [Research notes in book order](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) · [[Paper library]] · [[Volume III research handoff]]
 
 **Can the inhabitants of a mathematical world discover its laws using only the experiments their world permits?** The proposed book opens with two multiplication laws. The reader can start with copies of one element and measure just one coefficient. What experiment first distinguishes the laws? Return to that question in Part 12, after learning to count depth, memory and the cost of a measurement.
+
+**Transport workshop.** [[Internal transport and effective mass]] connects elementary standing waves, graph geometry, hidden state dimension and the price of an interior reading.
 
 ## Applied workshops
 
