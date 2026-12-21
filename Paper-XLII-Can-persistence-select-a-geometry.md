@@ -1,5 +1,7 @@
 # Can persistence select a geometry?
 
+[[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
+
 [Paper XLII](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xlii.pdf) · [Exact tests](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/10-geometry) · [[The inertia of information]] · [[What a signed loop can reveal]]
 
 A record has to survive changes. What do those changes tell us about the space in which the record lives? There are two separate questions. Which positions can the observer distinguish? Once we have those positions, how should information travel between them?

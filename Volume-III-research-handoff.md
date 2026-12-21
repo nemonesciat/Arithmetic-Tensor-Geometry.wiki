@@ -9,7 +9,9 @@
 
 **Transport checkpoint.** Review the first-frequency prime formula in [[Paper XXXVIII The least length of a hidden mode]]. Next test leakage under detuning. The graph is given and the scale minimum assumes a separate tension law.
 
-**Current checkpoint.** [[Research synthesis]] collects 42 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
+**Current checkpoint.** [[Research synthesis]] collects 43 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
+
+[[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 
 [[Paper XLII Can persistence select a geometry]] · [Network proof steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PersistentGeometry.lean) · [Claude’s subgroup proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Persistence.lean)
 

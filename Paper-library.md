@@ -1,12 +1,14 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-[[Research synthesis]] · [All 42 drafts and 298 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+[[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+
+[[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 
 **OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.
 
 [[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
 
-## Applied papers · XXXIII–XLII
+## Applied papers · XXXIII–XLIII
 
 | Question | Draft and experiment |
 |---|---|
@@ -15,6 +17,7 @@
 | Can a contraction run a finite machine? | [[Paper XXXV Arithmetic realizations]] · [[Circuits in a frame]] |
 | Can a bit of precision save a tick? | [[Paper XXXVI Radix and arithmetic memory]] · [Exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) |
 | Can an observer keep a compressed prediction current? | [[Paper XXXVII Minimal predictive states]] · [Rotation sweep](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/) |
+| Can observers calibrate each other? | [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) |
 | Can persistence select a geometry? | [[Paper XLII Can persistence select a geometry]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xlii.pdf) · [[Persistence forces a homogeneous geometry]] |
 | Can a record select its own size? | [[Paper XLI Can a persistent record select its own size]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) |
 | What does it cost to maintain the carrier? | [[Paper XL The inertia of information]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) |
