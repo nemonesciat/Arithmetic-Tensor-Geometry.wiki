@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[How many bits are in a frame]] · [Applied theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/) · XXXV, Theorems 13–15
+
 [[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
 
 [[Entire recurrent graphs and unbounded computation]] · [Guarded controller in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Entire.lean) · [[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)

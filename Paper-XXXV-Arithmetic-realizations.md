@@ -1,6 +1,6 @@
 # Paper XXXV · The arithmetic dynamics of representation
 
-[Review draft 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
+[Review draft 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
 
 **Can a contraction realize arbitrary finite dynamics through rounding?** Yes on an invariant code. For each deterministic rule on n states, we construct a rational affine contraction in 2(n+1) coordinates. Each rounded update simulates one transition. Without rounding all inputs coalesce by step two. A rational rotation makes all rounded inputs coalesce by step two as well, at every grid spacing.
 
@@ -34,7 +34,12 @@ Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Nea
 | 10. A finite decision procedure for algebraic affine contractions | Written proof using a trapping box and real quantifier elimination. |
 | 11. Classification of small rank-one operators under changes of frame and grid origin | Written proof, exact tests of the square-zero case. |
 | 12. One cycle attains p+1 states at rank one with inverse-dimension rounding margin | Written proof, 66 dimensions checked through p = 512. |
+| 13. Rational frames program every n-letter rule at fixed origin and bias | Written proof and exhaustive checks for sizes two through six |
+| 14. Exact and approximate program budgets | Lean checks the exact lower bound. Covering and compilation are written proofs. |
+| 15. Sharp seven-cycle in dimension three | Lean checks the transitions. Rank optimality uses Theorem 8. |
 | Projected error preserves entropy on recurrent states for square-zero linear part | TensorScript expansion and [Lean abstract injectivity](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean). The same module verifies the staircase encoding and integer threshold. |
+
+[[How many bits are in a frame]] · [Applied theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 ## Checks and limitations
 

@@ -33,4 +33,6 @@ The [exact tests](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob
 
 [Beiran et al.](https://doi.org/10.1162/neco_a_01381) study how low-rank networks approximate dynamics. [Zhang, Dangelmayr and Oprea](https://arxiv.org/abs/1211.4520) analyze cycle storage. [Jeon and Kim](https://arxiv.org/abs/2612.05144) investigate memory in low-rank echo state networks. The classification here concerns exact grid cycles under isometries and translations. Priority remains open.
 
-Can rank two attain the entire region bound with one cycle? What remains programmable with a fixed origin or a bounded description length for the frame? These separate the cost in the operator from the cost in its representation.
+[[How many bits are in a frame]] · [Applied theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+
+Revision 4 attains seven states at rank two in dimension three and programs every finite table at a fixed origin with a fixed nonzero bias. Does rank two attain the full bound for all larger dimensions? Can succinct programs be compiled without expanding their tables?
