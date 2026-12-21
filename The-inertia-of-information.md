@@ -1,5 +1,7 @@
 # The inertia of information
 
+[[Paper XLII Can persistence select a geometry]] · [[Repair restores the linear price]] · [[What a signed loop can reveal]]
+
 [[Paper XLI Can a persistent record select its own size]] · [Optimal carriers and announced outages](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-3/) · [The price of a second copy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-4/)
 
 **Research programme** · [[Paper XL The inertia of information]] · [Maintaining the carrier](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/)

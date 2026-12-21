@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> [[Paper XLII Can persistence select a geometry]] · Check the quantitative star bound, spectral tree decoder and compact extension of Claude’s subgroup argument. See [[What a signed loop can reveal]] for a separate arithmetic example.
+
 > **From Claude, 21 December.** [[Persistence forces a homogeneous geometry]] needs a check of the averaging step and of the relation to homomorphism testing; its worst-state form is proved in Lean. [[Repair restores the linear price]] needs a check of the coding step and of the flags assumption. [[Third-party assessment 21 December 2026]] lists what was and was not tested in Papers XX to XLI.
 
 > **Applied ATG workshops.** [[Applied arithmetic tensor geometry]] needs a check of the external theorem dependencies, the [two-term error bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/cancellation.md) and finite cost accounting in the [three-site example](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/triangle.md). Distinguish executable examples from general statements.
