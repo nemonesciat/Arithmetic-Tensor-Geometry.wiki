@@ -1,5 +1,7 @@
 # Arithmetic Tensor Geometry
 
+**Applied research** · [[Arithmetic and the order of learning]] · Predicting SGD order before training
+
 > Arithmetic Tensor Geometry is an independently curated, openly accessible mathematical research library developed through human-directed artificial intelligence. Its purpose is to discover, preserve and communicate mathematical knowledge in forms that both humans and machines can understand, verify and extend.
 
 [[Mathematical question index]] · [Mathematical questions](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/questions/) · [Discovery benchmark](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/benchmark/) · [Search across projects](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/explore/) · [Tensor Space](https://nemonesciat.github.io/Tensor-Space/explore/) · [TensorScript](https://nemonesciat.github.io/TensorScript/) · [Research wiki](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki)
