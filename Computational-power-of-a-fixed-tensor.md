@@ -1,5 +1,7 @@
 # Computational power of a fixed tensor
 
+[[Circuits in a frame]] · Revision 5 compiles NAND wiring directly and compares closed and refreshed observations.
+
 [[Paper XXXV Arithmetic realizations]] · [[Theory of arithmetic realizations]] · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
 
 ## Hold the law fixed

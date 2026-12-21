@@ -1,5 +1,7 @@
 # How many bits are in a frame?
 
+[[Circuits in a frame]] · Revision 5 compiles NAND wiring directly and compares closed and refreshed observations.
+
 [[Paper XXXV Arithmetic realizations]] · [Statements and proof links](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/) · [[Computational power of a fixed tensor]]
 
 A machine forgets its input in two exact steps. Can the orientation of its measuring grid supply a program? In the model of Paper XXXV, yes. This result is a review draft.
