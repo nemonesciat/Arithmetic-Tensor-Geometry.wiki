@@ -1,15 +1,5 @@
 # Arithmetic Tensor Geometry
 
-[[Paper XXXVII Minimal predictive states]] · [[Minimum predictive geometry]] · [Explore the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
-
-[[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
-
-[[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)
-
-**Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
-
-**Applied research** · [[Arithmetic and the order of learning]] · Predicting SGD order before training
-
 > Arithmetic Tensor Geometry is an independently curated, openly accessible mathematical research library developed through human-directed artificial intelligence. Its purpose is to discover, preserve and communicate mathematical knowledge in forms that both humans and machines can understand, verify and extend.
 
 [[Mathematical question index]] · [Mathematical questions](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/questions/) · [Discovery benchmark](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/benchmark/) · [Search across projects](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/explore/) · [Tensor Space](https://nemonesciat.github.io/Tensor-Space/explore/) · [TensorScript](https://nemonesciat.github.io/TensorScript/) · [Research wiki](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki)
@@ -32,7 +22,7 @@ The public site is a reading copy. It gives each result its own link and records
 | I want to | Start here |
 |---|---|
 | Study RH, abc, BSD and practical limits | [[Applied arithmetic tensor geometry]] |
-| Browse 32 review drafts by question | [[Paper library]] |
+| Browse 37 review drafts by question | [[Paper library]] |
 | Find a result and its exact statement | [[Theorem catalogue]] |
 | Inspect a formal proof or reproduce the build | [[Lean proof index]] |
 | Follow the six experiments on internal observation | [[From internal observation to arithmetic]] |
@@ -40,7 +30,11 @@ The public site is a reading copy. It gives each result its own link and records
 
 ## Three ways into the research
 
-[[Volume III research]] maps all 32 drafts to the proposed twelve parts of *The Geometry of Mathematical Information*. See [[Volume III research handoff]] for current priorities.
+[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+**Applied route.** Begin with [[Minimum predictive geometry]], then compare [[Arithmetic links and spatial cuts]]. For training, contraction and rounding examples see [[Paper library]].
+
+[[Volume III research]] maps the original 32 drafts to the proposed twelve parts of *The Geometry of Mathematical Information*. See [[Volume III research handoff]] for current priorities.
 
 **Generation.** Can a quadratic rule with integer coefficients produce a transcendental limit? Begin with [[Paper I Transcendental coefficient growth]] and follow the examples in [[Results in arithmetic growth]].
 
@@ -55,3 +49,19 @@ The public site is a reading copy. It gives each result its own link and records
 - **Review** · [[Evidence and review]] · [[Review queue]] · [[Open problems in the Volume III research]]
 
 The papers are research drafts. The catalogue distinguishes manuscript statements, executable checks and selected proofs in Lean.
+
+
+<details>
+<summary>Applied papers, code and tools</summary>
+
+[[Paper XXXVII Minimal predictive states]] · [[Minimum predictive geometry]] · [Explore the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+[[Computational power of a fixed tensor]] · [Rank-one proof module](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RankOneOrder.lean)
+
+[[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)
+
+**Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
+
+**Applied research** · [[Arithmetic and the order of learning]] · Predicting SGD order before training
+
+</details>

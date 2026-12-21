@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+
 [[Paper XXXVII Minimal predictive states]] · [[Minimum predictive geometry]] · [Explore the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/) · [Selected ATG.Predictive lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Predictive.lean)
 
 [[Arithmetic links and spatial cuts]] · XXXVI, Theorems 3–7 · [Try the five-tick exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [ATG.Exchange](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Exchange.lean) covers selected lemmas.

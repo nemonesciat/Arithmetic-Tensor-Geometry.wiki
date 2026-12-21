@@ -2,7 +2,9 @@
 
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-**Current checkpoint.** [[Volume III research]] now maps Papers I–XXXII to the twelve parts of [The Geometry of Mathematical Information](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md). The [research notes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) give one experiment per part. The manuscripts remain drafts for review.
+**Current checkpoint.** [[Research synthesis]] collects 37 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
+
+**Book outline.** [[Volume III research]] now maps Papers I–XXXII to the twelve parts of [The Geometry of Mathematical Information](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md). The [research notes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) give one experiment per part. The manuscripts remain drafts for review.
 
 **Resume the book.** Start with *Two universes*. Ask readers to record the shortest distinguishing experiment with and without reusing intermediate products. Save the general argument from Paper XXVI for Part 12.
 

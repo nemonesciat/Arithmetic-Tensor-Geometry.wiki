@@ -1,5 +1,24 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+
+**OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.
+
+[[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
+
+## Applied papers · XXXIII–XXXVII
+
+| Question | Draft and experiment |
+|---|---|
+| Can we predict the value of a training order? | [[Paper XXXIII Learning order]] · [Pilot](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/optimization/) |
+| When does rounding reverse an ordering? | [[Paper XXXIV Arithmetic resolution]] · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) |
+| Can a contraction run a finite machine? | [[Paper XXXV Arithmetic realizations]] · [[Circuits in a frame]] |
+| Can a bit of precision save a tick? | [[Paper XXXVI Radix and arithmetic memory]] · [Exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) |
+| Can an observer keep a compressed prediction current? | [[Paper XXXVII Minimal predictive states]] · [Rotation sweep](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/) |
+
+<details>
+<summary>Working pages, theorem links and code</summary>
+
 [[Paper XXXVII Minimal predictive states]] · [[Minimum predictive geometry]] · [Explore the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
 
 [[Arithmetic links and spatial cuts]] · XXXVI, Theorems 3–7 · [Try the five-tick exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/)
@@ -10,15 +29,13 @@
 
 **Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
 
-**OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.
-
-[[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
+</details>
 
 ## Choose a question
 
 [Browse the website](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/) for abstracts, PDF downloads, TeX archives and citations. [Download the bibliography](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/references.bib).
 
-The 32 manuscripts are research drafts for independent review. Start with a question below. Each **Guide** explains the manuscript, **Results** opens its catalogue, and **PDF** opens the paper. The catalogue also links to the TeX and Lean sources. PDF links open the credited edition. The guides retain earlier revisions for comparison.
+The 32 original manuscripts below are research drafts for independent review. Start with a question below. Each **Guide** explains the manuscript, **Results** opens its catalogue, and **PDF** opens the paper. The catalogue also links to the TeX and Lean sources. PDF links open the credited edition. The guides retain earlier revisions for comparison.
 
 | Topic | Research question | Papers |
 |---|---|---|

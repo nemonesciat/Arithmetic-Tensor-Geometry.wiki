@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[Research synthesis]] · [All 37 drafts and 255 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+
 **Research overview.** For a reading order by book and part see [[Volume III research]]. For a statement-by-statement index of Papers I–XXXII see the [[Theorem catalogue]].
 
 **Internal observation.** [[From internal observation to arithmetic]] compares six experiments. [[Paper XXXII Can an observer construct arithmetic from exchange laws]] shows how a number can first become accessible at a prescribed observation depth even when separated blocks are independent.
