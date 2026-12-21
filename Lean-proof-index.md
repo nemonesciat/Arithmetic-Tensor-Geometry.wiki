@@ -5,7 +5,9 @@
 
 [[Paper XXXVIII The least length of a hidden mode]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
-[[Research synthesis]] · [All 40 drafts and 287 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [All 41 drafts and 292 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+
+[[Paper XLI Can a persistent record select its own size]] · [Phase readout](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-2/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/CarrierScale.lean)
 
 [[Paper XL The inertia of information]] · [Maintenance theorem](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/SupportCost.lean)
 

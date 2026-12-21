@@ -1,12 +1,12 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-[[Research synthesis]] · [All 40 drafts and 287 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+[[Research synthesis]] · [All 41 drafts and 292 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
 
 **OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.
 
 [[Research credits]] · [Paper credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/review/) · [Machine-readable credits](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/credits.json) · [Theorem catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/)
 
-## Applied papers · XXXIII–XL
+## Applied papers · XXXIII–XLI
 
 | Question | Draft and experiment |
 |---|---|
@@ -15,6 +15,7 @@
 | Can a contraction run a finite machine? | [[Paper XXXV Arithmetic realizations]] · [[Circuits in a frame]] |
 | Can a bit of precision save a tick? | [[Paper XXXVI Radix and arithmetic memory]] · [Exchange](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) |
 | Can an observer keep a compressed prediction current? | [[Paper XXXVII Minimal predictive states]] · [Rotation sweep](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/) |
+| Can a record select its own size? | [[Paper XLI Can a persistent record select its own size]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) |
 | What does it cost to maintain the carrier? | [[Paper XL The inertia of information]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) |
 | Can internal transport give discrete masses? | [[Paper XXXVIII The least length of a hidden mode]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/) |
 | Can massless waves coexist with collective inertia? | [[The geometry of persistence and the cost of motion]] · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/07-inertia) |

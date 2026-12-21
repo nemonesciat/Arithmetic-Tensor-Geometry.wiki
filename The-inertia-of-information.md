@@ -1,5 +1,7 @@
 # The inertia of information
 
+[[Paper XLI Can a persistent record select its own size]] · [Optimal carriers and announced outages](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-3/) · [The price of a second copy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-4/)
+
 **Research programme** · [[Paper XL The inertia of information]] · [Maintaining the carrier](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/)
 
 We study three different prices. How hard is it to translate a persistent pattern? How much occupied geometry does readable information require? How much must we spend to keep that geometry usable? Papers XXXVIII and XXXIX motivate the first question. XL isolates the second and third in an oscillator model. A central test is whether a measurement misses an entire family of relative motions.
