@@ -6,6 +6,10 @@
 
 **Can the inhabitants of a mathematical world discover its laws using only the experiments their world permits?** The proposed book opens with two multiplication laws. The reader can start with copies of one element and measure just one coefficient. What experiment first distinguishes the laws? Return to that question in Part 12, after learning to count depth, memory and the cost of a measurement.
 
+## Applied workshops
+
+[[Applied arithmetic tensor geometry]] connects the book to RH, abc and the BSD rank theorem. Pair the [shared-index laboratory](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/triangle.md) with Parts 1 and 5, [integer sensors](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/sensors.md) with Part 9, and the [price of cancellation](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/cancellation.md) with the distinction between exact and approximate observations. These are teaching notes and a research programme independent of the numbered draft count.
+
 ## Read the research in book order
 
 Each number opens a draft PDF. Use the [[Theorem catalogue]] to locate a precise statement and the [[Lean proof index]] to check which steps have formal proofs. This map gives each draft one teaching home. Several contribute to more than one part.

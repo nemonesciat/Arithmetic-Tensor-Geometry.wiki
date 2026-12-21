@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> **Applied ATG workshops.** [[Applied arithmetic tensor geometry]] needs a check of the external theorem dependencies, the [two-term error bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/cancellation.md) and finite cost accounting in the [three-site example](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/74721770dec7657b9aac2685872e6e8f51ac15bd/notes/applied-atg/triangle.md). Distinguish executable examples from general statements.
+
 > **Paper XXXII draft 1.** [[Paper XXXII Can an observer construct arithmetic from exchange laws]] asks for independent checks of Theorems 3 and 5, especially the positivity box, the field of the recovered change of basis and any earlier realization theorem covering the same field sequences. See [[From internal observation to arithmetic]] for context.
 
 > **Paper XXXI draft 1.** [[Paper XXXI Can exchange laws determine geometry and arithmetic]] asks for checks of the cycle criterion, joint-copy rate and precision bound. [[What arithmetic survives when signals share a name]] extends the alphabet criterion to finite predictive graphs with all short-word probabilities.

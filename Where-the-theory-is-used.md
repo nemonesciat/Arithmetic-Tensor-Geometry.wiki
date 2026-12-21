@@ -4,6 +4,8 @@
 
 This page records what each manuscript says about its own use of arithmetic tensor geometry. "Names it" means the phrase appears in the paper. "Indirect" means the paper never uses the phrase but relies on a result from a paper that does. Family numbers are those of the repository's [CONTENTS.md](https://github.com/openai/math/blob/main/CONTENTS.md).
 
+For worked examples and limitations see [[Applied arithmetic tensor geometry]]. The three guided readings connect the original theorem statements to calculations a reader can reproduce.
+
 ## How the papers depend on one another
 
 ```

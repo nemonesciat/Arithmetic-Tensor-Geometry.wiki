@@ -1,6 +1,8 @@
 # Verification register
 
-*Last checked: 17 December 2026.*
+*Original survey, 17 December 2026. Supplement for [[Applied arithmetic tensor geometry]] below.*
+
+**Supplement.** Andrew Sutherland reports successful checks of the formal challenges for [RH](https://math.mit.edu/~drew/erh/), [abc](https://math.mit.edu/~drew/abc/) and [BSD and related results](https://math.mit.edu/~drew/openai-bsd/). The reports specify the tested revisions. The [family 386 scope note](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md) separates rank over the rationals from the full formula over global function fields. This update records the reports without rerunning the builds or auditing the equivalence of every formal statement. The earlier survey follows.
 
 One row per claim, not per paper. The **Lean** column reports what the source repository's own formalization notes say is covered; we have not run the Lean code. "Not covered" quotes those notes too. The **Independent** column records checks by people other than the authors, with who reported them. The summary page is [[Verification status and outside reading]].
 
@@ -44,7 +46,7 @@ One row per claim, not per paper. The **Lean** column reports what the source re
 
 | Claim | Lean | Independent | Notes |
 |---|---|---|---|
-| abc for integers with explicit, computable constant; abc over number fields | Covered | None found | — |
+| abc for integers with explicit, computable constant; abc over number fields | Covered | [Sutherland’s checks](https://math.mit.edu/~drew/abc/) for the listed integer challenges. Check scope separately for number fields. | — |
 | Truncated Vojta inequality in bounded degree, effective | Covered | None found | — |
 | Lang's geometric conjecture; strong Bombieri–Lang over finitely generated fields | Covered | None found | — |
 | Rational points on curves bounded in terms of genus and field alone | **Not covered**: the notes say the finiteness statement "does not give a bound for curves in terms of the genus and number field alone" | None found | — |

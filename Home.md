@@ -11,6 +11,7 @@
 
 | I want to | Start here |
 |---|---|
+| Study RH, abc, BSD and practical limits | [[Applied arithmetic tensor geometry]] |
 | Browse 32 review drafts by question | [[Paper library]] |
 | Find a result and its exact statement | [[Theorem catalogue]] |
 | Inspect a formal proof or reproduce the build | [[Lean proof index]] |
