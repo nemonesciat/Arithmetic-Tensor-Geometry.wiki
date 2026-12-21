@@ -24,3 +24,7 @@
 15. [When internal frequency determines inertia](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-15/)
 
 The main review request concerns Theorem 13, especially the lift from population fractions to continuous field paths. Lean checks polynomial steps and TensorScript checks ordered splitting and boost curvature. The continuum minimax proof is written. [Reproduce the grid search and pulse quadrature](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/experiments/06-transport/motion.py).
+
+## Draft 4 · [[The inertia of information]]
+
+[Theorem 16](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-16/) gives the sharp spread and inertia price for a reader that must achieve a specified probability of success on each message.

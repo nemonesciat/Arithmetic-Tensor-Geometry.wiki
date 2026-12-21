@@ -66,3 +66,7 @@ The limit would attain the unrestricted half-charge lower bound. Equality requir
 
 
 **Follow-up.** Paper XXXIX proves a finite-radius reserve beyond the free threshold at a critical matching of parameters. See [[The geometry of persistence and the cost of motion]].
+
+## Draft 4 · [[The inertia of information]]
+
+[Theorem 16](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-16/) gives the sharp spread and inertia price for a reader that must achieve a specified probability of success on each message.

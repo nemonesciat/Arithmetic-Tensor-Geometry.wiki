@@ -2,6 +2,8 @@
 
 Paper XXXIX · [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxix-inertia.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxix-inertia.tex) · [[Inertia and the cost of preserving a record]] · [[Research synthesis]]
 
+**Draft 2** · [[Scale selection and joint reconstruction]] · [[The inertia of information]]
+
 ## Can a field with massless waves carry a massive object?
 
 Yes in a classical nonlinear model. Imagine a line of unit arrows. Point them north at one infinity and south at the other. Neighboring arrows resist abrupt changes. A second energy cost favors the poles, but near either pole it grows only as the fourth power of a small tilt. Tiny waves therefore propagate without a linear mass term. Spreading the entire transition leaves too many arrows tilted. Squeezing it makes neighbors differ too sharply.
