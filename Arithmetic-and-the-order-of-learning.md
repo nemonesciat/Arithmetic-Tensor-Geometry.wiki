@@ -18,3 +18,5 @@ Iris and Wine motivated a prospective test on Seeds and Banknote Authentication.
 [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order) checks the affine identities. [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Schedule.lean) checks propagation and ranking given valid error bounds. The experimental score remains heuristic. There is no claim of priority, general neural performance or verified speedup.
 
 [[Home]]
+
+**Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)

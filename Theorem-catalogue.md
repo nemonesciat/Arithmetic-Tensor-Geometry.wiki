@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+**Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
+
 ## Find a statement
 
 [Search individual results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/) · [Download the statement catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/theorems.json) · [Example record](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/results/i-theorem-1.json)
