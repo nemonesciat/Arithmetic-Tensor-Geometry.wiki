@@ -1,6 +1,9 @@
 # Volume III research
 
-[[Research synthesis]] · [All 38 drafts and 270 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+**Paper XXXIX** · [[The geometry of persistence and the cost of motion]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of six results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
+
+
+[[Research synthesis]] · [All 39 drafts and 276 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 ## The Geometry of Mathematical Information
 

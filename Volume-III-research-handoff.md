@@ -1,10 +1,13 @@
 # Volume III research handoff
 
+**Paper XXXIX** · [[The geometry of persistence and the cost of motion]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of six results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
+
+
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
 **Transport checkpoint.** Review the first-frequency prime formula in [[Paper XXXVIII The least length of a hidden mode]]. Next test leakage under detuning. The graph is given and the scale minimum assumes a separate tension law.
 
-**Current checkpoint.** [[Research synthesis]] collects 38 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
+**Current checkpoint.** [[Research synthesis]] collects 39 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
 
 **Book outline.** [[Volume III research]] now maps Papers I–XXXII to the twelve parts of [The Geometry of Mathematical Information](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md). The [research notes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) give one experiment per part. The manuscripts remain drafts for review.
 

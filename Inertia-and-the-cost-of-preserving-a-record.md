@@ -63,3 +63,6 @@ A laboratory analogue would first require independent calibration of all three d
 The limit would attain the unrestricted half-charge lower bound. Equality requires zero auxiliary charge since its offset is positive. Both remaining channels must attain their scalar square bounds, hence each has a translated sech profile of positive charge. Such profiles are nonzero at every finite position, so the integral of their squared product is strictly positive. This contradicts the required zero mixed penalty. The argument proves a strict gap for each finite R without calculating its size.
 
 **Next question.** How fast does this extra price vanish as the allowed radius grows? Can it protect a record even when the unrestricted momentum threshold has been passed? This supplementary argument is a written proof for the equal-mass case only.
+
+
+**Follow-up.** Paper XXXIX proves a finite-radius reserve beyond the free threshold at a critical matching of parameters. See [[The geometry of persistence and the cost of motion]].
