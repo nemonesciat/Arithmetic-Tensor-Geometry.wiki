@@ -34,7 +34,9 @@ The public site is a reading copy. It gives each result its own link and records
 
 **Paper XXXIX** · [[The geometry of persistence and the cost of motion]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of nine results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
 
-[[Research synthesis]] · [All 39 drafts and 280 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+[[Research synthesis]] · [All 40 drafts and 287 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Try the rotation experiment](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+[[Paper XL The inertia of information]] · [Maintenance theorem](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/SupportCost.lean)
 
 **Internal transport.** [[Internal transport and effective mass]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 

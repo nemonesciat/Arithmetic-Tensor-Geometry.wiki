@@ -1,5 +1,9 @@
 # The inertia of information
 
+**Research programme** · [[Paper XL The inertia of information]] · [Maintaining the carrier](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/)
+
+We study three different prices. How hard is it to translate a persistent pattern? How much occupied geometry does readable information require? How much must we spend to keep that geometry usable? Papers XXXVIII and XXXIX motivate the first question. XL isolates the second and third in an oscillator model. A central test is whether a measurement misses an entire family of relative motions.
+
 [Paper XXXVIII, draft 4](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xxxviii.pdf) · [Theorem 16](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-16/) · [Readout experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/experiments/06-transport/readout.py) · [[The geometry of persistence and the cost of motion]]
 
 **How much inertia must a library of records have if it fits in a given space and every record must be readable?**
