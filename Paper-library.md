@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)
+
 **Applied review drafts** · [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
 
 **OpenAI Codex** developed the mathematical arguments, wrote the manuscripts and formalized selected steps in Lean. **[Ben Krueger](https://orcid.org/0009-0006-4942-2716)** posed research questions, connected ideas across topics and curated the library. **Claude** contributed specific constructions and reviewed selected drafts. The credits below describe the research papers. The two course volumes have separate acknowledgements.

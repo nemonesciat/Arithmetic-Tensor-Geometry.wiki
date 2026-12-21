@@ -25,3 +25,5 @@ Of 160 triples at spacing 1/256, 138 had a unique winner at every orientation. I
 These summaries reuse synthetic seeds. A tie earns half credit. The experiments establish no sharp universal transition. Next test whether feedback concentrates near-optimal schedules in a few observable lattice cells and how many extra residual bits buy separation at the minimum.
 
 [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
+
+[[Theory of arithmetic realizations]] · [[Paper XXXV Arithmetic realizations]] · [RoundedDynamics in Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean)
