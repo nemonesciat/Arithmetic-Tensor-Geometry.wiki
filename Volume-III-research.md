@@ -1,6 +1,41 @@
 # Volume III research
 
-Start with [[Volume III project one]]. The worked research problem is [[The price of one bit]].
+## The Geometry of Mathematical Information
+
+[Working outline](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md) · [Research notes in book order](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) · [[Paper library]] · [[Volume III research handoff]]
+
+**Can the inhabitants of a mathematical world discover its laws using only the experiments their world permits?** The proposed book opens with two multiplication laws. The reader can start with copies of one element and measure just one coefficient. What experiment first distinguishes the laws? Return to that question in Part 12, after learning to count depth, memory and the cost of a measurement.
+
+## Read the research in book order
+
+Each number opens a draft PDF. Use the [[Theorem catalogue]] to locate a precise statement and the [[Lean proof index]] to check which steps have formal proofs. This map gives each draft one teaching home. Several contribute to more than one part.
+
+| Book | Part and question | Drafts |
+|---|---|---|
+| Generation | 1 · What does a change of price do to the cheapest transformation? | [III](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.pdf) |
+| | 2 · What survives projection of a multiplication table? | [VIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-viii-projection.pdf) · [IX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/group-tensors/paper-ix-words.pdf) |
+| | 3 · How does an integral quadratic rule produce a transcendental limit? | [I](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.pdf) · [II](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-ii-geometry.pdf) |
+| | 4 · Which information entered through the initial conditions? | [X](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-x-instability.pdf) · [XVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xviii-resources.pdf) · [XIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xix-frames.pdf) |
+| Evolution | 5 · Which comparisons survive feedback? | [XI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xi-feedback.pdf) · [XII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xii-embeddings.pdf) |
+| | 6 · Can a changing rule preserve a record of its past? | [XIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiii-changing.pdf) · [XIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xiv-memory.pdf) · [XV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xv-behavior.pdf) |
+| | 7 · When do individually removable couplings leave a memory? | [XVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvi-coupling.pdf) · [XVII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xvii-emergence.pdf) |
+| | 8 · What survives merging many answers into one bit? | [IV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iv-spin.pdf) |
+| Observation | 9 · What do additional views reveal? | [V](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-v-memory.pdf) · [XX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xx-observation.pdf) |
+| | 10 · How do query count and computation differ? | [VI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vi-probes.pdf) · [VII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vii-singular.pdf) · [XXI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxi-accessible.pdf) |
+| | 11 · How much memory keeps two descriptions consistent? | [XXIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [XXV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxv-reconstruction.pdf) |
+| | 12 · Which laws, dimensions and numbers can be discovered from within? | [XXII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxii-beyond.pdf) · [XXIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiii-local.pdf) · [XXVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxvi-internal-cost.pdf) · [XXVII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxvii-observation.pdf) · [XXVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxviii-geometry.pdf) · [XXIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxix-dimension.pdf) · [XXX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxx-exchange.pdf) · [XXXI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxi-reconstruction.pdf) · [XXXII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxii-arithmetic.pdf) |
+
+## A route through Part 12
+
+First compare an experiment on an orbit with a perturbation outside it. Then take away the external cost oracle. [[From internal observation to arithmetic]] follows the six subsequent experiments from prediction to geometry, dimension and arithmetic.
+
+**Closing workshop.** Two devices agree on every pair of consecutive bits. Three consecutive bits expose an irrational coefficient in one device. The reader must identify where that number entered the rule, why skipping a site destroys the distinction, and which question extracts the most information from one uninterrupted triple. See [[Paper XXXII Can an observer construct arithmetic from exchange laws]] and compare [[Paper I Transcendental coefficient growth]].
+
+## Research record
+
+[[Generation evolution and observation]] gives the programme and its open investigations. [[Main results of the Volume III research]] and [[Open problems in the Volume III research]] preserve earlier reviews. The notes below record the original projects and reading lists.
+
+The first worked project is [[Volume III project one]]. Its central problem is [[The price of one bit]].
 
 **[[Arithmetic tensor dynamics]]** · Twelve research leads ranked by interest, with proposed proofs and questions about changing scale, price and feedback.
 

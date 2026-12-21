@@ -2,7 +2,17 @@
 
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-**Library checkpoint.** Papers I–XXVI are indexed by topic and linked to their manuscript statements and companion Lean files. Research is paused. When revising a paper, check its catalogue entries, statement links and verification scope against the new draft.
+**Current checkpoint.** [[Volume III research]] now maps Papers I–XXXII to the twelve parts of [The Geometry of Mathematical Information](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md). The [research notes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) give one experiment per part. The manuscripts remain drafts for review.
+
+**Resume the book.** Start with *Two universes*. Ask readers to record the shortest distinguishing experiment with and without reusing intermediate products. Save the general argument from Paper XXVI for Part 12.
+
+**Resume the research.** For generation, compare the preparation cost of the same invariant under changes of coordinates. For evolution, test whether one change of coordinates removes every coupling in a sequence. For observation, replace exact comparison with a finite sample budget in the three-bit experiment. Keep the depth of each run distinct from the number of restarts.
+
+**Recent papers.** [[From internal observation to arithmetic]] covers XXVII–XXXII. The first pair concerns predictive distinctions and hidden addresses, the second concerns memory and dimension, and the third concerns tagged returns and arithmetic constructed from tests. For XXXII review the [prescribed field sequence and hidden coefficients](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxxii). Those classifications are written proofs. Lean checks twelve supporting arithmetic identities.
+
+## Earlier handoff by paper
+
+The priorities below reflect work at the time of each entry. Check the [[Review queue]] and [[Theorem catalogue]] before revising any draft.
 
 [[Paper XXVI Can a system discover its own consistency cost]] identifies the least cost forced by internal experiments. See [[The geometry of indistinguishable worlds]] and [[Why both sides of a product matter]]. Next study noisy stopping certificates and recovery up to isomorphism with a unital or regular promise.
 

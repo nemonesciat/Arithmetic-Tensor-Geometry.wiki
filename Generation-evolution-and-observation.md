@@ -2,7 +2,7 @@
 
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-*Volume III · Research programme · 20 December 2026*
+*Volume III · Research programme* · [[Volume III research]] · [Twelve-part reading path](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md)
 
 **Which operations can generate a structure, what happens when we repeat them, and what can an observer recover?** These are three different experiments. Arithmetic cost enters each experiment. A short rule may still require a large ambient group, deep iteration or high precision to expose a difference.
 
@@ -78,13 +78,15 @@
 
 ## How the papers fit
 
-| Track | Main reading | Connections |
-|---|---|---|
-| Generation | VIII on realization | II on critical geometry, IV on spin models, V on reference tensors |
-| Evolution | I on coefficient growth, II on critical geometry, III on moving prices, X on open and exceptional regions, XI on feedback, XII on embeddings, XIII on changing interactions, XIV on fractal memory, XV on sensitivity, XVI on switching, XVII on arithmetic feedback, XVIII on prime support and costs, XIX on moving bases | IV on partition functions and VIII on deletion |
-| Observation | V on reference cost, VI on adaptive queries, VII on singular learning, IX on group profiles | IV on merging observations, VIII on retained inputs |
+[[Volume III research]] gives the complete paper map in teaching order. The three investigations share a question about the resources needed to preserve a distinction.
 
-[All twenty-six manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
+| Track | Starting experiment | Research question |
+|---|---|---|
+| Generation · Parts 1–4 | Compare a limit created by iteration in Paper I with a parameter inserted in Paper XXXII. | Which costs survive moving information between the rule and the seed? |
+| Evolution · Parts 5–8 | Switch between rules in Paper XVI, then compare the one-bit observation in Paper IV. | What record of earlier interactions survives a change of scale? |
+| Observation · Parts 9–12 | Start with the views of Paper XX and end with [[From internal observation to arithmetic]]. | Which properties remain discoverable when measurements, memory and comparisons are restricted? |
+
+[All 32 manuscripts and source files](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/notes/ternary-growth#standalone-manuscripts-for-review) · [[Research by topic]] · [[A programme for arithmetic tensor dynamics]]
 
 ## A common record for every experiment
 

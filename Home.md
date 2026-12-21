@@ -19,6 +19,8 @@
 
 ## Three ways into the research
 
+[[Volume III research]] maps all 32 drafts to the proposed twelve parts of *The Geometry of Mathematical Information*. See [[Volume III research handoff]] for current priorities.
+
 **Generation.** Can a quadratic rule with integer coefficients produce a transcendental limit? Begin with [[Paper I Transcendental coefficient growth]] and follow the examples in [[Results in arithmetic growth]].
 
 **Evolution.** What changes when a tensor feeds its output back into its next operation? Start with [[Tensor feedback and time]] and [[Results in feedback and memory]].
