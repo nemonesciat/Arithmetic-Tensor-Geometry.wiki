@@ -1,6 +1,6 @@
 # Mathematical question index
 
-[Mathematical questions](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/questions/) · [Discovery benchmark](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/benchmark/) · [Tensor Space](https://nemonesciat.github.io/Tensor-Space/studio-094.html#studio) · [TensorScript](https://github.com/nemonesciat/TensorScript) · [Research wiki](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki)
+[Mathematical questions](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/questions/) · [Discovery benchmark](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/benchmark/) · [Search across projects](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/explore/) · [Tensor Space](https://nemonesciat.github.io/Tensor-Space/explore/) · [TensorScript](https://nemonesciat.github.io/TensorScript/) · [Research wiki](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki)
 
 Use the [interactive index](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/questions/) to search all 96 questions. Each guide below connects three formulations to specific results. A question can lead to a partial answer or an obstruction. Read the assumptions before using it.
 
