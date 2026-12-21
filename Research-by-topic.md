@@ -13,7 +13,7 @@
 
 ## Reading paths
 
-**Internal experiments.** [[Paper XXX Dimension from within]] · [[When do observers measure the same dimension]] · [[Paper XXIX Can an observer learn the dimension of its world]] · [[How much of a world can it remember]] · [[Paper XXVIII Can an observer recover the geometry of its world]] · [[What motion reveals about hidden geometry]] · [[Paper XXVII What geometry must every observer simulate]] · [[Paper XXVI Can a system discover its own consistency cost]] · [[What can a world discover about itself]] · [[The geometry of indistinguishable worlds]]
+**Internal experiments.** [[Paper XXXI Can exchange laws determine geometry and arithmetic]] · [[What arithmetic survives when signals share a name]] · [[Paper XXX Dimension from within]] · [[When do observers measure the same dimension]] · [[Paper XXIX Can an observer learn the dimension of its world]] · [[How much of a world can it remember]] · [[Paper XXVIII Can an observer recover the geometry of its world]] · [[What motion reveals about hidden geometry]] · [[Paper XXVII What geometry must every observer simulate]] · [[Paper XXVI Can a system discover its own consistency cost]] · [[What can a world discover about itself]] · [[The geometry of indistinguishable worlds]]
 
 **Reconstruction.** [[Paper XXV Can consistency costs recover multiplication]] · [[Two algebras with identical costs]] · [[Can an internal observer recover multiplication]]
 

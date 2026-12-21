@@ -2,7 +2,7 @@
 
 **What can observers discover about the laws of their world?** XXI separates computational tasks. XXII and XXIII compare experiments. XXIV prices shared memory. XXV and XXVI ask how to reconstruct a law with and without a cost oracle.
 
-[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii) · [Paper XXVIII](#paper-xxviii) · [Paper XXIX](#paper-xxix) · [Paper XXX](#paper-xxx)
+[Paper XXI](#paper-xxi) · [Paper XXII](#paper-xxii) · [Paper XXIII](#paper-xxiii) · [Paper XXIV](#paper-xxiv) · [Paper XXV](#paper-xxv) · [Paper XXVI](#paper-xxvi) · [Paper XXVII](#paper-xxvii) · [Paper XXVIII](#paper-xxviii) · [Paper XXIX](#paper-xxix) · [Paper XXX](#paper-xxx) · [Paper XXXI](#paper-xxxi)
 
 A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
 
@@ -114,6 +114,19 @@ The full projection test checks elimination of the unknown shift. Read the rank 
 | [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L69-L78) | Size-two matrix experiments recover multiplication | [`recover`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L32) · [`schur`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L19) |
 | [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L98-L105) | Depth two or three for internal product tests | [`scalarResidual`](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/lean/ATG/Reconstruction.lean#L70) |
 | [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/00c8ff7cfc4d8f261fed747874965cd26d43cc8a/notes/visibility/paper-xxv-reconstruction.tex#L124-L130) | Exponential query cost for a marked law | — |
+
+## Paper XXXI
+
+[[Paper XXXI Can exchange laws determine geometry and arithmetic]] · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean)
+
+| Statement | Result | Formal evidence |
+|---|---|---|
+| [Theorem 1](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L40) | Return words through twice the vertex bound recover the graph and probability field. | Written proof |
+| [Theorem 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L69) | Cylinder geometry, ordered interval quotient and uniform convergence. | Written proof |
+| [Theorem 3](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L85) | Simple cycle probabilities characterize finite uniform-input realizability. | [Integer potential equivalence](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L48), [copy identity](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L80) and [monic obstruction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L70) |
+| [Theorem 4](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L135) | Least input alphabet for independent synchronous copies. | [Prime test](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L64) and [deficit arithmetic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L85) |
+| [Theorem 5](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L159) | Two gaps between graph growth, fastest cylinder contraction and exact exchange cost. | Written proof |
+| [Theorem 6](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L179) | Finite discrepancy for a forbidden rational loop. | [Cleared monic obstruction](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/lean/ATG/ExchangeReconstruction.lean#L70) only |
 
 ## Paper XXX
 

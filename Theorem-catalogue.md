@@ -2,7 +2,7 @@
 
 ## Find a statement
 
-Browse 208 entries across the 30 manuscripts, including 162 numbered or lettered theorems. The other entries cover 27 propositions, 12 numbered lemmas, two corollaries, three other named statements and two proposals. Summary references are excluded. These are manuscript labels, not counts of independently verified discoveries.
+Browse 214 entries across the 31 manuscripts, including 168 numbered or lettered theorems. The other entries cover 27 propositions, 12 numbered lemmas, two corollaries, three other named statements and two proposals. Summary references are excluded. These are manuscript labels, not counts of independently verified discoveries.
 
 A Lean link identifies a supporting declaration. It may prove only one step under additional hypotheses. A dash means no specific declaration is mapped here. Use the statement link for the full hypotheses, and check the paper guide for the limits of formalization.
 
@@ -65,7 +65,7 @@ A Lean link identifies a supporting declaration. It may prove only one step unde
 
 ## Computation and internal observers
 
-[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers) · 68 entries
+[All statements in this topic](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers) · 74 entries
 
 | Paper | Question | Entries |
 |---|---|---:|
@@ -79,6 +79,7 @@ A Lean link identifies a supporting declaration. It may prove only one step unde
 | [XXVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxviii) | Which partitions can an observer recover without addresses? | 4 |
 | [XXIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxix) | Which dimensions fit the observations, and how many states does learning require? | 5 |
 | [XXX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxx) | Which dimensions are compatible with exact information exchange? | 5 |
+| [XXXI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxxi) | What geometry, field and input budget do tagged returns determine? | 6 |
 
 Paper XXVII uses [revision d175365](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/d1753657d05511df34a82e6de2e4e3f789c4f688). Earlier catalogue and proof links use [revision 00c8ff7](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/00c8ff7cfc4d8f261fed747874965cd26d43cc8a). The paper guides may link to newer drafts.
 

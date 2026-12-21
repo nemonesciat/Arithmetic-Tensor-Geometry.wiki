@@ -1,5 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+> **Paper XXXI draft 1.** [[Paper XXXI Can exchange laws determine geometry and arithmetic]] asks for checks of the cycle criterion, joint-copy rate and precision bound. [[What arithmetic survives when signals share a name]] extends the alphabet criterion to finite predictive graphs with all short-word probabilities.
+
 > **Paper XXX draft 1.** [[Paper XXX Dimension from within]] asks for checks of the cyclic construction, earlier work on constrained coding and the scope of the three-scale classification. [[When do observers measure the same dimension]] gives a separate finite comparison.
 
 > **Paper XXIX draft 1.** [[Paper XXIX Can an observer learn the dimension of its world]] requests checks of common continuations on pp. 4 and 6 and prior state bounds for reversible learning with faults. [[How much of a world can it remember]] adds a fixed four-coordinate quadratic source for every horizon.

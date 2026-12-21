@@ -11,7 +11,7 @@
 
 | I want to | Start here |
 |---|---|
-| Browse 30 review drafts by question | [[Paper library]] |
+| Browse 31 review drafts by question | [[Paper library]] |
 | Find a result and its exact statement | [[Theorem catalogue]] |
 | Inspect a formal proof or reproduce the build | [[Lean proof index]] |
 | Explore examples, open questions and background | [[Research by topic]] · [[Wiki directory]] |
