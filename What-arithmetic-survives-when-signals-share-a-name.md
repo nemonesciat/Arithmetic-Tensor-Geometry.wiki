@@ -14,6 +14,10 @@ Each class has a shortest reaching word of length at most $N-1$. List possible p
 
 A finite uniform-input generator of the visible process can carry a copy of the predictive class, starting from the reset class and updating it on every emitted letter. This adds memory but no fresh input. The generator now emits a uniquely tagged edge, the class together with its letter. Conversely forget the class on the output of such an edge generator. The two models therefore have the same feasible input alphabets. Apply the [cycle criterion](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/9f7198ef33603d44106b0d0815d4ee83d35cb495/notes/visibility/paper-xxxi-reconstruction.tex#L85) to the reconstructed class graph.
 
+## What changes under a rank bound?
+
+[[Paper XXXII Can an observer construct arithmetic from exchange laws]] uses the rank of the word probability matrix. A finite rank allows infinitely many conditional futures. With a known rank bound and exact comparison, finite tests recover a linear presentation and the visible field. The presentation may contain negative entries, so this does not settle the uniform input question for infinite predictive graphs.
+
 ## What is lost?
 
 Two hidden loops carrying the same symbol may conceal arbitrary bias. Their visible predictive graph has one deterministic loop, for which a one-letter input suffices. This calculation identifies the visible process and gives no way to decide the original bias.

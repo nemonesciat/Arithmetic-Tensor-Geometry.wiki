@@ -11,9 +11,10 @@
 
 | I want to | Start here |
 |---|---|
-| Browse 31 review drafts by question | [[Paper library]] |
+| Browse 32 review drafts by question | [[Paper library]] |
 | Find a result and its exact statement | [[Theorem catalogue]] |
 | Inspect a formal proof or reproduce the build | [[Lean proof index]] |
+| Follow the six experiments on internal observation | [[From internal observation to arithmetic]] |
 | Explore examples, open questions and background | [[Research by topic]] · [[Wiki directory]] |
 
 ## Three ways into the research

@@ -39,3 +39,7 @@ A separate obstruction concerns limited memory. With $h$ hidden states, a forbid
 [Six statements and evidence](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxxi). Please check the arbitrary initial distribution in Theorem 3, synchronization of independent copies in Theorem 4 and the difference between a single repeated-word test and full process approximation in Theorem 6. The Lean module covers integer potentials and local arithmetic implications. General reconstruction, probability and analytic arguments are written proofs.
 
 Compare [cyclic products](https://people.math.wisc.edu/hans/cycdiag.pdf), [graph scaling](https://arxiv.org/abs/0808.1992), [finite transducers](https://arxiv.org/abs/1904.09133) and [weighted automata](https://arxiv.org/abs/2009.01217). Priority remains open. The previous maximum-entropy case appears in [[Paper XXX Dimension from within]].
+
+## Next experiment
+
+[[Paper XXXII Can an observer construct arithmetic from exchange laws]] removes the visible tags and asks how a field can be built from word tests and comparison. See [[From internal observation to arithmetic]] for the six-paper route.

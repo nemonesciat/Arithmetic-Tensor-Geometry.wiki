@@ -237,6 +237,8 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Paper XXVIII Can an observer recover the geometry of its world]]
 - [[Paper XXIX Can an observer learn the dimension of its world]]
 - [[Paper XXX Dimension from within]]
+- [[From internal observation to arithmetic]]
+- [[Paper XXXII Can an observer construct arithmetic from exchange laws]]
 - [[Paper XXXI Can exchange laws determine geometry and arithmetic]]
 - [[What arithmetic survives when signals share a name]]
 - [[When do observers measure the same dimension]]
