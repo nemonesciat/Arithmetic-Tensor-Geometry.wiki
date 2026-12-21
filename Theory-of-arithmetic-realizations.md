@@ -14,7 +14,7 @@ A geometric law F becomes a computation after choosing coordinates U, arithmetic
 
 | Direction | Current answer | Next stronger test |
 |---|---|---|
-| Finite simulation | One encoded transition per rounded update | Eliminate all unintended recurrent states |
+| Finite simulation | All trajectories enter the code in the guarded construction | Minimize rank at fixed margin |
 | Autonomous memory | Affine globally, quadratic on an invariant cube | Minimize dimension at fixed noise margin |
 | Arithmetic centers | A digit readout, and a complexity obstruction for algebraic irrationals | Classify graph frequencies without assuming normal digits |
 | Frames | An explicit rational rotation erases every simulated rule | Characterize all preserving frames |
@@ -25,4 +25,4 @@ A geometric law F becomes a computation after choosing coordinates U, arithmetic
 
 [Alon, Dewdney and Ott](https://people.cs.georgetown.edu/~cnewport/teaching/cosc844-spring17/pubs/nn-finite.pdf) study neural simulation of automata. [Goles and Olivos](https://www.sciencedirect.com/science/article/pii/0012365X80901211) study symmetric threshold dynamics. [Baier and collaborators](https://arxiv.org/abs/2009.13353) study rounded reachability. [Akiyama and Pethő](https://arxiv.org/abs/1206.3868) study periodic orbits of discretized rotations. [Adamczewski and Bugeaud](https://annals.math.princeton.edu/2007/165-2/p04) supply the digit complexity theorem. The proposed contribution connects these questions under strong restrictions on what the exact map can remember.
 
-The sharpest open design question is whether every prescribed recurrent graph can be the entire recurrent graph of a rounded square-zero contraction. Containing a faithful copy does not settle that question.
+[[Entire recurrent graphs and unbounded computation]] answers the earlier question about unintended cycles. The remaining optimization problem is to realize a prescribed recurrent graph with minimum rank, wiring and arithmetic precision. Compare [OpenAI's arithmetic tensor geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026), which measures wire cost for a different tensor transport problem. We have no formal reduction between the two cost models.

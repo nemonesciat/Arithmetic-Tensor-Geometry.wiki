@@ -1,12 +1,12 @@
 # Paper XXXV · The arithmetic dynamics of representation
 
-[Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
+[Review draft 2](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxv-realizations.tex) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/04-realizations) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/RoundedDynamics.lean) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
 
 **Can a contraction realize arbitrary finite dynamics through rounding?** Yes on an invariant code. For each deterministic rule on n states, we construct a rational affine contraction in 2(n+1) coordinates. Each rounded update simulates one transition. Without rounding all inputs coalesce by step two. A rational rotation makes all rounded inputs coalesce by step two as well, at every grid spacing.
 
 ## How information returns
 
-Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Near two half-grid boundaries a small write rounds to duplicated signs, whose readout recovers the sign. The coefficient table directs the next state. Reporting a result on encoded states allows additional recurrent states elsewhere.
+Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Near two half-grid boundaries a small write rounds to duplicated signs, whose readout recovers the sign. The coefficient table directs the next state. The original encoding can leave extra cycles. Theorem 6 changes the biases and adds a reset rule. All lattice paths now enter the intended code, so the entire recurrent graph is precisely the prescribed periodic part. There are still extra transient states. See [[Entire recurrent graphs and unbounded computation]].
 
 ## Theorem catalogue
 
@@ -17,6 +17,15 @@ Read a pair as 4x − 3y. Write z as (3z,4z). Reading that write gives zero. Nea
 | 3. Rational center implies eventual periodicity of the recurrent graph across binary precisions | Written proof by lattice translation and modular multiplication. |
 | 4. A binary register returns every ninth bit. A rational rotation erases it at every precision | Written proof and 108 enumerated graphs. A single symmetric positive definite contracting step admits no nonconstant grid cycle. |
 | 5. One-dimensional fixed-point counts recover adjacent binary differences | Lean checks the rational threshold. The irrational extension and complexity argument are written. |
+
+## Revision 2
+
+| Result | Evidence |
+|---|---|
+| 6. Global capture with no extra cycles | [ATG.Entire](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Entire.lean) proves the Boolean part. The manuscript proves lattice capture. |
+| 7. Two ticks per elementary cellular step | Written construction, 32,256 finite ring checks. Unbounded computation requires unbounded storage. |
+| 8. Image rank and a hyperplane region bound | Written proof under maximum row sum below one half and no recurrent rounding ties. |
+| 9. Frequency obstruction and replicated memory | Written proof. Limiting block frequencies miss sparse changes. Distributed repetition corrects a bounded fraction of flips per coordinate block. |
 
 ## Checks and limitations
 
