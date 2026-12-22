@@ -1,5 +1,9 @@
 # Volume III research handoff
 
+**Paper XLIV · [What it costs to make one ball look like two](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two)** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py)
+
+Next test the cost of hiding a pattern from two different window widths. In two dimensions different axes can satisfy the two constraints. Check prior work on local balance before claiming novelty.
+
 **Formal proofs** · [Adaptive trees](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGame.lean) · [Exact small caps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGrid.lean) · [All-cap upper bound](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeCover.lean) · [Clock, channel and orbit](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Protocols.lean)
 
 Lean proves Theorem 4 over integer coefficients and arbitrary integer inputs. The minimum worst-case depth is nine at cap one and 8H − 7 for H ≥ 2. At cap three, 17 calls suffice and 16 cannot suffice. This proof covers adaptive learning. The fixed-list optima and profile counts have separate evidence.
@@ -12,7 +16,7 @@ Lean proves Theorem 4 over integer coefficients and arbitrary integer inputs. Th
 
 [Adaptive divisibility tests](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/vi-theorem-4/) · [Maintaining a shared bit](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/xxiv-theorem-2/) · [One extra tick on a path](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [Prediction and update errors](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
 
-The 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
+The earlier 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
 
 [Volume III research programme and review questions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Volume-III-research-programme) · [Status by paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
 

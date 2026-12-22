@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+**Paper XLIV · [What it costs to make one ball look like two](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two)** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py)
+
+In ATG.WindowCost, `cycle_bound` proves the parity condition and lower bound for a balanced binary cycle. `attain` constructs matching stripes. Both use only propext and Quot.sound.
+
 **Formal proofs** · [Adaptive trees](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGame.lean) · [Exact small caps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGrid.lean) · [All-cap upper bound](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeCover.lean) · [Clock, channel and orbit](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Protocols.lean)
 
 Lean proves Theorem 4 over integer coefficients and arbitrary integer inputs. The minimum worst-case depth is nine at cap one and 8H − 7 for H ≥ 2. At cap three, 17 calls suffice and 16 cannot suffice. This proof covers adaptive learning. The fixed-list optima and profile counts have separate evidence.
@@ -13,7 +17,7 @@ Lean proves Theorem 4 over integer coefficients and arbitrary integer inputs. Th
 
 [[Paper XXXVIII The least length of a hidden mode]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
-[[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [Papers I–XLIII and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 

@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+**Paper XLIV · [What it costs to make one ball look like two](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two)** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py)
+
+Theorem 1 bounds hidden routing information. Theorem 2 gives the exact minimum of 2nᵈ/g cuts for balanced side-r boxes on a side-n torus when g = gcd(n,r) is even. Odd g is impossible. Theorem 3 gives sharp costs at selected tolerances. Theorem 4 gives inverse-resolution perimeter growth at fixed tolerance on the unit ball.
+
 
 [Discussion of information and inertia](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-inertia-of-information) · [[Scale selection and joint reconstruction]]
 
@@ -7,7 +11,7 @@
 
 [Paper XXXVIII · Hidden modes on metric graphs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXVIII-The-least-length-of-a-hidden-mode) · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
-[[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [Papers I–XLIII and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 
