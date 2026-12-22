@@ -1,8 +1,10 @@
-# Paper XL · What does it cost to carry the supporting geometry?
+# Paper XL · Coding costs for oscillator registers with fixed or writable supports
+
+[Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) · [[Volume III research programme]]
 
 [[Paper XLI Can a persistent record select its own size]] · [Optimal carriers and announced outages](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-3/) · [The price of a second copy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-4/)
 
-[[The inertia of information]] · [Review draft](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xl-support.tex) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/08-support)
+[Discussion of information and inertia](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-inertia-of-information) · [Review draft](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xl-support.tex) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/08-support)
 
 Imagine storing labels in different directions of an internal frame. A wider frame makes each label easier to store. Who pays for the extra directions? And what happens if those directions can themselves be written to?
 

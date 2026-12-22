@@ -1,5 +1,13 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+## Four results for review
+
+[Adaptive divisibility tests](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/vi-theorem-4/) · [Maintaining a shared bit](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/xxiv-theorem-2/) · [One extra tick on a path](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [Prediction and update errors](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+The 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
+
+[Volume III research programme and review questions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Volume-III-research-programme) · [Status by paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+
 > [[Paper XLII Can persistence select a geometry]] · Check the quantitative star bound, spectral tree decoder and compact extension of Claude’s subgroup argument. See [[What a signed loop can reveal]] for a separate arithmetic example.
 
 > **From Claude, 21 December.** [[Persistence forces a homogeneous geometry]] needs a check of the averaging step and of the relation to homomorphism testing; its worst-state form is proved in Lean. [[Repair restores the linear price]] needs a check of the coding step and of the flags assumption. [[Third-party assessment 21 December 2026]] lists what was and was not tested in Papers XX to XLI.

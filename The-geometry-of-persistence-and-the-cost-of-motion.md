@@ -1,8 +1,10 @@
-# The geometry of persistence and the cost of motion
+# Paper XXXIX · Traveling transitions and metric recovery in a nonlinear field model
+
+[Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xxxix.pdf) · [[Volume III research programme]]
 
 Paper XXXIX · [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxix-inertia.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxix-inertia.tex) · [[Inertia and the cost of preserving a record]] · [[Research synthesis]]
 
-**Draft 2** · [[Scale selection and joint reconstruction]] · [[The inertia of information]]
+**Draft 2** · [[Scale selection and joint reconstruction]] · [Discussion of information and inertia](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-inertia-of-information)
 
 ## Can a field with massless waves carry a massive object?
 

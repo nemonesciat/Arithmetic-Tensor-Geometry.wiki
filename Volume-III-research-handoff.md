@@ -1,13 +1,21 @@
 # Volume III research handoff
 
-[[The inertia of information]] · [[Scale selection and joint reconstruction]]
+## Four results for review
 
-**Paper XXXIX** · [[The geometry of persistence and the cost of motion]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of nine results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
+[Adaptive divisibility tests](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/vi-theorem-4/) · [Maintaining a shared bit](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/xxiv-theorem-2/) · [One extra tick on a path](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [Prediction and update errors](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+The 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
+
+[Volume III research programme and review questions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Volume-III-research-programme) · [Status by paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+
+[Discussion of information and inertia](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-inertia-of-information) · [[Scale selection and joint reconstruction]]
+
+**Paper XXXIX** · [Traveling transitions and metric recovery in a nonlinear field model](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-geometry-of-persistence-and-the-cost-of-motion) · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of nine results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
 
 
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
-**Transport checkpoint.** Review the first-frequency prime formula in [[Paper XXXVIII The least length of a hidden mode]]. Next test leakage under detuning. The graph is given and the scale minimum assumes a separate tension law.
+**Transport checkpoint.** Review the first-frequency prime formula in [Paper XXXVIII · Hidden modes on metric graphs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXVIII-The-least-length-of-a-hidden-mode). Next test leakage under detuning. The graph is given and the scale minimum assumes a separate tension law.
 
 **Current checkpoint.** [[Research synthesis]] collects 43 drafts and five next questions. Review the update inequality in [[Minimum predictive geometry]] and the deadline bound in [[Arithmetic links and spatial cuts]]. A proposed follow-up repeats the three-bit comparison, with local flips in place of uniform masks.
 
@@ -17,7 +25,7 @@
 
 [[Paper XLI Can a persistent record select its own size]] · [Phase readout](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-2/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/CarrierScale.lean)
 
-[[Paper XL The inertia of information]] · [Maintenance theorem](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/SupportCost.lean)
+[Paper XL Coding costs for oscillator registers with fixed or writable supports](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XL-The-inertia-of-information) · [Maintenance theorem](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xl-7/) · [Lean steps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/SupportCost.lean)
 
 **Book outline.** [[Volume III research]] now maps Papers I–XXXII to the twelve parts of [The Geometry of Mathematical Information](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/volume-iii/README.md). The [research notes](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/volume-iii-research.md) give one experiment per part. The manuscripts remain drafts for review.
 

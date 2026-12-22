@@ -1,5 +1,13 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+## Four results for review
+
+[Adaptive divisibility tests](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/vi-theorem-4/) · [Maintaining a shared bit](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/xxiv-theorem-2/) · [One extra tick on a path](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [Prediction and update errors](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
+
+The 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
+
+[Volume III research programme and review questions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Volume-III-research-programme) · [Status by paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
+
 [[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
 
 [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
@@ -20,9 +28,9 @@
 | Can observers calibrate each other? | [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) |
 | Can persistence select a geometry? | [[Paper XLII Can persistence select a geometry]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xlii.pdf) · [[Persistence forces a homogeneous geometry]] |
 | Can a record select its own size? | [[Paper XLI Can a persistent record select its own size]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) |
-| What does it cost to maintain the carrier? | [[Paper XL The inertia of information]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) |
-| Can internal transport give discrete masses? | [[Paper XXXVIII The least length of a hidden mode]] · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/) |
-| Can massless waves coexist with collective inertia? | [[The geometry of persistence and the cost of motion]] · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/07-inertia) |
+| What does it cost to maintain the carrier? | [Paper XL Coding costs for oscillator registers with fixed or writable supports](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XL-The-inertia-of-information) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) |
+| Which graph modes are invisible at the terminals? | [Paper XXXVIII · Hidden modes on metric graphs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXVIII-The-least-length-of-a-hidden-mode) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/) |
+| Can massless waves coexist with collective inertia? | [Traveling transitions and metric recovery in a nonlinear field model](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-geometry-of-persistence-and-the-cost-of-motion) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/07-inertia) |
 
 <details>
 <summary>Working pages, theorem links and code</summary>
@@ -131,7 +139,7 @@ XXI separates computational tasks. XXII and XXIII compare experiments. XXIV pric
 |---|---|---|
 | XXVII | What geometry must every observer simulate? | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXVII-What-geometry-must-every-observer-simulate) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxvii) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxvii/paper.pdf) |
 | XXVIII | Can an observer recover the geometry of its world? | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXVIII-Can-an-observer-recover-the-geometry-of-its-world) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxviii) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxviii/paper.pdf) |
-| XXIX | Can an observer learn the dimension of its world? | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXIX-Can-an-observer-learn-the-dimension-of-its-world) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxix) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/paper.pdf) |
+| XXIX | Inferring coordinate count from finite prime-power maps | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXIX-Can-an-observer-learn-the-dimension-of-its-world) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxix) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/paper.pdf) |
 | XXX | Dimension from within | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXX-Dimension-from-within) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxx) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxx/paper.pdf) |
 | XXXI | Can exchange laws determine geometry and arithmetic? | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXI-Can-exchange-laws-determine-geometry-and-arithmetic) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxxi) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxi/paper.pdf) |
 | XXXII | Can an observer construct arithmetic from exchange laws? | [Guide](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXII-Can-an-observer-construct-arithmetic-from-exchange-laws) · [Results](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxxii) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxii/paper.pdf) |

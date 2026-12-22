@@ -1,6 +1,8 @@
+# Paper XXIX · Inferring coordinate count from finite prime-power maps
+
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]]
 
-**Paper XXIX · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/internal_dimension.py)
+**Paper XXIX · Review draft 2** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxix-dimension.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxix-dimension.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/lean/ATG/InternalDimension.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/internal_dimension.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxix/source.zip) · [[Research credits]]
 
@@ -38,7 +40,7 @@ These are memory states. The cost starts after the reports have been obtained. F
 
 With unrestricted updates the learner can stop counting exclusions once they exceed the fault budget. A reversible register must permit undoing the last update given the report. On a descending sequence of clean reports, the final answer reveals the last one. Cancel that update and repeat. Hence all descending histories must have different final states.
 
-[Theorem 5](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/0597389ba099085184d1d41478a504089494522e/notes/visibility/paper-xxix-dimension.tex#L117) extends the argument to faults by changing the report order. At horizon $N>f$, a reversible observer requires exactly as many states as in the clean case. The partial increment maps extend to permutations. This concerns reversible updates of an isolated register. A learner exporting discarded information to its surroundings has a different budget.
+[Theorem 5](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxix-dimension.tex#L117) extends the argument to faults by changing the report order. At horizon $N>f$, a reversible observer requires exactly as many states as in the clean case. The partial increment maps extend to permutations. This concerns reversible updates of an isolated register. A learner exporting discarded information to its surroundings has a different budget.
 
 ## Review and literature
 

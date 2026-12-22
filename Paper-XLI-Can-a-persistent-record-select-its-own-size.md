@@ -1,8 +1,10 @@
-# Can a persistent record select its own size?
+# Paper XLI · Radius optimization for cyclic phase codes under prescribed tension
+
+[Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) · [[Volume III research programme]]
 
 [[Paper XLII Can persistence select a geometry]] · [[Repair restores the linear price]] · [[What a signed loop can reveal]]
 
-[[The inertia of information]] · [[Paper XL The inertia of information]] · [Paper XLI](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/09-scale)
+[Discussion of information and inertia](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-inertia-of-information) · [Paper XL Coding costs for oscillator registers with fixed or writable supports](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XL-The-inertia-of-information) · [Paper XLI](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xli.pdf) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/09-scale)
 
 **A record can select a preferred size under a specified energy law. The law supplies the units.** This distinction matters if we want to explain where mass comes from.
 

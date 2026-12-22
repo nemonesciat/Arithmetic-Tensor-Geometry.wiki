@@ -1,4 +1,6 @@
-# Paper XXXVIII · The least length of a hidden mode
+# Paper XXXVIII · Hidden modes on metric graphs and readout bounds for rigid profiles
+
+[Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xxxviii.pdf) · [[Volume III research programme]]
 
 [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.tex) · [[Internal transport and effective mass]]
 
