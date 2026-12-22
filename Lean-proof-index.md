@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[Determinacy and axiomatics programme](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Determinacy-and-axiomatics-in-arithmetic-tensor-geometry) · [Paper XLV · The cost of witnessing a hidden pattern](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLV-The-cost-of-witnessing-a-hidden-pattern) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlv-witness.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WitnessGame.lean)
+
+ATG.WitnessGame proves adaptive_iff_cover, transfer under explicit hypotheses and no_bounded_plan. The projection argument remains a manuscript proof.
+
 **Paper XLIV · [What it costs to make one ball look like two](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two)** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py)
 
 In ATG.WindowCost, `cycle_bound` proves the parity condition and lower bound for a balanced binary cycle. `attain` constructs matching stripes. Both use only propext and Quot.sound.

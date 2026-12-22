@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[Determinacy and axiomatics programme](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Determinacy-and-axiomatics-in-arithmetic-tensor-geometry) · [Paper XLV · The cost of witnessing a hidden pattern](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLV-The-cost-of-witnessing-a-hidden-pattern) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlv-witness.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WitnessGame.lean)
+
+XLV reduces adaptive detection to a covering list, proves sharp hiding costs for box averages with a fixed even divisor per axis and identifies classical covering numbers on binary cubes.
+
 **Paper XLIV · [What it costs to make one ball look like two](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two)** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean) · [Experiments](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py)
 
 Theorem 1 bounds hidden routing information. Theorem 2 gives the exact minimum of 2nᵈ/g cuts for balanced side-r boxes on a side-n torus when g = gcd(n,r) is even. Odd g is impossible. Theorem 3 gives sharp costs at selected tolerances. Theorem 4 gives inverse-resolution perimeter growth at fixed tolerance on the unit ball.
