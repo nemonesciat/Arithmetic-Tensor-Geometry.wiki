@@ -1,5 +1,9 @@
 # Paper XXXVII · What must two predictors agree on?
 
+**Draft 2 proof review.** Lean now verifies the orbit sum under a reindexing hypothesis. Pair construction and the entropy argument remain written.
+
+[Four proof reviews](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Four-proof-reviews) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ReviewBounds.lean) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/review_checks.py)
+
 [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvii-prediction.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxvii-prediction.tex) · [[Minimum predictive geometry]]
 
 1. [Shared response space](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-1/) gives a minimal state set relative to tests, plus a recovery threshold under uniform errors.
