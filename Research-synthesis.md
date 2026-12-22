@@ -1,6 +1,6 @@
 # What can a system afford to remember?
 
-[[From independent copies to observable histories]] · Papers I–XLVII and recent spectral results
+[[From independent copies to observable histories]] · Papers I–XLVIII and recent spectral results
 
 Papers I–XLIII · 43 review drafts · 219 original catalogue entries · 85 applied statements
 
