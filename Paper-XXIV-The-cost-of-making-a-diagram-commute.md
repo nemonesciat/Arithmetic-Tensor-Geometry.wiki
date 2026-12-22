@@ -1,10 +1,10 @@
 [[Paper library]] · [Statement index for XXIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxiv) · [[Lean proof index]]
 
-**Draft 3 proof review.** The first positive return of a phase-zero label divides the clock size. Lean checks the resulting count under explicit shift and separation assumptions.
+**Draft 4 proof review.** Lean proves the minimum common clock alphabet is twice the least prime factor of n for every n ≥ 2, including the reduction from both readers and the attaining code.
 
 [Four proof reviews](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Four-proof-reviews) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ReviewBounds.lean) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/review_checks.py)
 
-**Review draft 3** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py)
+**Review draft 4** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxiv-commuting.tex) · [Selected Lean proofs](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/DiagramCost.lean) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/diagram_cost.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxiv/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxiv/source.zip) · [[Research credits]]
 

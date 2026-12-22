@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+**Formal proofs** · [Adaptive trees](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGame.lean) · [Exact small caps](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeGrid.lean) · [All-cap upper bound](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ProbeCover.lean) · [Clock, channel and orbit](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Protocols.lean)
+
+For the nine-coordinate residue model, Lean proves the exact nine-question optimum at caps one and two and the upper bound 8H − 7 for every H ≥ 2. It derives the matching lower bound from a two-question family certificate. Constructing that certificate for the actual probes at higher caps remains open in Lean. Lean proves the minimum common clock alphabet is twice the least prime factor of n for every n ≥ 2, including the reduction from both readers and the attaining code.
+
 [Four proof reviews](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Four-proof-reviews) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ReviewBounds.lean) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/review_checks.py)
 
 
