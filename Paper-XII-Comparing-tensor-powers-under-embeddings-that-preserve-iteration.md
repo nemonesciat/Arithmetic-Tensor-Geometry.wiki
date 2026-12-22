@@ -70,3 +70,5 @@ Section 11 also shows that a finite list of tree flattening ranks is constant ou
 Can we extend completeness to active products that remain mixed over a splitting field? In particular, can a real semiring character separate the specific binary rules of [[Paper XI One tensor orbit three arithmetic spectra]]? The paper gives a counterexample to unrestricted real completeness, not a general duality theorem.
 
 [[The dyadic output orbit and its distributions]] · [[Counting distinguishable arithmetic outputs]] · [[Literature watch]]
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]]

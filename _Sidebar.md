@@ -1,6 +1,7 @@
 **[[Home]]**
 
 **Library**
+- [[From independent copies to observable histories]]
 - [[Paper library]]
 - [[Theorem catalogue]]
 - [[Lean proof index]]

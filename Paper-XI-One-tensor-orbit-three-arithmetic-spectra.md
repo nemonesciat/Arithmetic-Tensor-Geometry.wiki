@@ -44,3 +44,5 @@ The distinction concerns **how large the output set is** and **how much input me
 ## Review priorities
 
 Check the return chart and its exceptional directions, the binary carry, the endpoint convention, the sum of two copies of the return set and the prevalence calculation under lattice changes. Sections 8–9 give a compact proof of four laws at one format and an example preserving the entire spectrum while changing prevalence. See [[Prevalence and diversity of arithmetic growth]] and [[Literature watch]]. The main theorems remain written arguments with selected formalized identities.
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]]

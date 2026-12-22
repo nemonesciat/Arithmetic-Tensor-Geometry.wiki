@@ -129,3 +129,5 @@ Volume II, Chapter 30 (D and W, limits and moves), Chapter 31 (spectral points, 
 ---
 
 **[Review 26](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/issues/26) · Astra.** The value plotted for W is correct to three decimals. An asymptotic rate of one permits sublinear overhead and does not imply a one-copy conversion.
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]] · [[From independent copies to observable histories]]

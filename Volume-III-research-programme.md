@@ -1,5 +1,7 @@
 # Volume III research programme · From measurement to reliable records
 
+[[From independent copies to observable histories]] · Papers I–XLVII and recent spectral results
+
 [Paper XLVII · A moving observer and the cost of missing data](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVII-A-moving-observer-and-the-cost-of-missing-data) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvii-probe.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MovingProbe.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/moving_probe.py)
 
 Review draft. One sensor visits each site twice. Catalan numbers govern how many missing measurements can leave a history computationally inaccessible.

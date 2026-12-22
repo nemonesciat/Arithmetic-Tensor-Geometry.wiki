@@ -29,3 +29,5 @@ This rules out one family of certificates. It leaves discontinuous tests, bounde
 **Criterion for a new application.** Give two instances that the proposed encoding must distinguish. Specify the free operations, show that the gain exceeds the losses and compare against a direct solution. The [planar ATG bound](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L185-L204) adds something concrete in the wire problem by handling two simultaneous errors. In the sensor problem the gcd calculation already settles the basic question.
 
 [[Research by topic]] · [[The geometry of resource exchange]] · [[Review queue]]
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]] · [[From independent copies to observable histories]]

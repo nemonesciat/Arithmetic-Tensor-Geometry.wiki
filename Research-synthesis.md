@@ -1,6 +1,8 @@
 # What can a system afford to remember?
 
-43 review drafts · 219 original catalogue entries · 85 applied statements
+[[From independent copies to observable histories]] · Papers I–XLVII and recent spectral results
+
+Papers I–XLIII · 43 review drafts · 219 original catalogue entries · 85 applied statements
 
 [All papers and result links](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Machine-readable guide](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/research.json)
 

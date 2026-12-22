@@ -469,3 +469,5 @@ This directory lists all other articles alphabetically, including early drafts a
 - [[Why the cheapest digits stop]]
 - [[Why the Euclidean exponent appears]]
 - [[Working with the Tensor Space repository]]
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]] · [[From independent copies to observable histories]]

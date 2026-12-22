@@ -15,3 +15,5 @@ There is also a topological distinction. Each standardized law has finite suppor
 Write $F(n,K)=\Pr(S_n\le K)$. Sending $K$ to infinity first gives 1 and then 1 again as $n$ grows. Sending $n$ to infinity first gives 0 and then 0 again. A precision budget that moves with the power interpolates between those results. See [[The critical precision]].
 
 **Question for tensors.** Which measurement is canonical when there is no Smith diagonal? Flattenings give intrinsic distributions once a grouping of slots is named. The exponents of an arbitrary decomposition can be changed by adding cancelling products. Before asserting a distributional limit one must either fix a selection rule or prove independence from it.
+
+[[The sharp universal rank exponent]] · [[Rank under feedback]] · [[From independent copies to observable histories]]
