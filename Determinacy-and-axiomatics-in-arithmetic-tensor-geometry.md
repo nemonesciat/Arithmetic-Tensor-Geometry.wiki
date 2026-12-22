@@ -1,5 +1,15 @@
 # Determinacy and axiomatics in arithmetic tensor geometry
 
+[Paper XLVII · A moving observer and the cost of missing data](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVII-A-moving-observer-and-the-cost-of-missing-data) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvii-probe.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MovingProbe.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/moving_probe.py)
+
+## Second case study · One trajectory, different reconstruction tasks
+
+1. **Logical classification.** Classify a tensor law with its observation protocol and class of admissible records. A fixed clock and periodic mask permit bounded lookahead. Variable masks of density zero already give a weak König’s lemma reversal.
+2. **Arithmetic.** The same trajectory has Catalan coefficients over every finite residue ring. Prime-power isolation works for each prime divisor. The near-logarithmic hardness example uses an even modulus. The optimal odd-modulus loss rate is open.
+3. **Internal observers.** If a bit must be decided after a finite inspection, two indistinguishable continuations can force different answers. This rules out a continuous strategy even when every individual solution is computable from its record. An embedded observer must also satisfy the local law, a stronger condition still to study.
+4. **Autonomy.** A finite-state clock without input gives eventual periodicity. The reversal allows information in which readings are missing. Theorem 6 realizes the binary reversal with one fixed controller using only earlier retained readings. It reserves control positions. Next remove that convention.
+5. **Determinacy.** Challenging a finite contradiction gives an open win condition. Producing a compatible infinite seed is a different task. Full AD is unnecessary for these compactness results. Seek a genuinely different payoff class before proposing stronger axioms.
+
 [Paper XLVI · One reading or two?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvi-pascal.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PascalWitness.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/pascal_witness.py)
 
 ## First case study across the five questions
