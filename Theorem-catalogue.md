@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+[Paper XLVI · One reading or two?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvi-pascal.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PascalWitness.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/pascal_witness.py)
+
+XLVI proves one-reading reconstruction and gives a weak König’s lemma reversal for variable two-reading records under one XOR evolution. Further results price finite parity certificates, fixed mandatory timetables and optional dyadic slots.
+
 [Determinacy and axiomatics programme](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Determinacy-and-axiomatics-in-arithmetic-tensor-geometry) · [Paper XLV · The cost of witnessing a hidden pattern](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLV-The-cost-of-witnessing-a-hidden-pattern) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlv-witness.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WitnessGame.lean)
 
 XLV reduces adaptive detection to a covering list, proves sharp hiding costs for box averages with a fixed even divisor per axis and identifies classical covering numbers on binary cubes.

@@ -1,5 +1,15 @@
 # Determinacy and axiomatics in arithmetic tensor geometry
 
+[Paper XLVI · One reading or two?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvi-pascal.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PascalWitness.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/pascal_witness.py)
+
+## First case study across the five questions
+
+1. **Consistency.** Finite realizations form a binary tree. A branch realizes every reading.
+2. **Foundational strength.** Under one XOR rule, a complete table with one reading per site admits direct recursion. The general two-reading assertion with variable timing is equivalent over RCA₀ to weak König’s lemma. Full AD plays no role.
+3. **Internal access.** A computable record can have solutions but no computable one. If a solution is unique it is computable in this model.
+4. **Cost.** A forced parity has a finite certificate. Its minimum reading count is the shortest representation as a sum of measurement rows. For a fixed computable mandatory timetable, deciding span membership is exactly the oracle strength of uniform selection.
+5. **Representation.** Optional slots without effective deadlines change what a computable observer can do. This gives a measurable difference between input conventions. Whether changing set-theoretic regularity assumptions changes an operational price with instruments held fixed remains open.
+
 **Volume III · Independent research programme** · [[Paper XLV The cost of witnessing a hidden pattern]] · [[Paper XLIV What it costs to make one ball look like two]] · [[Volume III research programme]]
 
 Can an observer afford to establish that something exists? Start by writing down the difference that counts as evidence. A nonzero tensor entry, a winning move, a point satisfying an equation and a proof accepted by a checker are different witnesses.

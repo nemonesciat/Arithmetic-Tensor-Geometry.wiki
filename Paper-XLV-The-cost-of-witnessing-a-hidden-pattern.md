@@ -1,5 +1,9 @@
 # Paper XLV · The cost of witnessing a hidden pattern
 
+[Paper XLVI · One reading or two?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvi-pascal.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PascalWitness.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/pascal_witness.py)
+
+Review draft. Under the same binary evolution, an observer can verify every finite prefix of a record yet have no algorithm for constructing one compatible infinite history.
+
 **Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlv-witness.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlv-witness.tex) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/witness_game.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WitnessGame.lean) · [[Determinacy and axiomatics in arithmetic tensor geometry]]
 
 A designer secretly fills a four-dimensional binary cube with eight plus signs and eight minus signs. The observer tests for a signal against an all-zero reference. One setting retains two coordinates and averages out the other two. It returns four means. One nonzero mean is a witness.
