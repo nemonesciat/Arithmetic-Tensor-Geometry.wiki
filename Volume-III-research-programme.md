@@ -1,5 +1,11 @@
 # Volume III research programme · From measurement to reliable records
 
+<!-- library -->
+**[Search the complete library](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/)** · 49 papers · 329 results · 1,541 Lean declarations
+
+[How to reuse a proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Reusing-the-library) · [Lean modules](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/) · [Machine-readable catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/library.json)
+<!-- /library -->
+
 [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor) · Relative controls redistribute a fixed total response across modes. For a simple graph with calibrated integer half-gaps satisfying additive separation, spectral moments through order three recover the edge assignment at one exact temperature under the stated arithmetic hypotheses.
 
 [One symmetric tensor on every tree · Paper XLVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVIII-One-symmetric-tensor-on-every-tree) · The number of disjoint paths determines the supremal rank exponent for trees when the fixed gate width can be chosen freely. At binary width over the two-element field, symmetry can force exponential loss.

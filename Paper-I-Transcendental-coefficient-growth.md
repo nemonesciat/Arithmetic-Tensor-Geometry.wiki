@@ -1,5 +1,9 @@
 [[Paper library]] · [Statement index for I](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-i) · [[Lean proof index]]
 
+<!-- library -->
+[6 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/i/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=I) · [[Reusing the library]]
+<!-- /library -->
+
 [Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-i-growth.tex) · [[Three papers for review]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/i/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/i/source.zip) · [[Research credits]]

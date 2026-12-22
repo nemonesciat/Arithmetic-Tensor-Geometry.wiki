@@ -1,5 +1,9 @@
 [[Paper library]] · [Statement index for III](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-iii) · [[Lean proof index]]
 
+<!-- library -->
+[7 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/iii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=III) · [[Reusing the library]]
+<!-- /library -->
+
 [Read the PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.pdf) · [LaTeX source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-iii-prices.tex) · [[Three papers for review]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/iii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/iii/source.zip) · [[Research credits]]

@@ -1,5 +1,9 @@
 [[Paper library]] · [Statement index for VII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-observation-and-learning#paper-vii) · [[Lean proof index]]
 
+<!-- library -->
+[3 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/vii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=VII) · [[Reusing the library]]
+<!-- /library -->
+
 *Review draft 1 · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vii-singular.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/paper-vii-singular.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Singular.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/ternary-growth/singular.py) · 19 December 2026*
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/vii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/vii/source.zip) · [[Research credits]]

@@ -1,5 +1,9 @@
 # Paper XL · Coding costs for oscillator registers with fixed or writable supports
 
+<!-- library -->
+[7 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xl/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XL) · [[Reusing the library]]
+<!-- /library -->
+
 [Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xl-support.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
 
 A relative signal can carry a readable label yet contribute zero response to common translation. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.

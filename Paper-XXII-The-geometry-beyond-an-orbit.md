@@ -1,5 +1,9 @@
 [[Paper library]] · [Statement index for XXII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxii) · [[Lean proof index]]
 
+<!-- library -->
+[8 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXII) · [[Reusing the library]]
+<!-- /library -->
+
 **Draft 2 for review** · [Paper](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxii-beyond.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxii-beyond.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transverse.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/transverse.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxii/source.zip) · [[Research credits]]

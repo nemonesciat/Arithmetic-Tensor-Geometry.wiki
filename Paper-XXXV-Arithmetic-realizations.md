@@ -1,5 +1,9 @@
 # Paper XXXV · The arithmetic dynamics of representation
 
+<!-- library -->
+[21 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXV) · [[Reusing the library]]
+<!-- /library -->
+
 [[Space faults and radix]] · [[Paper XXXVI Radix and arithmetic memory]]
 
 [[Circuits in a frame]] · [All applied statements](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)

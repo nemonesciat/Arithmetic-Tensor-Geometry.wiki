@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]]
 
+<!-- library -->
+[4 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxviii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXVIII) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XXVIII · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/paper-xxviii-geometry.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/lean/ATG/ObservationDistance.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/151cd9bc29cf834a2ca48d305aff29379e12a891/notes/visibility/observation_distance.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxviii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxviii/source.zip) · [[Research credits]]

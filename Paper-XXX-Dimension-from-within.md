@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]]
 
+<!-- library -->
+[5 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxx/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXX) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XXX · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/e52a255c88d94c7a172b6bf4cddf8415d0b6f439/notes/visibility/paper-xxx-exchange.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/e52a255c88d94c7a172b6bf4cddf8415d0b6f439/notes/visibility/paper-xxx-exchange.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/e52a255c88d94c7a172b6bf4cddf8415d0b6f439/lean/ATG/DimensionExchange.lean) · [Exact finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/e52a255c88d94c7a172b6bf4cddf8415d0b6f439/notes/visibility/dimension_exchange.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxx/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxx/source.zip) · [[Research credits]]

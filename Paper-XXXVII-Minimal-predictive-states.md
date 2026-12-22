@@ -1,5 +1,9 @@
 # Paper XXXVII · What must two predictors agree on?
 
+<!-- library -->
+[4 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxvii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXVII) · [[Reusing the library]]
+<!-- /library -->
+
 **Draft 3 proof review.** Lean sums the costs of disjoint matched pairs and bounds the orbit bias under explicit matching, score and reindexing hypotheses. Constructing the matching and deriving the entropy bound remain written.
 
 [Four proof reviews](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Four-proof-reviews) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ReviewBounds.lean) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/review_checks.py)

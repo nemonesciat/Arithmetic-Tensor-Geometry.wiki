@@ -1,5 +1,9 @@
 # Paper XVIII The cost of an arithmetic invariant
 
+<!-- library -->
+[10 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xviii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XVIII) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xviii) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xviii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xviii/source.zip) · [[Research credits]]

@@ -1,5 +1,9 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]]
 
+<!-- library -->
+[4 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxvii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXVII) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XXVII · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/paper-xxvii-observation.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/paper-xxvii-observation.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/lean/ATG/ObservationCore.lean) · [Finite checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/d1753657d05511df34a82e6de2e4e3f789c4f688/notes/visibility/observation_core.py)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxvii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxvii/source.zip) · [[Research credits]]

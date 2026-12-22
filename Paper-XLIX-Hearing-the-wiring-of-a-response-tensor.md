@@ -1,5 +1,9 @@
 # Hearing the wiring of a response tensor
 
+<!-- library -->
+[2 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlix/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLIX) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XLIX · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Response.lean) · [Exact experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/response_check.py)
 
 Can an observer infer hidden wiring by measuring how the whole system responds to motion?

@@ -1,5 +1,9 @@
 # Paper IX How many inputs reveal a group law
 
+<!-- library -->
+[4 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/ix/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=IX) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for IX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-ix) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/ix/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/ix/source.zip) · [[Research credits]]

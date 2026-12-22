@@ -1,5 +1,9 @@
 # Paper XIV Memory and angle
 
+<!-- library -->
+[3 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xiv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XIV) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xiv) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiv/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xiv/source.zip) · [[Research credits]]

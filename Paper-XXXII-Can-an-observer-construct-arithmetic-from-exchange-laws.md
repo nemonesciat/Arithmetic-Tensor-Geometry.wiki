@@ -1,5 +1,9 @@
 [[Home]] · [[From internal observation to arithmetic]] · [[Theorem catalogue]] · [[Lean proof index]]
 
+<!-- library -->
+[5 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXII) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XXXII · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/1540ca91465a0f5945e948b8d0c2b247cda91557/notes/visibility/paper-xxxii-arithmetic.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/1540ca91465a0f5945e948b8d0c2b247cda91557/notes/visibility/paper-xxxii-arithmetic.tex) · [Exact checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/1540ca91465a0f5945e948b8d0c2b247cda91557/notes/visibility/constructed_arithmetic.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/1540ca91465a0f5945e948b8d0c2b247cda91557/lean/ATG/ConstructedArithmetic.lean)
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxxii/source.zip) · [[Research credits]]

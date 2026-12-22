@@ -1,5 +1,9 @@
 # Paper XII Comparing tensor powers under embeddings that preserve iteration
 
+<!-- library -->
+[5 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XII) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-groups-and-simulation#paper-xii) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xii/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xii/source.zip) · [[Research credits]]

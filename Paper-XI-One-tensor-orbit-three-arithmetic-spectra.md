@@ -1,5 +1,9 @@
 # Paper XI One tensor orbit, four arithmetic growth laws
 
+<!-- library -->
+[5 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xi/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XI) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-xi) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xi/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xi/source.zip) · [[Research credits]]

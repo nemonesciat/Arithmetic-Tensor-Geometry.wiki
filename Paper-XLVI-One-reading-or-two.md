@@ -1,5 +1,9 @@
 # Paper XLVI · One reading or two?
 
+<!-- library -->
+[6 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlvi/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLVI) · [[Reusing the library]]
+<!-- /library -->
+
 [Paper XLVII · A moving observer and the cost of missing data](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVII-A-moving-observer-and-the-cost-of-missing-data) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvii-probe.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MovingProbe.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/moving_probe.py)
 
 Review draft. One sensor visits each site twice. Catalan numbers govern how many missing measurements can leave a history computationally inaccessible.

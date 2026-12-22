@@ -1,5 +1,9 @@
 # Paper XLVII · A moving observer and the cost of missing data
 
+<!-- library -->
+[6 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlvii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLVII) · [[Reusing the library]]
+<!-- /library -->
+
 **Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvii-probe.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvii-probe.tex) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/moving_probe.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/MovingProbe.lean) · [[Determinacy and axiomatics in arithmetic tensor geometry]]
 
 A sensor moves one site to the right every two ticks. The universe is an infinite row of residues modulo m. At each tick a site adds its left neighbour, using zero beyond the left boundary. The same three-index tensor enforces the rule everywhere. A star in the record says that a reading was lost. We know exactly where the stars are.

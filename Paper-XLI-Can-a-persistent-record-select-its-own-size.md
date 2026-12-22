@@ -1,5 +1,9 @@
 # Paper XLI · Radius optimization for cyclic phase codes under prescribed tension
 
+<!-- library -->
+[5 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xli/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLI) · [[Reusing the library]]
+<!-- /library -->
+
 [Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xli-scale.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
 
 The minimizing radius can stay fixed while a change in kinetic coefficient alters the small-oscillation frequency. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.

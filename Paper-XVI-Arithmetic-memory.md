@@ -1,5 +1,9 @@
 # Paper XVI Arithmetic memory
 
+<!-- library -->
+[8 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xvi/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XVI) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xvi) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xvi/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xvi/source.zip) · [[Research credits]]

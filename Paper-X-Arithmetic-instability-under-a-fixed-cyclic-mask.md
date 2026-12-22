@@ -1,5 +1,9 @@
 # Paper X Arithmetic instability under a fixed cyclic mask
 
+<!-- library -->
+[18 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/x/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=X) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for X](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-arithmetic-growth#paper-x) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/x/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/x/source.zip) · [[Research credits]]

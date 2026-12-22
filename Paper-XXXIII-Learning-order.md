@@ -1,5 +1,9 @@
 # Paper XXXIII · Arithmetic spectra and the geometry of learning order
 
+<!-- library -->
+[2 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxiii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXIII) · [[Reusing the library]]
+<!-- /library -->
+
 Review draft · [Manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxiii-order.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxiii-order.tex) · [[Arithmetic and the order of learning]]
 
 **How cheaply can we choose an order before training?** We know the labeled rows, horizon and step size. Each candidate repeats a modular walk or its exact reverse. A centered prefix score cannot distinguish the two directions. Earlier updates face more contraction, so a weighted score can.

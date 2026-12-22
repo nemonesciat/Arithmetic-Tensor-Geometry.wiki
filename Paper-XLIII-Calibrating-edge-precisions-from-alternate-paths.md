@@ -1,5 +1,9 @@
 # Calibrating edge precisions from alternate paths
 
+<!-- library -->
+[6 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xliii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLIII) · [[Reusing the library]]
+<!-- /library -->
+
 [Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliii-calibration.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
 
 Common rescaling preserves the calibration ratios while multiplying every modal coefficient. An isolated-spin implementation at fixed temperature also imposes a cap. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.

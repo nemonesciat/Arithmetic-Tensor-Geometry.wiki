@@ -1,5 +1,9 @@
 # Paper XV Memory and learning
 
+<!-- library -->
+[1 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XV) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-feedback-and-memory#paper-xv) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xv/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xv/source.zip) · [[Research credits]]

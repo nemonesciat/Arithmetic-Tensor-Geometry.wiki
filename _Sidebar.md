@@ -1,6 +1,7 @@
 **[[Home]]**
 
 **Library**
+- [[Reusing the library]]
 - [[From independent copies to observable histories]]
 - [[Paper library]]
 - [[Theorem catalogue]]

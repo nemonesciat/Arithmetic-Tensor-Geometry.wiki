@@ -1,5 +1,9 @@
 # Can persistence select a geometry?
 
+<!-- library -->
+[6 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlii/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLII) · [[Reusing the library]]
+<!-- /library -->
+
 [Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlii-geometry.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
 
 When calibrated weights coincide, a unit contrast eigenmode of positive eigenvalue has estimation variance reciprocal to its response coefficient. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.

@@ -1,5 +1,9 @@
 [[Paper library]] · [Statement index for XXIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxiv) · [[Lean proof index]]
 
+<!-- library -->
+[12 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxiv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXIV) · [[Reusing the library]]
+<!-- /library -->
+
 **Draft 4 proof review.** Lean proves the minimum common clock alphabet is twice the least prime factor of n for every n ≥ 2, including the reduction from both readers and the attaining code.
 
 [Four proof reviews](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Four-proof-reviews) · [Lean bounds](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ReviewBounds.lean) · [Reproducible checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/review_checks.py)

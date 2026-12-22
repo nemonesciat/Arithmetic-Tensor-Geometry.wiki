@@ -1,5 +1,11 @@
 # From independent copies to observable histories
 
+<!-- library -->
+**[Search the complete library](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/)** · 49 papers · 329 results · 1,541 Lean declarations
+
+[How to reuse a proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Reusing-the-library) · [Lean modules](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/) · [Machine-readable catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/library.json)
+<!-- /library -->
+
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Four proof reviews]]
 
 Start with one operation. **Which wires are free to change, what survives the change, and what can an observer actually measure?** The answer changes as we move from a product to a feedback loop to a partial record. These three questions connect the book chapters and the 49 research drafts.

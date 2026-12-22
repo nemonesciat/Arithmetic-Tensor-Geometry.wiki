@@ -1,5 +1,9 @@
 # What it costs to make one ball look like two
 
+<!-- library -->
+[4 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xliv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLIV) · [[Reusing the library]]
+<!-- /library -->
+
 **Paper XLIV · Review draft 1** · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xliv-windows.tex) · [Checks](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/window_cost.py) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/WindowCost.lean)
 
 On a 100-site ring, colour 49 sites black in seven runs of length seven. Separate them by six white gaps of seven and one of nine. A sliding window of width 14 usually sees a perfect split. The observer's total variation error is exactly 1%. There are 14 changes of colour. If every window must split exactly in half, there must be **100** changes. What is the cost of those last two spare sites?

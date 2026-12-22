@@ -1,5 +1,9 @@
 # Paper XX · The geometry of observation
 
+<!-- library -->
+[8 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xx/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XX) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-prices-and-resources#paper-xx) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xx/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xx/source.zip) · [[Research credits]]

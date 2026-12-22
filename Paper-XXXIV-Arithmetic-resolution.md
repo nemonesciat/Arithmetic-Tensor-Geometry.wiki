@@ -1,5 +1,9 @@
 # Paper XXXIV · Arithmetic resolution and the geometry of predictability
 
+<!-- library -->
+[2 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxiv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXIV) · [[Reusing the library]]
+<!-- /library -->
+
 Review draft · [Manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxiv-resolution.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxiv-resolution.tex)
 
 **Can the arithmetic representation determine which behaviors remain realizable and distinguishable?** Yes, for a fixed coordinate lattice. Transporting the lattice together with the dynamics restores conjugacy.

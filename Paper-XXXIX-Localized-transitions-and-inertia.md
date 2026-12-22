@@ -1,5 +1,9 @@
 # Paper XXXIX · Localized transitions and inertia
 
+<!-- library -->
+[9 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxxix/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXXIX) · [[Reusing the library]]
+<!-- /library -->
+
 [Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxix-inertia.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
 
 Translating and rotating a localized profile test different tangent vectors. Their squared norms and overlap give a kinetic matrix under the specified field law. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.

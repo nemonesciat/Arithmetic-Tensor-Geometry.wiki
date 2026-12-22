@@ -1,5 +1,9 @@
 # Paper XLV · The cost of witnessing a hidden pattern
 
+<!-- library -->
+[3 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlv/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XLV) · [[Reusing the library]]
+<!-- /library -->
+
 [Paper XLVI · One reading or two?](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlvi-pascal.pdf) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/PascalWitness.lean) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/pascal_witness.py)
 
 Review draft. Under the same binary evolution, an observer can verify every finite prefix of a record yet have no algorithm for constructing one compatible infinite history.

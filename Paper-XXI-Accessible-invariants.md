@@ -1,5 +1,9 @@
 # Paper XXI · Which invariants can we compute?
 
+<!-- library -->
+[9 results and formalization scope](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xxi/) · [Search this paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/?paper=XXI) · [[Reusing the library]]
+<!-- /library -->
+
 [[Paper library]] · [Statement index for XXI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Results-in-computation-and-internal-observers#paper-xxi) · [[Lean proof index]]
 
 **[Credited edition](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxi/paper.pdf)** · [Source archive](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/papers/xxi/source.zip) · [[Research credits]]
