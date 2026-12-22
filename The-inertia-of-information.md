@@ -1,5 +1,9 @@
 # The inertia of information
 
+[Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Response.lean) · [Exact experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/response_check.py)
+
+Relative controls redistribute a fixed total response across modes. For a simple graph with calibrated integer half-gaps satisfying additive separation, spectral moments through order three recover the edge assignment at one exact temperature under the stated arithmetic hypotheses.
+
 [[Paper XLII Can persistence select a geometry]] · [[Repair restores the linear price]] · [[What a signed loop can reveal]]
 
 [[Paper XLI Can a persistent record select its own size]] · [Optimal carriers and announced outages](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-3/) · [The price of a second copy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-4/)

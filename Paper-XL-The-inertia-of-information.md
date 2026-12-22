@@ -1,5 +1,9 @@
 # Paper XL · Coding costs for oscillator registers with fixed or writable supports
 
+[Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xl-support.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
+
+A relative signal can carry a readable label yet contribute zero response to common translation. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.
+
 [Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xl.pdf) · [[Volume III research programme]]
 
 [[Paper XLI Can a persistent record select its own size]] · [Optimal carriers and announced outages](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-3/) · [The price of a second copy](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xli-4/)

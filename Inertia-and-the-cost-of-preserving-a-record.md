@@ -1,5 +1,7 @@
 # Inertia and the cost of preserving a record
 
+[Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor) · Relative controls redistribute a fixed total response across modes. For a simple graph with calibrated integer half-gaps satisfying additive separation, spectral moments through order three recover the edge assignment at one exact temperature under the stated arithmetic hypotheses.
+
 [[Internal transport and effective mass]] · [[Paper XXXVIII The least length of a hidden mode]] · [Manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.pdf) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/06-transport)
 
 **Can inertia emerge from carrying information?** In a field theory the answer depends on which changes count as motion and which changes would destroy the record. Three tests make the question precise.

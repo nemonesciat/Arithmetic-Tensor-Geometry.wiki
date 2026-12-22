@@ -1,5 +1,9 @@
 # Paper XXXVIII · Hidden modes on metric graphs and readout bounds for rigid profiles
 
+[Updated manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.pdf) · [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor)
+
+A hidden frequency need not be visible to a particular actuator. The coupling to the control must also be specified. See [D’Alessio and Polkovnikov](https://arxiv.org/abs/1309.6354) for the underlying slow-response example.
+
 [Current manuscript](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xxxviii.pdf) · [[Volume III research programme]]
 
 [Review draft](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.pdf) · [Source](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xxxviii-transport.tex) · [[Internal transport and effective mass]]

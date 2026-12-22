@@ -2,7 +2,7 @@
 
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Four proof reviews]]
 
-Start with one operation. **Which wires are free to change, what survives the change, and what can an observer actually measure?** The answer changes as we move from a product to a feedback loop to a partial record. These three questions connect the book chapters and the 48 research drafts.
+Start with one operation. **Which wires are free to change, what survives the change, and what can an observer actually measure?** The answer changes as we move from a product to a feedback loop to a partial record. These three questions connect the book chapters and the 49 research drafts.
 
 ## A route through recent results
 
@@ -30,6 +30,7 @@ Each number links to a draft, with local assumptions and evidence. For the detai
 | Persistent records | [XXXVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXVIII-The-least-length-of-a-hidden-mode) · [XXXIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XXXIX-Localized-transitions-and-inertia) · [XL](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XL-The-inertia-of-information) · [XLI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLI-Can-a-persistent-record-select-its-own-size) · [XLII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLII-Can-persistence-select-a-geometry) · [XLIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIII-Calibrating-edge-precisions-from-alternate-paths) | Track internal transport, support costs and calibration. XLIII predicts a missing edge reading using alternate paths. Physical interpretations remain hypotheses. |
 | Witnesses | [XLIV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIV-What-it-costs-to-make-one-ball-look-like-two) · [XLV](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLV-The-cost-of-witnessing-a-hidden-pattern) · [XLVI](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVI-One-reading-or-two) · [XLVII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVII-A-moving-observer-and-the-cost-of-missing-data) | Compare blurred material with total mass, hidden signs with detectable projections, and finitely consistent readings with computable histories. Catalan numbers enter the moving sensor equations. |
 | Wiring geometry | [XLVIII](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVIII-One-symmetric-tensor-on-every-tree) | The number of disjoint paths determines the supremal rank exponent for trees when the fixed gate width can be chosen freely. At binary width over the two-element field, symmetry can force exponential loss. |
+| Collective response | [XLIX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor) | A conserved trace can conceal different assignments of links to collective modes. Triple products distinguish a triangle from a star. |
 
 ## Three experiments to repeat
 
