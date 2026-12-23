@@ -1,5 +1,6 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
+For the full sequence see [[Volume III reading map]]. Compare the sharp finite deadline bound in Paper L with the exploratory route reversal in LI. Only the former gives a worst-case cost for its game.
 
 [[The inertia of information]] · [[Scale selection and joint reconstruction]]
 
@@ -7,7 +8,7 @@
 
 [[Paper XXXVIII The least length of a hidden mode]] · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Transport.lean) · [Build a hidden mode](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxviii-3/)
 
-[[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [Earlier synthesis · 43 drafts and 304 entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 

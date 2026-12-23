@@ -1,5 +1,7 @@
 # Research by topic
 
+For a path through these topics in teaching order use [[Volume III reading map]]. The workshop [[Memory and the price of feedback]] connects memory, communication and learning.
+
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
 | Topic | Question |

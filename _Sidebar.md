@@ -1,6 +1,8 @@
 **[[Home]]**
 
 **Library**
+- [[Volume III reading map]]
+- [[Memory and the price of feedback]]
 - [[Reusing the library]]
 - [[From independent copies to observable histories]]
 - [[Paper library]]

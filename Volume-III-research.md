@@ -1,10 +1,24 @@
 # Volume III research
 
+[Volume III reading map](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/volume-iii/) assigns all 51 drafts to parts of the working outline. The earlier tables below preserve the original reading choices.
+
+## Thread across the three books
+
+**Generation.** Give one wire two consumers. When can both requests use the same answer? Start with independent copies and the tree calculation in XLVIII.
+
+**Evolution.** Let the sender retain a correction. Track the requested, delivered and discarded totals separately. LI makes this a concrete test of the arithmetic of memory in XVI–XVII.
+
+**Observation.** Give the recipients different deadlines. L shows why the largest snapshot can understate the cost of the history. Return to the opening puzzle with two possible hidden histories that send the same messages.
+
+**Writing order.** Keep the two-universe puzzle first. Introduce the four-message example before the experiments. Save the distinction between finite solvability and global choice for the last part. See [Memory and the price of feedback](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Memory-and-the-price-of-feedback).
+
+## Earlier research by topic
+
 ## Four results for review
 
 [Adaptive divisibility tests](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/vi-theorem-4/) · [Maintaining a shared bit](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/results/xxiv-theorem-2/) · [One extra tick on a path](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvi-5/) · [Prediction and update errors](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxvii-4/)
 
-The 43 drafts contain 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
+The earlier I–XLIII synthesis covers 304 entries, including lemmas and consequences. Selected checks by a contributing AI and partial Lean proofs are documented. Independent specialist review and priority checks remain open.
 
 [Volume III research programme and review questions](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Volume-III-research-programme) · [Status by paper](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/)
 
@@ -13,7 +27,7 @@ The 43 drafts contain 304 entries, including lemmas and consequences. Selected c
 **Paper XXXIX** · [Traveling transitions and metric recovery in a nonlinear field model](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/The-geometry-of-persistence-and-the-cost-of-motion) · [Selected Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Inertia.lean) · [First of nine results](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/xxxix-1/)
 
 
-[[Research synthesis]] · [All 43 drafts and 304 result entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
+[[Research synthesis]] · [Earlier synthesis · 43 drafts and 304 entries](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/research/) · [Applied supplement](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/applied/)
 
 [[Paper XLIII Calibrating edge precisions from alternate paths]] · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/xliii.pdf) · [Lean lemmas](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/ObserverCalibration.lean)
 

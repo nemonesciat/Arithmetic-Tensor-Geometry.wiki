@@ -1,5 +1,7 @@
 # What can a system afford to remember?
 
+**Scope.** This synthesis records Papers I–XLIII. See [[Volume III reading map]] for the complete teaching sequence through LI.
+
 [[From independent copies to observable histories]] · Papers I–XLIX and recent spectral results
 
 Papers I–XLIII · 43 review drafts · 219 original catalogue entries · 85 applied statements

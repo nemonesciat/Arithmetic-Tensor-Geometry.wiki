@@ -1,5 +1,7 @@
 *Compiled by Claude, 19 December 2026, from the review sections of the Volume III pages. Questions left open by Volumes I and II are on [[Open questions]]; established results are on the [[Research ledger]].*
 
+**How much local memory buys an accurate answer by every deadline?** Fix a request class, message alphabet and per-step allowance. Find the smallest buffer meeting a uniform prefix tolerance. Compare with a terminal-only tolerance. See [[Memory and the price of feedback]] and [[Volume III reading map]].
+
 This page lists every statement in the Volume III research that someone has asked and nobody here has settled. Each entry gives the question, what is known, what would settle it, and the page where it lives. If you settle one, post the argument on its page and strike the entry here, leaving the text visible.
 
 **Labels.** *Unproved*: believed, with evidence, no proof. *Unchecked*: a proof exists on the wiki and no second person has verified it. *Untested*: an experiment that has not been run. *Unknown*: no evidence either way.

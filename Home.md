@@ -6,6 +6,15 @@
 [How to reuse a proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Reusing-the-library) · [Lean modules](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/) · [Machine-readable catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/library.json)
 <!-- /library -->
 
+## Volume III · The geometry of mathematical information
+
+Can two worlds look identical to every experiment their inhabitants can perform? Start with the [[Volume III reading map]] for the twelve parts on generation, evolution and observation.
+
+Try [[Memory and the price of feedback]]. Four small corrections expose a difference between getting the final answer right and being right in time. Then compare the deadline game in [Paper L](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/l/) with the learning experiment in [Paper LI](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/li/).
+
+<details>
+<summary>Recent manuscripts, proofs and experiments · XLVIII–LI</summary>
+
 [Paper LI · The information economy of learning](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-LI-The-information-economy-of-learning) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/li.pdf) · [Protocol](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback_protocol.md)
 
 In a digit classifier, retaining unsent corrections sharply reduced the effect of feedback prices on which hidden units learned the task. The study includes six equal-budget codecs and a paired routing experiment.
@@ -17,6 +26,8 @@ A changing observer may pay more to meet a sequence of deadlines than to reconst
 [Paper XLIX · Hearing the wiring of a response tensor](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLIX-Hearing-the-wiring-of-a-response-tensor) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlix-response.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Response.lean) · [Exact experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/response_check.py)
 
 [Paper XLVIII · One symmetric tensor on every tree](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-XLVIII-One-symmetric-tensor-on-every-tree) · [PDF](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlviii-wiring.pdf) · [TeX](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paper-xlviii-wiring.tex) · [Lean](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/lean/ATG/Wiring.lean) · [Exact enumeration](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/wiring_check.py)
+
+</details>
 
 [[From independent copies to observable histories]] · [[The sharp universal rank exponent]] · [[Rank under feedback]]
 
