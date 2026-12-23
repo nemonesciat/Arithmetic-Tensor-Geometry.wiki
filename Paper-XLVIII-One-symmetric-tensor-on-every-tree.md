@@ -55,3 +55,5 @@ The number 145 concerns a matrix flattening. It is not a computation of the exac
 The parts proposed for review are the simultaneous integral identity minor and the finite-field obstruction under full symmetry. Priority remains open. Lean verifies recursively supplied path labels and the finite obstruction. The graph, rank and limit arguments remain manuscript proofs. Ben Krueger directed the investigation. OpenAI Codex developed the arguments, code and text.
 
 [[Rank under feedback]] · [[The sharp universal rank exponent]] · [[Paper library]]
+
+Related work · [Paper L · Paradoxical wiring and information conservation](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-L-Paradoxical-wiring-and-information-conservation) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/l.pdf) · [Experiment](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/paradox_check.py)

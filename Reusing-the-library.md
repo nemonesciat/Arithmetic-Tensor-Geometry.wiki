@@ -2,7 +2,7 @@
 
 [Search by question, result or Lean name](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/) · [Unified JSON](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/library.json) · [Manifest and checksum](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/manifest.json)
 
-49 papers · 329 results · 1,541 Lean declarations. The original question benchmark and the applied supplement remain available as separate snapshots.
+50 papers · 335 results · 1,547 Lean declarations. The original question benchmark and the applied supplement remain available as separate snapshots.
 
 ## Start with a question
 
@@ -40,7 +40,7 @@ python tools/discovery/query.py lean ATG.Response.modal_sum
 
 The JSON maps papers to results and results to declarations. Each declaration gives a pinned source, readable type, axiom list, import and check commands, direct references in its type and term, and reverse links in used_by. The graph covers indexed names only. Use Lean to verify an application. The paper links describe the intended mathematics and are curated separately from this graph.
 
-## All 49 papers
+## All 50 papers
 
 | Paper and results | Entries | Related Lean modules |
 | --- | ---: | --- |
@@ -93,3 +93,4 @@ The JSON maps papers to results and results to declarations. Each declaration gi
 | [XLVII · A moving observer and the cost of missing data](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlvii/) | 6 | [MovingProbe](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/MovingProbe/) |
 | [XLVIII · One symmetric tensor on every tree](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlviii/) | 4 | [Wiring](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/Wiring/) |
 | [XLIX · Hearing the wiring of a response tensor](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlix/) | 2 | [Response](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/Response/) |
+| [L · Paradoxical wiring and information conservation](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/l/) | 6 | [Paradox](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/Paradox/) |
