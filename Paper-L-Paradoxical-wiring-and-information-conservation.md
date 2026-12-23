@@ -55,3 +55,5 @@ Zero-error graph coloring, the Ornstein–Weiss map, cograph recursion and the b
 Next questions include whether the bound survives adaptive disclosures, and whether cyclic difference constraints at odd primes can express the same selection problems as arbitrary sets of that prime size.
 
 [Paper VI · Adaptive observations](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/vi/) · [Paper XLV · Witnesses](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlv/) · [Paper XLVII · Histories](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlvii/) · [Paper XLVIII · Wiring](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/xlviii/)
+
+Related work · [Paper LI · The information economy of learning](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-LI-The-information-economy-of-learning) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/li.pdf) · [Protocol](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback_protocol.md)

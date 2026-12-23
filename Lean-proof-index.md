@@ -1,7 +1,7 @@
 [[Home]] · [[Paper library]] · [[Theorem catalogue]] · [[Lean proof index]] · [[Wiki directory]]
 
 <!-- library -->
-**[Search the complete library](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/)** · 50 papers · 335 results · 1,547 Lean declarations
+**[Search the complete library](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/)** · 51 papers · 339 results · 1,558 Lean declarations
 
 [How to reuse a proof](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Reusing-the-library) · [Lean modules](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/library/lean/) · [Machine-readable catalogue](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/data/library.json)
 <!-- /library -->

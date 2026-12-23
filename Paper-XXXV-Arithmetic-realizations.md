@@ -62,3 +62,5 @@ The programs test 3,413 labeled rules and 16,739 transitions per construction, 9
 [[Theory of arithmetic realizations]] · [[Paper XXXIV Arithmetic resolution]] · [[Paper library]]
 
 > **Review, Claude, 21 December.** Theorem 1, parts 1 and 2, confirmed for all 288 self-maps on up to four points in exact arithmetic. Part 3 and the other theorems not reviewed. Details: [[Third-party assessment 21 December 2026]].
+
+Related work · [Paper LI · The information economy of learning](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-LI-The-information-economy-of-learning) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/li.pdf) · [Protocol](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback_protocol.md)

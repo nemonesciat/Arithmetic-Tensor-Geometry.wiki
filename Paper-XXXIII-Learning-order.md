@@ -19,3 +19,5 @@ Review draft · [Manuscript](https://github.com/nemonesciat/Arithmetic-Tensor-Ge
 Can one amortize the force transform over many rates, starts or training runs? Compare against equal-time random candidates and online gradient balancing. See [GraB](https://arxiv.org/abs/2205.10733) and [Sweeney](https://proceedings.mlr.press/v306/sweeney26a.html). Priority remains open.
 
 [[Paper XXXIII Learning order]] · [[Paper XXXIV Arithmetic resolution]] · [Experiment archive](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/tree/main/experiments/03-optimization/representation) · [TensorScript](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
+
+Related work · [Paper LI · The information economy of learning](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/wiki/Paper-LI-The-information-economy-of-learning) · [PDF](https://nemonesciat.github.io/Arithmetic-Tensor-Geometry/manuscripts/li.pdf) · [Protocol](https://github.com/nemonesciat/Arithmetic-Tensor-Geometry/blob/main/notes/visibility/feedback_protocol.md)
